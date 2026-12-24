@@ -1,0 +1,171 @@
+{
+ "entries": 7,
+ "years": "1994 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), court (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex acts can carry the death penalty and trans people are treated as homosexual under the law. Houthi courts have issued death sentences for \"sodomy\" and use public punishment.",
+ "life": "War, famine and competing armed authorities leave no safe place or service. Trans-specific information is scarce.",
+ "events": [
+  {
+   "id": "YEM-001",
+   "date": "1994",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code sets out flogging and stoning for same-sex acts.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "YEM-002",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The highest penalty in law for sex between married men remains death by stoning.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "YEM-003",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The authorities hold a trans woman for eight months on charges of sodomy and \"indecent practices\".",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "YEM-004",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch says it knows of several trans men and women who were threatened in Yemen.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "YEM-005",
+   "date": "23 Jan 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Houthi-run court in Dhamar sentences nine men to death, seven of them by stoning and two by crucifixion. It sends 23 others to prison.",
+   "who": "Court",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "YEM-006",
+   "date": "1 Feb 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Houthi-run court in Ibb sentences 13 students to death for \"spreading homosexuality\".",
+   "who": "Court",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "YEM-007",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch confirms that Yemen's penal code still bans same-sex relations.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Ambiguous",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (death penalty as punishment)",
+  "Equality Index": "10/100 overall, 4 legal, 17 public opinion",
+  "Freedom in the World 2026": "10/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.41 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/yemen",
+   "title": "World Report 2026: Yemen",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/yemen",
+   "title": "Equaldex: Yemen",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/yemen-lgbti",
+   "title": "ILGA World Database: Yemen",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/yemen",
+   "title": "World Report 2022: Yemen",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thepinknews.com/2024/03/27/houthi-yemen-death-sodomy-lgbtq/",
+   "title": "Nine men sentenced to death by ‘crucifixion and stoning’ for alleged sodomy by Houthi court",
+   "publisher": "PinkNews",
+   "date": "2024-03-27",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.amnesty.org/en/latest/news/2024/02/yemen-huthis-must-stop-executions-and-release-dozens-facing-lgbti-charges/",
+   "title": "Yemen: Huthis must stop executions and release dozens facing LGBTI charges",
+   "publisher": "Amnesty International",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2025/01/11/global-update-the-struggle-for-lgbtq-rights-continues-in-asia/",
+   "title": "2024 LGBTQ rights update: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/yemen/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Yemen",
+   "title": "LGBTQ rights in Yemen",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

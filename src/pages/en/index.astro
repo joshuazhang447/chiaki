@@ -1,0 +1,22 @@
+---
+import Findings from '../../components/Findings.astro';
+import Levels from '../../components/Levels.astro';
+import News from '../../components/News.astro';
+import WorldMap from '../../components/WorldMap.astro';
+import { nav } from '../../data/nav.ts';
+import Base from '../../layouts/Base.astro';
+import '../../styles/front.css';
+---
+
+<Base
+  title="Chiaki by One Among Us"
+  description="How trans people are treated in 199 countries and territories, on a map. A One Among Us project."
+  nav={nav}
+  current="/en/"
+>
+  <h1 class="sr">How trans people are treated, in 199 countries and territories</h1>
+  <WorldMap />
+  <Levels />
+  <Findings />
+  <News />
+</Base>

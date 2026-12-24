@@ -1,0 +1,239 @@
+{
+ "entries": 11,
+ "years": "2013 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Transition care is limited to intersex people, content about LGBTQ topics is blocked, and people are prosecuted for gender expression under decency laws. The 2021 crimes law narrowed the cross-dressing offence to men entering women-only spaces.",
+ "life": "Visitors and residents have been detained at airports and in malls. The large foreign workforce can be deported at any time.",
+ "events": [
+  {
+   "id": "ARE-001",
+   "date": "Dec 2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Two Brazilian trans women are arrested in Dubai for \"imitating women\" after asking the police for help.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ARE-002",
+   "date": "Aug 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Gigi Gorgeous, a Canadian trans YouTuber, is detained at Dubai airport and refused entry.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ARE-003",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The medical liability law restricts surgery to intersex people.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ARE-004",
+   "date": "Aug 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Two Singaporeans, one a trans woman, are sentenced to a year in prison in Abu Dhabi for their appearance. They are later deported.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ARE-005",
+   "date": "25 Sep 2017",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch asks the country to stop arresting people for their appearance.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ARE-006",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court in Abu Dhabi refuses legal recognition to three trans citizens.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ARE-007",
+   "date": "6 Sep 2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The option to change legal sex is removed.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ARE-008",
+   "date": "2021",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new crimes law reduces the scope of the cross-dressing offence.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ARE-009",
+   "date": "16 Mar 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans model Rachaya Noppakaroon from Thailand is questioned for hours at Dubai airport and refused entry because her passport says \"male\".",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ARE-010",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Spider-Man film is banned over a short view of a trans flag.",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "ARE-011",
+   "date": "May 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Armenian trans activist Lilit Martirosyan is held for more than 14 hours during a stopover in Dubai. She says officers told her that trans people cannot enter.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "12/100 overall, 2 legal, 23 public opinion",
+  "Freedom in the World 2026": "18/100, Not Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_United_Arab_Emirates",
+   "title": "LGBTQ rights in the United Arab Emirates",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/united-arab-emirates-lgbti",
+   "title": "ILGA World Database: United Arab Emirates",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/news/2017/09/07/uae-stop-policing-gender-expression",
+   "title": "UAE: Stop Policing Gender Expression",
+   "publisher": "Human Rights Watch",
+   "date": "7 September 2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2017/09/25/emirates-stop-arresting-people-for-their-appearances/",
+   "title": "Emirates, stop arresting people for their appearance",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-09-25",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/united-arab-emirates/",
+   "title": "2018 Country Report on Human Rights Practices: United Arab Emirates",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/united-arab-emirates",
+   "title": "Equaldex: United Arab Emirates",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/united-arab-emirates/",
+   "title": "2022 Country Report on Human Rights Practices: United Arab Emirates",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2023/06/16/spider-man-across-the-spider-verse-uae-ban-trans-poster-backlash/",
+   "title": "Spider-Man: Across the Spider-Verse UAE ban over ‘protect trans lives’ poster sparks backlash",
+   "publisher": "PinkNews",
+   "date": "2023-06-16",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://action.allout.org/en/m/403a2f25/",
+   "title": "Trans activist detained in Dubai – demand justice now",
+   "publisher": "All Out (Action)",
+   "date": "2025-07-21",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/united-arab-emirates",
+   "title": "World Report 2026: United Arab Emirates",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

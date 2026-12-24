@@ -1,0 +1,225 @@
+{
+ "entries": 10,
+ "years": "2012 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Gay sex has been legal since 2012 and the 2024 labour law protects gender identity. A 1970s birth law may allow a new sex entry with a medical certificate, but this is untested. People travel to South Africa for care.",
+ "life": "Pride has been held since 2013. Sexual violence is a serious national problem.",
+ "events": [
+  {
+   "id": "LSO-001",
+   "date": "9 Mar 2012",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code makes gay sex legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "LSO-002",
+   "date": "18 May 2013",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The first Pride march takes place in Maseru.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "LSO-003",
+   "date": "20 May 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A grandmother's story of love for her trans grandchild is published.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "LSO-004",
+   "date": "10 May 2022",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Groups mark the day against homophobia in Maseru.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LSO-005",
+   "date": "6 Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Unknown attackers assault a trans man in the village of Ha Letsoela.",
+   "who": "Group or mob",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LSO-006",
+   "date": "26 Aug 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Sheriff Mothopeng, a trans man, asks his party to choose him as a candidate for parliament, a first for Lesotho. He does not win its support.",
+   "sources": [
+    7,
+    6
+   ]
+  },
+  {
+   "id": "LSO-007",
+   "date": "16 Nov 2024",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Lesotho Pride draws a growing crowd.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "LSO-008",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A labour law bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LSO-009",
+   "date": "5 Mar 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A local group says it never received the US money that President Trump mentioned.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "LSO-010",
+   "date": "17 Oct 2025",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "A project against gender-based violence includes LGBTI people.",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "44/100 overall, 56 legal, 32 public opinion",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Protected in some contexts",
+  "Freedom in the World 2026": "67/100, Free",
+  "Global Acceptance Index 2017–2020": "4.18 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/lesotho",
+   "title": "Equaldex: Lesotho",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Lesotho",
+   "title": "LGBTQ rights in Lesotho",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.mambaonline.com/2013/06/03/small-march-a-big-step-for-lgbti-in-lesotho/",
+   "title": "SMALL MARCH A BIG STEP FOR LGBTI IN LESOTHO",
+   "publisher": "MambaOnline",
+   "date": "2013-06-03",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.unaids.org/en/resources/presscentre/featurestories/2021/may/20210520_lesotho",
+   "title": "A grandmother's transformative love for her transgender grandchild",
+   "publisher": "UNAIDS",
+   "date": "2021-05-20",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://publiceyenews.com/global-day-against-homophobia-to-be-marked/",
+   "title": "GLOBAL DAY AGAINST HOMOPHOBIA TO BE MARKED",
+   "publisher": "Public Eye",
+   "date": "2022-05-10",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/lesotho/",
+   "title": "2022 Country Report on Human Rights Practices: Lesotho",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2022/08/25/in-a-first-for-lesotho-trans-candidate-seeks-seat-in-parliament/",
+   "title": "In a first for Lesotho, trans candidate seeks seat in parliament",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-08-26",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.mambaonline.com/2024/11/16/lets-make-discrimination-a-thing-of-the-past-lesotho-pride-2024/",
+   "title": "“Let’s Make Discrimination a Thing of the Past”: Lesotho Pride 2024",
+   "publisher": "MambaOnline",
+   "date": "2024-11-16",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2025/03/05/lesotho-lgbtq-trump/",
+   "title": "Lesotho LGBTQ+ organisation says it has not received $8 million from US as claimed by Trump",
+   "publisher": "PinkNews",
+   "date": "2025-03-05",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2025/10/17/lesotho-project-gender-based-violence/",
+   "title": "Lesotho project aims to stop gender-based violence",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-10-17",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/lesotho-lgbti",
+   "title": "ILGA World Database: Lesotho",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/lesotho/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

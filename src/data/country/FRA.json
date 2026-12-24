@@ -1,0 +1,628 @@
+{
+ "entries": 25,
+ "years": "1962 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (2), partner or former partner (1).",
+ "note": "",
+ "few": "",
+ "law": "Marker changes no longer need medical proof but still require a judge. Transition care is publicly funded and hate-crime, discrimination and conversion-practice laws all name gender identity. The Senate has voted to restrict youth care, but the bill has not become law.",
+ "life": "Acceptance is reasonably high. LGBT groups reported a sharp rise in assaults in 2024, and access to care varies by region.",
+ "events": [
+  {
+   "id": "FRA-001",
+   "date": "1962",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Cabaret star Coccinelle marries, the first such marriage of a trans person that France accepts.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FRA-002",
+   "date": "1992",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "After losing at the European Court of Human Rights, France's top court allows changes to civil status.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "FRA-003",
+   "date": "Feb 2010",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "France becomes the first country to take \"transsexualism\" off its list of psychiatric conditions.",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "FRA-004",
+   "date": "18 Nov 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A law removes sterilisation and medical proof from the gender recognition procedure. A court hearing remains.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "FRA-005",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Transphobia becomes an aggravating factor for all crimes punishable by prison.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "FRA-006",
+   "date": "16 Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Vanessa Campos, a trans migrant sex worker, is murdered in Paris.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "FRA-007",
+   "date": "Sep 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The University of Caen lets trans students use their chosen names.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "FRA-008",
+   "date": "Mar 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The higher education minister asks all universities to use trans students' chosen names.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FRA-009",
+   "date": "22 May 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Paris court convicts a man of an assault because of gender identity.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "FRA-010",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Recorded physical attacks on trans people rise by 130 percent in one year.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "FRA-011",
+   "date": "16 Sep 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The top court refuses to recognise a trans woman as the mother of her child.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "FRA-012",
+   "date": "23 Sep 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans pupil in Montpellier dies after bullying at school. A second trans young person dies in the same year.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "FRA-013",
+   "date": "31 Jan 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "France bans conversion practices, including those aimed at gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "FRA-014",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An appeal court recognises a trans woman as the mother of her child.",
+   "who": "Court",
+   "sources": [
+    12,
+    1
+   ]
+  },
+  {
+   "id": "FRA-015",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest a pupil who bullied a 14-year-old trans student and threatened to kill them.",
+   "who": "One or two people",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "FRA-016",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "SOS Homophobie documents almost 30 cases in which police treated trans people badly.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "FRA-017",
+   "date": "May 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Senate passes a bill to limit puberty blockers and hormones for minors. The National Assembly has not adopted it.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FRA-018",
+   "date": "May 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Calvados sends three men to prison for two to four years for attacks on three trans sex workers.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "FRA-019",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans women are killed within a week. A client murders one, and a partner murders the other.",
+   "who": "One or two people, Partner or former partner",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "FRA-020",
+   "date": "Dec 2024",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The paediatric endocrinology society publishes the first French guideline on care for trans youth.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FRA-021",
+   "date": "9 Jan 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The EU's top court rules in a French case that rail customers cannot be forced to give a gendered title.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "FRA-022",
+   "date": "Mar 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Paris court stops the transfer of a trans asylum seeker, calling it inhuman and degrading.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "FRA-023",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "SOS Homophobie reports a 57% rise in physical assaults on LGBT people in 2024.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "FRA-024",
+   "date": "5 Jan 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Ten people are convicted of transphobic cyberbullying of Brigitte Macron.",
+   "who": "Court",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "FRA-025",
+   "date": "25 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Glinda, a 46-year-old trans woman from Algeria, is beaten to death in the Bois de Boulogne in Paris. People hold gatherings for her in several cities.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  }
+ ],
+ "killings": {
+  "total": 17,
+  "other": 32,
+  "records": [
+   {
+    "date": "26 Mar 2005",
+    "place": "Marseilles, Bouches-du-Rhône",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2005/03/26/mylene_marseilles-bouches-du-rhone-france_41c46c61"
+   },
+   {
+    "date": "24 Aug 2011",
+    "place": "Paris",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/08/24/name-unknown_paris-france_ad8394d1"
+   },
+   {
+    "date": "3 Nov 2012",
+    "place": "Roumare, Seine-Maritime",
+    "how": "asphyxiated",
+    "url": "https://tdor.translivesmatter.info/reports/2012/11/03/cassandra-flores-zapata_roumare-seine-maritime-france_b1967d80"
+   },
+   {
+    "date": "24 Jul 2013",
+    "place": "Couzeix, Haute-Vienne",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/24/mylene_couzeix-haute-vienne-france_effad763"
+   },
+   {
+    "date": "20 Feb 2016",
+    "place": "Rouen, Seine-Maritime",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/02/20/lucha-zarate-vilcas_rouen-seine-maritime-france_a9b5ec3b"
+   },
+   {
+    "date": "12 Nov 2016",
+    "place": "Nantes, Loire-Atlantique",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2016/11/12/niurkeli-carguaitongo_nantes-loire-atlantique-france_da5d80dd"
+   },
+   {
+    "date": "17 Aug 2018",
+    "place": "Paris",
+    "how": "stabbed and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/17/vanesa-campos_paris-france_ebdadf72"
+   },
+   {
+    "date": "21 Feb 2020",
+    "place": "Bois de Boulogne, Paris",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2020/02/21/jessyca-sarmiento_bois-de-boulogne-paris-france_aa0bc66a"
+   },
+   {
+    "date": "7 Apr 2021",
+    "place": "Reims, Marne",
+    "how": "raped and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/04/07/paula-migeon_reims-marne-france_9efd5010"
+   },
+   {
+    "date": "15 Jun 2021",
+    "place": "Montalieu-Vercieu, Isère",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/15/ambre-audrey-istier_montalieu-vercieu-isere-france_b62a0e81"
+   },
+   {
+    "date": "14 Sep 2021",
+    "place": "Courbevoie, Hauts-de-Seine",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/14/ivanna-macedo-silva_courbevoie-hauts-de-seine-france_52f6a5ff"
+   },
+   {
+    "date": "7 Feb 2022",
+    "place": "Paris",
+    "how": "overdose from a spiked drink",
+    "url": "https://tdor.translivesmatter.info/reports/2022/02/07/beatriz-souza-beatriz-bastos_paris-france_f245c75f"
+   },
+   {
+    "date": "11 Aug 2022",
+    "place": "Paris",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/08/11/angie-kompressor_paris-france_69e79a3c"
+   },
+   {
+    "date": "5 Jul 2024",
+    "place": "Compiègne, Oise",
+    "how": "beaten with an axe",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/05/angelina-clement_compiegne-oise-france_2652d50a"
+   },
+   {
+    "date": "9 Jul 2024",
+    "place": "Clamart, Paris",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/09/geraldine-zavaleta-rojas_clamart-paris-france_805c0e48"
+   },
+   {
+    "date": "24 Oct 2024",
+    "place": "Paris",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/24/frida-avalos-gamez_paris-france_b459474f"
+   },
+   {
+    "date": "7 Feb 2026",
+    "place": "Nouméa, Nouvelle-Calédonie",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/07/joella-mahitoga_noumea-nouvelle-caledonie-france_a0d92db1"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2017. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "74/100 overall, 90 legal, 58 public opinion",
+  "Freedom in the World 2026": "89/100, Free",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Global Acceptance Index 2017–2020": "7.73 out of 10",
+  "Trans Rights Index 2026": "20 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     31
+    ],
+    [
+     "support",
+     49
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     30
+    ],
+    [
+     "support",
+     50
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     40
+    ],
+    [
+     "support",
+     40
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/france",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_France",
+   "title": "LGBTQ rights in France",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/france-lgbti",
+   "title": "ILGA World Database: France",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://trans.ilga.org/trans/welcome_to_the_ilga_trans_secretariat/news/france_transsexualism_will_no_longer_be_classified_as_a_mental_illness_in_france",
+   "title": "France: Transsexualism will no longer be classified as a mental illness in France / News / Welcome to the ILGA Trans Secretariat / Trans / ilga – ILGA",
+   "publisher": "trans.ilga.org",
+   "date": "2009-05-16",
+   "archive": "https://web.archive.org/web/20130910105007/http://trans.ilga.org/trans/welcome_to_the_ilga_trans_secretariat/news/france_transsexualism_will_no_longer_be_classified_as_a_mental_illness_in_france",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://www.loc.gov/law/foreign-news/article/france-gender-identity-disorder-dropped-from-list-of-mental-illnesses/",
+   "title": "France: Gender Identity Disorder Dropped from List of Mental Illnesses",
+   "publisher": "loc.gov",
+   "date": "2010-02-17",
+   "archive": "https://web.archive.org/web/20170511065253/http://www.loc.gov/law/foreign-news/article/france-gender-identity-disorder-dropped-from-list-of-mental-illnesses/",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.legifrance.gouv.fr/eli/loi/2017/1/27/2017-86/jo/article_171",
+   "title": "LOI n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté (1) - Article 171",
+   "publisher": "legifrance.gouv.fr",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=42",
+   "title": "Annual Review 2019: France, p. 42 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=43",
+   "title": "Annual Review 2019: France, p. 43 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/france/",
+   "title": "2019 Country Report on Human Rights Practices: France",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/france",
+   "title": "World Report 2021: France",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=49",
+   "title": "Annual Review 2021: France, p. 49 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.equaldex.com/region/france",
+   "title": "Equaldex: France",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.rfi.fr/en/france/20220210-french-court-recognises-transgender-woman-as-the-mother-of-her-child",
+   "title": "French court recognises transgender woman as the mother of her child",
+   "publisher": "rfi.fr",
+   "date": "2022-02-10",
+   "test": "blocked"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=65",
+   "title": "Annual Review 2024: France, p. 65 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=66",
+   "title": "Annual Review 2024: France, p. 66 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=58",
+   "title": "Annual Review 2025: France, p. 58 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=59",
+   "title": "Annual Review 2025: France, p. 59 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-France.pdf",
+   "title": "Annual Review 2026: France",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/france",
+   "title": "World Report 2026: France",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.thepinknews.com/2026/01/05/brigitte-macron-trans-cyberbullying-court/",
+   "title": "Ten guilty of transphobic cyberbullying of Brigitte Macron, court rules",
+   "publisher": "PinkNews",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.revolutionpermanente.fr/Tuee-parce-que-trans-algerienne-et-TDS-rassemblements-dans-plusieurs-villes-apres-le-meurtre-de",
+   "title": "« Tuée parce que trans, algérienne et TDS » : rassemblements dans plusieurs villes après le meurtre de Glinda",
+   "publisher": "Révolution Permanente",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://freedomhouse.org/country/france/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 21,
+   "to": 20,
+   "text": "13 recorded killings since 2016 in a population of about 68 million."
+  }
+ ]
+}

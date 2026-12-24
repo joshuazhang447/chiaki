@@ -1,0 +1,468 @@
+{
+ "entries": 21,
+ "years": "2007 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: family (4), armed group (2), group or mob (2), police or state forces (2), court (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "A law passed in April 2024 punishes transition, and helping with it, with one to three years in prison. \"Imitating women\" carries the same penalty, \"promoting\" homosexuality brings seven years and same-sex relations up to 15 years.",
+ "life": "Armed groups and relatives have killed trans women with impunity for years. No organisation can work openly.",
+ "events": [
+  {
+   "id": "IRQ-001",
+   "date": "11 Jan 2007",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gender-nonconforming person known as \"Tamara\" is shot dead in Baghdad.",
+   "who": "Not stated",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "IRQ-002",
+   "date": "2009",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Militias begin waves of kidnapping and murder of men and trans women seen as effeminate.",
+   "who": "Armed group",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "IRQ-003",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Militias draw up \"kill lists\" and execute men they see as gay, bisexual or trans. One of them belongs to the state's Popular Mobilisation Forces.",
+   "who": "Armed group",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "IRQ-004",
+   "date": "Apr 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman in Basra is killed by her extended family after they find her hormone medicine.",
+   "who": "Family",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "IRQ-005",
+   "date": "Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Six men stop Khadija, a 31-year-old trans woman, in Baghdad. They cut her with blades, pour petrol over her and set her on fire. They say that they belong to the armed group Asa'ib Ahl al-Haq.",
+   "who": "Group or mob",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "IRQ-006",
+   "date": "Jul 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A young trans woman from Erbil disappears after relatives threatened to kill her.",
+   "who": "Family",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IRQ-007",
+   "date": "Jan 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Doski Azad, a trans woman in the Kurdistan Region, is shot dead. Her brother is the suspect.",
+   "who": "Family",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "IRQ-008",
+   "date": "23 Mar 2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents abduction, rape, torture and murder by armed groups.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "IRQ-009",
+   "date": "23 Mar 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Khadija tells Human Rights Watch that she did not go to the police after the attack because friends who did were raped by guards and officers.",
+   "who": "Police or state forces",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "IRQ-010",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament and the Kurdish region consider laws against LGBT advocacy.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "IRQ-011",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Dani, an 18-year-old trans man from Najaf, reports that his parents have forced him through \"conversion\" practices since 2017.",
+   "who": "Family",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IRQ-012",
+   "date": "31 May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A court in the Kurdistan Region closes Rasan, the only rights group there that openly supports LGBT people.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IRQ-013",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Media are told to use \"sexual deviance\" and to avoid the word \"gender\".",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "IRQ-014",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Noor BM, a make-up artist and TikTok star often labelled as trans, is shot in Baghdad.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "IRQ-015",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Prosecutors in the Kurdistan Region order the arrest of two trans make-up artists in Erbil over Instagram photos. They are held for five days and then sent for a medical exam to determine their gender.",
+   "sources": [
+    11,
+    5
+   ]
+  },
+  {
+   "id": "IRQ-016",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Bills to punish \"effeminacy\" and to ban gender changes reach parliament.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "IRQ-017",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "UNHCR reports that detained LGBT people in Iraq are tortured, and that police subject trans women to forced anal examinations.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IRQ-018",
+   "date": "15 Feb 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans blogger Simsim is stabbed to death by unknown attackers in Diwaniyah.",
+   "who": "Group or mob",
+   "sources": [
+    5,
+    13
+   ]
+  },
+  {
+   "id": "IRQ-019",
+   "date": "27 Apr 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament criminalises transition, gender expression and same-sex relations.",
+   "who": "Government or parliament",
+   "sources": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "IRQ-020",
+   "date": "30 Apr 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "International groups say the new law against transition and same-sex relations puts trans lives directly at risk.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRQ-021",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch reports that the 2024 law is in force and spells out prison terms for transition and for \"imitating women\".",
+   "who": "Government or officials",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 7,
+  "records": [
+   {
+    "date": "11 Jan 2007",
+    "place": "Baghdad",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2007/01/11/hasan-sabeh-tamara_baghdad-iraq_3b798522"
+   },
+   {
+    "date": "31 Dec 2008",
+    "place": "place not known",
+    "how": "beheaded",
+    "url": "https://tdor.translivesmatter.info/reports/2008/12/31/ali_iraq_9e0b4206"
+   },
+   {
+    "date": "31 Dec 2008",
+    "place": "place not known",
+    "how": "beheaded",
+    "url": "https://tdor.translivesmatter.info/reports/2008/12/31/name-unknown_iraq_01fa6394"
+   },
+   {
+    "date": "31 Dec 2008",
+    "place": "place not known",
+    "how": "beheaded",
+    "url": "https://tdor.translivesmatter.info/reports/2008/12/31/name-unknown_iraq_b01c1841"
+   },
+   {
+    "date": "28 Jan 2022",
+    "place": "Duhok",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/28/doski-azad_duhok-iraq_11f5ea68"
+   },
+   {
+    "date": "25 Sep 2023",
+    "place": "Baghdad",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/25/noor-alsaffar-noor-bm_baghdad-iraq_85be2516"
+   },
+   {
+    "date": "15 Feb 2024",
+    "place": "Diwaniyah",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/15/simsim_diwaniyah-iraq_eb308c62"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "12/100 overall, 3 legal, 22 public opinion",
+  "Freedom in the World 2026": "31/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.81 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://tdor.translivesmatter.info/reports/2007/01/11/hasan-sabeh-tamara_baghdad-iraq_3b798522",
+   "title": "Memorial record: Baghdad, 2007-01-11",
+   "publisher": "Remembering Our Dead",
+   "date": "2007-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Iraq",
+   "title": "LGBTQ rights in Iraq",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/iraq/",
+   "title": "2018 Country Report on Human Rights Practices: Iraq",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/iraq/",
+   "title": "2019 Country Report on Human Rights Practices: Iraq",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-and-expression-iraq-july-2025-accessible",
+   "title": "Country note on gender identity: Iraq, paragraph 9.3.1",
+   "publisher": "UK Home Office",
+   "date": "July 2025",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2022/03/23/iraq-impunity-violence-against-lgbt-people",
+   "title": "Iraq: Impunity for Violence Against LGBT People",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2023/01/05/2022-in-worldwide-lgbt-rights-progress-part-4-asia/",
+   "title": "2022 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.refworld.org/docid/452524304",
+   "title": "refworld.org page",
+   "publisher": "refworld.org",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://www.reuters.com/world/middle-east/iraq-bans-media-using-term-homosexuality-says-they-must-use-sexual-deviance-2023-08-08/",
+   "title": "Iraq bans media using term homosexuality says they must use sexual deviance 2023 08 08",
+   "publisher": "Reuters",
+   "test": "blocked"
+  },
+  {
+   "n": 10,
+   "url": "https://www.cnn.com/2023/09/27/middleeast/iraq-lgbtq-shot-intl/index.html",
+   "title": "Prominent Iraqi TikToker fatally shot in Baghdad amid crackdown on LGBTQ community",
+   "publisher": "cnn.com",
+   "date": "2023-09-27",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/iraq/",
+   "title": "2023 Country Report on Human Rights Practices: Iraq",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://tdor.translivesmatter.info/reports/2024/02/15/simsim_diwaniyah-iraq_eb308c62",
+   "title": "Memorial record: Diwaniyah, 2024-02-15",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-02-15",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://76crimes.com/2024/04/27/new-iraqi-law-calls-for-prison-for-same-sex-love-gender-changes/",
+   "title": "New Iraqi law calls for prison for same-sex love, gender changes",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-04-27",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.washingtonblade.com/2024/04/29/out-in-the-world-lgbtq-news-from-europe-and-asia-22/",
+   "title": "Out in the World: LGBTQ news from Europe and Asia",
+   "publisher": "Washington Blade",
+   "date": "2024-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://apnews.com/article/iraq-lgbtq-law-85e5e55cde7a581631c484ad83b0773c",
+   "title": "Iraq lgbtq law 85e5e55cde7a581631c484ad83b0773c",
+   "publisher": "AP",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://www.mambaonline.com/2024/04/30/iraq-moves-to-officially-outlaw-homosexuality/",
+   "title": "Iraq Moves to Officially Outlaw Homosexuality",
+   "publisher": "MambaOnline",
+   "date": "2024-04-30",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/iraq",
+   "title": "World Report 2026: Iraq",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://database.ilga.org/iraq-lgbti",
+   "title": "ILGA World Database: Iraq",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 20,
+   "url": "https://www.equaldex.com/region/iraq",
+   "title": "Equaldex: Iraq",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 21,
+   "url": "https://freedomhouse.org/country/iraq/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

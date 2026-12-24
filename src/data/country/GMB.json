@@ -1,0 +1,178 @@
+{
+ "entries": 7,
+ "years": "2013 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "A 2013 law punishes men who dress \"in the fashion of a woman\" with up to five years in prison. A new criminal code from 2025 keeps harsh sentences for gay sex, up to life in some cases.",
+ "life": "The violent campaign of the Jammeh years has ended, but silence is the only protection.",
+ "events": [
+  {
+   "id": "GMB-001",
+   "date": "16 Apr 2013",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament makes cross-dressing a crime.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "GMB-002",
+   "date": "Oct 2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "\"Aggravated homosexuality\" becomes punishable by life in prison.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "GMB-003",
+   "date": "Nov 2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Mass arrests and torture follow, and the UN raises alarm.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "GMB-004",
+   "date": "25 Jan 2015",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Fourteen groups ask the United States to ban President Jammeh.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "GMB-005",
+   "date": "17 Sep 2015",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents torture by state agents.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GMB-006",
+   "date": "28 Mar 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Criminal Offences Act keeps prison for homosexuality.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GMB-007",
+   "date": "18 May 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A refugee describes how she lost her marriage and family.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (up to life in prison as punishment)",
+  "Equality Index": "4/100 overall, 5 legal, 4 public opinion",
+  "Freedom in the World 2026": "51/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.44 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.news.com.au/world/breaking-news/gambia-outlaws-cross-dressing/news-story/91623e85c12103a7205eb56da4329829",
+   "title": "Gambia outlaws cross dressing",
+   "publisher": "news.com.au",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/gambia",
+   "title": "Equaldex: Gambia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2014/11/21/gambia-life-sentence-for-aggravated-homosexuality/",
+   "title": "Gambia: Life Sentence for ‘Aggravated Homosexuality’",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-11-21",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Gambia",
+   "title": "LGBTQ rights in the Gambia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2014/11/20/unhchr-alarmed-at-lgbt-arrests-detentions-in-gambia/",
+   "title": "UNHCHR alarmed at LGBT arrests, detentions in Gambia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2015/01/25/activists-want-gambias-president-banned-from-usa/",
+   "title": "Activists want Gambia’s president banned from USA",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-01-25",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2015/09/17/tortured-in-gambia-lgbti-people-journalists-activists-clergy/",
+   "title": "Tortured in Gambia: LGBTI people, journalists, activists, clergy",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-09-17",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://drimble.nl/regio/noord-holland/zaanstreek/106930373/suna-vluchtte-uit-gambia-om-haar-geaardheid-in-zaandam-vindt-ze-acceptatie.html",
+   "title": "Suna fled Gambia because of her sexual orientation; in Zaandam, she finds acceptance.",
+   "publisher": "Drimble",
+   "date": "2026-05-18",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/gambia-lgbti",
+   "title": "ILGA World Database: Gambia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/gambia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

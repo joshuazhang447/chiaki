@@ -1,0 +1,218 @@
+{
+ "entries": 9,
+ "years": "2008 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Rwanda does not ban same-sex relations or cross-dressing, but police hold trans people in \"transit centres\" without charge. There is no recognition. A health law from 2025 excludes same-sex couples from fertility care.",
+ "life": "Families and churches exert strong pressure, and many young trans people leave school because of stigma. Some trans people work openly in Kigali.",
+ "events": [
+  {
+   "id": "RWA-001",
+   "date": "Dec 2008",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Activists from the region take part in the first African trans meeting.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "RWA-002",
+   "date": "Sep 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch reports round-ups of trans and gay people before a summit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "RWA-003",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Advocates report that staff in transit centres single out trans people for severe violence.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "RWA-004",
+   "date": "Apr 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A trans applicant receives refugee status.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "RWA-005",
+   "date": "27 Jun 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The British prime minister backs a ban on trans athletes at the Commonwealth summit in Kigali.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "RWA-006",
+   "date": "6 Oct 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A trans woman says that many young trans Rwandans leave school because of stigma. The law still gives them no recognition.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "RWA-007",
+   "date": "18 Jan 2024",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "British officials admit that Rwanda has turned away LGBTQ+ asylum seekers.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "RWA-008",
+   "date": "1 Apr 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study calculates the cost of discrimination in Rwanda and its neighbours.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "RWA-009",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A health law excludes same-sex couples from assisted reproduction.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "35/100 overall, 38 legal, 32 public opinion",
+  "Freedom in the World 2026": "21/100, Not Free",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Global Acceptance Index 2017–2020": "2.77 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.thepinknews.com/2008/12/22/trans-activists-attend-first-pan-african-meeting/",
+   "title": "Trans activists attend first pan-African meeting",
+   "publisher": "PinkNews",
+   "date": "2008-12-22",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2021/10/01/hrw-exposes-lgbt-human-rights-abuses-in-ghana-kenya-and-rwanda/",
+   "title": "HRW exposes LGBT human rights abuses in Ghana, Kenya and Rwanda",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-10-01",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/rwanda/",
+   "title": "2021 Country Report on Human Rights Practices: Rwanda",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Rwanda",
+   "title": "LGBTQ rights in Rwanda",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2022/06/27/british-prime-minister-backs-transgender-athletes-ban/",
+   "title": "British prime minister backs transgender athletes ban",
+   "publisher": "Washington Blade",
+   "date": "2022-06-27",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2023/10/06/trans-and-intersex-rwandans-struggle-for-basic-rights-and-equality/",
+   "title": "Trans and intersex Rwandans struggle for basic rights and equality",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-10-06",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2024/01/18/rwanda-refusing-lgbtq-asylum-seekers-home-office/",
+   "title": "Home Office knew Rwanda was refusing LGBTQ+ asylum seekers in 2022, report claims",
+   "publisher": "PinkNews",
+   "date": "2024-01-18",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.washingtonblade.com/2025/04/01/report-anti-lgbtq-discrimination-has-cost-east-african-countries-billions/",
+   "title": "Report: Anti-LGBTQ discrimination has cost East African countries billions",
+   "publisher": "Washington Blade",
+   "date": "2025-04-01",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/rwanda-lgbti",
+   "title": "ILGA World Database: Rwanda",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 11,
+   "url": "https://www.equaldex.com/region/rwanda",
+   "title": "Equaldex: Rwanda",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/rwanda/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/rwanda",
+   "title": "World Report 2026: Rwanda",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "line": 28
+}

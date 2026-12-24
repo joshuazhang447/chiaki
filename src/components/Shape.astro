@@ -1,0 +1,13 @@
+---
+import { silhouette } from '../data/shapes.js';
+
+interface Props {
+  code: string;
+}
+
+const { width, height, path } = silhouette(Astro.props.code);
+---
+
+<svg class="shape" viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
+  <path d={path}></path>
+</svg>

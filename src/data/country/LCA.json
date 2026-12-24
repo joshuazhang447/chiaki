@@ -1,0 +1,145 @@
+{
+ "entries": 5,
+ "years": "2008 to 2025",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Eastern Caribbean Supreme Court ended criminalisation in July 2025. There is no legal gender recognition and employment law does not name gender identity.",
+ "life": "Trans people have little visibility and few services. Specific reporting is scarce.",
+ "events": [
+  {
+   "id": "LCA-001",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Saint Lucia is the only UN member in the Americas to formally oppose the UN declaration on sexual orientation and gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LCA-002",
+   "date": "Dec 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Island groups form the Eastern Caribbean Alliance for Diversity and Equality.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LCA-003",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Lawsuits are announced against sodomy laws in five eastern Caribbean states.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "LCA-004",
+   "date": "29 Jul 2025",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Eastern Caribbean Supreme Court strikes down Saint Lucia's laws on \"buggery\" and indecency.",
+   "who": "Court",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "LCA-005",
+   "date": "1 Aug 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "UNAIDS says the court ruling that ended the sodomy law will help trans women reach HIV care without fear.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "35/100 overall, 53 legal, 17 public opinion",
+  "Freedom in the World 2026": "91/100, Free",
+  "Global Acceptance Index 2017–2020": "3.80 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.un.org/webcast/ga.html",
+   "title": "UN Webcast Archives-General Assembly",
+   "publisher": "un.org",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2016/12/13/human-rights-day-marks-launch-of-caribbean-alliance/",
+   "title": "Human Rights Day marks launch of Caribbean alliance",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-12-13",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2019/11/01/lawsuits-target-5-caribbean-nations-anti-gay-laws/",
+   "title": "Lawsuits target 5 Caribbean nations’ anti-gay laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-11-01",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/saint-lucia",
+   "title": "Equaldex: Saint Lucia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2026/01/01/2025-lgbtq-rights-update-progress-and-backsliding-in-latin-america-and-caribbean/",
+   "title": "2025 LGBTQ rights update: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-01",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2025/july/20250730_saint-lucia",
+   "title": "UNAIDS hails historic court ruling in St Lucia decriminalizing consensual same-sex relations",
+   "publisher": "UNAIDS",
+   "date": "2025-08-01",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/saint-lucia-lgbti",
+   "title": "ILGA World Database: Saint Lucia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/st-lucia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Lucia",
+   "title": "LGBTQ rights in Saint Lucia",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

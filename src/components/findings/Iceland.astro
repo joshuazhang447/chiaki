@@ -1,0 +1,23 @@
+---
+const OUT_OF = 32;
+const places: [string, number][] = [
+  ['Iceland', 30],
+  ['Malta', 28],
+];
+---
+
+<dl class="index">
+  {places.map(([name, met]) => (
+    <div>
+      <dt>{name}</dt>
+      <dd>
+        <b>{met}</b> of {OUT_OF}
+      </dd>
+      <span aria-hidden="true">
+        {Array.from({ length: OUT_OF }, (_, i) => (
+          <i class:list={{ on: i < met }}></i>
+        ))}
+      </span>
+    </div>
+  ))}
+</dl>

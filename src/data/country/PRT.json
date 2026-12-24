@@ -1,0 +1,405 @@
+{
+ "entries": 14,
+ "years": "2006 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Portugal has had self-declaration since 2018, with strong discrimination and conversion-practice laws. The governing parties and the far-right Chega have the votes to repeal it, and two repeal bills are now before Parliament.",
+ "life": "Violence is relatively rare and attitudes have improved, but a 2026 survey found that almost 70% of LGBTQ+ pupils had faced violence or discrimination at school.",
+ "events": [
+  {
+   "id": "PRT-001",
+   "date": "Feb 2006",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gisberta Salce, a homeless trans woman, is tortured and killed in Porto by a group of boys. Her death shapes the trans movement.",
+   "who": "Group or mob",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "PRT-002",
+   "date": "15 Mar 2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A gender identity law takes effect, one of the most advanced of its time.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "PRT-003",
+   "date": "2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Gender identity is added to the hate-crime law.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "PRT-004",
+   "date": "8 Aug 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Law 38/2018 introduces self-declaration for adults.",
+   "who": "Government or parliament",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "PRT-005",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The government tells universities to correct the diplomas of trans graduates for free.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "PRT-006",
+   "date": "29 Jun 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court cancels the rules that protect trans pupils in schools. It says that parliament must pass them, not the government.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PRT-007",
+   "date": "Oct 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The first community centre for trans people opens.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "PRT-008",
+   "date": "1 Mar 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A ban on conversion practices takes effect.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "PRT-009",
+   "date": "Mar 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans women, one of them a minor, are chased and attacked in the Azores.",
+   "who": "Not stated",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "PRT-010",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is assaulted on her way home in Portimão.",
+   "who": "Not stated",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "PRT-011",
+   "date": "20 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament gives first approval, 151 to 79, to three bills on legal gender, youth care and schools.",
+   "who": "Government or parliament",
+   "sources": [
+    14,
+    5
+   ]
+  },
+  {
+   "id": "PRT-012",
+   "date": "8 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The European Parliament's LGBTIQ+ group says the bills would weaken existing protection.",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "PRT-013",
+   "date": "19 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Four European organisations urge Parliament to drop two bills that would bring back medical requirements. They note 1,595 people changed their marker from 2018 to 2022 with no known misuse.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "PRT-014",
+   "date": "27 Nov 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study reports that nearly 70% of LGBTQ+ young people faced violence or discrimination at school.",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 3,
+  "other": 4,
+  "records": [
+   {
+    "date": "22 Feb 2006",
+    "place": "Porto, Norte",
+    "how": "tortured and drowned",
+    "url": "https://tdor.translivesmatter.info/reports/2006/02/22/gisberta-salce-junior_porto-norte-portugal_dfe8e432"
+   },
+   {
+    "date": "28 Feb 2008",
+    "place": "Loures, Grande Lisboa",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2008/02/28/luna_loures-grande-lisboa-portugal_d2306fb5"
+   },
+   {
+    "date": "11 Jan 2021",
+    "place": "Matosinhos, Norte",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2021/01/11/angelita-alves-correia_matosinhos-norte-portugal_dbda36d2"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2011. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "77/100 overall, 94 legal, 60 public opinion",
+  "Freedom in the World 2026": "96/100, Free",
+  "Global Acceptance Index 2017–2020": "6.87 out of 10",
+  "Trans Rights Index 2026": "20 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of transgender discrimination",
+   "year": 2023,
+   "answers": [
+    [
+     "a great deal/fair amount",
+     85
+    ],
+    [
+     "not much/not at all",
+     7
+    ]
+   ]
+  },
+  {
+   "asked": "Support for transgender discrimination protection",
+   "year": 2023,
+   "answers": [
+    [
+     "disagree",
+     8
+    ],
+    [
+     "agree",
+     84
+    ]
+   ]
+  },
+  {
+   "asked": "Support for teens’ access to gender-affirming care",
+   "year": 2023,
+   "answers": [
+    [
+     "disagree",
+     15
+    ],
+    [
+     "agree",
+     72
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/portugal",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/Gisberta_Salce_J%C3%BAnior",
+   "title": "Gisberta Salce Júnior",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.rtp.pt/noticias/pais/morte-de-gisberta-impulsiona-primeira-marcha-do-orgulho-gay-no-porto_n33300",
+   "title": "Morte de Gisberta impulsiona primeira Marcha do Orgulho Gay no Porto",
+   "publisher": "rtp.pt",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.jn.pt/nacional/cavaco-promulga-diploma-que-simplifica-mudanca-de-sexo-1796256.html",
+   "title": "Cavaco promulga diploma que simplifica mudança de sexo – JN",
+   "publisher": "jn.pt",
+   "date": "March 2011",
+   "archive": "https://web.archive.org/web/20220105090805/https://www.jn.pt/nacional/cavaco-promulga-diploma-que-simplifica-mudanca-de-sexo-1796256.html",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://tgeu.org/portugal-gender-identity-law/",
+   "title": "– Portugal Gender Identity Law",
+   "publisher": "TGEU",
+   "archive": "https://web.archive.org/web/20200310043536/https://tgeu.org/portugal-gender-identity-law/",
+   "test": "gone"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Portugal",
+   "title": "LGBTQ rights in Portugal",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.gaystarnews.com/article/portugal-passes-trans-hate-crime-law210113/",
+   "title": "Portugal passes trans hate crime law",
+   "publisher": "Gay Star News",
+   "date": "21 January 2013",
+   "archive": "https://web.archive.org/web/20180712223047/https://www.gaystarnews.com/article/portugal-passes-trans-hate-crime-law210113/",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://dre.pt/dre/en/detail/act/38-2018-115933863",
+   "title": "Act No. 38/2018",
+   "publisher": "Diário da República",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://ionline.sapo.pt/artigo/621669/lei-da-autodeterminacao-da-identidade-de-genero-entra-em-vigor-amanha?seccao=Portugal",
+   "title": "Lei da autodeterminacao da identidade de genero entra em vigor amanha",
+   "publisher": "ionline.sapo.pt",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=88",
+   "title": "Annual Review 2020: Portugal, p. 88 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=117",
+   "title": "Annual Review 2022: Portugal, p. 117 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=116",
+   "title": "Annual Review 2022: Portugal, p. 116 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.equaldex.com/region/portugal",
+   "title": "Equaldex: Portugal",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Portugal.pdf",
+   "title": "Annual Review 2026: Portugal",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2026/03/24/portugal-advances-three-sweeping-bills-targeting-trans-rights/",
+   "title": "Portugal advances three sweeping bills targeting trans rights",
+   "publisher": "PinkNews",
+   "date": "2026-03-24",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://lgbti-ep.eu/2026/10/06/statement-from-the-lgbtiq-intergroup-on-anti-lgbtiq-draft-laws-in-portugal/",
+   "title": "Statement from the LGBTIQ+ Intergroup on anti-LGBTIQ+ draft laws in Portugal",
+   "publisher": "EU Parliament LGBTI Group",
+   "date": "2026-10-08",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.cmjornal.pt/mundo/amp/grupo-do-parlamento-europeu-preocupado-com-projetos-de-lei-sobre-autodeterminacao-de-genero",
+   "title": "European Parliament group concerned about draft laws on gender self-determination.",
+   "publisher": "Correio da Manhã (Portugal)",
+   "date": "2026-10-08",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://tgeu.org/joint-statement-why-portugals-self-determination-act-must-stay/",
+   "title": "Joint Statement: Why Portugal’s Self-Determination Act Must Stay",
+   "publisher": "TGEU",
+   "date": "2026-11-19",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.thepinknews.com/2026/11/27/portugal-lgbtq-school-bullying/",
+   "title": "Nearly 70% of LGBTQ+ young people in Portugal faced school violence or discrimination",
+   "publisher": "PinkNews",
+   "date": "2026-11-27",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://database.ilga.org/portugal-lgbti",
+   "title": "ILGA World Database: Portugal",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/portugal/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

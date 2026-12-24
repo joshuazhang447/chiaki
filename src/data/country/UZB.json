@@ -1,0 +1,421 @@
+{
+ "entries": 17,
+ "years": "1998 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), government or officials (2), group or mob (1), court (1), family (1).",
+ "note": "",
+ "few": "",
+ "law": "Article 120 punishes sex between men with up to three years in prison and is also used against trans women. Joint monitoring in 2026 described a sharp rise in prosecutions. The family code mentions gender change, but health bodies rarely agree.",
+ "life": "Police entrapment, forced examinations and vigilante videos make any open life dangerous.",
+ "events": [
+  {
+   "id": "UZB-001",
+   "date": "1 Sep 1998",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The family code allows a changed record after a decision by health authorities.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "UZB-002",
+   "date": "Jan 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A video shows police beating a gender-nonconforming person accused of sex work.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "UZB-003",
+   "date": "12 Sep 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two clients murder a trans sex worker who had reported them to the police.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "UZB-004",
+   "date": "15 Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An international group reports that Nigina, a trans woman, was physically abused in Tashkent prison no. 7.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UZB-005",
+   "date": "Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Blogger Miraziz Bazarov is beaten after calling for decriminalisation. He is later convicted of slander.",
+   "who": "Not stated",
+   "sources": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "UZB-006",
+   "date": "29 Apr 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The interior ministry discloses 44 convictions under Article 120 in four years.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "UZB-007",
+   "date": "5 Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch reports that police use forced anal examinations in \"homosexuality\" cases.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "UZB-008",
+   "date": "22 Feb 2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Tashkent court rejects the appeal of a trans person who must obey a night curfew and stay in the city for five years.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "UZB-009",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "An activist receives three years for \"libel\" after criticising the ban on gay sex.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "UZB-010",
+   "date": "21 Apr 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "More than 33,000 people sign a petition against the prosecution, torture and blackmail of LGBTQ people in Uzbekistan.",
+   "who": "Government or officials",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "UZB-011",
+   "date": "Apr 2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new constitution promises equality without naming gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "UZB-012",
+   "date": "8 Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Researchers document 241 abuses of LGBT people in 2023. Relatives used violence in 92 of them.",
+   "who": "Family",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "UZB-013",
+   "date": "Nov 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A \"propaganda\" bill is introduced in Parliament.",
+   "who": "Government or officials",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "UZB-014",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Samarkand set a dog on a group of trans people.",
+   "who": "Police or state forces",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "UZB-015",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch says police use the law against sex between men to harass and extort trans women.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "UZB-016",
+   "date": "15 Jun 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Rights groups document a steep increase in Article 120 cases and say it is used against trans women.",
+   "sources": [
+    9,
+    19
+   ]
+  },
+  {
+   "id": "UZB-017",
+   "date": "29 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Moscow police detain trans women from Uzbekistan and other countries of the region for deportation.",
+   "who": "Police or state forces",
+   "sources": [
+    20,
+    21
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "13 Sep 2019",
+    "place": "Tashkent",
+    "how": "decapitated and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/09/13/shokir-shavkatov_tashkent-uzbekistan_0e754e58"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "19/100 overall, 20 legal, 18 public opinion",
+  "Freedom in the World 2026": "12/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.68 out of 10",
+  "Trans Rights Index 2026": "0 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/api/downloader/download/1/UZ%20-%20LEG%20-%20Family%20Code%20of%20the%20Republic%20of%20Uzbekistan%20Section%20VII.%20Registration%20of%20acts%20of%20civil%20status%20(1998)%20-%20TR%20(en).pdf",
+   "title": "UZ   LEG   Family Code of the Republic of Uzbekistan Section VII. Registration of acts of civil status (1998)   TR (en)",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/uzbekistan-lgbti",
+   "title": "ILGA World Database: Uzbekistan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/uzbekistan/",
+   "title": "2016 Country Report on Human Rights Practices: Uzbekistan",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=119",
+   "title": "Annual Review 2020: Uzbekistan, p. 119 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/uzbekistan/",
+   "title": "2021 Country Report on Human Rights Practices: Uzbekistan",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2021/04/01/uzbekistan-police-blame-victim-after-mob-attacks-lgbt-rights-activist/",
+   "title": "Uzbekistan police blame victim after mob attacks LGBT rights activist",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-04-01",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2021/05/06/miraziz-bazarov-uzbek-lgbt-activist-attack-house-arrest-libel-charges/",
+   "title": "LGBT+ activist leaves hospital after savage beating only to be put under house arrest",
+   "publisher": "PinkNews",
+   "date": "2021-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2022/01/24/3-year-sentence-for-critic-of-uzbek-anti-gay-law-school-corruption/",
+   "title": "3-year sentence for critic of Uzbek anti-gay law, anti-LGBT school, corruption",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-01-24",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://tgeu.org/joint-statement-lgbti-people-in-uzbekistan-are-being-criminalised-were-calling-for-legal-reform/",
+   "title": "Joint Statement: LGBTI people in Uzbekistan are being criminalised. We’re calling for legal reform.",
+   "publisher": "TGEU",
+   "date": "2026-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/news/2021/08/05/uzbekistan-forced-anal-testing-homosexuality-prosecutions",
+   "title": "Uzbekistan: Forced Anal Testing in Homosexuality Prosecutions",
+   "publisher": "Human Rights Watch",
+   "date": "2021-08-05",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/uzbekistan/",
+   "title": "2022 Country Report on Human Rights Practices: Uzbekistan",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2023/01/05/2022-in-worldwide-lgbt-rights-progress-part-4-asia/",
+   "title": "2022 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.washingtonblade.com/2023/04/21/multilateral-development-banks-pressured-to-urge-uzbekistan-to-stop-anti-lgbtq-crackdown/",
+   "title": "Multilateral development banks pressured to urge Uzbekistan to stop anti-LGBTQ crackdown",
+   "publisher": "Washington Blade",
+   "date": "2023-04-21",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://tgeu.org/uzbekistans-lgbt-community-is-under-threat-escalating-human-rights-violations-continue-amid-legal-and-social-repression/",
+   "title": "Uzbekistan’s LGBT community is under threat: Escalating human rights violations continue amid legal and social repression",
+   "publisher": "TGEU",
+   "date": "2024-08-08",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.thepinknews.com/2024/11/14/uzbekistan-lgbtq-bill-law/",
+   "title": "Uzbekistan set to join growing list of countries with anti-LGBTQ+ ‘propaganda’ laws",
+   "publisher": "PinkNews",
+   "date": "2024-11-14",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=162",
+   "title": "Annual Review 2025: Uzbekistan, p. 162 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/uzbekistan",
+   "title": "World Report 2026: Uzbekistan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://schwulissimo.de/neuigkeiten/krisenlage-usbekistan-mehr-strafverfahren-gegen-schwule",
+   "title": "Crisis situation in Uzbekistan - More criminal proceedings against gay people",
+   "publisher": "Schwulissimo",
+   "date": "2026-06-19",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://centralasia.media/news:2574511/",
+   "title": "Trans women from Kyrgyzstan, Tajikistan, and Uzbekistan were detained in Moscow. Video",
+   "publisher": "Central Asia Media",
+   "date": "2026-11-29",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://vz.ru/amp/news/2026/11/25/1480579.html",
+   "title": "Police broke up a closed party for transgender people from Central Asia in Moscow.",
+   "publisher": "Vzglyad (Russia)",
+   "date": "2026-11-26",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.equaldex.com/region/uzbekistan",
+   "title": "Equaldex: Uzbekistan",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 23,
+   "url": "https://freedomhouse.org/country/uzbekistan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 24,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Uzbekistan",
+   "title": "LGBTQ rights in Uzbekistan",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 6,
+   "to": 5,
+   "text": "241 recorded abuses in 2023 and the murder of a sex worker."
+  }
+ ]
+}

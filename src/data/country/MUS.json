@@ -1,0 +1,151 @@
+{
+ "entries": 6,
+ "years": "2016 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Supreme Court ended the ban on gay sex in October 2023. Discrimination law covers sexual orientation but not gender identity. A 2021 law recognises intersex people only, so trans people cannot change documents.",
+ "life": "Pride is held and trans women take part in pageants and public debate. Religious groups have blocked events in the past.",
+ "events": [
+  {
+   "id": "MUS-001",
+   "date": "Apr 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest a trans person for wearing women's clothes.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MUS-002",
+   "date": "Jun 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Protesters and threats stop the Pride march.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MUS-003",
+   "date": "Oct 2020",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Pride returns and calls for an end to the colonial law.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MUS-004",
+   "date": "5 Aug 2021",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A civil status law recognises intersex people but not trans people.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MUS-005",
+   "date": "4 Oct 2023",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Supreme Court rules that the ban on gay sex is against the constitution.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    5,
+    4
+   ]
+  },
+  {
+   "id": "MUS-006",
+   "date": "24 Aug 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A trans woman reaches the final of Miss Universe Mauritius.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Intersex only",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "56/100 overall, 61 legal, 52 public opinion",
+  "Freedom in the World 2026": "87/100, Free",
+  "Global Acceptance Index 2017–2020": "5.34 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/mauritius/",
+   "title": "2016 Country Report on Human Rights Practices: Mauritius",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2018/06/14/threats-blocked-mauritius-pride-petitioners-say-enough/",
+   "title": "Threats blocked Mauritius Pride; petitioners say ‘Enough!’",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-06-14",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.thepinknews.com/2020/10/12/mauritius-pride-2020-covid-gay-sex-ban-section-250/",
+   "title": "Mauritius defiantly celebrates Pride with a kaleidoscopic march and calls for an end to its colonial-era gay sex ban",
+   "publisher": "PinkNews",
+   "date": "2020-10-12",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/mauritius",
+   "title": "Equaldex: Mauritius",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Mauritius",
+   "title": "LGBTQ rights in Mauritius",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.washingtonblade.com/2024/08/24/transgender-woman-reaches-final-of-miss-universe-mauritius-pageant/",
+   "title": "Transgender woman reaches final of Miss Universe Mauritius pageant",
+   "publisher": "Washington Blade",
+   "date": "2024-08-24",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/mauritius-lgbti",
+   "title": "ILGA World Database: Mauritius",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/mauritius/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

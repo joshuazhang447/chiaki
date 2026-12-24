@@ -1,0 +1,68 @@
+---
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { url } from '../data/url.ts';
+import transition from '../scripts/transition.js?raw';
+import '../styles/chiaki.css';
+import '../styles/page.css';
+import arabic from '../styles/fonts-arabic.css?url';
+import cyrillic from '../styles/fonts-cyrillic.css?url';
+import simplifiedChinese from '../styles/fonts-simplified-chinese.css?url';
+import fonts from '../styles/fonts.css?url';
+
+interface Props {
+  title: string;
+  description: string;
+  nav: { href: string; label: string }[];
+  current?: string;
+  section?: string;
+  scripts?: string[];
+  lang?: string;
+  dir?: 'ltr' | 'rtl';
+}
+
+const {
+  title,
+  description,
+  nav,
+  current,
+  section,
+  scripts = [],
+  lang = 'en',
+  dir = 'ltr',
+} = Astro.props;
+const more: Record<string, string> = {
+  arabic,
+  cyrillic,
+  'simplified-chinese': simplifiedChinese,
+};
+---
+
+<!doctype html>
+<html lang={lang} dir={dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="only light" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={url('/logo/icon-color.svg')} />
+    <script is:inline set:html={transition} />
+  </head>
+  <body>
+    <a class="btn skip" href="#main">
+      <span>Skip to the page</span>
+    </a>
+    <Header nav={nav} current={current} section={section} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <link rel="stylesheet" href={fonts} />
+    {scripts.map((script) => (
+      <link rel="stylesheet" href={more[script]} />
+    ))}
+  </body>
+</html>

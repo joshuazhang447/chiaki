@@ -1,0 +1,506 @@
+{
+ "entries": 23,
+ "years": "2003 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "Japan's 2003 law is falling apart in court. The Supreme Court struck down the sterilisation rule in October 2023 and lower courts have since waived the genital-appearance rule, but Parliament has not rewritten the law. People must still be unmarried and have no children under 18. There is no national discrimination law.",
+ "life": "Daily life is physically safe and trans celebrities are familiar. Online hostility has grown since 2023, and many people stay private at work and with family.",
+ "events": [
+  {
+   "id": "JPN-001",
+   "date": "Jul 2003",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Parliament passes the law on \"gender identity disorder\". It requires surgery, sterilisation, no spouse and no minor children.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "JPN-002",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Tomoya Hosoda becomes the first openly trans man elected to public office in the world.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "JPN-003",
+   "date": "Oct 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Tokyo bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "JPN-004",
+   "date": "Jan 2019",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court rules that compulsory sterilisation for gender recognition is constitutional.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "JPN-005",
+   "date": "19 Mar 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch publishes a report on forced sterilisation of trans people in Japan.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "JPN-006",
+   "date": "Aug 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "For the first time, a trans person receives long-term residence because of a same-sex relationship.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "JPN-007",
+   "date": "Apr 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Mie becomes the first prefecture to ban the outing of LGBTQI people.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "JPN-008",
+   "date": "May 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Tokyo High Court allows a ministry to limit which toilets a trans official may use.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "JPN-009",
+   "date": "Nov 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court upholds the rule that people with underage children cannot receive gender recognition.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "JPN-010",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans man says a support centre for sexual violence refused to help him and police would not take his report.",
+   "who": "One or two people",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "JPN-011",
+   "date": "23 Jun 2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A law on \"understanding\" of gender diversity takes effect. A late change stresses the concerns of \"all citizens\".",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "JPN-012",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans lawyer Nakaoka Shun receives 15 hostile messages in three days, some of them death threats.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "JPN-013",
+   "date": "11 Jul 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court rules for a trans civil servant who was limited in using women's toilets.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "JPN-014",
+   "date": "25 Oct 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court declares the sterilisation requirement unconstitutional.",
+   "who": "Court",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "JPN-015",
+   "date": "Jul 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Hiroshima High Court lets a trans woman change her marker without genital surgery.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "JPN-016",
+   "date": "6 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rights groups call for an end to abusive detention of trans people.",
+   "who": "In state custody",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "JPN-017",
+   "date": "Sep 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A family court in Sapporo rules that the appearance requirement is unconstitutional.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "JPN-018",
+   "date": "31 Oct 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Tokyo High Court says the appearance rule can be unconstitutional and grants a change.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "JPN-019",
+   "date": "4 Dec 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "More women's universities start to accept trans students.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "JPN-020",
+   "date": "6 Dec 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Cocona of the pop group XG comes out as transmasculine and non-binary.",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "JPN-021",
+   "date": "12 Oct 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A report estimates that exclusion of LGBTQ people costs the Japanese economy billions each year.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "JPN-022",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "Human Rights Watch says that Parliament still has not changed the gender recognition law after the court rulings of 2023.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "JPN-023",
+   "date": "2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Japan still sends trans prisoners to the prison of their registered sex, even after surgery, an article explains.",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "other": 2,
+  "records": [
+   {
+    "date": "25 Feb 2002",
+    "place": "Kawasaki, Kanagawa Prefecture",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2002/02/25/name-unknown_kawasaki-kanagawa-prefecture-japan_824ad249"
+   },
+   {
+    "date": "13 Nov 2015",
+    "place": "Tokyo, Kantō",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2015/11/13/yoshi-tsuchida_tokyo-kant-japan_86dd664a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2004. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Varies by Region",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "52/100 overall, 57 legal, 47 public opinion",
+  "Freedom in the World 2026": "96/100, Free",
+  "Global Acceptance Index 2017–2020": "5.26 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     17
+    ],
+    [
+     "support",
+     62
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     35
+    ],
+    [
+     "support",
+     43
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     23
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/japan",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/japan-lgbti",
+   "title": "ILGA World Database: Japan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Japan",
+   "title": "LGBTQ rights in Japan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/news/2019/03/19/japan-compelled-sterilization-transgender-people",
+   "title": "Japan: Compelled Sterilization of Transgender People",
+   "publisher": "Human Rights Watch",
+   "date": "2019-03-19",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/japan",
+   "title": "World Report 2020: Japan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/japan/",
+   "title": "2019 Country Report on Human Rights Practices: Japan",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/japan/",
+   "title": "2021 Country Report on Human Rights Practices: Japan",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/japan",
+   "title": "World Report 2023: Japan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/japan/",
+   "title": "2023 Country Report on Human Rights Practices: Japan",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.amnesty.org/en/latest/news/2023/10/japan-ruling-gender-surgery-lgbti-rights/",
+   "title": "Japan ruling gender surgery lgbti rights",
+   "publisher": "Amnesty International",
+   "test": "blocked"
+  },
+  {
+   "n": 10,
+   "url": "https://hrw.org/news/2025/09/29/japan-court-drops-key-legal-hurdle-for-transgender-people",
+   "title": "Japan Court Drops Key Legal Hurdle for Transgender People",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.washingtonblade.com/2025/06/06/japan-should-end-abusive-detention-conditions-for-transgender-people/",
+   "title": "Japan should end abusive detention conditions for transgender people",
+   "publisher": "Washington Blade",
+   "date": "2025-06-06",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://asianews.network/tokyo-court-rules-appearance-requirement-for-legal-change-in-gender-status-could-be-unconditional",
+   "title": "Tokyo court rules appearance requirement for legal change in gender status could be unconditional",
+   "publisher": "asianews.network",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2025/12/04/womens-universities-in-japan-are-slowly-starting-to-accept-trans-students/",
+   "title": "Women’s universities in Japan are slowly starting to accept trans students",
+   "publisher": "PinkNews",
+   "date": "2025-12-04",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2025/12/08/xg-cocona-comes-out-transmasc-non-binary-top-surgery/",
+   "title": "XG member Cocona comes out as transmasc non-binary after having top surgery",
+   "publisher": "PinkNews",
+   "date": "2025-12-08",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2026/01/09/transmasculine-non-binary-meaning-cocona-xg/",
+   "title": "Exploring what ‘transmasculine non-binary’ means as XG’s Cocona comes out",
+   "publisher": "PinkNews",
+   "date": "2026-01-09",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.washingtonblade.com/2026/10/12/report-lgbtq-exclusion-costs-japanese-economy-billions-a-year/",
+   "title": "Report: LGBTQ exclusion costs Japanese economy billions a year",
+   "publisher": "Washington Blade",
+   "date": "2026-10-12",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/japan",
+   "title": "World Report 2026: Japan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://japan.storm.mg/articles/1139826",
+   "title": "トランスジェンダー受刑者はどこに収容されるべきか 日本で進む刑務所の人権議論、台湾では制度空白 | 溫芳瑜（オン・ホウユ） | ニュース",
+   "publisher": "japan.storm.mg",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.equaldex.com/region/japan",
+   "title": "Equaldex: Japan",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/japan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "A",
+     8
+    ]
+   ],
+   "text": "The sterilisation rule is void and courts increasingly waive the appearance rule."
+  }
+ ]
+}

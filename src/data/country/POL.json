@@ -1,0 +1,447 @@
+{
+ "entries": 18,
+ "years": "1995 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Since March 2025 trans people no longer have to sue their own parents to be recognised, which had been a uniquely painful rule. A court process and diagnosis are still needed. Plans for a proper law and for hate-crime cover have been blocked by presidents and coalition splits.",
+ "life": "Big cities are open and activism is strong. Church and right-wing campaigns against \"gender ideology\" shape politics, and harassment is common.",
+ "events": [
+  {
+   "id": "POL-001",
+   "date": "1995",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court rules that a person must sue their parents to change legal sex.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "POL-002",
+   "date": "Oct 2011",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Anna Grodzka becomes the first openly trans member of Poland's parliament.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "POL-003",
+   "date": "Oct 2015",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Duda vetoes the gender recognition law that Parliament passed in July.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "POL-004",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Warsaw court rules that a trans woman who transitioned in Germany needs no new trial to correct her Polish papers.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "POL-005",
+   "date": "23 Oct 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Warsaw court rules that trans refugees can receive gender recognition without Polish citizenship.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "POL-006",
+   "date": "Oct 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A survey finds most men under 40 see \"LGBT and gender ideology\" as the greatest threat to the country.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "POL-007",
+   "date": "Aug 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The arrest of non-binary activist Margot leads to mass protests and 48 detentions in Warsaw.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "POL-008",
+   "date": "29 Sep 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Warsaw court rules that an employer discriminated against a trans woman by making her wear a men's uniform.",
+   "who": "Court",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "POL-009",
+   "date": "12 Jan 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Administrative Court rules that a trans woman whose gender was recognised abroad must receive a passport with her new identity.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "POL-010",
+   "date": "Apr 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The prosecutor general tries to overturn the ruling that protected trans worker Joanna Zelek.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "POL-011",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Constitutional Court judge Krystyna Pawłowicz publishes private details of a trans child on social media.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "POL-012",
+   "date": "28 Sep 2022",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Parliament's ethics committee reprimands ruling-party leader Jarosław Kaczyński for \"disgraceful mocking\" of trans people.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "POL-013",
+   "date": "9 Dec 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court rejects the justice minister's attempt to overturn the ruling for a trans woman whose employer made her wear a male uniform.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "POL-014",
+   "date": "11 Jul 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "W.W. v. Poland: the European Court of Human Rights rules that Poland violated the rights of a trans woman in prison by denying her hormone therapy.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "POL-015",
+   "date": "13 Jan 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Ministers split over a new health education subject that mentions gender identity.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "POL-016",
+   "date": "Feb 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court confirms that non-binary workers are protected from gender discrimination.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "POL-017",
+   "date": "4 Mar 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court ends the requirement to sue one's parents.",
+   "who": "Court",
+   "sources": [
+    15,
+    16,
+    14
+   ]
+  },
+  {
+   "id": "POL-018",
+   "date": "31 Aug 2026",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Poland begins to recognise same-sex marriages from other EU countries.",
+   "who": "Government or parliament",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 3,
+  "records": [
+   {
+    "date": "17 Feb 2011",
+    "place": "Mielenko Drawskie, Drawsko",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/17/name-unknown_mielenko-drawskie-drawsko-poland_04e8a7e8"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1991. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "50/100 overall, 59 legal, 41 public opinion",
+  "Freedom in the World 2026": "82/100, Free",
+  "Global Acceptance Index 2017–2020": "5.15 out of 10",
+  "Trans Rights Index 2026": "11.5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     27
+    ],
+    [
+     "support",
+     55
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     31
+    ],
+    [
+     "support",
+     46
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     35
+    ],
+    [
+     "support",
+     42
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/poland",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Poland",
+   "title": "LGBTQ rights in Poland",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/Anna_Grodzka",
+   "title": "Anna Grodzka",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=185",
+   "title": "Annual Review 2017: Poland, p. 185 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=87",
+   "title": "Annual Review 2020: Poland, p. 87 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.theguardian.com/world/2019/oct/25/anti-lgbt-rhetoric-stokes-tensions-in-eastern-europe",
+   "title": "Anti-LGBT rhetoric stokes tensions in eastern Europe",
+   "publisher": "The Guardian",
+   "date": "2019-10-25",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.thepinknews.com/2020/08/10/poland-lgbt-activist-arrest-margot-stop-bzdurom-non-binary-trans-jesus-warsaw/",
+   "title": "Non-binary Polish activist detained for two months over LGBT+ protests ‘thrown into unmarked car and subjected to transphobia’",
+   "publisher": "PinkNews",
+   "date": "2020-08-10",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/poland/",
+   "title": "2020 Country Report on Human Rights Practices: Poland",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=90",
+   "title": "Annual Review 2021: Poland, p. 90 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/poland/",
+   "title": "2021 Country Report on Human Rights Practices: Poland",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=113",
+   "title": "Annual Review 2022: Poland, p. 113 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/poland/",
+   "title": "2022 Country Report on Human Rights Practices: Poland",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://tgeu.org/trans-people-in-prison-and-the-law-lessons-from-w-w-v-poland/",
+   "title": "Trans People in Prison and the Law: Lessons from W.W. v. Poland",
+   "publisher": "TGEU",
+   "date": "2024-10-18",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://notesfrompoland.com/2025/01/13/split-in-polish-government-over-new-health-education-subject-in-schools/",
+   "title": "Split in Polish government over new health education subject in schools",
+   "publisher": "notesfrompoland.com",
+   "date": "2025-01-13",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Poland.pdf",
+   "title": "Annual Review 2026: Poland",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/poland",
+   "title": "Equaldex: Poland",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tgeu.org/trans-rights-index-map-2026/",
+   "title": "Trans Rights Index & Map 2026: Movements and courts hold the line despite political threats and inaction",
+   "publisher": "TGEU",
+   "date": "2026-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2026/08/31/poland-begins-to-legally-recognize-same-sex-marriages-from-other-countries/",
+   "title": "Poland begins to legally recognize same-sex marriages from other countries",
+   "publisher": "Washington Blade",
+   "date": "2026-08-31",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/poland-lgbti",
+   "title": "ILGA World Database: Poland",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/poland/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/poland",
+   "title": "World Report 2026: Poland",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "C",
+     6
+    ]
+   ],
+   "text": "Employment case law only; no hate-crime law covers gender identity."
+  }
+ ]
+}

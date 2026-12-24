@@ -1,0 +1,313 @@
+{
+ "entries": 12,
+ "years": "2007 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Belgium has self-declared recognition, full hate-crime and discrimination cover, a conversion-practice ban and well-known clinics with public funding. The constitutional court has told lawmakers to add a non-binary option.",
+ "life": "Belgium has had one of the world's few openly trans deputy prime ministers. Young offenders make up close to half of suspects in recent anti-LGBTQI+ crimes.",
+ "events": [
+  {
+   "id": "BEL-001",
+   "date": "10 May 2007",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The first law on changing legal gender requires surgery and sterilisation.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BEL-002",
+   "date": "2 Apr 2014",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The Flemish parliament votes 96 to 0 for a resolution on trans rights.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BEL-003",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Discrimination law adds gender identity and expression.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BEL-004",
+   "date": "1 Jan 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Self-declaration replaces medical requirements. 727 people use it in the first year.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "BEL-005",
+   "date": "4 May 2019",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Brussels holds its first Trans Pride.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BEL-006",
+   "date": "19 Jun 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that the gender recognition law wrongly leaves out non-binary people.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BEL-007",
+   "date": "2019",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The Flemish Red Cross bans blood donations from trans people in spring and lifts the ban in September.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BEL-008",
+   "date": "1 Oct 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Petra De Sutter becomes deputy prime minister, the highest-ranking trans politician in Europe.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BEL-009",
+   "date": "20 Jul 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament bans conversion practices.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BEL-010",
+   "date": "6 Aug 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The federal government sets out its part of a new LGBT+ plan. Groups say it lacks ambition.",
+   "who": "Government or parliament",
+   "weak": "headline",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BEL-011",
+   "date": "27 Sep 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Data show almost half of the suspects in hate crimes against LGBTQI+ people are minors.",
+   "weak": "headline",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BEL-012",
+   "date": "27 Nov 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Almost two in three Flemish people say non-binary people should be fully accepted.",
+   "weak": "headline",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 2,
+  "records": [
+   {
+    "date": "2 Jan 2023",
+    "place": "Antwerp",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/02/liza-kistauri_antwerp-belgium_29b3e15b"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2007. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "77/100 overall, 95 legal, 59 public opinion",
+  "Freedom in the World 2026": "95/100, Free",
+  "Global Acceptance Index 2017–2020": "7.95 out of 10",
+  "Trans Rights Index 2026": "25.5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     29
+    ],
+    [
+     "support",
+     55
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     33
+    ],
+    [
+     "support",
+     49
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     38
+    ],
+    [
+     "support",
+     47
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/belgium",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=nl&la=N&table_name=wet&cn=2007051055",
+   "title": "Wet van 10 mei 2007 betreffende de transseksualiteit]; (French) [http://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=2007051055&table_name=loi",
+   "publisher": "ejustice.just.fgov.be",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Belgium",
+   "title": "LGBTQ rights in Belgium",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://justitie.belgium.be/en/themes_and_files/people_and_families/new_legislation_for_transgender_persons",
+   "title": "New legislation for transgender persons",
+   "publisher": "justitie.belgium.be",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.beout.be/2019/01/19/record-727-geslachtswijzigingen-in-rijksregister-in-belgie-in-2018/",
+   "title": "Record: 727 geslachtswijzigingen in Rijksregister in België in 2018",
+   "publisher": "BeOut",
+   "date": "19 January 2019",
+   "archive": "https://web.archive.org/web/20211229140813/https://www.beout.be/2019/01/19/record-727-geslachtswijzigingen-in-rijksregister-in-belgie-in-2018/",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=31",
+   "title": "Annual Review 2020: Belgium, p. 31 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://en.const-court.be/public/e/2019/2019-099e-info.pdf",
+   "title": "en.const-court.be document",
+   "publisher": "en.const-court.be",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.washingtonblade.com/2020/10/05/transgender-woman-named-deputy-belgian-prime-minister/",
+   "title": "Transgender woman named deputy Belgian prime minister",
+   "publisher": "Washington Blade",
+   "date": "2020-10-05",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.lesoir.be/763464/article/2026-08-06/un-nouveau-plan-federal-pour-les-lgbt-et-beaucoup-de-reserves",
+   "title": "A new federal plan for LGBT+ people and many reservations",
+   "publisher": "Le Soir",
+   "date": "2026-08-06",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://www.grenzecho.net/146886/artikel/2026-09-26/hassdelikte-gegen-lgbtqi-fast-die-halfte-der-verdachtigen-ist-minderjahrig",
+   "title": "Hate crimes against LGBTQI+ people: Almost half of the suspects are minors",
+   "publisher": "Grenz-Echo",
+   "date": "2026-09-27",
+   "test": "blocked"
+  },
+  {
+   "n": 10,
+   "url": "https://www.standaard.be/politiek/bijna-twee-op-de-drie-vlamingen-vinden-dat-non-binaire-personen-volledig-aanvaard-moeten-worden/164792038.html",
+   "title": "Almost two out of three Flemish people believe that non-binary people should be fully accepted.",
+   "publisher": "De Standaard",
+   "date": "2026-11-27",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/belgium-lgbti",
+   "title": "ILGA World Database: Belgium",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://www.equaldex.com/region/belgium",
+   "title": "Equaldex: Belgium",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/belgium/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

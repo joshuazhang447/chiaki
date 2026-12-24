@@ -1,0 +1,276 @@
+{
+ "entries": 13,
+ "years": "1994 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "Croatia has had an administrative route without surgery since 2014, although it depends on a national board and medical reports. Hate-crime and discrimination laws name gender identity.",
+ "life": "Zagreb hosted the first Balkan trans march in 2019. Conservative Catholic groups run regular campaigns, and European monitors call the procedure too burdensome.",
+ "events": [
+  {
+   "id": "HRV-001",
+   "date": "1 Jan 1994",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A first procedure for changing the sex entry starts. It requires surgery.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "HRV-002",
+   "date": "2008",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Anti-Discrimination Act covers gender identity and expression.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "HRV-003",
+   "date": "1 Jan 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Hate crime by gender identity is recognised in the new penal code.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "HRV-004",
+   "date": "20 Nov 2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "An ordinance allows a new marker without surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "HRV-005",
+   "date": "30 Mar 2019",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The first Balkan Trans Inter March takes place in Zagreb.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "HRV-006",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman from Serbia is held in the men's section of a Zagreb prison for six weeks. She reports abuse and rape.",
+   "who": "In state custody",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "HRV-007",
+   "date": "Oct 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Zagreb court rules that the health insurance fund discriminated against a trans man when it refused to pay for his surgery.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "HRV-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A study finds that one in four LGBTQ people in Croatia has been physically assaulted.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "HRV-009",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rejects an attempt to overturn the rules on gender recognition.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "HRV-010",
+   "date": "2024",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "The first survey about trans people finds that 11 percent of people hold negative views.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "HRV-011",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Zagreb Pride warns of organised attacks on people lured through a dating app and asks for hate crime charges.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "HRV-012",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A Council of Europe body calls the recognition procedure burdensome and heavily medical.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "HRV-013",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Right-wing Catholic media attack a Eurovision selection winner with claims about trans performers.",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2013. Self-declaration: no. Surgery: not required. Minors: available",
+  "Limits on LGBTI topics": "No censorship",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Same-sex relations": "Legal",
+  "Equality Index": "57/100 overall, 81 legal, 33 public opinion",
+  "Freedom in the World 2026": "82/100, Free",
+  "Global Acceptance Index 2017–2020": "5.05 out of 10",
+  "Trans Rights Index 2026": "18 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     38
+    ],
+    [
+     "rare",
+     45
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/croatia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/croatia",
+   "title": "Equaldex: Croatia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Croatia",
+   "title": "LGBTQ rights in Croatia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://www.vecernji.hr/vijesti/ovo-su-promjene-koje-stupaju-snagu-1-sijecnja-2013-clanak-492141",
+   "title": "Ovo su promjene koje stupaju na snagu od 1. siječnja 2013. – Vijesti – hrvatska – Večernji list",
+   "publisher": "vecernji.hr",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_11_132_2487.html",
+   "title": "Pravilnik o načinu prikupljanja medicinske dokumentacije te utvrđivanju uvjeta i pretpostavki za promjenu spola ili o životu u drugom rodnom identitetu",
+   "publisher": "narodne-novine.nn.hr",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://database.ilga.org/croatia-lgbti",
+   "title": "ILGA World Database: Croatia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=38",
+   "title": "Annual Review 2020: Croatia, p. 38 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=45",
+   "title": "Annual Review 2022: Croatia, p. 45 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=49",
+   "title": "Annual Review 2024: Croatia, p. 49 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=48",
+   "title": "Annual Review 2025: Croatia, p. 48 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Croatia.pdf",
+   "title": "Annual Review 2026: Croatia",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://freedomhouse.org/country/croatia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 19,
+   "to": 18,
+   "text": "assault, traps through dating apps and abuse in prison."
+  }
+ ]
+}

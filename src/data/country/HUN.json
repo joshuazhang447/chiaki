@@ -1,0 +1,507 @@
+{
+ "entries": 20,
+ "years": "2016 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (2).",
+ "note": "",
+ "few": "",
+ "law": "Voters removed Viktor Orbán in April 2026. The new government lifted the Pride ban and in October removed the anti-LGBTQ parts of the 2021 \"child protection\" law. The 2020 ban on legal gender recognition and the constitution's two-sexes clause are still in force, so trans people remain the group left behind.",
+ "life": "Tens of thousands joined Budapest Pride in both 2025 and 2026. After years of state campaigning, many trans people left the country or stopped seeking care.",
+ "events": [
+  {
+   "id": "HUN-001",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The equal treatment authority finds that a clothing shop discriminated against a trans woman who applied for a job.",
+   "who": "Court",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "HUN-002",
+   "date": "1 Jan 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A decree sets out a legal procedure for changing gender for the first time.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "HUN-003",
+   "date": "Jun 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that foreigners who live permanently in Hungary also have a right to gender recognition.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "HUN-004",
+   "date": "Oct 2018",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The government abolishes gender studies at universities.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "HUN-005",
+   "date": "Oct 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The group Transvanilla opens the country's first community space for trans people in Budapest.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "HUN-006",
+   "date": "19 May 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament replaces \"sex\" with \"sex at birth\" in registers. Legal recognition ends.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "HUN-007",
+   "date": "16 Jul 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights rules that Hungary must give gender recognition to an Iranian trans refugee.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "HUN-008",
+   "date": "Dec 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A constitutional amendment says that children have a right to an identity in line with their sex at birth.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "HUN-009",
+   "date": "12 Mar 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that the 2020 ban on recognition does not apply to older applications.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "HUN-010",
+   "date": "15 Jun 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A law bans showing gender change or homosexuality to minors. Books are sold in sealed wrapping.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "HUN-011",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court upholds the ban on gender recognition for all later applications.",
+   "who": "Court",
+   "sources": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "HUN-012",
+   "date": "Jun 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights rules against Hungary because trans people have no way to change their gender and name.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "HUN-013",
+   "date": "Jul 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Veszprém rules that a trans woman may receive the pension that women get after 40 years of work.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "HUN-014",
+   "date": "18 Mar 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Parliament bans Pride marches and allows facial recognition to identify participants.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "HUN-015",
+   "date": "14 Apr 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The constitution is amended to say that a person is male or female, and gender identity is removed from the equality act.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "HUN-016",
+   "date": "28 Jun 2025",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Budapest Pride goes ahead as a city event with a record crowd.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "HUN-017",
+   "date": "12 Apr 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Péter Magyar's Tisza party defeats Orbán.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "HUN-018",
+   "date": "21 Apr 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The EU's top court rules that the 2021 law breaches EU law and founding values.",
+   "who": "Court",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "HUN-019",
+   "date": "Jun 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The Pride ban is lifted, charges against Budapest's mayor are dropped, and tens of thousands march.",
+   "sources": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "HUN-020",
+   "date": "13 Oct 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament removes the anti-LGBTI content from the 2021 law. TGEU says trans people are still left out.",
+   "who": "Government or parliament",
+   "sources": [
+    21,
+    22
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 1,
+  "records": [
+   {
+    "date": "26 Oct 2013",
+    "place": "Jászapáti, Jász-Nagykun-Szolnok",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2013/10/26/bela_jaszapati-jasz-nagykun-szolnok-hungary_ac39f713"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "53/100 overall, 64 legal, 41 public opinion",
+  "Freedom in the World 2026": "65/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "5.08 out of 10",
+  "Trans Rights Index 2026": "3 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     45
+    ],
+    [
+     "support",
+     37
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     42
+    ],
+    [
+     "support",
+     38
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     43
+    ],
+    [
+     "support",
+     40
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/hungary",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=116",
+   "title": "Annual Review 2017: Hungary, p. 116 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Hungary",
+   "title": "LGBTQ rights in Hungary",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/hungary-lgbti",
+   "title": "ILGA World Database: Hungary",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=50",
+   "title": "Annual Review 2019: Hungary, p. 50 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=51",
+   "title": "Annual Review 2019: Hungary, p. 51 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2020/05/21/hungary-ends-legal-recognition-transgender-and-intersex-people",
+   "title": "Hungary Ends Legal Recognition for Transgender and Intersex People",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://globalvoices.org/2020/06/21/new-law-forces-hungarian-transgender-people-to-choose-exile/",
+   "title": "New law forces Hungarian transgender people to choose exile",
+   "publisher": "Global Voices",
+   "date": "2020-06-21",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=57",
+   "title": "Annual Review 2021: Hungary, p. 57 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/hungary",
+   "title": "World Report 2022: Hungary",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=73",
+   "title": "Annual Review 2022: Hungary, p. 73 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=77",
+   "title": "Annual Review 2024: Hungary, p. 77 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/hungary",
+   "title": "World Report 2024: Hungary",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/hungary/",
+   "title": "2023 Country Report on Human Rights Practices: Hungary",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Hungary.pdf",
+   "title": "Annual Review 2026: Hungary",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2026/04/13/peter-magyar-hungary-viktor-orban-lgbt-rights/",
+   "title": "Péter Magyar beats Viktor Orbán in Hungary – is it a win for LGBTQ+ rights?",
+   "publisher": "PinkNews",
+   "date": "2026-04-13",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.thepinknews.com/2026/04/21/hungary-anti-lgbt-law-2026/",
+   "title": "EU court rules Hungary’s anti-LGBTQ+ ‘child protection’ law breaches core EU values",
+   "publisher": "PinkNews",
+   "date": "2026-04-21",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2026/04/21/top-eu-court-strikes-down-hungarys-anti-lgbtq-propaganda-law/",
+   "title": "Top EU court strikes down Hungary’s anti-LGBTQ propaganda law",
+   "publisher": "Washington Blade",
+   "date": "2026-04-21",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.washingtonblade.com/2026/06/01/hungarian-authorities-lift-budapest-pride-ban/",
+   "title": "Hungarian authorities lift Budapest Pride ban",
+   "publisher": "Washington Blade",
+   "date": "2026-06-01",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.washingtonblade.com/2026/06/04/charges-against-budapest-mayor-for-organizing-pride-march-dropped/",
+   "title": "Charges against Budapest mayor for organizing Pride march dropped",
+   "publisher": "Washington Blade",
+   "date": "2026-06-04",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.washingtonblade.com/2026/06/29/tens-of-thousands-participate-in-post-orban-budapest-pride-march/",
+   "title": "Tens of thousands participate in post-Orbán Budapest Pride march",
+   "publisher": "Washington Blade",
+   "date": "2026-06-29",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://tgeu.org/hungary-removes-anti-lgbti-provisions-but-trans-people-are-still-left-out/",
+   "title": "Hungary removes anti-LGBTI provisions, but trans people are still left out",
+   "publisher": "TGEU",
+   "date": "2026-10-21",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.washingtonblade.com/2026/10/14/hungarian-lawmakers-approve-bill-to-remove-anti-lgbtq-provisions-from-child-protection-law/",
+   "title": "Hungarian lawmakers approve bill to remove anti-LGBTQ provisions from ‘child protection’ law",
+   "publisher": "Washington Blade",
+   "date": "2026-10-14",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.equaldex.com/region/hungary",
+   "title": "Equaldex: Hungary",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 24,
+   "url": "https://freedomhouse.org/country/hungary/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 25,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/hungary",
+   "title": "World Report 2026: Hungary",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "text": "The direction has turned positive, but the ban that matters most to trans people has not moved."
+  }
+ ]
+}

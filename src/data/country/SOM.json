@@ -1,0 +1,126 @@
+{
+ "entries": 5,
+ "years": "1964 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: armed group (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Al-Shabaab executes people accused of homosexuality in areas under its control, and the state penal code allows prison. Cross-dressing is punished under Islamic law. There is no safe legal route of any kind.",
+ "life": "Families, clans and armed groups enforce rules with violence. People survive only in secret or as refugees.",
+ "events": [
+  {
+   "id": "SOM-001",
+   "date": "1964",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code bans same-sex relations.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SOM-002",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "ILGA reports that al-Shabaab killed a man of 20 and two teenagers accused of homosexuality.",
+   "who": "Armed group",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SOM-003",
+   "date": "29 Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBT refugees report attacks in a camp in Uganda.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SOM-004",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Human Rights Watch notes prison of up to three years in state law.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SOM-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal way to change gender exists.",
+   "sources": [
+    5,
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (death penalty as punishment)",
+  "Equality Index": "4/100 overall, 4 legal, no data public opinion",
+  "Freedom in the World 2026": "8/100, Not Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/somalia",
+   "title": "Equaldex: Somalia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Somalia",
+   "title": "LGBTQ rights in Somalia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2025/04/29/refugee-camp-uganda-anti-lgbt-violence/",
+   "title": "Refugee camp in Uganda plagued with anti-LGBT violence",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/somalia",
+   "title": "World Report 2026: Somalia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://database.ilga.org/somalia-lgbti",
+   "title": "ILGA World Database: Somalia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/somalia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

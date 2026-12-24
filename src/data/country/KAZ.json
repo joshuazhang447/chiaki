@@ -1,0 +1,476 @@
+{
+ "entries": 21,
+ "years": "2003 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), government or officials (3), group or mob (1), family (1), health service (1).",
+ "note": "",
+ "few": "",
+ "law": "Kazakhstan followed Russia's model: a \"propaganda\" law has applied since January 2026, and independent LGBTQ news sites are blocked. Documents can be changed from age 21 only after hormones, surgery and sterilisation.",
+ "life": "Feminist and trans groups in Almaty have stayed active under pressure. Family rejection and blackmail are common.",
+ "events": [
+  {
+   "id": "KAZ-001",
+   "date": "2003",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A change of gender on documents becomes possible after psychiatric assessment.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "KAZ-002",
+   "date": "2011",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "New rules demand surgery and sterilisation.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "KAZ-003",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Alma-TQ is founded to support trans people.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KAZ-004",
+   "date": "23 Jul 2015",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch reports that trans people in Kazakhstan live in fear and must go through humiliating procedures to change their documents.",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "KAZ-005",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Muslim spiritual board publishes a fatwa against transition surgery.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KAZ-006",
+   "date": "7 Jun 2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A paramedic insults a trans woman with a heart condition, threatens to kill her and throws her out of the ambulance.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "KAZ-007",
+   "date": "Jul 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans prisoner Victoria Berkhodzhayeva reports that an officer raped her several times. A court later gives a former guard five and a half years.",
+   "who": "Police or state forces",
+   "sources": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "KAZ-008",
+   "date": "13 May 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men assaults a trans woman in Kostanay.",
+   "who": "Group or mob",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "KAZ-009",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health code sets the minimum age for transition at 21.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "KAZ-010",
+   "date": "25 Nov 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The health ministry makes sterilisation and hormone treatment compulsory for gender recognition.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "KAZ-011",
+   "date": "2020 to 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Alma-TQ documents 21 cases of discrimination or violence against trans people by relatives, police and medical staff.",
+   "who": "Family, Police or state forces, Health service",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "KAZ-012",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans people are repeatedly dismissed because of who they are, and police checks put them at risk because their papers do not match.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "KAZ-013",
+   "date": "21 Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans person dies from a deep knife wound in the neck in the capital. A pathologist rules out self-injury.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "KAZ-014",
+   "date": "2023",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Medical commissions can be set up in every region.",
+   "weak": "reference",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "KAZ-015",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans people are forced out of rented homes. Alma-TQ opens a temporary shelter, also for trans people who fled Russia.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "KAZ-016",
+   "date": "23 Jul 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Activists ask for help after a petition calls for a ban on \"LGBT propaganda\".",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "KAZ-017",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Research by Alma-TQ documents blackmail and threats by police, who also refuse to investigate complaints from trans people.",
+   "who": "Police or state forces",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "KAZ-018",
+   "date": "Feb 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A member of parliament proposes a full ban on transition surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "KAZ-019",
+   "date": "12 Nov 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The lower house passes the propaganda bill.",
+   "who": "Government or officials",
+   "sources": [
+    22,
+    17
+   ]
+  },
+  {
+   "id": "KAZ-020",
+   "date": "30 Dec 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "President Tokayev signs the \"LGBT propaganda\" law. Violations bring fines and up to ten days' detention.",
+   "who": "Government or officials",
+   "sources": [
+    23,
+    2
+   ]
+  },
+  {
+   "id": "KAZ-021",
+   "date": "Jun 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The authorities confirm that they block the site reQUEST, which monitors how the new \"LGBT propaganda\" law is used.",
+   "who": "Government or officials",
+   "sources": [
+    24
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "21 Jun 2021",
+    "place": "Nur-Sultan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/21/dzhakonda_nur-sultan-kazakhstan_58e5db38"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2003. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but banned for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Legal",
+  "Equality Index": "23/100 overall, 35 legal, 11 public opinion",
+  "Freedom in the World 2026": "23/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.69 out of 10",
+  "Trans Rights Index 2026": "2 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/kazakhstan-lgbti",
+   "title": "ILGA World Database: Kazakhstan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/kazakhstan",
+   "title": "Equaldex: Kazakhstan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://tbinternet.ohchr.org/Treaties/CCPR/Shared%20Documents/KAZ/INT_CCPR_CSS_KAZ_24305_E.pdf",
+   "title": "Violations by Kazakhstan of the Right of Transgender Persons to Legal Recognition of Gender Identity",
+   "publisher": "tbinternet.ohchr.org",
+   "archive": "https://web.archive.org/web/20170329161758/http://tbinternet.ohchr.org/Treaties/CCPR/Shared%20Documents/KAZ/INT_CCPR_CSS_KAZ_24305_E.pdf",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://www.refworld.org/docid/55b20c664.html",
+   "title": "Refworld &#124; Kazakhstan: LGBT Community Living in Fear",
+   "publisher": "Refworld",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://webarchive.archive.unhcr.org/20230519033209/https://www.refworld.org/docid/55b20c664.html",
+   "title": "Www.refworld.org",
+   "publisher": "webarchive.archive.unhcr.org",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://doi.org/10.1080/02634937.2023.2261982",
+   "title": "Transgender activism in Kazakhstan, Kyrgyzstan and Tajikistan",
+   "publisher": "doi.org",
+   "date": "2024-01-02",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/news/2015/07/23/kazakhstan-lgbt-community-living-fear",
+   "title": "Kazakhstan: LGBT Community Living in Fear",
+   "publisher": "Human Rights Watch",
+   "date": "2015-07-23",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/report/2015/07/23/thats-when-i-realized-i-was-nobody/climate-fear-lgbt-people-kazakhstan",
+   "title": "“That’s When I Realized I Was Nobody”",
+   "publisher": "Human Rights Watch",
+   "date": "2015-07-23",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=65",
+   "title": "Annual Review 2020: Kazakhstan, p. 65 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/kazakhstan/",
+   "title": "2019 Country Report on Human Rights Practices: Kazakhstan",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=66",
+   "title": "Annual Review 2021: Kazakhstan, p. 66 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=65",
+   "title": "Annual Review 2021: Kazakhstan, p. 65 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://adilet.zan.kz/eng/docs/K2000000360",
+   "title": "adilet.zan.kz page",
+   "publisher": "adilet.zan.kz",
+   "test": "blocked"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=81",
+   "title": "Annual Review 2022: Kazakhstan, p. 81 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/kazakhstan/",
+   "title": "2020 Country Report on Human Rights Practices: Kazakhstan",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tdor.translivesmatter.info/reports/2021/06/21/dzhakonda_nur-sultan-kazakhstan_58e5db38",
+   "title": "Memorial record: Nur-Sultan, 2021-06-21",
+   "publisher": "Remembering Our Dead",
+   "date": "2021-06-21",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Kazakhstan",
+   "title": "LGBTQ rights in Kazakhstan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=89",
+   "title": "Annual Review 2024: Kazakhstan, p. 89 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.ohchr.org/en/press-releases/2024/07/kazakhstan-reject-rights-violating-petition-say-un-experts",
+   "title": "Kazakhstan: Reject rights-violating petition, say UN experts",
+   "publisher": "United Nations Human Rights Office",
+   "date": "29 October 2025",
+   "test": "blocked"
+  },
+  {
+   "n": 20,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=84",
+   "title": "Annual Review 2025: Kazakhstan, p. 84 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Kazakhstan.pdf",
+   "title": "Annual Review 2026: Kazakhstan",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/kazakhstan",
+   "title": "World Report 2026: Kazakhstan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.washingtonblade.com/2025/12/30/kazakh-president-signs-anti-lgbtq-propaganda-bill/",
+   "title": "Kazakh president signs anti-LGBTQ propaganda bill",
+   "publisher": "Washington Blade",
+   "date": "2025-12-30",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://76crimes.com/2026/06/18/kazakhstan-website/",
+   "title": "Like Russia, Kazakhstan now blocks access to LGBTQ news",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-19",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 8,
+   "to": 6,
+   "text": "police blackmail and compulsory sterilisation."
+  },
+  {
+   "part": 7,
+   "from": 11,
+   "to": 8,
+   "text": "group attacks, a killing in 2021 and rape in prison."
+  }
+ ]
+}

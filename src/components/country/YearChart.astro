@@ -1,0 +1,114 @@
+---
+import type { Event, Kind } from '../../data/country.ts';
+import { yearOf } from '../../data/country.ts';
+import Icon from '../Icon.astro';
+
+interface Props {
+  events: Event[];
+}
+
+const { events } = Astro.props;
+const OLDEST_SHOWN = 2016;
+const NOW = 2026;
+const CHART_HEIGHT = 340;
+const TALLEST_UNIT = 48;
+
+const years = events.map(yearOf);
+const oldest = Math.min(...years);
+const first = Math.min(Math.max(oldest, OLDEST_SHOWN), NOW);
+const last = Math.max(NOW, ...years);
+const columns = Array.from({ length: last - first + 1 }, (_, i) => ({
+  year: first + i,
+  Gain: 0,
+  Setback: 0,
+  others: [] as Kind[],
+}));
+for (const event of events) {
+  const column = columns[Math.max(yearOf(event), first) - first];
+  if (event.kind === 'Gain' || event.kind === 'Setback') column[event.kind]++;
+  else column.others.push(event.kind);
+}
+
+const mostGains = Math.max(1, ...columns.map(({ Gain }) => Gain));
+const mostSetbacks = Math.max(1, ...columns.map(({ Setback }) => Setback));
+const most = Math.max(mostGains, mostSetbacks);
+const unit = Math.min(TALLEST_UNIT, Math.round(CHART_HEIGHT / (mostGains + mostSetbacks)));
+const count = (kind: Kind) => events.filter((event) => event.kind === kind).length;
+const isThin = (value: number) => value * unit < 36 || value / most < 0.2;
+const plural = (value: number, word: string) =>
+  value ? `${value} ${word}${value > 1 ? 's' : ''}` : '';
+const tipOf = ({ Gain, Setback, others }: (typeof columns)[number]) =>
+  [
+    plural(Gain, 'gain'),
+    plural(Setback, 'setback'),
+    ...others.map((kind) => `1 ${kind.toLowerCase()}`),
+  ]
+    .filter(Boolean)
+    .join(', ') || 'no entries';
+const style = `--n: ${columns.length}; --mu: ${mostGains}; --md: ${mostSetbacks}; --mx: ${most}; --u: ${unit}px`;
+---
+
+<div class="years" style={style}>
+  <div class="key">
+    <p class="tot up" data-k="Gain">
+      <span>
+        <Icon name="Gain" />
+        Gains
+      </span>
+      <b>{count('Gain')}</b>
+    </p>
+    <p class="mid">
+      {(['Mixed', 'Status'] as const).filter(count).map((kind) => (
+        <span>
+          <Icon name={kind} />
+          {count(kind)} {kind.toLowerCase()}
+        </span>
+      ))}
+    </p>
+    <p class="tot dn" data-k="Setback">
+      <b>{count('Setback')}</b>
+      <span>
+        <Icon name="Setback" />
+        Setbacks
+      </span>
+    </p>
+  </div>
+  <ol>
+    {columns.map((column, i) => {
+      const { year, Gain, Setback, others } = column;
+      const label = i || oldest >= first ? year : 'Earlier';
+      return (
+        <li title={`${label}: ${tipOf(column)}`}>
+          {Gain > 0 && (
+            <span
+              class:list={['bar', 'gain', { thin: isThin(Gain) }]}
+              data-k="Gain"
+              style={`--v: ${Gain}`}
+            >
+              <b>{Gain}</b>
+            </span>
+          )}
+          <span class:list={['yr', { none: !(Gain + Setback + others.length) }]}>
+            {label}
+            {others.length > 0 && (
+              <span>
+                {others.map((kind) => (
+                  <Icon name={kind} />
+                ))}
+              </span>
+            )}
+          </span>
+          {Setback > 0 && (
+            <span
+              class:list={['bar', 'loss', { thin: isThin(Setback) }]}
+              data-k="Setback"
+              style={`--v: ${Setback}`}
+            >
+              <b>{Setback}</b>
+            </span>
+          )}
+        </li>
+      );
+    })}
+  </ol>
+</div>

@@ -1,0 +1,426 @@
+{
+ "entries": 19,
+ "years": "1993 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (10), government or officials (2), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Tunisia used to be the most promising country in North Africa, with open groups and one successful recognition case in 2018. Since 2024 mass arrests under morality laws have returned and activists face prosecution.",
+ "life": "Trans women report beatings by police and crowds. Support group Damj keeps working under heavy pressure.",
+ "events": [
+  {
+   "id": "TUN-001",
+   "date": "22 Dec 1993",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "An appeal court rejects a trans woman's request for recognition.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TUN-002",
+   "date": "Nov 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest and humiliate a trans teenager.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TUN-003",
+   "date": "Jan 2017",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A judge sends a trans woman to prison to wait for an indecency trial.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "TUN-004",
+   "date": "Sep 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Groups count 45 arrests under the sodomy law since January and 150 violent attacks on LGBTI people.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TUN-005",
+   "date": "9 Jul 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court recognises a trans man who had surgery in Germany.",
+   "who": "Court",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "TUN-006",
+   "date": "Oct 2018",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Ten members of parliament present a bill that would end the ban on gay sex and recognise gender identity.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "TUN-007",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Lawyer Mounir Baatour tries to run for president as an openly gay candidate.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TUN-008",
+   "date": "13 Jan 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer and two other people attack three trans women with Tasers and fists in Tunis.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TUN-009",
+   "date": "Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police at the French embassy in Tunis assault trans activists and urge bystanders to attack them.",
+   "who": "Police or state forces",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "TUN-010",
+   "date": "Dec 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans man is beaten by police and bystanders, then denied treatment.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "TUN-011",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Damj records 21 attacks on trans people in public within seven months, and ten cases of torture by security forces.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TUN-012",
+   "date": "8 Jan 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest trans woman Zizi and four other trans people for \"public indecency\".",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "TUN-013",
+   "date": "Jan 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police target LGBTI activists at protests in Tunis. Officers beat them and threaten rape and murder.",
+   "who": "Police or state forces",
+   "sources": [
+    14,
+    13
+   ]
+  },
+  {
+   "id": "TUN-014",
+   "date": "9 Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police force trans activist Ahmed El-Tounsi into a vehicle and beat him after an interview. Officers mock him because his ID does not match his appearance.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TUN-015",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court sentences a trans woman to three years in prison under article 230.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "TUN-016",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest 14 LGBTQ people in Tunis and on Djerba within two weeks under the ban on same-sex relations.",
+   "who": "Police or state forces",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "TUN-017",
+   "date": "Nov 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The group Damj says police have arrested 71 people, most of them trans women. Courts have already sentenced 32 to between eight months and three years in prison.",
+   "who": "Police or state forces",
+   "weak": "headline",
+   "sources": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "TUN-018",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch reports continued prosecutions under article 230 and harassment of activists.",
+   "who": "Government or officials",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "TUN-019",
+   "date": "3 Dec 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A UN expert warns that activist Saif Ayadi faces prosecution and death threats.",
+   "who": "Government or officials",
+   "sources": [
+    20
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "14/100 overall, 12 legal, 15 public opinion",
+  "Freedom in the World 2026": "42/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.38 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+   "title": "LGBTQ rights in Tunisia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2016/11/04/tunisian-police-arrest-and-humiliate-trans-youth/",
+   "title": "Tunisian police arrest and humiliate trans youth",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-11-04",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/01/19/tunisian-judge-jails-trans-woman-pending-indecency-trial/",
+   "title": "Tunisian judge jails trans woman pending indecency trial",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-01-19",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.mambaonline.com/2017/01/26/two-lgbt-individuals-jailed-tunisia/",
+   "title": "Trans woman jailed in Tunisia after indecency arrest",
+   "publisher": "MambaOnline",
+   "date": "2017-01-26",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/tunisia/",
+   "title": "2017 Country Report on Human Rights Practices: Tunisia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "http://legal-agenda.com/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%88/",
+   "title": "المحكمة الابتدائية بتونس: اضطراب الهوية الجنسية حالة نفسية تبيح تغيير الجنس",
+   "publisher": "Legal Agenda",
+   "date": "September 6, 2018",
+   "archive": "https://web.archive.org/web/20250219185656/http://legal-agenda.com/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%88/",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://legal-agenda.com/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%88/",
+   "title": "المحكمة الابتدائية بتونس: اضطراب الهوية الجنسية حالة نفسية تبيح تغيير الجنس | Legal Agenda",
+   "publisher": "legal-agenda.com",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/tunisia/",
+   "title": "2019 Country Report on Human Rights Practices: Tunisia",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/tunisia/",
+   "title": "2020 Country Report on Human Rights Practices: Tunisia",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/news/2021/02/23/tunisia-police-arrest-use-violence-against-lgbti-activists",
+   "title": "Tunisia: Police Arrest, Use Violence Against LGBTI Activists",
+   "publisher": "Human Rights Watch",
+   "date": "2021-02-23",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/news/2021/10/28/tunisia-attack-director-lgbt-group",
+   "title": "Tunisia: Attack on Director of LGBT Group",
+   "publisher": "Human Rights Watch",
+   "date": "2021-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2020/12/11/trans-man-beaten-by-police-refused-medical-treatment-identity-kill-them-sodomites/",
+   "title": "Trans man beaten by police and onlookers then refused medical treatment because of his gender: ‘Kill them, they are sodomites’",
+   "publisher": "PinkNews",
+   "date": "2020-12-11",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/tunisia/",
+   "title": "2021 Country Report on Human Rights Practices: Tunisia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/tunisia",
+   "title": "World Report 2022: Tunisia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/tunisia",
+   "title": "World Report 2024: Tunisia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.washingtonblade.com/2025/08/01/more-than-a-dozen-lgbtq-people-arrested-in-tunisia/",
+   "title": "More than a dozen LGBTQ people arrested in Tunisia",
+   "publisher": "Washington Blade",
+   "date": "2025-08-01",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2025/11/06/more-than-70-arrested-in-tunisias-anti-lgbt-crackdown/",
+   "title": "More than 70 arrested in Tunisia's anti-LGBT crackdown",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-11-07",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://schwulissimo.de/neuigkeiten/verhaftungswelle-tunesien-71-lgbtiq-menschen-inhaftiert",
+   "title": "Wave of arrests in Tunisia - 71 LGBTIQ+ people imprisoned",
+   "publisher": "Schwulissimo",
+   "date": "2025-11-08",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/tunisia",
+   "title": "World Report 2026: Tunisia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://schwulissimo.de/neuigkeiten/tunesien-verfolgt-aktivisten-un-expertin-warnt-vor-lebensgefahr",
+   "title": "Tunisia is persecuting activists - UN expert warns of life-threatening danger",
+   "publisher": "Schwulissimo",
+   "date": "2026-12-03",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://database.ilga.org/tunisia-lgbti",
+   "title": "ILGA World Database: Tunisia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 22,
+   "url": "https://www.equaldex.com/region/tunisia",
+   "title": "Equaldex: Tunisia",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 23,
+   "url": "https://freedomhouse.org/country/tunisia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 6,
+   "to": 5,
+   "text": "150 recorded assaults in 2017 and attacks in public."
+  }
+ ]
+}

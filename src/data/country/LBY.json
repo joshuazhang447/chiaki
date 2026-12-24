@@ -1,0 +1,166 @@
+{
+ "entries": 6,
+ "years": "1953 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex acts are punished under laws from 1953 and 1973, and rival authorities and militias act without limits. \"Gender\" itself has been condemned by the religious council.",
+ "life": "Trans people hide or flee. Migrants crossing Libya face torture and sexual violence in detention.",
+ "events": [
+  {
+   "id": "LBY-001",
+   "date": "1953",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code bans indecent acts and publications.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LBY-002",
+   "date": "2010",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Two men are charged with indecency for cross-dressing.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "LBY-003",
+   "date": "8 Feb 2012",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A gay activist says that no person or group in Libya speaks in public about gay rights, and that gay sex can mean five years in prison.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "LBY-004",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A UN mission finds that people are arrested and sexually abused because of their gender identity or sexual orientation.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LBY-005",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The state's religious research council declares the term \"gender\" forbidden.",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LBY-006",
+   "date": "12 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A country review describes arbitrary arrests, beatings and executions since 2011, and a community that keeps itself hidden.",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "13/100 overall, 8 legal, 19 public opinion",
+  "Freedom in the World 2026": "10/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.78 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/libya",
+   "title": "Equaldex: Libya",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://globalgayz.com/country/Libya/view/LBY/gay-libya-news-and-reports-2#article5",
+   "title": "Libya: Two Men Arrested for 'Indecent Acts'",
+   "publisher": "globalgayz.com",
+   "date": "25 December 2010",
+   "archive": "https://web.archive.org/web/20111120050248/http://globalgayz.com/country/Libya/view/LBY/gay-libya-news-and-reports-2#article5",
+   "test": "gone"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Libya",
+   "title": "LGBTQ rights in Libya",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2012/02/08/interview-gays-and-the-libyan-revolution-before-and-after-part-one/",
+   "title": "Interview: Gays and the Libyan revolution, before and after (part one)",
+   "publisher": "PinkNews",
+   "date": "2012-02-08",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/libya/",
+   "title": "2022 Country Report on Human Rights Practices: Libya",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://libyaobserver.ly/news/libyas-sharia-research-and-studies-council-says-using-term-gender-haram",
+   "title": "Libya's Sharia Research and Studies Council says using term gender is \"Haram\"",
+   "publisher": "The Libya Observer",
+   "date": "2023-10-03",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2026/01/12/spotlight-on-libya-where-the-lgbtq-community-hides-in-the-shadows/",
+   "title": "Spotlight on Libya, where the LGBTQ community hides in the shadows",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-12",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/libya-lgbti",
+   "title": "ILGA World Database: Libya",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/libya/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/libya",
+   "title": "World Report 2026: Libya",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

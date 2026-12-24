@@ -1,0 +1,39 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  id: string;
+  label: string;
+  options: { value: string; name: string; note?: string; group?: string }[];
+  class?: string;
+  hidden?: boolean;
+}
+
+const { id, label, options, class: className, hidden } = Astro.props;
+---
+
+<div class:list={['picker', className]} id={id} data-label={label} hidden={hidden}>
+  <button
+    type="button"
+    aria-haspopup="listbox"
+    aria-expanded="false"
+    aria-label={`${label}: ${options[0].name}`}
+  >
+    <span>{options[0].name}</span>
+    <Icon name="down" />
+  </button>
+  <ul role="listbox" aria-label={label} hidden>
+    {options.map(({ value, name, note, group }, i) => (
+      <li
+        role="option"
+        tabindex="-1"
+        aria-selected={i ? 'false' : 'true'}
+        data-value={value}
+        data-group={group}
+      >
+        <span>{name}</span>
+        {note && <small>{note}</small>}
+      </li>
+    ))}
+  </ul>
+</div>

@@ -1,0 +1,144 @@
+{
+ "entries": 6,
+ "years": "2017 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Homosexuality has been a crime since 2017 with up to two years in prison. Trans people have no recognition and no group can work openly.",
+ "life": "Families try to force people to change. Almost no information leaves the country.",
+ "events": [
+  {
+   "id": "TCD-001",
+   "date": "Aug 2017",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code bans same-sex relations for the first time.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "TCD-002",
+   "date": "Sep 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest 22 men in Moussoro for same-sex relations, a rights group reports.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TCD-003",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A US government report says that LGBTQ+ people hide to stay safe.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TCD-004",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A commission studies the return of the death penalty.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TCD-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal gender recognition exists.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TCD-006",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Human Rights Watch confirms that the ban on same-sex relations is still in force.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "18/100 overall, 21 legal, 14 public opinion",
+  "Freedom in the World 2026": "15/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.72 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/chad",
+   "title": "Equaldex: Chad",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Chad",
+   "title": "LGBTQ rights in Chad",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/chad/",
+   "title": "2019 Country Report on Human Rights Practices: Chad",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/chad",
+   "title": "World Report 2026: Chad",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/chad-lgbti",
+   "title": "ILGA World Database: Chad",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 7,
+   "url": "https://freedomhouse.org/country/chad/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

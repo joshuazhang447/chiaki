@@ -1,0 +1,222 @@
+{
+ "entries": 9,
+ "years": "2019 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (4), family (2), court (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex relations are not a crime, but police detain people and officials repeat hostile messages. A 2020 law covers some discrimination by sexual orientation only.",
+ "life": "Families throw out young trans people, who often end up on the street. \"Cures\" by healers and forced pregnancy have been documented.",
+ "events": [
+  {
+   "id": "GNQ-001",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "School officials reportedly keep trans children out of some facilities.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GNQ-002",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans men report rape by relatives as a form of \"conversion\", and trans women report rape in police custody.",
+   "who": "Family, Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GNQ-003",
+   "date": "10 Jul 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Writers from the country describe being trans as \"dead while alive\".",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "GNQ-004",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Authorities detain relatives of LGBTQI people until the wanted person comes to them, a local group reports.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GNQ-005",
+   "date": "4 May 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists say many LGBTIQ minors live on the street after expulsion by family.",
+   "who": "Family",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "GNQ-006",
+   "date": "17 May 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The group Somos Parte del Mundo and a jurists' commission report arrests of trans women, raids on trans men, forced evictions and torture by state agents.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "GNQ-007",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "An LGBT activist is detained on her return from a conference in Europe.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GNQ-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women and girls report rape and sexual abuse in police detention.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "GNQ-009",
+   "date": "9 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "US deportations of LGBT asylum seekers to the country are challenged in court.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "39/100 overall, 39 legal, no data public opinion",
+  "Freedom in the World 2026": "5/100, Not Free",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Ambiguous",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/equatorial-guinea/",
+   "title": "2019 Country Report on Human Rights Practices: Equatorial Guinea",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/equatorial-guinea/",
+   "title": "2021 Country Report on Human Rights Practices: Equatorial Guinea",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.elsaltodiario.com/mapas/muerta-estoy-en-vida",
+   "title": "Transphobia | Dead I am alive",
+   "publisher": "El Salto Diario",
+   "date": "2022-07-10",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/equatorial-guinea/",
+   "title": "2022 Country Report on Human Rights Practices: Equatorial Guinea",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.elsaltodiario.com/en-el-margen/gonzalo-abaha-menores-LGTBIQ-calle-guinea-ecuatorial-familias-expulsado",
+   "title": "\"There are many LGTBIQ minors on the street in Equatorial Guinea because their families have expelled them\"",
+   "publisher": "El Salto Diario",
+   "date": "2023-05-04",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://elpais.com/planeta-futuro/2023-05-17/homofobia-de-estado.html",
+   "title": "Equatorial Guinea: State Homophobia",
+   "publisher": "El País (Spain)",
+   "date": "2023-05-17",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/equatorial-guinea/",
+   "title": "2023 Country Report on Human Rights Practices: Equatorial Guinea",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.advocate.com/politics/immigration/trump-deports-gay-danger",
+   "title": "Trump deported a gay man to a country he'd never known. A judge ordered him returned to the U.S.",
+   "publisher": "The Advocate (USA)",
+   "date": "2026-10-09",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/equatorial-guinea-lgbti",
+   "title": "ILGA World Database: Equatorial Guinea",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 11,
+   "url": "https://www.equaldex.com/region/equatorial-guinea",
+   "title": "Equaldex: Equatorial Guinea",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/equatorial-guinea/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 9,
+   "to": 6,
+   "text": "the authorities detain relatives of LGBTQI people."
+  }
+ ]
+}

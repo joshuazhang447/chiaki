@@ -1,0 +1,484 @@
+{
+ "entries": 17,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), one or two people (1), partner or former partner (1), government or officials (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "There is no legal gender recognition. A 2014 health ministry resolution bans discrimination by gender identity in care, but the Ortega-Murillo government has closed thousands of independent groups, including LGBTQ organisations, and jails critics.",
+ "life": "Community work has moved underground or into exile. A monitoring group counted ten murders of trans women in about two and a half years.",
+ "events": [
+  {
+   "id": "NIC-001",
+   "date": "8 Jul 2008",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code ends one of the last sodomy laws in Latin America.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "NIC-002",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Ministerial Resolution 671-2014 bans discrimination by gender identity and expression in health services.",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "NIC-003",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Eight LGBTI people are among those killed during the crackdown on anti-government protests.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "NIC-004",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans women who joined the democracy protests are harassed in custody.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NIC-005",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attacks on imprisoned trans protester Celia Cruz are reported. Police do not investigate them properly.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NIC-006",
+   "date": "3 Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men tie up trans woman Lala Contreras in Somotillo and stone her to death. Police arrest them.",
+   "who": "One or two people",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "NIC-007",
+   "date": "Apr 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Trans political prisoner Celia Cruz leaves prison after an amnesty, although a court later confirms her sentence.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NIC-008",
+   "date": "Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An observatory counts 43 attacks on LGBTQI people in six months. Half of the victims are trans women.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NIC-009",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "La Corriente records 67 assaults in its yearly report, most of them against trans women.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NIC-010",
+   "date": "7 Mar 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 23-year-old trans woman dies in Masaya after her partner beats her.",
+   "who": "Partner or former partner",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "NIC-011",
+   "date": "7 Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The burned body of trans woman Ariel Mendoza, 36, is found in Managua with signs of violence.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "NIC-012",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An observatory counts 20 attacks on LGBTQI+ people in six months, more than half of them on trans women.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NIC-013",
+   "date": "19 Aug 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government closes 1,500 organisations in one day and takes their assets. Groups that defend sexual diversity are among them.",
+   "who": "Government or officials",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "NIC-014",
+   "date": "Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "UN investigators describe degrading treatment of detained lesbian, bisexual and trans women, who are often held in men's detention centres.",
+   "who": "In state custody",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "NIC-015",
+   "date": "9 Oct 2024",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "An observatory records 108 cases of violence against LGBTIQ+ people during the year.",
+   "weak": "headline",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "NIC-016",
+   "date": "25 May 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 26-year-old trans woman is stabbed to death in Santo Domingo, Chontales.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "NIC-017",
+   "date": "26 May 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The LGBTIQ+ Observatory of Nicaragua counts ten murders of trans women and 338 attacks since September 2023. The latest victim was killed in Chontales.",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "killings": {
+  "total": 16,
+  "other": 1,
+  "records": [
+   {
+    "date": "19 Sep 2007",
+    "place": "Chinandega",
+    "how": "strangled and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2007/09/19/paula-cristina-hernandez_chinandega-nicaragua_0678ac7c"
+   },
+   {
+    "date": "21 Jan 2009",
+    "place": "Diriamba, Carazo",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/01/21/gaby-rosales-aragon_diriamba-carazo-nicaragua_6938a2a2"
+   },
+   {
+    "date": "29 Nov 2009",
+    "place": "Rivas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/29/la-lola-francisco-javier-mena-aguilar_rivas-nicaragua_c302ce7c"
+   },
+   {
+    "date": "9 Jul 2012",
+    "place": "Dolores, Carazo",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2012/07/09/karla-gutierrez_dolores-carazo-nicaragua_1a332609"
+   },
+   {
+    "date": "15 Oct 2012",
+    "place": "Colonia Américas Uno",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2012/10/15/luisa-july-cesar-cedeno-morgan_colonia-americas-uno-nicaragua_7107394d"
+   },
+   {
+    "date": "27 Jan 2013",
+    "place": "Ciudad Sandino, Managua",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/01/27/la-tita-roberto--araica_ciudad-sandino-managua-nicaragua_be1d044b"
+   },
+   {
+    "date": "19 Nov 2017",
+    "place": "Granada",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/19/s-a-sanchez-lopez_granada-nicaragua_d968d609"
+   },
+   {
+    "date": "24 May 2020",
+    "place": "Bello Horizonte, Managua",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2020/05/24/karlota_bello-horizonte-managua-nicaragua_5a8b5c03"
+   },
+   {
+    "date": "3 Mar 2021",
+    "place": "Somotillo, Chinandega",
+    "how": "tortured and stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2021/03/03/lala-contreras_somotillo-chinandega-nicaragua_52583b9b"
+   },
+   {
+    "date": "7 Mar 2023",
+    "place": "Masaya",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/07/juana-mena-hernandez_masaya-nicaragua_7e4e2f40"
+   },
+   {
+    "date": "7 Apr 2023",
+    "place": "Managua",
+    "how": "tortured and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/07/ariel-mendoza_managua-nicaragua_550bcf90"
+   },
+   {
+    "date": "30 Jan 2024",
+    "place": "Managua",
+    "how": "drowned",
+    "url": "https://tdor.translivesmatter.info/reports/2024/01/30/jasuhara-gissell-brown-dixon_managua-nicaragua_4cc39b63"
+   },
+   {
+    "date": "25 Feb 2024",
+    "place": "Ciudad Sandino, Managua",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/25/teresa-murillo_ciudad-sandino-managua-nicaragua_8946d298"
+   },
+   {
+    "date": "24 Dec 2025",
+    "place": "Matagalpa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/24/jenifer-lopez-perez-amaya-la-china_matagalpa-nicaragua_90832054"
+   },
+   {
+    "date": "15 Jan 2026",
+    "place": "Granada",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/15/estefania-montiel_granada-nicaragua_823e260c"
+   },
+   {
+    "date": "25 May 2026",
+    "place": "Santo Domingo, Chontales",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/25/reina-menguena_santo-domingo-chontales-nicaragua_8ce9261a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "44/100 overall, 48 legal, 40 public opinion",
+  "Freedom in the World 2026": "14/100, Not Free",
+  "Global Acceptance Index 2017–2020": "5.57 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Nicaragua",
+   "title": "LGBTQ rights in Nicaragua",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/nicaragua",
+   "title": "Equaldex: Nicaragua",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://www.onusida.hn/index.php/recursos/centro-de-prensa/comunicados-y-noticias/221-el-ministerio-de-salud-ha-dado-a-conocer-la-firma-de-la-resolucion-ministerial-671-2014-rm-671-2014",
+   "title": "El Ministerio de Salud ha dado a conocer la firma de la Resolución Ministerial 671-2014 (RM 671-2014)",
+   "publisher": "onusida.hn",
+   "archive": "https://web.archive.org/web/20170818133534/http://www.onusida.hn/index.php/recursos/centro-de-prensa/comunicados-y-noticias/221-el-ministerio-de-salud-ha-dado-a-conocer-la-firma-de-la-resolucion-ministerial-671-2014-rm-671-2014",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-lac.org/2014/09/23/resolucion-de-nicaragua-por-la-discriminacion-en-unidades-de-salud/",
+   "title": "Resolución de Nicaragua por la no discriminación en unidades de salud – ILGALAC",
+   "publisher": "ilga-lac.org",
+   "archive": "https://web.archive.org/web/20170818174916/http://ilga-lac.org/resolucion-de-nicaragua-por-la-discriminacion-en-unidades-de-salud/",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2019/04/24/report-eight-lgbti-nicaraguans-killed-during-anti-government-protests/",
+   "title": "Report: Eight LGBTI Nicaraguans killed during anti-government protests",
+   "publisher": "Washington Blade",
+   "date": "2019-04-24",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/nicaragua/",
+   "title": "2019 Country Report on Human Rights Practices: Nicaragua",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/nicaragua/",
+   "title": "2020 Country Report on Human Rights Practices: Nicaragua",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://tdor.translivesmatter.info/reports/2021/03/03/lala-contreras_somotillo-chinandega-nicaragua_52583b9b",
+   "title": "Memorial record: Somotillo, Chinandega, 2021-03-03",
+   "publisher": "Remembering Our Dead",
+   "date": "2021-03-03",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/nicaragua/",
+   "title": "2021 Country Report on Human Rights Practices: Nicaragua",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://tdor.translivesmatter.info/reports/2023/03/07/juana-mena-hernandez_masaya-nicaragua_7e4e2f40",
+   "title": "Memorial record: Masaya, 2023-03-07",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-03-07",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://tdor.translivesmatter.info/reports/2023/04/07/ariel-mendoza_managua-nicaragua_550bcf90",
+   "title": "Memorial record: Managua, 2023-04-07",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-04-07",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/nicaragua/",
+   "title": "2023 Country Report on Human Rights Practices: Nicaragua",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.expreso.ec/actualidad/mundo/gobierno-nicaragua-ilegaliza-1-500-ong-traspasa-bienes-210680.html",
+   "title": "The Nicaraguan government outlaws another 1,500 NGOs and transfers their assets to the State",
+   "publisher": "Expreso (Ecuador)",
+   "date": "2024-08-21",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.perfil.com/noticias/actualidad/el-gobierno-de-nicaragua-intensifica-la-tortura-contra-personas-percibidas-como-opositores.phtml",
+   "title": "Nicaraguan government intensifies torture against \"people perceived as opponents\"",
+   "publisher": "perfil.com",
+   "date": "2024-09-05",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://100noticias.com.ni/nacionales/134610-casos-violencia-comunidad-lgtbiq-nicaragua-2024/",
+   "title": "NGO records 108 cases of violence against the LGTBIQ+ community in Nicaragua in 2024",
+   "publisher": "100% Noticias",
+   "date": "2024-10-09",
+   "test": "blocked"
+  },
+  {
+   "n": 16,
+   "url": "https://tdor.translivesmatter.info/reports/2026/05/25/reina-menguena_santo-domingo-chontales-nicaragua_8ce9261a",
+   "title": "Memorial record: Santo Domingo, Chontales, 2026-05-25",
+   "publisher": "Remembering Our Dead",
+   "date": "2026-05-25",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.swissinfo.ch/spa/ong-reporta-10-asesinatos-de-mujeres-trans-en-nicaragua-en-los-%C3%BAltimos-dos-a%C3%B1os-y-medio/91478373",
+   "title": "NGO reports 10 murders of trans women in Nicaragua in the last two and a half years",
+   "publisher": "Swissinfo",
+   "date": "2026-05-29",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/nicaragua-lgbti",
+   "title": "ILGA World Database: Nicaragua",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/nicaragua/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/nicaragua",
+   "title": "World Report 2026: Nicaragua",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 8,
+   "to": 7,
+   "text": "10 recorded killings since 2016 in a population of about 7 million."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     6
+    ]
+   ],
+   "text": "Rules exist on paper but independent enforcement has collapsed."
+  }
+ ]
+}

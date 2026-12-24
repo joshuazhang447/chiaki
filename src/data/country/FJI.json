@@ -1,0 +1,285 @@
+{
+ "entries": 11,
+ "years": "2013 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Fiji's 2013 constitution was the first in the Pacific to ban discrimination by gender identity. There is still no way to change documents. A new constitution bill in October 2026 keeps this wording in its proposals.",
+ "life": "Trans women have an old place in Fijian and Indo-Fijian culture and hold a Pride march, but churches are hostile and several have been murdered.",
+ "events": [
+  {
+   "id": "FJI-001",
+   "date": "Sep 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new constitution bans discrimination by gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "FJI-002",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Iosefo Magnus is murdered. The investigation is still open two years later.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "FJI-003",
+   "date": "18 May 2018",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The first Pride march is held in Lautoka.",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "FJI-004",
+   "date": "May 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A young trans woman is murdered in Suva in a suspected hate crime. Police charge a man in November.",
+   "who": "Not stated",
+   "sources": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "FJI-005",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Parties compete in attacks on same-sex marriage during the election.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "FJI-006",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Reports say that trans women face very high levels of violence and that police harass them.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "FJI-007",
+   "date": "29 Apr 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "New HIV infections are up 129 percent since 2010. Health officials say trans women need targeted services.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "FJI-008",
+   "date": "16 Apr 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Groups demand action after the alleged murder of a 19-year-old sex worker.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "FJI-009",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans doctor is murdered. The prime minister calls for tolerance.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "FJI-010",
+   "date": "26 Feb 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Pacific Sexual and Gender Diversity Network protests against hate speech on religious media in Fiji.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "FJI-011",
+   "date": "1 Oct 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A constitution bill sets out equality rules that include gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "17 May 2018",
+    "place": "Suva, Rewa",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2018/05/17/lucky-salavuki_suva-rewa-fiji_c6492f8e"
+   },
+   {
+    "date": "1 Sep 2025",
+    "place": "Nadi, Ba",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/01/dr-leighley-leli-darling_nadi-ba-fiji_b99a4022"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Conversion practices": "Sexual orientation only",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "52/100 overall, 52 legal, no data public opinion",
+  "Freedom in the World 2026": "72/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.fiji.gov.fj/getattachment/8e981ca2-1757-4e27-88e0-f87e3b3b844e/Click-here-to-download-the-Fiji-Constitution.aspx",
+   "title": "CONSTITUTION OF THE REPUBLIC OF FIJI",
+   "publisher": "fiji.gov.fj",
+   "archive": "https://web.archive.org/web/20160206063023/http://www.fiji.gov.fj/getattachment/8e981ca2-1757-4e27-88e0-f87e3b3b844e/Click-here-to-download-the-Fiji-Constitution.aspx",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://www.abc.net.au/news/2013-09-06/fiji-constitution-assent/4941404",
+   "title": "President signs long-awaited Fiji constitution into law",
+   "publisher": "abc.net.au",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/fiji/",
+   "title": "2019 Country Report on Human Rights Practices: Fiji",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Fiji",
+   "title": "LGBTQ rights in Fiji",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/fiji/",
+   "title": "2018 Country Report on Human Rights Practices: Fiji",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2023/01/04/2022-world-lgbt-rights-progress-part-3-africa-and-oceania/",
+   "title": "2022 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-04",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/fiji/",
+   "title": "2022 Country Report on Human Rights Practices: Fiji",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.fbcnews.com.fj/news/129-percent-increase-in-hiv-cases/",
+   "title": "129 percent increase in HIV cases",
+   "publisher": "FBC News",
+   "date": "2023-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.fijivillage.com/news/NGO-Coalition-calls-for-urgent-investigations-after-alleged-murder-of-19-yr-old-sex-worker-from-the-LGBTQI-community-84fr5x/",
+   "title": "NGO Coalition calls for urgent investigations after alleged murder of 19 yr old sex worker from the LGBTQI+ community",
+   "publisher": "Fiji Village",
+   "date": "2024-04-16",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2026/01/06/2025-lgbtq-rights-update-mixed-results-in-oceania/",
+   "title": "2025 LGBTQ rights update: Mixed results in Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-06",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.fijitimes.com/ngo-warns-against-anti-lgbtqi-rhetoric-on-religious-platforms/",
+   "title": "NGO warns against anti-LGBTQI+ rhetoric on religious platforms",
+   "publisher": "Fiji Times",
+   "date": "2026-02-26",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.fijivillage.com/r/constitution-bill-sets-out-proposed-equality-and-discrimination-provisions-a44393/",
+   "title": "Constitution Bill sets out proposed equality and discrimination provisions - Fijivillage",
+   "publisher": "Fiji Village",
+   "date": "2026-10-01",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://database.ilga.org/fiji-lgbti",
+   "title": "ILGA World Database: Fiji",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 14,
+   "url": "https://www.equaldex.com/region/fiji",
+   "title": "Equaldex: Fiji",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/fiji/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 13,
+   "to": 11,
+   "text": "2 recorded killings since 2016 in a population of about 0.9 million."
+  }
+ ],
+ "line": 50
+}

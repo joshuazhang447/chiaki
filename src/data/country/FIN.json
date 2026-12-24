@@ -1,0 +1,278 @@
+{
+ "entries": 12,
+ "years": "2005 to 2025",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "A 2023 law ended forced sterilisation and introduced self-declaration for adults. Minors are excluded. Medical care is tightly controlled for everyone under 25, and a conversion practices ban has majority support in Parliament but is stalled in government.",
+ "life": "Acceptance is fairly high. Everyday verbal harassment falls hardest on trans women.",
+ "events": [
+  {
+   "id": "FIN-001",
+   "date": "2005",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Discrimination by gender identity becomes unlawful.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FIN-002",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Medical student Sakris Kupila is refused recognition because he will not be sterilised. Amnesty makes his case international.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "FIN-003",
+   "date": "12 Jun 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is stabbed to death in Vantaa.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "FIN-004",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "New guidelines put psychotherapy ahead of medical care for people under 25.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "FIN-005",
+   "date": "Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is assaulted in Helsinki.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "FIN-006",
+   "date": "6 Apr 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A citizens' initiative for a new trans law collects enough support for parliament.",
+   "weak": "reference",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "FIN-007",
+   "date": "1 Feb 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament votes for self-declaration.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "FIN-008",
+   "date": "3 Apr 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new trans law takes effect. Self-declaration replaces the sterilisation rule.",
+   "who": "Government or parliament",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "FIN-009",
+   "date": "Mar 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament votes 125 to 49 for a citizens' initiative to ban conversion practices. The justice minister says it will not go ahead this term.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "FIN-010",
+   "date": "Mar 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Two people are convicted of assault in the first case about conversion practices.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "FIN-011",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study finds that hostile language is part of daily life for many trans women.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "FIN-012",
+   "date": "Nov 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police record 1,808 suspected hate crimes. About 12% relate to sexual orientation or gender identity.",
+   "sources": [
+    11
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 1,
+  "records": [
+   {
+    "date": "13 Jun 2020",
+    "place": "Hakunila, Vantaa, Uusimaa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/06/13/essi-granlund_hakunila-vantaa-uusimaa-finland_c9d94123"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2002. Self-declaration: yes. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "76/100 overall, 87 legal, 66 public opinion",
+  "Freedom in the World 2026": "100/100, Free",
+  "Global Acceptance Index 2017–2020": "7.96 out of 10",
+  "Trans Rights Index 2026": "23 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     45
+    ],
+    [
+     "rare",
+     38
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/finland",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2014/1325",
+   "title": "Yhdenvertaisuuslaki",
+   "publisher": "finlex.fi",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.amnesty.org.uk/files/2017-11/Online%20casesheets%20TIER1%20Sakris%20Kupila%20WEB.pdf",
+   "title": "SAKRIS KUPILA, Denied legal gender recognition",
+   "publisher": "amnesty.org.uk",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=47",
+   "title": "Annual Review 2021: Finland, p. 47 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://palveluvalikoima.fi/documents/1237350/22895008/Summary_minors_en.pdf/aaf9a6e7-b970-9de9-165c-abedfae46f2e/Summary_minors_en.pdf",
+   "title": "Medical treatment methods for dysphoria associated with variations in gender identity in minors – recommendation",
+   "publisher": "palveluvalikoima.fi",
+   "date": "16 June 2020",
+   "archive": "https://web.archive.org/web/20230315041312/https://palveluvalikoima.fi/documents/1237350/22895008/Summary_minors_en.pdf/aaf9a6e7-b970-9de9-165c-abedfae46f2e/Summary_minors_en.pdf",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.economist.com/science-and-technology/2021/05/13/doubts-are-growing-about-therapy-for-gender-dysphoric-children",
+   "title": "Doubts are growing about therapy for gender-dysphoric children",
+   "publisher": "The Economist",
+   "archive": "https://web.archive.org/web/20221203134018/https://www.economist.com/science-and-technology/2021/05/13/doubts-are-growing-about-therapy-for-gender-dysphoric-children",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=57",
+   "title": "Annual Review 2022: Finland, p. 57 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Finland",
+   "title": "LGBTQ rights in Finland",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.washingtonblade.com/2023/02/02/finland-to-allow-transgender-people-to-change-gender-without-sterilization/",
+   "title": "Finland to allow transgender people to change gender without sterilization",
+   "publisher": "Washington Blade",
+   "date": "2023-02-02",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.equaldex.com/region/finland",
+   "title": "Equaldex: Finland",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/finland-lgbti",
+   "title": "ILGA World Database: Finland",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Finland.pdf",
+   "title": "Annual Review 2026: Finland",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/finland/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

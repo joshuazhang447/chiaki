@@ -1,0 +1,2098 @@
+{
+ "entries": 56,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (6), group or mob (4), government or officials (2), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "The Supreme Court has driven progress: self-declared recognition since 2018, transphobia punishable like racism since 2019, and domestic-violence protection for trans women confirmed in 2025. Congress has never passed a trans rights law, and a medical council rule limiting youth care is still before the courts.",
+ "life": "Brazil records more killings of trans people than any other country, about a third of the world total, and formal work is closed to many travestis. Children as young as 13 have been killed. At the same time trans people sit in Congress and culture, politics and activism are highly visible.",
+ "events": [
+  {
+   "id": "BRA-001",
+   "date": "2008",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The public health system starts to offer free gender-affirming surgery after a court order.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BRA-002",
+   "date": "20 Jun 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five men chase and beat Laura Vermont, 18, to death near her home in São Paulo. The trial is still delayed in 2019 because witnesses do not come.",
+   "who": "Group or mob",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BRA-003",
+   "date": "13 Oct 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Trans woman Indianara Siqueira wins 6,166 votes and a substitute seat on Rio de Janeiro's city council.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "BRA-004",
+   "date": "Feb 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men beats trans woman Dandara dos Santos, 42, in Fortaleza and then kills her. A video of the attack spreads online.",
+   "who": "Group or mob",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "BRA-005",
+   "date": "1 Mar 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court lets adults change name and sex at a notary's office by self-declaration, with no surgery or medical report.",
+   "who": "Court",
+   "sources": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "BRA-006",
+   "date": "5 Apr 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Five people receive between 14 and 21 years in prison for the murder of Dandara dos Santos.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BRA-007",
+   "date": "Sep 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A labour court rules that a school dismissed teacher Luiza Coppieters because she is trans and orders it to take her back.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BRA-008",
+   "date": "Oct 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Media report dozens of threats and attacks against LGBT people during the presidential election campaign.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BRA-009",
+   "date": "1 Dec 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A woman attacks trans woman Bárbara in a bar in São Paulo with a broken bottle. Bárbara loses part of her arm.",
+   "who": "One or two people",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "BRA-010",
+   "date": "Mar 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man stabs trans man Caio Dantas and his partner Iasmyn Souza to death in Angra dos Reis.",
+   "who": "One or two people",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "BRA-011",
+   "date": "May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Larissa Rodrigues da Silva, 21, is beaten to death in São Paulo. In June 2021 a jury finds that the killing was femicide, which is rare for a trans victim.",
+   "who": "One or two people",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "BRA-012",
+   "date": "13 Jun 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court makes discrimination by gender identity a crime equivalent to racism.",
+   "who": "Court",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "BRA-013",
+   "date": "16 Jul 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men with covered faces force a 26-year-old trans party activist into a car in São Paulo, torture her and threaten to cut her up.",
+   "who": "Group or mob",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "BRA-014",
+   "date": "16 Aug 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A city shelter in São Paulo turns Eveline de Sousa Oliveira away in winter after asking whether she had surgery. Her complaint has no result a year later.",
+   "who": "Government or officials",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "BRA-015",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Quelly da Silva is killed in Campinas and her heart is cut out.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "BRA-016",
+   "date": "3 Jan 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Security guards remove hairdresser Lanna Hellen from a shopping centre in Maceió after she is refused the women's toilet.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "BRA-017",
+   "date": "4 Feb 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men get out of a car in Florianópolis and stab two trans women. Isabelle Colstt, 27, dies.",
+   "who": "One or two people",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "BRA-018",
+   "date": "22 Feb 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Seven men beat trans woman Cibelly Sousa, 29, at the carnival in Belo Horizonte. She is in a coma for ten days and stays paralysed.",
+   "who": "Group or mob",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "BRA-019",
+   "date": "May 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Vick Santos, a trans woman, is found strangled and burned in Itu, São Paulo state.",
+   "who": "Not stated",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "BRA-020",
+   "date": "12 Jul to 10 Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four trans women and travestis are killed in Fortaleza within 28 days. One of them is 15.",
+   "who": "Not stated",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "BRA-021",
+   "date": "Oct 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Benny Briolly, a Black travesti who runs for the city council of Niterói, receives death threats during the campaign.",
+   "who": "Not stated",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "BRA-022",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The trans association ANTRA counts 175 killings of trans people in one year, after 124 in 2019.",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "BRA-023",
+   "date": "4 Jan 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Keron Ravach, 13, is beaten and stabbed to death in Camocim, Ceará. A 17-year-old confesses.",
+   "who": "One or two people",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "BRA-024",
+   "date": "Mar 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Supreme Court judge decides that trans women can choose to serve a sentence in a women's prison or in a separate area of a men's prison.",
+   "who": "Court",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "BRA-025",
+   "date": "24 Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 17-year-old kills Roberta Nascimento da Silva, a homeless trans woman in Recife. She is the fourth trans woman killed in the state within a month.",
+   "who": "One or two people",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "BRA-026",
+   "date": "7 Jul 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fabiana da Silva Lucas, 30, is stabbed to death in Pernambuco after asking for a toilet in a bar.",
+   "who": "Not stated",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "BRA-027",
+   "date": "Jul 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Four men receive up to 35 years in prison for the rape and murder of trans woman Emanuelle Muniz.",
+   "who": "Court",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "BRA-028",
+   "date": "25 Feb 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hairdresser Verônica Martinelly, 30, is stabbed to death near São Paulo. Police record her under a male name.",
+   "who": "Not stated",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "BRA-029",
+   "date": "4 Apr 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Prison staff in Paraná shave the head of trans detainee Eloa Santos. A court orders her release on 14 April.",
+   "who": "In state custody",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "BRA-030",
+   "date": "5 Apr 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Superior Court of Justice rules for the first time that the Maria da Penha law on domestic violence also protects trans women.",
+   "who": "Court",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "BRA-031",
+   "date": "Oct 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Erika Hilton and Duda Salabert become the first trans women elected to the federal Congress.",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "BRA-032",
+   "date": "Oct 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The clothing chain Zara must pay 20,000 reais to a trans former saleswoman who was called by her old name and insulted at work for three years.",
+   "who": "Court",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "BRA-033",
+   "date": "26 Jan 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The trans association ANTRA counts 131 killings of trans people in 2022, after 140 in 2021.",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "BRA-034",
+   "date": "Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is killed and her body cut into pieces in the Vigário Geral district of Rio de Janeiro.",
+   "who": "Not stated",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "BRA-035",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "At least 77 local and state laws against trans people are in force, and 293 more bills are proposed in this year alone.",
+   "who": "Government or parliament",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "BRA-036",
+   "date": "29 Jan 2024",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "ANTRA counts 145 killings of trans people in 2023, over 10 per cent more than in the year before.",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "BRA-037",
+   "date": "Feb 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court confirms that the Maria da Penha law on domestic violence protects trans women.",
+   "who": "Court",
+   "sources": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "BRA-038",
+   "date": "Mar 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The governor of Santa Catarina removes Lumen Lohn Freitas, the first trans officer of the state's military police. The process calls her moral reputation \"unfavourable\".",
+   "who": "Government or officials",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "BRA-039",
+   "date": "17 Apr 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans members of Congress reveal that the United States listed them as male on their visas.",
+   "sources": [
+    41,
+    42
+   ]
+  },
+  {
+   "id": "BRA-040",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Federal Council of Medicine bans puberty blockers and raises the minimum age for hormones. The rule is suspended in July and reinstated in October while the case continues.",
+   "sources": [
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "id": "BRA-041",
+   "date": "12 Nov 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Superior Court of Justice rules that the armed forces cannot discharge people for transitioning.",
+   "who": "Court",
+   "sources": [
+    46,
+    47
+   ]
+  },
+  {
+   "id": "BRA-042",
+   "date": "21 Nov 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Black trans singer Liniker wins three Latin Grammy awards.",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "BRA-043",
+   "date": "26 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "ANTRA counts 80 killings of trans people in 2025, a third fewer than in 2024. Attempted killings go up.",
+   "sources": [
+    49
+   ]
+  },
+  {
+   "id": "BRA-044",
+   "date": "29 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A government research institute finds that only a quarter of trans people had a formal job in 2023, and that they earned 32 per cent less than the average.",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "BRA-045",
+   "date": "5 Feb 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Monitoring data show that Brazil again had the most trans murders in the world in 2025, with 77 of 281 recorded cases.",
+   "sources": [
+    51
+   ]
+  },
+  {
+   "id": "BRA-046",
+   "date": "12 Mar 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A well-known television host makes hostile remarks about trans congresswoman Erika Hilton when she becomes head of the committee on women's rights. She files a complaint with prosecutors.",
+   "sources": [
+    52
+   ]
+  },
+  {
+   "id": "BRA-047",
+   "date": "17 Jun 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal court allows puberty blockers for a 13-year-old trans girl.",
+   "who": "Court",
+   "sources": [
+    53
+   ]
+  },
+  {
+   "id": "BRA-048",
+   "date": "31 Jul 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Rio Grande do Sul orders an employer to use a trans woman's legal name in its records and to pay damages.",
+   "who": "Court",
+   "sources": [
+    54
+   ]
+  },
+  {
+   "id": "BRA-049",
+   "date": "Jul 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A committee of the lower house approves a bill to make transphobia a specific crime, with up to 30 years for killings.",
+   "who": "Government or parliament",
+   "sources": [
+    55
+   ]
+  },
+  {
+   "id": "BRA-050",
+   "date": "Aug 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal court dismisses a lawsuit that sought to ban trans women from women's sport.",
+   "who": "Court",
+   "sources": [
+    56
+   ]
+  },
+  {
+   "id": "BRA-051",
+   "date": "5 Oct 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Thabatta Pimenta is elected to the Chamber of Deputies. She is the first trans member of Congress from the northeast.",
+   "sources": [
+    57,
+    58
+   ]
+  },
+  {
+   "id": "BRA-052",
+   "date": "25 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Lula wins the presidential run-off against Flávio Bolsonaro, which lowers the risk of a hostile federal government.",
+   "sources": [
+    59
+   ]
+  },
+  {
+   "id": "BRA-053",
+   "date": "11 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans Murder Monitoring attributes 32% of all recorded killings worldwide to Brazil.",
+   "sources": [
+    60
+   ]
+  },
+  {
+   "id": "BRA-054",
+   "date": "19 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Inter-American Court hears the case of Luiza Melinho, a trans woman who was refused surgery by the public health system. It is the court's first case about health care for trans people.",
+   "who": "Court",
+   "sources": [
+    61
+   ]
+  },
+  {
+   "id": "BRA-055",
+   "date": "Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans couple reports that they were beaten and insulted in a supermarket near Brasília. People protest at the shop on 26 November.",
+   "who": "Not stated",
+   "sources": [
+    62
+   ]
+  },
+  {
+   "id": "BRA-056",
+   "date": "15 Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Sergeant Bruna Benevides returns to the Navy 14 years after it declared her unfit for service because she is trans.",
+   "who": "Court",
+   "sources": [
+    63
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1877,
+  "since": "January 2025",
+  "byYear": [
+   [
+    1998,
+    1
+   ],
+   [
+    2001,
+    1
+   ],
+   [
+    2002,
+    2
+   ],
+   [
+    2003,
+    1
+   ],
+   [
+    2004,
+    2
+   ],
+   [
+    2008,
+    1
+   ],
+   [
+    2009,
+    52
+   ],
+   [
+    2010,
+    91
+   ],
+   [
+    2011,
+    85
+   ],
+   [
+    2012,
+    124
+   ],
+   [
+    2013,
+    85
+   ],
+   [
+    2014,
+    59
+   ],
+   [
+    2015,
+    92
+   ],
+   [
+    2016,
+    129
+   ],
+   [
+    2017,
+    181
+   ],
+   [
+    2018,
+    162
+   ],
+   [
+    2019,
+    112
+   ],
+   [
+    2020,
+    153
+   ],
+   [
+    2021,
+    104
+   ],
+   [
+    2022,
+    99
+   ],
+   [
+    2023,
+    113
+   ],
+   [
+    2024,
+    93
+   ],
+   [
+    2025,
+    73
+   ],
+   [
+    2026,
+    62
+   ]
+  ],
+  "other": 323,
+  "records": [
+   {
+    "date": "2 Jan 2025",
+    "place": "Belo Horizonte, Minas Gerais",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/02/jeane-lui-jeje-sucesso_belo-horizonte-minas-gerais-brazil_fa28f4a0"
+   },
+   {
+    "date": "4 Jan 2025",
+    "place": "Santana do Acaraú, Ceará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/04/eliarlan-dos-santos_santana-do-acarau-ceara-brazil_df37aa63"
+   },
+   {
+    "date": "6 Jan 2025",
+    "place": "Novo Gama, Goiás",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/06/gabriela-araujo-santos_novo-gama-goias-brazil_228835bb"
+   },
+   {
+    "date": "21 Jan 2025",
+    "place": "Campo Grande, Mato Grosso do Sul",
+    "how": "burnt",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/21/pamela-mirella_campo-grande-mato-grosso-do-sul-brazil_d506cfd8"
+   },
+   {
+    "date": "23 Jan 2025",
+    "place": "Primavera, Pernambuco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/23/name-unknown_primavera-pernambuco-brazil_f9f93255"
+   },
+   {
+    "date": "25 Jan 2025",
+    "place": "Atalaia, Alagoas",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/25/paula-nascimento-batista_atalaia-alagoas-brazil_a4689a4c"
+   },
+   {
+    "date": "29 Jan 2025",
+    "place": "Tangará da Serra, Mato Grosso",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/29/ayla-pereira-dos-santos_tangara-da-serra-mato-grosso-brazil_c1745e0b"
+   },
+   {
+    "date": "29 Jan 2025",
+    "place": "Marituba, Pará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/29/jully-roberta-santos-de-vilhena_marituba-para-brazil_7d946732"
+   },
+   {
+    "date": "31 Jan 2025",
+    "place": "Sapezal, Mato Grosso",
+    "how": "stabbed and decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/31/thayla-da-costa-vieira_sapezal-mato-grosso-brazil_05fd161d"
+   },
+   {
+    "date": "8 Feb 2025",
+    "place": "Manaus, Amazonas",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/08/larissa-patricia-polianna-buiu-a-bonita_manaus-amazonas-brazil_6a643235"
+   },
+   {
+    "date": "14 Feb 2025",
+    "place": "Betim, Minas Gerais",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/14/sofia_betim-minas-gerais-brazil_65702c4f"
+   },
+   {
+    "date": "19 Feb 2025",
+    "place": "Frutal, Minas Gerais",
+    "how": "beaten, strangled and hanged",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/19/pamela-nunes-valadares_frutal-minas-gerais-brazil_bf7bb133"
+   },
+   {
+    "date": "20 Feb 2025",
+    "place": "João Câmara, Rio Grande do Norte",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/20/j-rodrigues-da-silva_joao-camara-rio-grande-do-norte-brazil_7e6d0f26"
+   },
+   {
+    "date": "28 Feb 2025",
+    "place": "Ananindeua, Pará",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/28/paola-brattcho_ananindeua-para-brazil_24161246"
+   },
+   {
+    "date": "15 Mar 2025",
+    "place": "São Luís, Maranhão",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/15/kildery-dionny-dourado-pereira_sao-luis-maranhao-brazil_21555dbc"
+   },
+   {
+    "date": "17 Mar 2025",
+    "place": "Sobral, Ceará",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/17/ana-paula_sobral-ceara-brazil_d62dd50f"
+   },
+   {
+    "date": "23 Mar 2025",
+    "place": "Campo Grande, Mato Grosso do Sul",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/23/dandara-vick_campo-grande-mato-grosso-do-sul-brazil_ab2e522f"
+   },
+   {
+    "date": "31 Mar 2025",
+    "place": "Nova Russas, Ceará",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/31/rebeca-de-paulo_nova-russas-ceara-brazil_5fa20567"
+   },
+   {
+    "date": "1 Apr 2025",
+    "place": "Currais Novos, Rio Grande do Norte",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/01/babalu_currais-novos-rio-grande-do-norte-brazil_47e937d5"
+   },
+   {
+    "date": "4 Apr 2025",
+    "place": "Maceió, Alagoas",
+    "how": "raped and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/04/marcela-valentina_maceio-alagoas-brazil_cd14be7f"
+   },
+   {
+    "date": "16 Apr 2025",
+    "place": "Mossóro, Rio Grande do Norte",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/16/j-jady-de-souza-oliveira_mossoro-rio-grande-do-norte-brazil_e7efd3b7"
+   },
+   {
+    "date": "17 Apr 2025",
+    "place": "Extremoz, Rio Grande do Norte",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/17/robson-brendo-da-silva_extremoz-rio-grande-do-norte-brazil_02053a54"
+   },
+   {
+    "date": "2 May 2025",
+    "place": "Rio de Janeiro",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/02/danielly-rocha_rio-de-janeiro-brazil_492ec2c9"
+   },
+   {
+    "date": "17 May 2025",
+    "place": "São José do Rio Preto, São Paulo",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/17/hillary-perpetuo_sao-jose-do-rio-preto-sao-paulo-brazil_a3350113"
+   },
+   {
+    "date": "12 Jun 2025",
+    "place": "Ilha Solteira, São Paulo",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/12/carmen-de-oliveira-alves_ilha-solteira-sao-paulo-brazil_7f131b33"
+   },
+   {
+    "date": "23 Jun 2025",
+    "place": "Foz do Iguaçu, Paraná",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/23/chayene-pereira-lima_foz-do-iguacu-parana-brazil_cbff7a2d"
+   },
+   {
+    "date": "29 Jun 2025",
+    "place": "Itapajé, Ceará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/29/vivia-paiva_itapaje-ceara-brazil_5ecee9c9"
+   },
+   {
+    "date": "6 Jul 2025",
+    "place": "Brasília, Distrito Federal",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/06/carol_brasilia-distrito-federal-brazil_96f3b3f3"
+   },
+   {
+    "date": "12 Jul 2025",
+    "place": "Brasília, Distrito Federal",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/12/luana_brasilia-distrito-federal-brazil_75c00e0e"
+   },
+   {
+    "date": "13 Jul 2025",
+    "place": "Água Preta, Pernambuco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/13/jadiclecia-silva_agua-preta-pernambuco-brazil_9e6edcf5"
+   },
+   {
+    "date": "17 Jul 2025",
+    "place": "Jeremoabo, Bahia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/17/bruna-santos-franca_jeremoabo-bahia-brazil_f6a1feef"
+   },
+   {
+    "date": "18 Jul 2025",
+    "place": "Anápolis, Goiás",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/18/samylla-alves-guimaraes-de-jesus_anapolis-goias-brazil_f0afd63f"
+   },
+   {
+    "date": "19 Jul 2025",
+    "place": "Ibiaçá, Rio Grande do Sul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/19/giovani-fortes-da-silva_ibiaca-rio-grande-do-sul-brazil_332b7759"
+   },
+   {
+    "date": "20 Jul 2025",
+    "place": "João Pessoa, Paraíba",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/20/name-unknown_joao-pessoa-paraiba-brazil_7f396792"
+   },
+   {
+    "date": "20 Jul 2025",
+    "place": "João Pessoa, Paraíba",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/20/name-unknown_joao-pessoa-paraiba-brazil_c98afd95"
+   },
+   {
+    "date": "22 Jul 2025",
+    "place": "Bayeux, Paraíba",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/22/duda_bayeux-paraiba-brazil_ccb510d9"
+   },
+   {
+    "date": "2 Aug 2025",
+    "place": "Salvador, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/02/rosa_salvador-bahia-brazil_7dae402e"
+   },
+   {
+    "date": "14 Aug 2025",
+    "place": "Franco da Rocha, São Paulo",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/14/ravena_franco-da-rocha-sao-paulo-brazil_6ba60e00"
+   },
+   {
+    "date": "16 Aug 2025",
+    "place": "Parauapebas, Pará",
+    "how": "asphyxiated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/16/wendelly-gabrielly_parauapebas-para-brazil_e6383b79"
+   },
+   {
+    "date": "24 Aug 2025",
+    "place": "Aparecida de Goiânia, Goiás",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/24/solange-rodrigues-da-silva_aparecida-de-goiania-goias-brazil_fdb8092b"
+   },
+   {
+    "date": "4 Sep 2025",
+    "place": "Salvador, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/04/kakay-britto_salvador-bahia-brazil_45ecfc00"
+   },
+   {
+    "date": "11 Sep 2025",
+    "place": "Salvador, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/11/any-sa_salvador-bahia-brazil_8004a63f"
+   },
+   {
+    "date": "12 Sep 2025",
+    "place": "São Luís, Maranhão",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/12/grampola_sao-luis-maranhao-brazil_9027ed41"
+   },
+   {
+    "date": "12 Sep 2025",
+    "place": "Recife, Pernambuco",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/12/raquelly-leticia_recife-pernambuco-brazil_c8769d97"
+   },
+   {
+    "date": "14 Sep 2025",
+    "place": "Campo Novo do Parecis, Mato Grosso",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/14/bruna-da-conceicao-souza_campo-novo-do-parecis-mato-grosso-brazil_7a7eea9d"
+   },
+   {
+    "date": "15 Sep 2025",
+    "place": "Igarapé, Minas Gerais",
+    "how": "burned alive",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/15/natasha-alvarenga-ferreira_igarape-minas-gerais-brazil_cb367a9f"
+   },
+   {
+    "date": "15 Sep 2025",
+    "place": "São Lourenço da Mata, Pernambuco",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/15/rebeca_sao-lourenco-da-mata-pernambuco-brazil_18f2ea5d"
+   },
+   {
+    "date": "20 Sep 2025",
+    "place": "Curitiba, Paraná",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/20/rayane-pimenta-da-silva_curitiba-parana-brazil_414fa75a"
+   },
+   {
+    "date": "21 Sep 2025",
+    "place": "Cutias, Amapá",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/21/carol_cutias-amapa-brazil_ca9220b7"
+   },
+   {
+    "date": "26 Sep 2025",
+    "place": "Jacundá, Pará",
+    "how": "murdered and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/26/ketlen_jacunda-para-brazil_2bfe7745"
+   },
+   {
+    "date": "29 Sep 2025",
+    "place": "João Pessoa, Paraíba",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/29/maria-clara-azevedo_joao-pessoa-paraiba-brazil_83ee7ee2"
+   },
+   {
+    "date": "29 Sep 2025",
+    "place": "Arame, Maranhão",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/29/ruby-guajajara_arame-maranhao-brazil_813007ff"
+   },
+   {
+    "date": "2 Oct 2025",
+    "place": "Belo Jardim, Pernambuco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/02/gabielly-souza-da-silva_belo-jardim-pernambuco-brazil_7ea53494"
+   },
+   {
+    "date": "6 Oct 2025",
+    "place": "Uberaba, Minas Gerais",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/06/dandara_uberaba-minas-gerais-brazil_9af571ab"
+   },
+   {
+    "date": "13 Oct 2025",
+    "place": "Fortaleza, Ceará",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/13/pamela-coelho_fortaleza-ceara-brazil_3e2d6e07"
+   },
+   {
+    "date": "14 Oct 2025",
+    "place": "Cidade de Goiás",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/14/morgana-clemente-ferreira-silva_cidade-de-goias-brazil_5807efa3"
+   },
+   {
+    "date": "20 Oct 2025",
+    "place": "Rio Verde, Goiás",
+    "how": "strangled and burnt",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/20/andressa-bernardes_rio-verde-goias-brazil_ae9a9b3e"
+   },
+   {
+    "date": "21 Oct 2025",
+    "place": "Cariacica, Espírito Santo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/21/name-unknown_cariacica-espirito-santo-brazil_b328c72b"
+   },
+   {
+    "date": "21 Oct 2025",
+    "place": "Belo Horizonte, Minas Gerais",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/21/christina-maciel-oliveira_belo-horizonte-minas-gerais-brazil_f9465347"
+   },
+   {
+    "date": "25 Oct 2025",
+    "place": "Groaíras, Ceará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/25/emilly-sofia_groairas-ceara-brazil_18d612ea"
+   },
+   {
+    "date": "9 Nov 2025",
+    "place": "Natal, Rio Grande do Norte",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/09/karly_natal-rio-grande-do-norte-brazil_79e7e478"
+   },
+   {
+    "date": "9 Nov 2025",
+    "place": "Belo Horizonte, Minas Gerais",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/09/alice-martins-alves_belo-horizonte-minas-gerais-brazil_b3424a62"
+   },
+   {
+    "date": "13 Nov 2025",
+    "place": "Lages, Santa Catarina",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/13/bianca-zanotto-filho_lages-santa-catarina-brazil_5bf6682b"
+   },
+   {
+    "date": "14 Nov 2025",
+    "place": "Abreu e Lima, Pernambuco",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/14/glenda-beatriz_abreu-e-lima-pernambuco-brazil_4214f1cf"
+   },
+   {
+    "date": "28 Nov 2025",
+    "place": "Pauini, Amazonas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/28/name-unknown_pauini-amazonas-brazil_369fd0ec"
+   },
+   {
+    "date": "3 Dec 2025",
+    "place": "Nova Mutum, Mato Grosso",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/03/betyna-barros-be_nova-mutum-mato-grosso-brazil_ae6aec38"
+   },
+   {
+    "date": "3 Dec 2025",
+    "place": "Guarujá, São Paulo",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/03/amanda-honorato-da-silva_guaruja-sao-paulo-brazil_5e393544"
+   },
+   {
+    "date": "5 Dec 2025",
+    "place": "Várzea Grande, Mato Grosso",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/05/gabriely-silva-de-jesus_varzea-grande-mato-grosso-brazil_850bf59b"
+   },
+   {
+    "date": "6 Dec 2025",
+    "place": "Luís Eduardo Magalhães, Bahia",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/06/rhianna-alves_luis-eduardo-magalhaes-bahia-brazil_df7d4ba1"
+   },
+   {
+    "date": "12 Dec 2025",
+    "place": "Juazeiro do Norte, Ceará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/12/rebeca_juazeiro-do-norte-ceara-brazil_77b26113"
+   },
+   {
+    "date": "21 Dec 2025",
+    "place": "Santo Estevão, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/21/paulinha-do-paraguacu_santo-estevao-bahia-brazil_2da81cb9"
+   },
+   {
+    "date": "23 Dec 2025",
+    "place": "Sobral, Ceará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/23/kariane_sobral-ceara-brazil_59053dde"
+   },
+   {
+    "date": "25 Dec 2025",
+    "place": "Brejo da Madre de Deus, Pernambuco",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/25/peu_brejo-da-madre-de-deus-pernambuco-brazil_b5e8f730"
+   },
+   {
+    "date": "1 Jan 2026",
+    "place": "São João Batista, Santa Catarina",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/01/sthepanny-cassiano-da-silva_sao-joao-batista-santa-catarina-brazil_9b5dab35"
+   },
+   {
+    "date": "2 Jan 2026",
+    "place": "Três Rios, Rio de Janeiro",
+    "how": "suffocated and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/02/kemilly-bittencourt_tres-rios-rio-de-janeiro-brazil_d694ebc1"
+   },
+   {
+    "date": "6 Jan 2026",
+    "place": "São José de Ribamar, Maranhão",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/06/raylla-oliveira_sao-jose-de-ribamar-maranhao-brazil_fb310090"
+   },
+   {
+    "date": "7 Jan 2026",
+    "place": "Porto Alegre, Rio Grande do Sul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/07/name-unknown_porto-alegre-rio-grande-do-sul-brazil_4a47ce3e"
+   },
+   {
+    "date": "8 Jan 2026",
+    "place": "Feira de Santana, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/08/jullyana-freitas-leite_feira-de-santana-bahia-brazil_0b059b5e"
+   },
+   {
+    "date": "25 Jan 2026",
+    "place": "Grossos, Rio Grande do Norte",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/25/flavia-mendonca_grossos-rio-grande-do-norte-brazil_d5b0d2a4"
+   },
+   {
+    "date": "26 Jan 2026",
+    "place": "Porto Calvo, Alagoas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/26/bianca-costureira_porto-calvo-alagoas-brazil_a6268409"
+   },
+   {
+    "date": "31 Jan 2026",
+    "place": "Salvador, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/31/irlana_salvador-bahia-brazil_da1892c1"
+   },
+   {
+    "date": "2 Feb 2026",
+    "place": "Salvador, Bahia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/02/beatriz-ganzarolli_salvador-bahia-brazil_6e0710b0"
+   },
+   {
+    "date": "2 Feb 2026",
+    "place": "São Paulo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/02/sheila-costa_sao-paulo-brazil_9b92980a"
+   },
+   {
+    "date": "7 Feb 2026",
+    "place": "Santo Antônio da Platina, Paraná",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/07/agata-mendes_santo-antonio-da-platina-parana-brazil_b01bb901"
+   },
+   {
+    "date": "11 Feb 2026",
+    "place": "Coqueiro Seco, Alagoas",
+    "how": "decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/11/emanuelle-silva-manu_coqueiro-seco-alagoas-brazil_e85e3499"
+   },
+   {
+    "date": "15 Feb 2026",
+    "place": "Vitória, Espírito Santo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/15/natasha-lucas-do-nascimento-gabi_vitoria-espirito-santo-brazil_f182e80e"
+   },
+   {
+    "date": "16 Feb 2026",
+    "place": "Campo Grande, Mato Grosso do Sul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/16/gabriella-dos-santos-gabi_campo-grande-mato-grosso-do-sul-brazil_337a5adb"
+   },
+   {
+    "date": "21 Feb 2026",
+    "place": "Trindade, Pernambuco",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/21/samanta-gomes-de-araujo_trindade-pernambuco-brazil_024f60fe"
+   },
+   {
+    "date": "27 Feb 2026",
+    "place": "Tibau do Sul, Rio Grande do Norte",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/27/naome_tibau-do-sul-rio-grande-do-norte-brazil_ae6d5dae"
+   },
+   {
+    "date": "2 Mar 2026",
+    "place": "Divinópolis, Minas Gerais",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/02/flavia-cunha_divinopolis-minas-gerais-brazil_ab4e61e9"
+   },
+   {
+    "date": "18 Mar 2026",
+    "place": "Araras, São Paulo",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/18/suellen-jalala-ferreira-de-brito_araras-sao-paulo-brazil_219ffa52"
+   },
+   {
+    "date": "23 Mar 2026",
+    "place": "São Paulo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/23/name-unknown_sao-paulo-brazil_3515d5f8"
+   },
+   {
+    "date": "27 Mar 2026",
+    "place": "Barra, Bahia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/27/estrelinha-de-souza_barra-bahia-brazil_e4242eab"
+   },
+   {
+    "date": "29 Mar 2026",
+    "place": "Cabo Frio, Rio de Janeiro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/29/tawan-neves_cabo-frio-rio-de-janeiro-brazil_f6d42300"
+   },
+   {
+    "date": "31 Mar 2026",
+    "place": "São Paulo",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/31/renata-almeida-dutra_sao-paulo-brazil_5122a5fb"
+   },
+   {
+    "date": "7 Apr 2026",
+    "place": "Guaraí, Tocantins",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/07/suzane-almeida-suzy_guarai-tocantins-brazil_facf221f"
+   },
+   {
+    "date": "25 Apr 2026",
+    "place": "Brasília, Distrito Federal",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/25/valeska-barboza_brasilia-distrito-federal-brazil_ea1882cf"
+   },
+   {
+    "date": "3 May 2026",
+    "place": "Curvelo, Minas Gerais",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/03/bianka-acsa-rosa-da-fonseca_curvelo-minas-gerais-brazil_d1150137"
+   },
+   {
+    "date": "4 May 2026",
+    "place": "Mossoró, Rio Grande do Norte",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/04/emanuelle-samira-fernandes-neta_mossoro-rio-grande-do-norte-brazil_24ad5909"
+   },
+   {
+    "date": "9 May 2026",
+    "place": "Mogi das Cruzes, São Paulo",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/09/luana-faria-da-silva-oliveira_mogi-das-cruzes-sao-paulo-brazil_a379eb1d"
+   },
+   {
+    "date": "9 May 2026",
+    "place": "Tibau do Sul, Rio Grande do Norte",
+    "how": "kidnapped and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/09/isabelle-arcanjo_tibau-do-sul-rio-grande-do-norte-brazil_f7772a0f"
+   },
+   {
+    "date": "10 May 2026",
+    "place": "São Luís, Maranhão",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/10/angelica_sao-luis-maranhao-brazil_95b59402"
+   },
+   {
+    "date": "11 May 2026",
+    "place": "Recife, Pernambuco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/11/joao_recife-pernambuco-brazil_1e4faa43"
+   },
+   {
+    "date": "11 May 2026",
+    "place": "Fortaleza, Ceará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/11/celine-ribeiro-gois_fortaleza-ceara-brazil_4de0db38"
+   },
+   {
+    "date": "16 May 2026",
+    "place": "Nova Andradina, Mato Grosso do Sul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/16/kelly-laura_nova-andradina-mato-grosso-do-sul-brazil_3442ef4f"
+   },
+   {
+    "date": "17 May 2026",
+    "place": "João Pessoa, Paraíba",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/17/name-unknown_joao-pessoa-paraiba-brazil_a933936d"
+   },
+   {
+    "date": "17 May 2026",
+    "place": "Uberaba, Minas Gerais",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/17/riana_uberaba-minas-gerais-brazil_768f6985"
+   },
+   {
+    "date": "21 May 2026",
+    "place": "Itapororoca, Paraíba",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/21/tutu-santos-barbosa_itapororoca-paraiba-brazil_d2e5ce61"
+   },
+   {
+    "date": "27 May 2026",
+    "place": "Franco da Rocha, São Paulo",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/27/maria-vanubia_franco-da-rocha-sao-paulo-brazil_2e98a20d"
+   },
+   {
+    "date": "5 Jun 2026",
+    "place": "Campo Grande, Mato Grosso do Sul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/05/natalia-dos-anjos-molina_campo-grande-mato-grosso-do-sul-brazil_c6fceb48"
+   },
+   {
+    "date": "12 Jun 2026",
+    "place": "Campinas, São Paulo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/12/fabiola_campinas-sao-paulo-brazil_728ab4d7"
+   },
+   {
+    "date": "17 Jun 2026",
+    "place": "Manaus, Amazonas",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/17/name-unknown_manaus-amazonas-brazil_3df0db44"
+   },
+   {
+    "date": "21 Jun 2026",
+    "place": "Piracema, Minas Gerais",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/21/bianca-narrara-de-morais_piracema-minas-gerais-brazil_8bdc7b59"
+   },
+   {
+    "date": "23 Jun 2026",
+    "place": "Moju, Pará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/23/bruna_moju-para-brazil_8f10cace"
+   },
+   {
+    "date": "4 Jul 2026",
+    "place": "Contagem, Minas Gerais",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/04/wal_contagem-minas-gerais-brazil_4dd62649"
+   },
+   {
+    "date": "19 Jul 2026",
+    "place": "Simões Filho, Bahia",
+    "how": "beaten and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/19/vitoria-vicky_simoes-filho-bahia-brazil_442ae5ef"
+   },
+   {
+    "date": "22 Jul 2026",
+    "place": "Garanhuns, Pernambuco",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/22/lorena-raissa-souza_garanhuns-pernambuco-brazil_4b9aa1cd"
+   },
+   {
+    "date": "2 Aug 2026",
+    "place": "Teresina, Piauí",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/02/tabatha-lavinny_teresina-piaui-brazil_1e463b54"
+   },
+   {
+    "date": "4 Aug 2026",
+    "place": "Camaragibe, Pernambuco",
+    "how": "stabbed and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/04/raely-braz-da-silva_camaragibe-pernambuco-brazil_da81411f"
+   },
+   {
+    "date": "21 Aug 2026",
+    "place": "São Bernardo do Campo, São Paulo",
+    "how": "decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/21/kethallyn-fantyny_sao-bernardo-do-campo-sao-paulo-brazil_45e20ba7"
+   },
+   {
+    "date": "25 Aug 2026",
+    "place": "Jacui, Minas Gerais",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/25/maryna-colucci_jacui-minas-gerais-brazil_e9730f2d"
+   },
+   {
+    "date": "27 Aug 2026",
+    "place": "Tracuateua, Pará",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/27/maria-alessandra-roza-silva_tracuateua-para-brazil_09f6e1b5"
+   },
+   {
+    "date": "27 Aug 2026",
+    "place": "Guarujá, São Paulo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/27/kayra-kamilly_guaruja-sao-paulo-brazil_03140d3c"
+   },
+   {
+    "date": "30 Aug 2026",
+    "place": "Penápolis, São Paulo",
+    "how": "asphixiated and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/30/luan_penapolis-sao-paulo-brazil_bded8d3a"
+   },
+   {
+    "date": "31 Aug 2026",
+    "place": "Caxias do Sul, Rio Grande do Sul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/31/madonna-isabella-webber-saldanha-da-silva_caxias-do-sul-rio-grande-do-sul-brazil_57b3d7d0"
+   },
+   {
+    "date": "5 Sep 2026",
+    "place": "Belém, Pará",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/05/laisa-de-oliveira-silva_belem-para-brazil_7180c608"
+   },
+   {
+    "date": "6 Sep 2026",
+    "place": "Belém, Pará",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/06/lorena_belem-para-brazil_c1d1dc31"
+   },
+   {
+    "date": "9 Sep 2026",
+    "place": "Itaperuna, Rio de Janeiro",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/09/renata-santos_itaperuna-rio-de-janeiro-brazil_1d4ce68c"
+   },
+   {
+    "date": "23 Sep 2026",
+    "place": "São Paulo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/23/andressa-natalino-dos-santos_sao-paulo-brazil_4576a93f"
+   },
+   {
+    "date": "25 Sep 2026",
+    "place": "Manaus, Amazonas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/25/paloma_manaus-amazonas-brazil_525f9473"
+   },
+   {
+    "date": "27 Sep 2026",
+    "place": "Viana, Espírito Santo",
+    "how": "decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/27/gabrielle-bananinha_viana-espirito-santo-brazil_7572bee2"
+   },
+   {
+    "date": "3 Oct 2026",
+    "place": "Itarumã, Goiás",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/03/mirela-martins-de-freitas_itaruma-goias-brazil_2c238bbf"
+   },
+   {
+    "date": "22 Oct 2026",
+    "place": "Santa Luzia do Norte, Alagoas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/22/paolla-paullyne-freitas-araujo-de-alencar-vital-paolla-do-cras_santa-luzia-do-norte-alagoas-brazil_997a239b"
+   },
+   {
+    "date": "23 Oct 2026",
+    "place": "Coruripe, Alagoas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/23/pamela_coruripe-alagoas-brazil_cac86db2"
+   },
+   {
+    "date": "26 Oct 2026",
+    "place": "Guarulhos, São Paulo",
+    "how": "hanged",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/26/isadora-ribeiro_guarulhos-sao-paulo-brazil_50f43895"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2009. Self-declaration: yes. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Varies by Region",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Equality Index": "76/100 overall, 96 legal, 56 public opinion",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Freedom in the World 2026": "73/100, Free",
+  "Global Acceptance Index 2017–2020": "7.22 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     30
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     34
+    ],
+    [
+     "support",
+     53
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     33
+    ],
+    [
+     "support",
+     54
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/brazil",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_Brazil",
+   "title": "Transgender rights in Brazil",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://noticias.terra.com.br/brasil/interna/0,,OI2892454-EI715,00-Mudanca+de+sexo+pelo+SUS+comeca+no+fim+do+ano.html",
+   "title": "Mudança de sexo pelo SUS começa no fim do ano",
+   "publisher": "Terra (company)",
+   "date": "16 May 2008",
+   "archive": "https://web.archive.org/web/20120322225332/http://noticias.terra.com.br/brasil/interna/0,,OI2892454-EI715,00-Mudanca+de+sexo+pelo+SUS+comeca+no+fim+do+ano.html",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "https://ponte.org/ausencia-de-testemunhas-adia-julgamento-de-5-acusados-de-matar-trans-em-sp/",
+   "title": "Ausência de testemunhas adia julgamento de 5 acusados de matar trans em SP",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://globalvoices.org/2016/10/13/a-transgender-womans-modest-election-win-is-a-huge-victory-for-brazils-trans-community/",
+   "title": "A Transgender Woman’s Modest Election Win Is a Huge Victory for Brazil’s Trans Community",
+   "publisher": "Global Voices",
+   "date": "2016-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/brazil/",
+   "title": "2017 Country Report on Human Rights Practices: Brazil",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/brazil",
+   "title": "World Report 2018: Brazil",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.correiobraziliense.com.br/politica/2025/06/7181552-debate-sobre-direitos-trans-se-intensifica-nas-assembleias-legislativas.html",
+   "title": "Debate sobre direitos trans se intensifica nas assembleias legislativas",
+   "publisher": "Correio Braziliense",
+   "date": "24 June 2025",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "http://jota.info/justica/transexual-pode-alterar-regi",
+   "title": "Transexual pode alterar registro civil sem cirurgia de mudança de sexo?",
+   "publisher": "jota.info",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "http://www.washingtonblade.com/2018/03/03/brazil-transgender-groups-welcome-landmark-court-rulings/",
+   "title": "Brazil transgender groups welcome landmark court rulings",
+   "publisher": "Washington Blade",
+   "date": "March 3, 2018",
+   "archive": "https://web.archive.org/web/20190326233717/https://www.washingtonblade.com/2018/03/03/brazil-transgender-groups-welcome-landmark-court-rulings/",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/brazil/",
+   "title": "2018 Country Report on Human Rights Practices: Brazil",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://ponte.org/apos-3-anos-professora-ganha-acao-judicial-contra-colegio-que-a-demitiu-por-ser-trans/",
+   "title": "Após 3 anos, professora ganha ação judicial contra colégio que a demitiu por ser trans",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/world-report/2019/country-chapters/brazil",
+   "title": "World Report 2019: Brazil",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2019",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://ponte.org/transexual-e-agredida-com-garrafa-e-tem-braco-amputado/",
+   "title": "Transexual é agredida com garrafa e tem braço amputado",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/brazil/",
+   "title": "2019 Country Report on Human Rights Practices: Brazil",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://ponte.org/em-decisao-excepcional-justica-condena-homem-a-16-anos-de-prisao-por-feminicidio-por-matar-mulher-trans/",
+   "title": "Em decisão rara, Justiça condena assassino de mulher trans por feminicídio",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.nytimes.com/aponline/2019/05/23/world/americas/ap-lt-brazil-homophobia.html",
+   "title": "Brazil's Supreme Court Votes to Make Homophobia a Crime",
+   "publisher": "The New York Times",
+   "date": "May 23, 2019",
+   "archive": "https://web.archive.org/web/20190602141548/https://www.nytimes.com/aponline/2019/05/23/world/americas/ap-lt-brazil-homophobia.html",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://legalclarity.org/is-it-legal-to-be-gay-in-brazil-an-overview-of-lgbtq-laws/",
+   "title": "Is It Legal to Be Gay in Brazil? An Overview of LGBTQ+ Laws",
+   "publisher": "LegalClarity",
+   "date": "August 17, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://ponte.org/estamos-a-beira-de-uma-ditadura-civil-diz-militante-trans-do-psol-sequestrada-e-torturada-na-zona-leste-de-sp/",
+   "title": "'Estamos à beira de uma ditadura civil', diz militante trans do Psol sequestrada e torturada na zona leste de SP",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://ponte.org/prefeitura-de-sp-negou-abrigo-para-mulher-trans-e-nao-levou-denuncia-para-frente/",
+   "title": "Prefeitura de SP negou abrigo para mulher trans e não levou denúncia para frente",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://assets.publishing.service.gov.uk/media/6763f146ff2c870561bde874/BRA+CPIN+SOGIE.pdf",
+   "title": "Country policy and information note: sexual orientation, gender identity and expression, Brazil",
+   "publisher": "UK Home Office",
+   "date": "2024-12",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://ponte.org/impedidas-de-usar-o-banheiro-a-realidade-de-pessoas-trans-no-brasil/",
+   "title": "Impedidas de usar o banheiro: a realidade de pessoas trans no Brasil",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://catarinas.info/os-assassinatos-de-mulheres-trans-no-bairro-ingleses-em-florianopolis/",
+   "title": "Os assassinatos de mulheres trans no bairro Ingleses, em Florianópolis",
+   "publisher": "Portal Catarinas",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://ponte.org/apos-ser-espancada-e-ficar-paraplegica-mulher-trans-tenta-reconstruir-a-vida/",
+   "title": "Após ser espancada e ficar paraplégica, mulher trans tenta reconstruir a vida",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/brazil/",
+   "title": "2020 Country Report on Human Rights Practices: Brazil",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://ponte.org/quatro-trans-foram-assassinadas-em-28-dias-no-ceara/",
+   "title": "Quatro mulheres trans e travestis foram assassinadas em 28 dias no Ceará",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://ponte.org/negra-e-travesti-candidata-e-ameacada-no-rj-ronnie-lessa-esta-de-olho/",
+   "title": "Negra e travesti, candidata é ameaçada no RJ: 'Ronnie Lessa está de olho'",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/brazil/",
+   "title": "2021 Country Report on Human Rights Practices: Brazil",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://ponte.org/keron-13-brutalmente-assassinada-no-mes-da-visibilidade-trans-a-vitima-mais-jovem-do-transfeminicidio-no-pais/",
+   "title": "Keron, 13, brutalmente assassinada no mês da visibilidade trans: a vítima mais jovem do transfeminicídio no país",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://ponte.org/em-menos-de-um-mes-tres-mulheres-trans-sao-mortas-e-uma-esta-internada-apos-ser-queimada-viva-em-pe/",
+   "title": "Em menos de um mês, três mulheres trans são mortas e uma está internada após ser queimada viva em PE",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://ponte.org/cabeleireira-trans-e-morta-a-facadas-e-policia-de-sp-registra-b-o-com-nome-masculino/",
+   "title": "Cabeleireira trans é morta a facadas e polícia de SP registra B.O. com nome masculino",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://ponte.org/justica-concede-liberdade-a-mulher-trans-que-teve-cabelo-raspado-na-carceragem-no-pr/",
+   "title": "Justiça concede liberdade a mulher trans que teve cabelo raspado na carceragem no PR",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2022-04/stj-aceita-aplicacao-da-lei-maria-da-penha-para-mulheres-transexuais",
+   "title": "Stj aceita aplicacao da lei maria da penha para mulheres transexuais",
+   "publisher": "agenciabrasil.ebc.com.br",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.uol.com.br/universa/noticias/redacao/2022/10/06/erika-hilton-e-duda-salabert-no-congresso-nossos-projetos-nao-sao-votados.htm",
+   "title": "Erika Hilton e Duda Salabert: o que querem as deputadas trans",
+   "publisher": "Universa UOL",
+   "date": "October 6, 2022",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://ponte.org/zara-pagara-r-20-mil-a-ex-funcionaria-apos-acao-por-transfobia/",
+   "title": "Zara pagará R$ 20 mil a ex-funcionária após ação por transfobia",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://ponte.org/uma-pessoa-trans-foi-morta-no-brasil-a-cada-3-dias/",
+   "title": "Uma pessoa trans foi morta no Brasil a cada 3 dias",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/brazil/",
+   "title": "2023 Country Report on Human Rights Practices: Brazil",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://ponte.org/sem-protecao-estatal-assassinatos-de-pessoas-trans-crescem-10-em-2023-vergonha/",
+   "title": "Sem proteção estatal, assassinatos de pessoas trans crescem 10% em 2023: ‘vergonha’",
+   "publisher": "Ponte Jornalismo",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://ibdfam.org.br/noticias/12666/STF+decide+que+Lei+Maria+da+Penha+se+estende+a+casais+homoafetivos+formados+por+homens",
+   "title": "IBDFAM: STF decide que Lei Maria da Penha se estende a casais homoafetivos formados por homens",
+   "publisher": "Brazilian Institute of Family Law",
+   "date": "February 24, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/brazil",
+   "title": "World Report 2026: Brazil",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://catarinas.info/moral-desfavoravel-o-caso-da-major-trans-da-pm-sc-aposentada-compulsoriamente/",
+   "title": "'Moral desfavorável': o caso da major trans da PM-SC aposentada compulsoriamente",
+   "publisher": "Portal Catarinas",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://www.washingtonblade.com/2025/04/17/us-lists-transgender-brazilian-congresswomans-gender-as-male-on-visa/",
+   "title": "US lists transgender Brazilian congresswoman’s gender as ‘male’ on visa",
+   "publisher": "Washington Blade",
+   "date": "2025-04-17",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://globalvoices.org/2025/04/29/brazilian-trans-women-parliamentarians-categorized-as-male-on-their-us-visas/",
+   "title": "Brazilian trans women parliamentarians categorized as ‘male’ on their US visas",
+   "publisher": "Global Voices",
+   "date": "2025-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.batimes.com.ar/news/latin-america/brazil-prohibits-hormone-therapy-for-transgender-minors.phtml",
+   "title": "Brazil prohibits hormone therapy for transgender minors",
+   "publisher": "Buenos Aires Times",
+   "date": "16 April 2025",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://www.cnnbrasil.com.br/nacional/brasil/justica-suspende-norma-do-cfm-que-proibia-terapia-hormonal-pessoas-trans/",
+   "title": "Justiça suspende norma do CFM que proibia terapia hormonal para trans",
+   "publisher": "CNN Brasil",
+   "date": "26 July 2025",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://www.gp1.com.br/brasil/noticia/2025/10/3/ministro-flavio-dino-decide-manter-resolucao-que-proibe-transicao-de-genero-antes-dos-18-anos-605126.html",
+   "title": "Ministro flavio dino decide manter resolucao que proibe transicao de genero antes dos 18 anos 605126",
+   "publisher": "gp1.com.br",
+   "test": "blocked"
+  },
+  {
+   "n": 46,
+   "url": "https://g1.globo.com/politica/noticia/2025/11/12/stj-decide-que-militares-nao-podem-ser-afastados-das-funcoes-por-serem-transexuais.ghtml",
+   "title": "STJ decide que militares não podem ser afastados das funções por serem transexuais",
+   "publisher": "g1.globo.com",
+   "date": "November 12, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2025-11/stj-proibe-forcas-armadas-de-afastar-militares-por-transicao-de-genero",
+   "title": "STJ proíbe Forças Armadas de afastar militares por transição de gênero",
+   "publisher": "Agência Brasil",
+   "date": "November 13, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.washingtonblade.com/2025/11/21/black-transgender-singer-from-brazil-wins-three-latin-grammy-awards/",
+   "title": "Black transgender singer from Brazil wins three Latin Grammy Awards",
+   "publisher": "Washington Blade",
+   "date": "2025-11-21",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.brasildefato.com.br/2026/01/26/entre-alices-e-christinas-mg-foi-o-estado-que-mais-matou-pessoas-trans-em-2025/",
+   "title": "Entre Alices e Christinas, MG foi o estado que mais matou pessoas trans em 2025",
+   "publisher": "Brasil de Fato",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.brasildefato.com.br/2026/01/29/mercado-de-trabalho-segue-fechado-para-pessoas-trans-mas-projetos-sociais-tentam-mudar-cenario/",
+   "title": "Mercado de trabalho segue fechado para pessoas trans, mas projetos sociais tentam mudar cenário",
+   "publisher": "Brasil de Fato",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.thepinknews.com/2026/02/05/brazil-had-the-most-murders-of-trans-people-globally-in-2025/",
+   "title": "Brazil had the most murders of trans people globally in 2025",
+   "publisher": "PinkNews",
+   "date": "2026-02-05",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://www.brasildefato.com.br/2026/03/12/erika-hilton-aciona-mpf-contra-ratinho-por-transfobia-opiniao-de-transfobicos-e-a-ultima-coisa-que-me-importa/",
+   "title": "Erika Hilton aciona MPF contra Ratinho por transfobia: ‘Opinião de transfóbicos é a última coisa que me importa’",
+   "publisher": "Brasil de Fato",
+   "test": "ok"
+  },
+  {
+   "n": 53,
+   "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/06/17/justica-bloqueadores-hormonais-adolescente-trans-regra-cfm.ghtml",
+   "title": "Justiça libera bloqueadores a trans de 13 anos e barra regra do CFM",
+   "publisher": "g1.globo.com",
+   "date": "17 June 2026",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://www.brasildefato.com.br/2026/08/27/vitoria-de-mulher-trans-na-justica-reafirma-que-empresas-devem-respeitar-nome-social/",
+   "title": "Vitória de mulher trans na Justiça reafirma que empresas devem respeitar nome social",
+   "publisher": "Brasil de Fato",
+   "test": "ok"
+  },
+  {
+   "n": 55,
+   "url": "https://observatoriog.com.br/direitos/comissao-aprova-projeto-que-preve-ate-30-anos-de-prisao-em-casos-de-transfobia/",
+   "title": "Comissão aprova projeto que prevê até 30 anos de prisão em casos de transfobia",
+   "publisher": "Observatório G",
+   "date": "July 13, 2026",
+   "test": "ok"
+  },
+  {
+   "n": 56,
+   "url": "https://observatoriog.com.br/noticia/justica-federal-rejeita-acao-de-associacao-para-proibir-mulheres-trans-no-esporte-feminino/",
+   "title": "Justiça Federal rejeita ação de associação para proibir mulheres trans no esporte feminino",
+   "publisher": "Observatório G",
+   "date": "August 22, 2026",
+   "test": "ok"
+  },
+  {
+   "n": 57,
+   "url": "https://www.washingtonblade.com/2026/10/05/transgender-woman-elected-to-brazilian-chamber-of-deputies/",
+   "title": "Transgender woman elected to Brazilian Chamber of Deputies",
+   "publisher": "Washington Blade",
+   "date": "2026-10-05",
+   "test": "ok"
+  },
+  {
+   "n": 58,
+   "url": "https://www.washingtonblade.com/2026/09/29/529-openly-lgbtq-candidates-running-in-brazilian-election/",
+   "title": "529 openly LGBTQ candidates running in Brazilian election",
+   "publisher": "Washington Blade",
+   "date": "2026-09-29",
+   "test": "ok"
+  },
+  {
+   "n": 59,
+   "url": "https://www.washingtonblade.com/2026/10/25/lula-defeats-flavio-bolsonaro-in-second-round-of-brazilian-presidential-election/",
+   "title": "Lula defeats Flávio Bolsonaro in second round of Brazilian presidential election",
+   "publisher": "Washington Blade",
+   "date": "2026-10-25",
+   "test": "ok"
+  },
+  {
+   "n": 60,
+   "url": "https://tgeu.org/trans-murder-monitoring-2026-shows-that-every-32-hours-a-trans-person-was-murdered/",
+   "title": "Trans Murder Monitoring 2026",
+   "publisher": "TGEU",
+   "date": "2026-11-11",
+   "test": "ok"
+  },
+  {
+   "n": 61,
+   "url": "https://www.brasildefato.com.br/2026/11/16/corte-interamericana-vai-julgar-direito-a-saude-de-pessoas-trans-pela-primeira-vez/",
+   "title": "Corte Interamericana vai julgar direito à saúde de pessoas trans pela primeira vez",
+   "publisher": "Brasil de Fato",
+   "test": "ok"
+  },
+  {
+   "n": 62,
+   "url": "https://www.brasildefato.com.br/2026/11/27/violencia-contra-casal-trans-motiva-ato-na-frente-de-supermercado-no-distrito-federal/",
+   "title": "Violência contra casal trans motiva ato na frente de supermercado no Distrito Federal",
+   "publisher": "Brasil de Fato",
+   "test": "ok"
+  },
+  {
+   "n": 63,
+   "url": "https://www.terra.com.br/amp/noticias/brasil/a-sargento-trans-que-conquistou-na-justica-direito-de-voltar-a-marinha-apos-14-anos-pessoas-como-eu-nao-podem-mais-ser-perseguidas-nas-forcas-armadas,383e9027bcc256ac23eab05c1bf48d4635fjt220.html",
+   "title": "The transgender sergeant who won the right in court to return to the Navy after 14 years.",
+   "publisher": "Terra (Brazil)",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 64,
+   "url": "https://database.ilga.org/brazil-lgbti",
+   "title": "ILGA World Database: Brazil",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 65,
+   "url": "https://www.equaldex.com/region/brazil",
+   "title": "Equaldex: Brazil",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 66,
+   "url": "https://freedomhouse.org/country/brazil/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 67,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brazil",
+   "title": "LGBTQ rights in Brazil",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "entries": 18,
+ "years": "1985 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (2).",
+ "note": "",
+ "few": "",
+ "law": "The Netherlands pioneered youth transition care and paid compensation for past forced sterilisation. Recognition still needs an expert statement, because a 2025 parliamentary motion ended the plan for self-declaration.",
+ "life": "Attitudes are among the most positive in the world. Waiting times of about six years are the main complaint, and street violence in cities has raised concern.",
+ "events": [
+  {
+   "id": "NLD-001",
+   "date": "1985",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Trans people can change legal gender, but only after surgery and sterilisation.",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "NLD-002",
+   "date": "18 Dec 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament drops the surgery and sterilisation requirements.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NLD-003",
+   "date": "28 May 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Limburg court allows a gender-neutral birth registration.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NLD-004",
+   "date": "29 Jul 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court gives trans person Nanoah Struik an X in the passport.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "NLD-005",
+   "date": "19 Mar 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The human rights institute rules that a school must give a trans student a safe toilet.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "NLD-006",
+   "date": "Nov 2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government formally apologises to trans people for forced sterilisation and offers 5,000 euro in compensation.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "NLD-007",
+   "date": "Jul 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Courts open X markers to non-binary people.",
+   "who": "Court",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "NLD-008",
+   "date": "1 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A minor assaults a trans asylum seeker. A court orders community service.",
+   "who": "One or two people",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "NLD-009",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court in The Hague finds that non-binary people still cannot change their gender entry in the normal procedure.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "NLD-010",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A 21-year-old trans refugee from Russia dies in an asylum centre in Drachten.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NLD-011",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The trans winner of Miss Netherlands receives a wave of threats and abuse.",
+   "who": "Not stated",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "NLD-012",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A parliamentary majority calls on the government to withdraw the self-declaration bill.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "NLD-013",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Transgender Netwerk reports waits of six years for a first appointment.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "NLD-014",
+   "date": "Aug 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A US trans woman challenges the rejection of her asylum claim.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "NLD-015",
+   "date": "10 Apr 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Darts player Noa-Lynn van Leuven ends her career after a ban on trans women.",
+   "who": "Government or parliament",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "NLD-016",
+   "date": "Jul 2026",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The Health Council publishes a review of youth care with updated advice.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NLD-017",
+   "date": "7 Aug 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Prime Minister Rob Jetten tells the World Pride conference in Amsterdam that more must be done to defend trans rights.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "NLD-018",
+   "date": "13 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men attack a group of queer tourists in Amsterdam. A friend says it turned violent when one of them realised that a woman was trans. One man's neck is broken.",
+   "who": "One or two people",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "killings": {
+  "total": 5,
+  "other": 6,
+  "records": [
+   {
+    "date": "31 Jul 2005",
+    "place": "Amsterdam, Noord-Holland",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2005/07/31/irene_amsterdam-noord-holland-netherlands_f780f6ac"
+   },
+   {
+    "date": "29 Apr 2014",
+    "place": "Andijk, North Holland",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2014/04/29/michelle-koek_andijk-north-holland-netherlands_7bfb14b7"
+   },
+   {
+    "date": "29 Sep 2017",
+    "place": "Arnhem, Gelderland",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/09/29/bianca_arnhem-gelderland-netherlands_c90b4423"
+   },
+   {
+    "date": "10 Nov 2020",
+    "place": "Utrecht",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/11/10/ozge-bilir_utrecht-netherlands_9ca1f2b4"
+   },
+   {
+    "date": "2 Jan 2022",
+    "place": "Den Haag, South Holland",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/02/briza-garces-florez_den-haag-south-holland-netherlands_c2f43e68"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2002. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "76/100 overall, 90 legal, 63 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "9.46 out of 10",
+  "Trans Rights Index 2026": "18 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     24
+    ],
+    [
+     "support",
+     60
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     28
+    ],
+    [
+     "support",
+     58
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     38
+    ],
+    [
+     "support",
+     51
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/netherlands",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Netherlands",
+   "title": "LGBTQ rights in the Netherlands",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/netherlands",
+   "title": "Equaldex: Netherlands",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.huffpost.com/entry/dutch-transgender-rights-bill_n_4475212",
+   "title": "A Huge Breakthrough for the Dutch Transgender Community",
+   "publisher": "HuffPost",
+   "date": "19 December 2013",
+   "archive": "https://web.archive.org/web/20200426052730/http://www.huffingtonpost.com/2013/12/19/dutch-transgender-rights-bill_n_4475212.html",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=81",
+   "title": "Annual Review 2020: Netherlands, p. 81 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=84",
+   "title": "Annual Review 2021: Netherlands, p. 84 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://nos.nl/artikel/2358741-kabinet-maakt-excuses-voor-oude-transgenderwet",
+   "title": "Kabinet maakt excuses voor oude Transgenderwet",
+   "publisher": "nos.nl",
+   "date": "30 November 2020",
+   "archive": "https://web.archive.org/web/20210918181531/https://nos.nl/artikel/2358741-kabinet-maakt-excuses-voor-oude-transgenderwet",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.pinknews.co.uk/2020/02/17/trans-woman-netherlands-sterilisation-lawsuit-willemijn-van-kempen/",
+   "title": "Trans woman wants an apology from Netherlands government after she was forced into being sterilised",
+   "publisher": "PinkNews",
+   "date": "17 February 2020",
+   "archive": "https://web.archive.org/web/20200222004225/https://www.pinknews.co.uk/2020/02/17/trans-woman-netherlands-sterilisation-lawsuit-willemijn-van-kempen/",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.nu.nl/binnenland/6146942/non-binaire-personen-mogen-x-als-geslachtsaanduiding-op-geboorteakte.html",
+   "title": "Non-binaire personen mogen X als geslachtsaanduiding op geboorteakte",
+   "publisher": "nu.nl",
+   "date": "2021-07-21",
+   "archive": "https://web.archive.org/web/20210726120356/https://www.nu.nl/binnenland/6146942/non-binaire-personen-mogen-x-als-geslachtsaanduiding-op-geboorteakte.html",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://www.dutchnews.nl/news/2021/12/court-rules-non-binary-person-can-be-x-without-providing-expert-opinion/",
+   "title": "Court rules non-binary person can be X, without providing expert opinion",
+   "publisher": "dutchnews.nl",
+   "date": "2021-12-23",
+   "archive": "https://web.archive.org/web/20211223153446/https://www.dutchnews.nl/news/2021/12/court-rules-non-binary-person-can-be-x-without-providing-expert-opinion/",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=111",
+   "title": "Annual Review 2024: Netherlands, p. 111 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=112",
+   "title": "Annual Review 2024: Netherlands, p. 112 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=110",
+   "title": "Annual Review 2024: Netherlands, p. 110 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/netherlands/",
+   "title": "2023 Country Report on Human Rights Practices: Netherlands",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Netherlands.pdf",
+   "title": "Annual Review 2026: Netherlands",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2026/04/10/darts-player-noa-lynn-van-leuven-forced-to-retire-by-trans-ban/",
+   "title": "Darts player Noa-Lynn van Leuven forced to retire by trans ban: ‘I have worked so hard’",
+   "publisher": "PinkNews",
+   "date": "2026-04-10",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.washingtonblade.com/2026/08/07/dutch-pm-more-needs-to-be-done-to-defend-trans-rights/",
+   "title": "Dutch PM: More needs to be done to defend trans rights",
+   "publisher": "Washington Blade",
+   "date": "2026-08-07",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://nltimes.nl/2026/12/16/possible-anti-lgbtq-attack-leaves-french-tourist-broken-neck-amsterdam",
+   "title": "Possible anti-LGBTQ+ attack leaves French tourist with broken neck in Amsterdam",
+   "publisher": "NL Times",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/netherlands-lgbti",
+   "title": "ILGA World Database: Netherlands",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/netherlands/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

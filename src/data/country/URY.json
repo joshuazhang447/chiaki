@@ -1,0 +1,376 @@
+{
+ "entries": 10,
+ "years": "2009 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2018 trans law covers recognition, health care, education places, job quotas and reparations for people persecuted under the dictatorship. Voters declined to repeal it in 2019. There is still no non-binary marker.",
+ "life": "Public opinion is the most favourable in Latin America. Many older trans women live in poverty, and a violent attack in Rocha in late 2026 showed that safety is not guaranteed.",
+ "events": [
+  {
+   "id": "URY-001",
+   "date": "Oct 2009",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A first law lets trans adults change name and sex on documents.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "URY-002",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Michelle Suárez becomes the first trans senator. She had helped write the trans law.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "URY-003",
+   "date": "18 Oct 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Comprehensive Law for Trans People passes. Recognition no longer needs surgery, hormones or a diagnosis. The law also reserves 1% of public posts and scholarships and pays reparations to trans people persecuted under the dictatorship.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "URY-004",
+   "date": "Aug 2019",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A petition vote to repeal the trans law fails. The medical union and human rights institution had both defended it.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "URY-005",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A survey shows non-binary people avoid the legal procedure because it offers only M and F.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "URY-006",
+   "date": "14 Aug 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Senate approves a rule that 30% of state-funded music shows must feature women and gender-diverse artists.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "URY-007",
+   "date": "10 Sep 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A mother takes legal action against the state social security bank after its sports club bars her six-year-old trans daughter from the girls' changing room.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "URY-008",
+   "date": "16 Sep 2026",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "San Carlos hospital performs its first masculinising surgery, extending care outside the capital.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "URY-009",
+   "date": "22 Sep 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Police update their guide on working with gender and sexual diversity.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "URY-010",
+   "date": "2 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three men run over and beat Amy, a 31-year-old trans woman, in Rocha. She later reports new threats.",
+   "who": "Group or mob",
+   "sources": [
+    13,
+    14
+   ]
+  }
+ ],
+ "killings": {
+  "total": 15,
+  "other": 3,
+  "records": [
+   {
+    "date": "17 Nov 2011",
+    "place": "Arroyo Pantanoso, Montevideo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/11/17/angela_arroyo-pantanoso-montevideo-uruguay_c24cb261"
+   },
+   {
+    "date": "3 Mar 2012",
+    "place": "Ciudad de la Costa, Canelones",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/03/la-brasilera_ciudad-de-la-costa-canelones-uruguay_de9242fc"
+   },
+   {
+    "date": "10 Mar 2012",
+    "place": "Ciudad de la Costa, Canelones",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/10/gabriela_ciudad-de-la-costa-canelones-uruguay_0a5bfd0e"
+   },
+   {
+    "date": "18 Apr 2012",
+    "place": "Melo, Cerro Largo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/04/18/pamela-moitino-contreras_melo-cerro-largo-uruguay_14c70273"
+   },
+   {
+    "date": "22 Apr 2012",
+    "place": "Montevideo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/04/22/cassandra-casandra_montevideo-uruguay_36737b26"
+   },
+   {
+    "date": "24 Sep 2012",
+    "place": "Montevideo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/09/24/kiara_montevideo-uruguay_3696c064"
+   },
+   {
+    "date": "22 Mar 2013",
+    "place": "Larravide y Agaces, Montevideo",
+    "how": "decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2013/03/22/lacm_larravide-y-agaces-montevideo-uruguay_89c35393"
+   },
+   {
+    "date": "15 Jul 2015",
+    "place": "Montevideo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2015/07/15/samantha-rivas_montevideo-uruguay_2d90f70a"
+   },
+   {
+    "date": "15 Nov 2018",
+    "place": "La Comercial, Montevideo",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/11/15/fanny-aguiar_la-comercial-montevideo-uruguay_9e4fed67"
+   },
+   {
+    "date": "6 Sep 2022",
+    "place": "Pando, Canelones",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/09/06/salome_pando-canelones-uruguay_1e64042c"
+   },
+   {
+    "date": "25 Mar 2023",
+    "place": "Rivera",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/25/victoria-pereira_rivera-uruguay_0c144446"
+   },
+   {
+    "date": "11 Apr 2023",
+    "place": "Libertad, San José",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/11/name-unknown_libertad-san-jose-uruguay_3b0f363c"
+   },
+   {
+    "date": "1 Dec 2023",
+    "place": "Ciudad de la Costa, Canelones",
+    "how": "beaten and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/01/name-unknown_ciudad-de-la-costa-canelones-uruguay_5a21f77e"
+   },
+   {
+    "date": "18 Apr 2025",
+    "place": "Pinamar, Canelones",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/18/alexandra-ruiz_pinamar-canelones-uruguay_6f032e97"
+   },
+   {
+    "date": "28 Jul 2025",
+    "place": "Montevideo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/28/joana_montevideo-uruguay_60b93bac"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2009. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Ambiguous",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "87/100 overall, 100 legal, 74 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "7.90 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://news.bbc.co.uk/2/hi/americas/8304123.stm",
+   "title": "Uruguay approves sex change bill",
+   "publisher": "news.bbc.co.uk",
+   "date": "13 October 2009",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "http://www.parlamento.gub.uy/leyes/AccesoTextoLey.asp?Ley=18620&Anchor=",
+   "title": "Ley Nº 18.620 DERECHO A LA IDENTIDAD DE GÉNERO Y AL CAMBIO DE NOMBRE Y SEXO EN DOCUMENTOS IDENTIFICATORIOS",
+   "publisher": "parlamento.gub.uy",
+   "archive": "https://web.archive.org/web/20160216234929/http://www.parlamento.gub.uy/leyes/AccesoTextoLey.asp?Ley=18620&Anchor=",
+   "test": "gone"
+  },
+  {
+   "n": 3,
+   "url": "https://www.washingtonblade.com/2022/04/25/first-transgender-lawmaker-in-uruguay-dies/",
+   "title": "First transgender lawmaker in Uruguay dies",
+   "publisher": "Washington Blade",
+   "date": "2022-04-25",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.nytimes.com/es/2018/10/19/uruguay-ley-trans/",
+   "title": "Uruguay ley trans",
+   "publisher": "The New York Times",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.gaystarnews.com/article/uruguay-transgender-rights/#gs.3e8cX3A0",
+   "title": "Trans people in Uruguay can now self-identify their gender, without surgery",
+   "publisher": "gaystarnews.com",
+   "date": "19 October 2018",
+   "archive": "https://web.archive.org/web/20190809033252/https://www.gaystarnews.com/article/uruguay-transgender-rights/#gs.3e8cX3A0",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://qz.com/1432396/us-threatens-trans-rights-while-uruguay-massively-expands-them/",
+   "title": "Trans rights are under threat in the US, but Uruguay is massively expanding them",
+   "publisher": "qz.com",
+   "date": "22 October 2018",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "http://www.lr21.com.uy/politica/1406666-sindicato-medico-oposicion-pre-referendum-ley-trans",
+   "title": "Sindicato Médico defiende Ley de personas Trans y se opoje al pre referéndum",
+   "publisher": "LaRed21",
+   "date": "27 July 2019",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://montevideo.gub.uy/sites/default/files/biblioteca/informederesultadosencuestaapersonasnobinarias2022.pdf",
+   "title": "INFORME DE RESULTADOS ENCUESTA A PERSONAS NO BINARIAS 2022",
+   "publisher": "montevideo.gub.uy",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.elobservador.com.uy/cultura-y-espectaculos/el-senado-aprobo-la-ley-cupos-espectaculos-musicales-financiados-el-estado-el-30-los-shows-deberan-ser-mujeres-y-disidencias-n6054030",
+   "title": "The Senate approved the quota law for state-funded musical performances: 30% of the shows must feature women and gender-diverse artists.",
+   "publisher": "El Observador (Uruguay)",
+   "date": "2026-08-14",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://tn.com.ar/sociedad/2026/09/09/la-madre-de-una-nena-trans-de-6-anos-demando-a-un-club-por-impedirle-usar-el-vestuario-de-mujeres/",
+   "title": "The mother of a 6-year-old trans girl sued a club for preventing her from using the women's changing room.",
+   "publisher": "Todo Noticias",
+   "date": "2026-09-10",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://ladiaria.com.uy/maldonado/articulo/2026/9/hospital-de-san-carlos-realizo-la-primera-cirugia-masculinizante-a-una-persona-trans/",
+   "title": "San Carlos Hospital performed the first masculinizing surgery on a trans person",
+   "publisher": "La Diaria",
+   "date": "2026-09-16",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/actualizacion-guia-sobre-enfoque-genero-diversidad-sexual-practica-policial",
+   "title": "Update to the Guide on gender and sexual diversity approach in policing practice",
+   "publisher": "gub.uy",
+   "date": "2026-09-22",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.montevideo.com.uy/Noticias/Insultos-desnudos-y-pinas-el-trasfondo-de-mujer-trans-golpeada-brutalmente-por-3-hombres-uc984139",
+   "title": "Insults, nudity, and pineapples: the story behind the brutal beating of a trans woman by three men",
+   "publisher": "Montevideo Portal",
+   "date": "2026-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.teledoce.com/telemundo/policiales/mujer-trans-que-habia-sido-brutalmente-agredida-en-rocha-volvio-a-denunciar-amenazas-de-tres-hombres-armados/",
+   "title": "Trans woman who was brutally attacked in Rocha reported receiving further threats from three armed men",
+   "publisher": "Telemundo (Uruguay)",
+   "date": "2026-12-11",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://database.ilga.org/uruguay-lgbti",
+   "title": "ILGA World Database: Uruguay",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 16,
+   "url": "https://www.equaldex.com/region/uruguay",
+   "title": "Equaldex: Uruguay",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/uruguay/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 18,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Uruguay",
+   "title": "LGBTQ rights in Uruguay",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 20,
+   "to": 18,
+   "text": "7 recorded killings since 2016 in a population of about 3 million."
+  }
+ ]
+}

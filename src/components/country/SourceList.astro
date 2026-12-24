@@ -1,0 +1,92 @@
+---
+import type { Country } from '../../data/country.ts';
+import Icon from '../Icon.astro';
+import SourceText from '../SourceText.astro';
+
+interface Props {
+  country: Country;
+  name: string;
+}
+
+const { country, name } = Astro.props;
+const { events, sources } = country;
+const STATE = {
+  ok: 'Page opened on 22 December 2026',
+  blocked: 'Blocks automatic visits, so we could not test it',
+  gone: 'No longer online',
+};
+const rows = sources.map((source) => ({
+  ...source,
+  usedIn: events.filter((event) => event.sources.includes(source.n)).map(({ id }) => id),
+}));
+const inEntries = rows.filter(({ usedIn }) => usedIn.length).length;
+const general = rows.length - inEntries;
+const subject = encodeURIComponent(`Chiaki correction: ${name}`);
+---
+
+<section id="sources">
+  <div class="t">
+    <h2>{rows.length === 1 ? '1 source' : `All ${rows.length} sources`}</h2>
+    <p>
+      {inEntries} belong to the entries above and keep the same numbers.
+      {general > 0 &&
+        ` ${general === 1 ? 'One is' : `${general} are`} about the country as a whole.`}{' '}
+      Check a source yourself before you use it.
+    </p>
+  </div>
+  <div class="srctools">
+    <label class="box seek">
+      <Icon name="search" />
+      <span class="sr">Search the sources</span>
+      <input
+        id="find-source"
+        type="search"
+        placeholder="Search by title, publisher or address"
+        autocomplete="off"
+      />
+    </label>
+    <button class="btn" type="button" data-copy="all">
+      <span>Copy all {rows.length}</span>
+    </button>
+  </div>
+  <p class="count" id="source-count" aria-live="polite"></p>
+  <ol class="sl" data-title={`${name}: ${rows.length} sources`}>
+    {rows.map(({ n, usedIn, test, ...source }) => (
+      <li value={n} id={`source-${n}`}>
+        <span class="no">{n}</span>
+        <div>
+          <SourceText {...source} />
+          {test && <span class:list={['state', { gone: test === 'gone' }]}>{STATE[test]}</span>}
+        </div>
+        <div class="use">
+          <span>{usedIn.length ? 'Used in' : 'Used for'}</span>
+          {usedIn.length ? (
+            usedIn.map((id) => <a href={`#${id}`}>{id}</a>)
+          ) : (
+            <b>The whole country</b>
+          )}
+        </div>
+        <button type="button" data-copy="source">
+          <span>Copy</span>
+        </button>
+      </li>
+    ))}
+  </ol>
+  <button class="btn btn--soft more" id="more-sources" type="button" hidden>
+    <span>Show all {rows.length} sources</span>
+  </button>
+  <div class="msg report">
+    <span>
+      <Icon name="info" />
+    </span>
+    <div>
+      <b>Is something wrong or missing?</b>
+      <p>Send us the entry number and a link to a source. You do not need to say who you are.</p>
+      <div class="row">
+        <a class="btn btn--small" href={`mailto:info@oneamongus.ca?subject=${subject}`}>
+          <span>Write to One Among Us</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

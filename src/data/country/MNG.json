@@ -1,0 +1,192 @@
+{
+ "entries": 9,
+ "years": "1994 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (2).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Mongolia has unusually broad written protection: hate crime since 2017 and employment since 2022 both cover gender identity. A change of documents still depends on surgery. UN experts praise progress and ask for real enforcement.",
+ "life": "Stigma is strong and most people hide. Many educated trans Mongolians see leaving as the only answer.",
+ "events": [
+  {
+   "id": "MNG-001",
+   "date": "1994",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Transition care becomes legal, with little access in practice.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MNG-002",
+   "date": "Jun 2009",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The registration law allows new documents after surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "MNG-003",
+   "date": "2009",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Ultra-nationalists kidnap and assault three trans women.",
+   "who": "Group or mob",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MNG-004",
+   "date": "3 Dec 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes a criminal code that covers hate crimes by gender identity. It takes effect in 2017.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MNG-005",
+   "date": "Sep 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The nationalist group Bosoo Huh Mongol names trans people in a live video and threatens them with violence.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MNG-006",
+   "date": "21 Aug 2020",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Interviews describe stigma as a fact of life.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MNG-007",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The labour code bans discrimination by gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MNG-008",
+   "date": "29 Mar 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A founder of the LGBT Centre says that most queer Mongolians who come out face rejection or violence, and many think of exile.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MNG-009",
+   "date": "1 Jun 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "A UN expert welcomes legal progress and points to gaps in practice.",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2009. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "39/100 overall, 60 legal, 17 public opinion",
+  "Freedom in the World 2026": "84/100, Free",
+  "Hate crime law covers": "Protected in some contexts",
+  "Global Acceptance Index 2017–2020": "2.71 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/mongolia",
+   "title": "Equaldex: Mongolia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/mongolia-lgbti",
+   "title": "ILGA World Database: Mongolia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Mongolia",
+   "title": "LGBTQ rights in Mongolia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/mongolia/",
+   "title": "2019 Country Report on Human Rights Practices: Mongolia",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://globalvoices.org/2020/08/21/for-lgbtq-people-in-mongolia-stigma-is-a-fact-of-life/",
+   "title": "For LGBTQ+ people in Mongolia, stigma is a fact of life",
+   "publisher": "Global Voices",
+   "date": "2020-08-21",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://legalinfo.mn/en/edtl/16532053891911",
+   "title": "Labour Code of Mongolia",
+   "publisher": "legalinfo.mn",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://globalvoices.org/2023/03/29/is-exile-the-only-solution-for-queer-mongolians/",
+   "title": "Is exile the only solution for queer Mongolians?",
+   "publisher": "Global Voices",
+   "date": "2023-03-29",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.devdiscourse.com/article/law-order/3926654-un-expert-praises-mongolias-progress-on-lgbt-rights-while-highlighting-challenges?amp",
+   "title": "UN Expert Praises Mongolia's Progress on LGBT Rights While Highlighting Challenges",
+   "publisher": "Devdiscourse",
+   "date": "2026-06-01",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/mongolia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

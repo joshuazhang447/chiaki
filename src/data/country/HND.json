@@ -1,0 +1,1026 @@
+{
+ "entries": 16,
+ "years": "2001 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1), armed group (1).",
+ "note": "",
+ "few": "",
+ "law": "The Inter-American Court has ordered Honduras twice, in 2021 and 2025, over murdered trans women, to act on violence and to create a legal recognition procedure. It still has none. The penal code does cover hate crimes and discrimination by gender identity.",
+ "life": "Trans women face extreme levels of lethal violence, and police have used public-morals rules to detain them.",
+ "events": [
+  {
+   "id": "HND-001",
+   "date": "2001",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Law on Police and Social Affairs lets officers arrest people for offending \"public morals\". It is used against trans women.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "HND-002",
+   "date": "Jan 2009",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Cynthia Nicole is shot dead.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "HND-003",
+   "date": "6 Apr 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Decree 23 adds sexual orientation and gender identity to hate-crime and discrimination provisions.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "HND-004",
+   "date": "8 Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Shakira, known as \"La Moy\", a 20-year-old trans woman, is stoned to death in Choloma. A note left by the killers says that two more people will follow.",
+   "who": "Not stated",
+   "sources": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "HND-005",
+   "date": "Jul 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Santiago Carvajal, a trans TV presenter, dies after being shot in Puerto Cortés.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "HND-006",
+   "date": "10 Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Unknown attackers shoot dead trans activist Scarleth Campbell in Tegucigalpa.",
+   "who": "Group or mob",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "HND-007",
+   "date": "28 Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Vanessa Zúñiga is killed in Tela.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "HND-008",
+   "date": "Jun 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Vicky Hernández v. Honduras: the Inter-American Court holds the state responsible for the killing of a trans woman during the 2009 coup and orders legal gender recognition.",
+   "who": "Court",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "HND-009",
+   "date": "10 Jan 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activist Thalía Rodríguez is shot dead at home in Tegucigalpa.",
+   "who": "Not stated",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "HND-010",
+   "date": "May 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The government publicly accepts responsibility for Vicky Hernández's death.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "HND-011",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman deported from the United States is murdered.",
+   "who": "Not stated",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "HND-012",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Groups report that gangs use \"corrective\" rape against lesbian and trans people.",
+   "who": "Armed group",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "HND-013",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Cattrachas has counted 40 homophobic or transphobic killings since January.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "HND-014",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Honduras has still not created a procedure for gender recognition, which the Inter-American Court ordered in 2021.",
+   "who": "Government or parliament",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "HND-015",
+   "date": "2 Oct 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Inter-American Court holds Honduras responsible for the 2004 killing of Leonela Zelaya, a trans sex worker, and for the lack of a proper investigation. The judgment is made public in January 2026.",
+   "who": "Court",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "HND-016",
+   "date": "13 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Marian Jones, 23, and Nicolle, 17, are murdered in the Guamilito district of San Pedro Sula. Both were trans.",
+   "who": "Not stated",
+   "sources": [
+    22,
+    23
+   ]
+  }
+ ],
+ "killings": {
+  "total": 103,
+  "other": 12,
+  "records": [
+   {
+    "date": "15 May 1998",
+    "place": "Catacamas, Olancho",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/1998/05/15/sigfrilda-shantall-pastor-arguelles_catacamas-olancho-honduras_7631f3ef"
+   },
+   {
+    "date": "15 Jul 2003",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2003/07/15/ericka-erick-david-yanez_san-pedro-sula-cortes-honduras_d8e8f833"
+   },
+   {
+    "date": "20 Nov 2008",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2008/11/20/yasmin_tegucigalpa-distrito-central-honduras_1f12ebf9"
+   },
+   {
+    "date": "21 Nov 2008",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2008/11/21/bibi_tegucigalpa-distrito-central-honduras_9f1cced0"
+   },
+   {
+    "date": "17 Dec 2008",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2008/12/17/noelia_tegucigalpa-distrito-central-honduras_92bd0dec"
+   },
+   {
+    "date": "9 Jan 2009",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/01/09/cynthia-nicole_tegucigalpa-distrito-central-honduras_3bdb5332"
+   },
+   {
+    "date": "26 May 2009",
+    "place": "San Miguel Canoa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/26/pedro-sanchez-perez_san-miguel-canoa-honduras_a205f824"
+   },
+   {
+    "date": "29 Jun 2009",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/29/vicki-hernandez-castillo_san-pedro-sula-cortes-honduras_16881f44"
+   },
+   {
+    "date": "30 Jun 2009",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/30/valeria_tegucigalpa-distrito-central-honduras_08eeb227"
+   },
+   {
+    "date": "30 Jun 2009",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/30/martina-jackson_tegucigalpa-distrito-central-honduras_710dc5a1"
+   },
+   {
+    "date": "9 Aug 2009",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/08/09/hector-emilio-maradiaga-snaider_tegucigalpa-distrito-central-honduras_7c4bf969"
+   },
+   {
+    "date": "30 Aug 2009",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/08/30/michelle-torres_honduras_06dfeda2"
+   },
+   {
+    "date": "20 Sep 2009",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/09/20/fernanda-miranda-mata-jorge-samuel_san-pedro-sula-cortes-honduras_9f42c4b2"
+   },
+   {
+    "date": "20 Sep 2009",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/09/20/sayda-reynieri-carlos-reinieris-salome_san-pedro-sula-cortes-honduras_d90904c9"
+   },
+   {
+    "date": "9 Oct 2009",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/09/marion-lanza_honduras_19cb127d"
+   },
+   {
+    "date": "10 Oct 2009",
+    "place": "San Pedro Sula, Cortés",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/10/monserrat-elder-noe-maradiaga_san-pedro-sula-cortes-honduras_8b8462bd"
+   },
+   {
+    "date": "26 Oct 2009",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/26/juan-carlos-zelaya_honduras_4f871c72"
+   },
+   {
+    "date": "1 Nov 2009",
+    "place": "El Zamorano, Francisco Morazán",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/01/lam_el-zamorano-francisco-morazan-honduras_41adb165"
+   },
+   {
+    "date": "9 Nov 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/09/name-unknown_honduras_b233eb27"
+   },
+   {
+    "date": "9 Nov 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/09/name-unknown_honduras_8c420266"
+   },
+   {
+    "date": "9 Nov 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/09/name-unknown_honduras_a4e99d09"
+   },
+   {
+    "date": "9 Nov 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/09/name-unknown_honduras_cd1514bc"
+   },
+   {
+    "date": "15 Dec 2009",
+    "place": "San Pedro Sula, Cortés",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2009/12/15/luis-arturo-murillo_san-pedro-sula-cortes-honduras_3f791a34"
+   },
+   {
+    "date": "25 Mar 2010",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/25/debora-contreras-ponce_tegucigalpa-distrito-central-honduras_373d5b31"
+   },
+   {
+    "date": "24 Jun 2010",
+    "place": "Comayagüela, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/06/24/jose-gerardo-palma_comayaguela-distrito-central-honduras_c8d5ae68"
+   },
+   {
+    "date": "30 Aug 2010",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/08/30/imperia-gamaniel-parson_san-pedro-sula-cortes-honduras_1795b1fc"
+   },
+   {
+    "date": "28 Nov 2010",
+    "place": "Comayaguela, Distrito Central",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2010/11/28/idania-roberta-sevilla-raudales-robertina_comayaguela-distrito-central-honduras_42fa4d6f"
+   },
+   {
+    "date": "18 Dec 2010",
+    "place": "Comayaguela, Distrito Central",
+    "how": "stoned, beaten and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2010/12/18/lorenza-alexis-alvarado-hernandez_comayaguela-distrito-central-honduras_3fe87dc6"
+   },
+   {
+    "date": "20 Dec 2010",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/12/20/lady-oscar-oscar-martinez-salgado_tegucigalpa-distrito-central-honduras_660165ef"
+   },
+   {
+    "date": "2 Jan 2011",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/02/reana-cheo-bustamente_tegucigalpa-distrito-central-honduras_06167c82"
+   },
+   {
+    "date": "7 Jan 2011",
+    "place": "Comayaguela, Distrito Central",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/07/genesis-briget-makaligton_comayaguela-distrito-central-honduras_2a61a1ad"
+   },
+   {
+    "date": "17 Jan 2011",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/17/fergie-hernandez_san-pedro-sula-cortes-honduras_b1eb3724"
+   },
+   {
+    "date": "19 Apr 2011",
+    "place": "San Pedro Sula, Cortés",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/04/19/name-unknown_san-pedro-sula-cortes-honduras_1420ff00"
+   },
+   {
+    "date": "12 Jul 2011",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/07/12/name-unknown_tegucigalpa-distrito-central-honduras_24f6e6bc"
+   },
+   {
+    "date": "31 Aug 2011",
+    "place": "Santa Cruz de Yojoa, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/08/31/victor-manuel-ulloa-morales_santa-cruz-de-yojoa-cortes-honduras_cd34bcb2"
+   },
+   {
+    "date": "4 Dec 2011",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/12/04/c-p-juarez-quiroz_tegucigalpa-distrito-central-honduras_5fb86d61"
+   },
+   {
+    "date": "20 Dec 2011",
+    "place": "San Pedro Sula, Cortés",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2011/12/20/marvin-geovany-ramos-miranda_san-pedro-sula-cortes-honduras_f8b0fa20"
+   },
+   {
+    "date": "13 Feb 2012",
+    "place": "Chamelecón, San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/02/13/dulce-mejia-garcia_chamelecon-san-pedro-sula-cortes-honduras_c4671b1e"
+   },
+   {
+    "date": "27 Feb 2012",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/02/27/monserrat-jonathan-jose-pineda_san-pedro-sula-cortes-honduras_056b22d4"
+   },
+   {
+    "date": "11 Mar 2012",
+    "place": "San Pedro Sula, Cortés",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/11/j-e-c-zuniga_san-pedro-sula-cortes-honduras_bbd03363"
+   },
+   {
+    "date": "2 Aug 2012",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/08/02/barbarita-marlon-javier-jimenez-aleman_san-pedro-sula-cortes-honduras_2206e76a"
+   },
+   {
+    "date": "20 Nov 2012",
+    "place": "Tegucigalpa, Francisco Morazán",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2012/11/20/name-unknown_tegucigalpa-francisco-morazan-honduras_a8f87d5c"
+   },
+   {
+    "date": "16 Dec 2012",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/12/16/name-unknown_san-pedro-sula-cortes-honduras_a9a69c6d"
+   },
+   {
+    "date": "4 Mar 2013",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/03/04/dayana-amilcar-iglesias_san-pedro-sula-cortes-honduras_4dc471b2"
+   },
+   {
+    "date": "7 Mar 2013",
+    "place": "San Pedro Sula, Cortés",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2013/03/07/natas_san-pedro-sula-cortes-honduras_935027bb"
+   },
+   {
+    "date": "15 Jul 2013",
+    "place": "San Pedro Sula, Cortés",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/15/cristina-juan_san-pedro-sula-cortes-honduras_bc2fd932"
+   },
+   {
+    "date": "25 Jul 2013",
+    "place": "San Pedro Sula, Cortés",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/25/luis-alberto--menocal_san-pedro-sula-cortes-honduras_7c6e81f5"
+   },
+   {
+    "date": "14 Sep 2013",
+    "place": "Choloma, Cortés",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2013/09/14/kevin-navas_choloma-cortes-honduras_67d67ae4"
+   },
+   {
+    "date": "6 Oct 2013",
+    "place": "El Progreso, Yoro",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/10/06/jefry-renan-hernandez-pineda_el-progreso-yoro-honduras_78b1bb14"
+   },
+   {
+    "date": "7 Jan 2014",
+    "place": "San Pedro Sula, Cortés",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2014/01/07/marco-noe-lopez_san-pedro-sula-cortes-honduras_ff64b8b1"
+   },
+   {
+    "date": "27 Apr 2014",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2014/04/27/tabora-anduray_san-pedro-sula-cortes-honduras_01cb1354"
+   },
+   {
+    "date": "25 May 2014",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "tortured and burnt",
+    "url": "https://tdor.translivesmatter.info/reports/2014/05/25/anuario-alexander-hernandez-alvarez_tegucigalpa-distrito-central-honduras_4af9d748"
+   },
+   {
+    "date": "13 Sep 2014",
+    "place": "Choloma, Cortés",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2014/09/13/name-unknown_choloma-cortes-honduras_a9cf6868"
+   },
+   {
+    "date": "15 Sep 2014",
+    "place": "Choloma, Cortez",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2014/09/15/martel-ramon-figueroa-ortiz_choloma-cortez-honduras_ad58e04a"
+   },
+   {
+    "date": "26 Jun 2015",
+    "place": "Comayagüela, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2015/06/26/angie_comayaguela-distrito-central-honduras_4d7d8288"
+   },
+   {
+    "date": "24 Jan 2016",
+    "place": "Comayagüela, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/01/24/paola-barraza_comayaguela-distrito-central-honduras_28368c20"
+   },
+   {
+    "date": "15 Apr 2016",
+    "place": "San Pedro Sula, Cortés",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/04/15/alejandra-padilla_san-pedro-sula-cortes-honduras_4084ee4e"
+   },
+   {
+    "date": "4 Jun 2016",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/06/04/pamela-martinez_san-pedro-sula-cortes-honduras_8d318a8b"
+   },
+   {
+    "date": "25 Jul 2016",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/07/25/kristell-barahona_san-pedro-sula-cortes-honduras_e7fef510"
+   },
+   {
+    "date": "4 Apr 2017",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2017/04/04/sherlyn-montoya_tegucigalpa-distrito-central-honduras_e93e1a37"
+   },
+   {
+    "date": "23 Apr 2017",
+    "place": "El Paraíso, Copán",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/04/23/tato-ayestas_el-paraiso-copan-honduras_0cf0eab3"
+   },
+   {
+    "date": "11 Nov 2017",
+    "place": "Puerto Cortés",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/11/jennifer-lopez-ramos-gamez_puerto-cortes-honduras_5ffeaf57"
+   },
+   {
+    "date": "12 Nov 2017",
+    "place": "San Manuel, Cortes",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/12/maria-luisa-velasquez-zuniga_san-manuel-cortes-honduras_2917430d"
+   },
+   {
+    "date": "23 Jan 2018",
+    "place": "San Pedro Sula, Cortes",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2018/01/23/tyty_san-pedro-sula-cortes-honduras_c791417a"
+   },
+   {
+    "date": "2 Mar 2019",
+    "place": "Roatán, Islas de la Bahía",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/03/02/laura-gentle-argueta_roatan-islas-de-la-bahia-honduras_c2e6fad1"
+   },
+   {
+    "date": "24 Mar 2019",
+    "place": "Dos Caminos, Villanueva, Cortés",
+    "how": "beaten and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2019/03/24/w-adali-hernandez-rapalo_dos-caminos-villanueva-cortes-honduras_b7cd914c"
+   },
+   {
+    "date": "2 Jun 2019",
+    "place": "Quimistán, Santa Bárbara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/06/02/fabiola_quimistan-santa-barbara-honduras_47315a9d"
+   },
+   {
+    "date": "8 Jun 2019",
+    "place": "Choloma, Cortés",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2019/06/08/shakira-la-moy_choloma-cortes-honduras_09e37444"
+   },
+   {
+    "date": "3 Jul 2019",
+    "place": "El Negrito, Yoro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/07/03/antonia-lainez-larios_el-negrito-yoro-honduras_677aad8e"
+   },
+   {
+    "date": "6 Jul 2019",
+    "place": "Puerto Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/07/06/santiago-carvajal-santi_puerto-cortes-honduras_0cc16e97"
+   },
+   {
+    "date": "8 Jul 2019",
+    "place": "Comayaguela, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/07/08/bessy-michelle-ferrera_comayaguela-distrito-central-honduras_cddbdbeb"
+   },
+   {
+    "date": "13 Oct 2019",
+    "place": "San Pedro Sula, Cortes",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/10/13/devora-carranza-hernandez_san-pedro-sula-cortes-honduras_7a0fab33"
+   },
+   {
+    "date": "3 May 2020",
+    "place": "La Ceiba, Atlántida",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2020/05/03/luz-clarita-zuniga_la-ceiba-atlantida-honduras_4915d4ba"
+   },
+   {
+    "date": "21 Jun 2020",
+    "place": "Villanueva, Cortés",
+    "how": "beaten and suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/06/21/m-r-sanabria_villanueva-cortes-honduras_3225abda"
+   },
+   {
+    "date": "11 Jul 2020",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/07/11/scarlet-caceres_tegucigalpa-distrito-central-honduras_0fb78ee3"
+   },
+   {
+    "date": "25 Jul 2020",
+    "place": "Comayagüela, Distrito Central",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/07/25/monic-martinez_comayaguela-distrito-central-honduras_b8968e02"
+   },
+   {
+    "date": "29 Jul 2020",
+    "place": "La Ceiba, Atlántida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/07/29/cristhal-lopez_la-ceiba-atlantida-honduras_f8b46dbe"
+   },
+   {
+    "date": "8 Nov 2020",
+    "place": "Playa Grande, Amapala, Valle",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2020/11/08/mia-zabala-gutierrez-mia-colluchi_playa-grande-amapala-valle-honduras_9e19724c"
+   },
+   {
+    "date": "28 Mar 2021",
+    "place": "Tela, Atlántida",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2021/03/28/vanessa-zuniga_tela-atlantida-honduras_1031cccc"
+   },
+   {
+    "date": "14 May 2021",
+    "place": "La Lima, Cortés",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2021/05/14/valery-pereira_la-lima-cortes-honduras_b975761f"
+   },
+   {
+    "date": "24 May 2021",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/05/24/karencita-mejia-nunez_tegucigalpa-distrito-central-honduras_40d5ed43"
+   },
+   {
+    "date": "26 Sep 2021",
+    "place": "Santa Rosa de Copán",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/26/erika-tatiana-martinez-garcia_santa-rosa-de-copan-honduras_fc3fd2f5"
+   },
+   {
+    "date": "10 Jan 2022",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/10/thalia-rodriguez-rivera_tegucigalpa-distrito-central-honduras_f4073028"
+   },
+   {
+    "date": "28 May 2022",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "tortured and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2022/05/28/amy-winehouse_tegucigalpa-distrito-central-honduras_98678e50"
+   },
+   {
+    "date": "12 Jun 2022",
+    "place": "San Pedro Sula, Cortés",
+    "how": "shot and run over",
+    "url": "https://tdor.translivesmatter.info/reports/2022/06/12/suany-maradiaga_san-pedro-sula-cortes-honduras_da426390"
+   },
+   {
+    "date": "18 Oct 2022",
+    "place": "Morocelí, El Paraíso",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/10/18/melissa-nunez_moroceli-el-paraiso-honduras_607eb271"
+   },
+   {
+    "date": "1 May 2023",
+    "place": "Omoa, Cortés",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/01/karina-guevara_omoa-cortes-honduras_a8e99224"
+   },
+   {
+    "date": "23 Sep 2023",
+    "place": "Tegucigalpa",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/23/soraya-alvarez_tegucigalpa-honduras_30837632"
+   },
+   {
+    "date": "1 Oct 2023",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/10/01/gabriela-rodriguez-rodriguez_tegucigalpa-distrito-central-honduras_5a367459"
+   },
+   {
+    "date": "29 Oct 2023",
+    "place": "San Juan Pueblo, Atlántida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/10/29/maruca-rodriguez-maru_san-juan-pueblo-atlantida-honduras_3a1033f2"
+   },
+   {
+    "date": "8 Nov 2023",
+    "place": "La Ceiba, Atlántida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/08/monica-santos_la-ceiba-atlantida-honduras_3932a999"
+   },
+   {
+    "date": "12 Nov 2023",
+    "place": "Guaimaca, Francisco Morazán",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/12/abigail-zelaya_guaimaca-francisco-morazan-honduras_63737e8a"
+   },
+   {
+    "date": "27 Dec 2023",
+    "place": "Baracoa, Cortés",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/27/paola-portillo_baracoa-cortes-honduras_82978cca"
+   },
+   {
+    "date": "8 Jun 2024",
+    "place": "Comayagua",
+    "how": "beaten and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2024/06/08/luna-kopola_comayagua-honduras_85ac9ce5"
+   },
+   {
+    "date": "9 Aug 2025",
+    "place": "San Pedro Sula, Cortés",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/09/moisa-reyes-castillo_san-pedro-sula-cortes-honduras_2dae426e"
+   },
+   {
+    "date": "13 Aug 2025",
+    "place": "San Pedro Sula, Cortés",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/13/name-unknown_san-pedro-sula-cortes-honduras_1921103e"
+   },
+   {
+    "date": "24 Aug 2025",
+    "place": "La Cuchilla, Santa Bárbara",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/24/michelle-trochez_la-cuchilla-santa-barbara-honduras_4126af5a"
+   },
+   {
+    "date": "13 Mar 2026",
+    "place": "Comayaguela, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/13/sady-giseel-guzman-aguilar-centeno_comayaguela-distrito-capital-honduras_f4e4be22"
+   },
+   {
+    "date": "23 Mar 2026",
+    "place": "Choluteca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/23/solange-herrera_choluteca-honduras_d636531d"
+   },
+   {
+    "date": "2 May 2026",
+    "place": "Nacaome, Valle",
+    "how": "hanged",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/02/dayana-pavon_nacaome-valle-honduras_a840067d"
+   },
+   {
+    "date": "3 May 2026",
+    "place": "Juticalpa, Olancho",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/03/marcus-noah-mejia_juticalpa-olancho-honduras_190ebd0a"
+   },
+   {
+    "date": "12 May 2026",
+    "place": "Tegucigalpa, Distrito Central",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/12/tatiana-cerrato-pineda_tegucigalpa-distrito-central-honduras_48c39945"
+   },
+   {
+    "date": "7 Jul 2026",
+    "place": "Olanchito, Yoro",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/07/salome-padilla_olanchito-yoro-honduras_b53e8dcd"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "46/100 overall, 58 legal, 33 public opinion",
+  "Freedom in the World 2026": "47/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "5.15 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://archive.globalgayz.com/central-america/honduras/gay-honduras-news-and-reports/",
+   "title": "Gay Honduras News & Reports",
+   "publisher": "archive.globalgayz.com",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/sites/default/files/reports/honduras0509web_0.pdf",
+   "title": "Not worth a penny: Human rights abuses against transgender people in Honduras",
+   "publisher": "Human Rights Watch",
+   "date": "May 2009",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/news/2009/01/12/honduras-investigate-murder-transgender-activist",
+   "title": "Honduras: Investigate Murder of Transgender Activist",
+   "publisher": "Human Rights Watch",
+   "date": "12 January 2009",
+   "archive": "https://web.archive.org/web/20260411083439/https://www.hrw.org/news/2009/01/12/honduras-investigate-murder-transgender-activist",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/honduras",
+   "title": "Equaldex: Honduras",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "http://www.congresonacional.hn/index.php/2014-02-10-22-24-42/item/1601-cn-comienza-a-aprobar-en-primer-debate-proyecto-de-nuevo-c%C3%B3digo-penal-para-honduras.html",
+   "title": "CN comienza a aprobar en primer debate proyecto de nuevo Código Penal para Honduras",
+   "publisher": "Congreso Nacional de Honduras",
+   "date": "26 April 2016",
+   "archive": "https://web.archive.org/web/20160428093538/http://www.congresonacional.hn/index.php/2014-02-10-22-24-42/item/1601-cn-comienza-a-aprobar-en-primer-debate-proyecto-de-nuevo-c%C3%B3digo-penal-para-honduras.html",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/honduras/",
+   "title": "2019 Country Report on Human Rights Practices: Honduras",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/honduras",
+   "title": "World Report 2020: Honduras",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://agenciapresentes.org/en/2019/06/12/honduras-tres-crimenes-de-odio-contra-personas-lgbt-en-una-semana/",
+   "title": "Honduras: tres crímenes de odio a personas LGBT en una semana - Agencia Presentes",
+   "publisher": "Agencia Presentes",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/es/news/2019/09/09/en-un-contexto-de-violencia-los-hondurenos-marchan-por-el-orgullo",
+   "title": "En un contexto de violencia, las y los hondureños marchan por el orgullo",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2019/07/09/trans-tv-host-shot-killed-honduras/",
+   "title": "Trans TV host shot and killed in Honduras",
+   "publisher": "PinkNews",
+   "date": "2019-07-09",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/honduras/",
+   "title": "2020 Country Report on Human Rights Practices: Honduras",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/honduras/",
+   "title": "2021 Country Report on Human Rights Practices: Honduras",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/honduras",
+   "title": "World Report 2026: Honduras",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/honduras-lgbti",
+   "title": "ILGA World Database: Honduras",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://kennedyhumanrights.org/our-voices/justice-for-thalia-rodriguez/",
+   "title": "We demand justice for the murder of trans activist Thalía Rodríguez in Honduras",
+   "publisher": "Robert F. Kennedy Human Rights",
+   "date": "11 January 2022",
+   "archive": "https://web.archive.org/web/20260604182821/https://kennedyhumanrights.org/our-voices/justice-for-thalia-rodriguez/",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.washingtonblade.com/2022/05/10/honduras-government-admits-responsibility-for-transgender-womans-murder/",
+   "title": "Honduras government admits responsibility for transgender woman’s murder",
+   "publisher": "Washington Blade",
+   "date": "2022-05-10",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2022/10/20/transgender-woman-deported-from-u-s-murdered-in-honduras/",
+   "title": "Transgender woman deported from U.S. murdered in Honduras",
+   "publisher": "Washington Blade",
+   "date": "2022-10-20",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/honduras/",
+   "title": "2022 Country Report on Human Rights Practices: Honduras",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/honduras",
+   "title": "World Report 2024: Honduras",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2025/country-chapters/honduras",
+   "title": "World Report 2025: Honduras",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2025",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://agenciapresentes.org/2026/01/21/corte-interamericana-condena-a-honduras-por-transfeminicidio-e-impunidad-en-caso-leonela-zelaya/",
+   "title": "Corte Interamericana condena a Honduras por transfeminicidio e impunidad en caso Leonela Zelaya",
+   "publisher": "Agencia Presentes",
+   "date": "2026-01-21",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.radiohrn.hn/sale-a-la-luz-que-habria-provocado-la-muerte-de-mujeres-trans-en-san-pedro-sula-2026-12-14",
+   "title": "The cause of the deaths of trans women in San Pedro Sula has been revealed",
+   "publisher": "radiohrn.hn",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.laprensa.hn/portada/san-pedro-sula-revelan-primeras-pistas-crimen-marian-nicolle-mujeres-trans-asesinadas-barrio-guamilito-BL32930144",
+   "title": "The first clues in the murder of Marian and Nicolle, trans women killed in SPS, have been revealed.",
+   "publisher": "La Prensa (Honduras)",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://freedomhouse.org/country/honduras/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 25,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Honduras",
+   "title": "LGBTQ rights in Honduras",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

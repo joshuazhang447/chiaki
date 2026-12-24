@@ -1,0 +1,333 @@
+{
+ "entries": 15,
+ "years": "1982 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1), police or state forces (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex acts can bring two years in prison and there is no law or practice of recognition. Public decency laws reach clothing, media and online speech.",
+ "life": "Boxer Imane Khelif, who is a cisgender woman, was falsely called trans in worldwide campaigns, which made the subject even more toxic at home. In 2025 a member of parliament said in the chamber that a man who wants to look like a woman must be executed.",
+ "events": [
+  {
+   "id": "DZA-001",
+   "date": "13 Feb 1982",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The penal code extends punishment to \"indecent\" publications.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "DZA-002",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hostile speeches during and after the election drive many trans and other LGBT community leaders out of the country.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "DZA-003",
+   "date": "Nov 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A video shows a group of men surrounding a trans woman on the street.",
+   "who": "Group or mob",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "DZA-004",
+   "date": "Nov 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Trans Homos DZ publishes a former prisoner's account of sexual abuse of gay and trans prisoners in El Harrach prison.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "DZA-005",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The group Trans Homos DZ publishes a report on hate speech in the media, including programmes on the channels Ennahar and Echourouk.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "DZA-006",
+   "date": "3 Dec 2019",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The interior minister insults opponents of the government in parliament as \"traitors\", \"perverts\" and \"homosexuals\".",
+   "who": "Government or officials",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "DZA-007",
+   "date": "24 Jul 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest 44 people at a private party in Constantine.",
+   "who": "Police or state forces",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "DZA-008",
+   "date": "3 Sep 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court sentences the 44 people arrested at the party in Constantine. Two men get three years in prison, and 42 people get suspended terms.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "DZA-009",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Groups report that employers refuse jobs to LGBTQI people, above all to men they see as effeminate.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "DZA-010",
+   "date": "Jan 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The trade ministry runs a campaign to seize rainbow-coloured goods.",
+   "who": "Government or officials",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "DZA-011",
+   "date": "2 May 2023",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "A lawyer reports that police in Algiers first react with confusion to the identity card of a trans tenant, but then follow up her harassment complaint.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "DZA-012",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A television channel is suspended for a scene with a same-sex wedding.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "DZA-013",
+   "date": "Aug 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Imane Khelif wins Olympic gold after a campaign of false claims about her sex.",
+   "sources": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "DZA-014",
+   "date": "24 Apr 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Member of parliament Fouzi Benamar demands a law against trans people. He tells the chamber that a man who wants to look like a woman \"must be executed\".",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "DZA-015",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Human Rights Watch records that same-sex relations still carry up to two years in prison under article 338 of the penal code.",
+   "sources": [
+    15
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "14 Aug 2009",
+    "place": "Algiers",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2009/08/14/name-unknown_algiers-algeria_158e7fd0"
+   },
+   {
+    "date": "7 Sep 2009",
+    "place": "Algiers",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2009/09/07/name-unknown_algiers-algeria_17a33394"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "13/100 overall, 7 legal, 19 public opinion",
+  "Freedom in the World 2026": "31/100, Not Free",
+  "Global Acceptance Index 2017–2020": "4.28 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/algeria",
+   "title": "Equaldex: Algeria",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/algeria",
+   "title": "World Report 2018: Algeria",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/algeria/",
+   "title": "2016 Country Report on Human Rights Practices: Algeria",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.tsa-algerie.com/pervers-homosexuels-traitres-les-propos-surrealistes-du-ministre-de-linterieur/",
+   "title": "« Pervers, homosexuels, traîtres… » : les propos surréalistes du ministre de l'Intérieur",
+   "publisher": "TSA Algérie",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Algeria",
+   "title": "LGBTQ rights in Algeria",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2020/10/15/algeria-sentences-44-arrested-at-gay-wedding/",
+   "title": "Algeria sentences 44 arrested at ‘gay wedding’",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/algeria/",
+   "title": "2021 Country Report on Human Rights Practices: Algeria",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2023/01/11/algeria-pride-flags/",
+   "title": "Algerian authorities launch pathetic anti-rainbow campaign in bid to ban Pride flags",
+   "publisher": "PinkNews",
+   "date": "2023-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458818",
+   "title": "Response to information request DZA200464.E: Algeria: Treatment of persons based on their sexual orientation, gender identity and expression, and sex characteristics (SOG",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2023-05-19",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2025/03/20/algerian-female-boxer-imane-khelif-donald-trump/",
+   "title": "Olympic gold medal-winning boxer Imane Khelif hits back at Donald Trump: ‘I’m not intimidated’",
+   "publisher": "PinkNews",
+   "date": "2025-03-20",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2026/12/11/imane-khelif-gender-row/",
+   "title": "Imane Khelif says she ‘always’ thought about quitting boxing after Olympic gender row",
+   "publisher": "PinkNews",
+   "date": "2026-12-11",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.dw.com/en/algeria-condemns-baseless-imane-khelif-medical-leak/a-70692314",
+   "title": "Algeria condemns 'baseless' Imane Khelif medical leak",
+   "publisher": "dw.com",
+   "date": "2024-11-07",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24042025&id=1f3ffa27-6224-4b63-aa7b-e19c20b2c7b0",
+   "title": "An Algerian MP calls for the execution of child rapists and transsexuals in the country.",
+   "publisher": "Al Shorouk",
+   "date": "2025-04-24",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/algeria",
+   "title": "World Report 2026: Algeria",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://database.ilga.org/algeria-lgbti",
+   "title": "ILGA World Database: Algeria",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/algeria/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

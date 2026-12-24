@@ -1,0 +1,27 @@
+---
+import type { ComponentProps } from 'astro/types';
+import SourceText from './SourceText.astro';
+
+type Source = ComponentProps<typeof SourceText> & { n?: number };
+
+interface Props {
+  sources: Source[];
+}
+
+const { sources } = Astro.props;
+---
+
+<ol class="srcs">
+  {sources.map(({ n, ...source }) => (
+    <li value={n}>
+      {n && (
+        <a class="no" href={`#source-${n}`} title="See this source in the full list">
+          {n}
+        </a>
+      )}
+      <div>
+        <SourceText {...source} />
+      </div>
+    </li>
+  ))}
+</ol>

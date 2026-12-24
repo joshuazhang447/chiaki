@@ -1,0 +1,124 @@
+{
+ "entries": 5,
+ "years": "2008 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex relations are punished with up to 14 years in prison. There is no recognition or protection for trans people and hardly any public debate.",
+ "life": "Very little is documented. Church influence is strong and people rely on staying unnoticed.",
+ "events": [
+  {
+   "id": "SLB-001",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Law Reform Commission suggests ending the ban on gay sex. Public opposition stops it.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SLB-002",
+   "date": "2011",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The country's position at the UN is inconsistent on violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SLB-003",
+   "date": "6 Apr 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans athletes may only compete at the Pacific Games if each sport allows it.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SLB-004",
+   "date": "30 Jan 2024",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "The education minister announces a \"peace curriculum\" meant to respect pupils' sexuality. Sex between people of the same sex remains a crime.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SLB-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No procedure to change a gender marker exists.",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "22/100 overall, 22 legal, no data public opinion",
+  "Freedom in the World 2026": "74/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Solomon_Islands",
+   "title": "LGBTQ rights in Solomon Islands",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://pina.com.fj/2023/04/03/we-dont-make-the-rules-pacific-transgender-athletes-can-only-compete-at-sol2023-if-governing-bodies-allow/",
+   "title": "Pacific transgender athletes can only compete at Sol2023 if governing bodies allow | PINA",
+   "publisher": "Pacific Islands News Association",
+   "date": "2023-04-06",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.solomonstarnews.com/lgbt-tolerant-syllabus-coming/",
+   "title": "LGBT-TOLERANT SYLLABUS COMING",
+   "publisher": "Solomon Star News",
+   "date": "2024-01-30",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/solomon-islands",
+   "title": "Equaldex: Solomon Islands",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://database.ilga.org/solomon-islands-lgbti",
+   "title": "ILGA World Database: Solomon Islands",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/solomon-islands/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

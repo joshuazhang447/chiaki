@@ -1,0 +1,87 @@
+[
+  {
+    "name": "ILGA World Database",
+    "holds": "Legal gender recognition, criminalisation and limits on expression, by country",
+    "url": "https://database.ilga.org/"
+  },
+  {
+    "name": "Equaldex",
+    "holds": "Legal status by topic with dates and original sources, Equality Index, index of opinion surveys",
+    "url": "https://www.equaldex.com/equality-index"
+  },
+  {
+    "name": "TGEU Trans Rights Index and Map 2026",
+    "holds": "32 indicators for Europe and Central Asia",
+    "url": "https://transrightsmap.tgeu.org/"
+  },
+  {
+    "name": "TGEU Trans Murder Monitoring 2026",
+    "holds": "Global count of killings",
+    "url": "https://tgeu.org/trans-murder-monitoring-2026-shows-that-every-32-hours-a-trans-person-was-murdered/"
+  },
+  {
+    "name": "Freedom in the World 2026",
+    "holds": "Political rights and civil liberties",
+    "url": "https://freedomhouse.org/countries/freedom-world/scores"
+  },
+  {
+    "name": "Global Acceptance Index, Williams Institute",
+    "holds": "Social acceptance of LGBTI people, 175 places",
+    "url": "https://williamsinstitute.law.ucla.edu/publications/global-acceptance-index-lgbt/"
+  },
+  {
+    "name": "World Report 2026, Human Rights Watch",
+    "holds": "Country chapters",
+    "url": "https://www.hrw.org/world-report/2026"
+  },
+  {
+    "name": "ILGA-Europe annual reviews",
+    "holds": "Events in Europe and Central Asia, year by year",
+    "url": "https://www.ilga-europe.org/report/annual-review-2026/"
+  },
+  {
+    "name": "US State Department human rights reports",
+    "holds": "Reports for 2016 to 2023 on every country except the United States",
+    "url": "https://2021-2025.state.gov/reports-bureau-of-democracy-human-rights-and-labor/country-reports-on-human-rights-practices/"
+  },
+  {
+    "name": "UK Home Office country notes",
+    "holds": "Evidence on sexual orientation and gender identity in 17 countries",
+    "url": "https://www.gov.uk/government/collections/country-policy-and-information-notes"
+  },
+  {
+    "name": "Remembering Our Dead",
+    "holds": "Records of killings and other deaths of trans people",
+    "url": "https://tdor.translivesmatter.info/"
+  },
+  {
+    "name": "Movement Advancement Project",
+    "holds": "US state policy tallies",
+    "url": "https://www.lgbtmap.org/equality-maps"
+  },
+  {
+    "name": "Erin in the Morning",
+    "holds": "US state risk map",
+    "url": "https://www.erininthemorning.com/p/anti-trans-national-legal-risk-assessment-bb2"
+  },
+  {
+    "name": "Erasing 76 Crimes",
+    "holds": "News from countries that criminalise",
+    "url": "https://76crimes.com/"
+  },
+  {
+    "name": "Global Voices",
+    "holds": "Local reporting in many languages",
+    "url": "https://globalvoices.org/"
+  },
+  {
+    "name": "Washington Blade",
+    "holds": "International LGBTQ news",
+    "url": "https://www.washingtonblade.com/"
+  },
+  {
+    "name": "PinkNews",
+    "holds": "LGBTQ news",
+    "url": "https://www.thepinknews.com/"
+  }
+]

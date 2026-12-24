@@ -1,0 +1,70 @@
+---
+import findings from '../data/findings.json';
+import { RESEARCH, TOTALS } from '../data/site.ts';
+import Evidence from './Evidence.astro';
+import Courts from './findings/Courts.astro';
+import Documents from './findings/Documents.astro';
+import Iceland from './findings/Iceland.astro';
+import Leaders from './findings/Leaders.astro';
+import Murder from './findings/Murder.astro';
+import WestAfrica from './findings/WestAfrica.astro';
+
+const pictures: Record<string, typeof Courts> = {
+  documents: Documents,
+  courts: Courts,
+  'west-africa': WestAfrica,
+  leaders: Leaders,
+  murder: Murder,
+  iceland: Iceland,
+};
+const totals: [number, string][] = [
+  [TOTALS.events, 'events'],
+  [TOTALS.killings, 'recorded killings'],
+  [TOTALS.sources, 'sources'],
+];
+const typeset = (text: string) => text.replaceAll("'", '’');
+
+const ORDER = 'documents leaders crime courts west-africa murder iceland'.split(' ');
+const sorted = ORDER.flatMap((id) => findings.filter((finding) => finding.id === id));
+
+const items = sorted.map(({ id, lead, text, sources }) => {
+  const [, start, number, unit] = lead.match(/^(.*?)(?:(\d+) (countries))?\.$/) ?? [];
+  return { id, lead, text, sources, start, number, unit, Picture: pictures[id] };
+});
+---
+
+<section id="findings">
+  <div class="t">
+    <h2>What stands out</h2>
+    <div>
+      <ul class="totals">
+        {totals.map(([value, name]) => (
+          <li>
+            <b>{value.toLocaleString('en-US')}</b> {name}
+          </li>
+        ))}
+      </ul>
+      <p>{RESEARCH}</p>
+    </div>
+  </div>
+  <div class="findings">
+    {items.map(({ id, lead, text, sources, start, number, unit, Picture }) => (
+      <article data-finding={id} data-title={lead} data-text={text}>
+        <div class="say">
+          <h3>
+            {start}
+            {number && (
+              <span>
+                <b>{number}</b> {unit}
+              </span>
+            )}
+          </h3>
+          {id !== 'murder' && <p class="txt">{typeset(text)}</p>}
+          {id === 'murder' && <Picture />}
+          <Evidence sources={sources} />
+        </div>
+        {Picture && id !== 'murder' && <Picture />}
+      </article>
+    ))}
+  </div>
+</section>

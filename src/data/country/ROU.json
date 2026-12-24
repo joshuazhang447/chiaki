@@ -1,0 +1,388 @@
+{
+ "entries": 15,
+ "years": "1996 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (4), court (1).",
+ "note": "",
+ "few": "",
+ "law": "The European Court of Human Rights condemned Romania in 2021 for its unclear rules, and courts still ask for surgery. EU law is forcing change: in 2026 a Romanian court ordered a new birth certificate for Arian Mirzarafie-Ahi, who had transitioned in the United Kingdom.",
+ "life": "Romania appeared in the trans murder statistics for the first time in 2026. Church influence is strong and politicians mock the topic.",
+ "events": [
+  {
+   "id": "ROU-001",
+   "date": "16 Oct 1996",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A civil status law allows a change of sex after court approval.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ROU-002",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Bucharest discriminate against a trans woman who wants to report a violent neighbour, a rights group says.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ROU-003",
+   "date": "Jun 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Parliament bans gender identity from education. The Constitutional Court strikes the ban down in December.",
+   "who": "Court",
+   "sources": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ROU-004",
+   "date": "Jul 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Antonella Lerca, a Roma trans woman, runs for local office in Bucharest.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ROU-005",
+   "date": "Dec 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police pull a Roma trans woman off a bus and handcuff her. She reports beatings, threats and humiliating photos.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ROU-006",
+   "date": "19 Jan 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "X and Y v. Romania: the European Court rules against forcing surgery.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ROU-007",
+   "date": "Oct 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police officers are under criminal investigation for the abuse of a trans woman.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ROU-008",
+   "date": "Nov 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The first study of trans, non-binary and intersex workers finds that more than half had to borrow money for food and basic needs in the past year.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ROU-009",
+   "date": "4 Oct 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The EU's top court says Romania must recognise a gender change obtained in another member state.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ROU-010",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans voters report that polling stations refused them because their papers did not match their looks. A group asks for new rules.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ROU-011",
+   "date": "Jun 2025",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "About 31,000 people march at Bucharest Pride.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ROU-012",
+   "date": "Jul 2025",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "Oradea Pride takes place although the city tries to ban it again.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ROU-013",
+   "date": "9 Apr 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Romanian courts finally apply the EU ruling for Arian Mirzarafie-Ahi and order a new birth certificate.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "ROU-014",
+   "date": "22 Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group ACCEPT asks military prosecutors to investigate the beating of a French trans woman at police station 27 in Bucharest in June.",
+   "who": "Police or state forces",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "ROU-015",
+   "date": "11 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "TMM records a murder of a trans person in Romania for the first time.",
+   "sources": [
+    16
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 1996. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "46/100 overall, 60 legal, 33 public opinion",
+  "Freedom in the World 2026": "83/100, Free",
+  "Global Acceptance Index 2017–2020": "4.10 out of 10",
+  "Trans Rights Index 2026": "2 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of transgender discrimination",
+   "year": 2023,
+   "answers": [
+    [
+     "a great deal/fair amount",
+     59
+    ],
+    [
+     "not much/not at all",
+     20
+    ]
+   ]
+  },
+  {
+   "asked": "Support for transgender discrimination protection",
+   "year": 2023,
+   "answers": [
+    [
+     "disagree",
+     25
+    ],
+    [
+     "agree",
+     67
+    ]
+   ]
+  },
+  {
+   "asked": "Support for teens’ access to gender-affirming care",
+   "year": 2023,
+   "answers": [
+    [
+     "disagree",
+     30
+    ],
+    [
+     "agree",
+     55
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/romania",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.ecpi.ro/persoane-trans-in-romania-recunoasterea-juridica-a-identitatii-de-gen/",
+   "title": "Persoane trans în România: Recunoașterea juridică a identității de gen",
+   "publisher": "ecpi.ro",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/romania-lgbti",
+   "title": "ILGA World Database: Romania",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/romania/",
+   "title": "2017 Country Report on Human Rights Practices: Romania",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2020/06/26/romania-trans-promotion-gender-identity-banned-schools-klaus-iohannis/",
+   "title": "It will soon be illegal to even discuss being trans in Romanian schools",
+   "publisher": "PinkNews",
+   "date": "2020-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Romania",
+   "title": "LGBTQ rights in Romania",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/romania",
+   "title": "Equaldex: Romania",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2020/07/20/first-ever-trans-woman-to-run-for-office-in-romania-vows-to-make-life-better-for-women-sex-workers-and-the-roma-community/",
+   "title": "First-ever trans woman to run for office in Romania vows to make life better for women, sex workers and the Roma community",
+   "publisher": "PinkNews",
+   "date": "2020-07-20",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=118",
+   "title": "Annual Review 2022: Romania, p. 118 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2021/01/19/romania-european-court-human-rights-guilty-refuse-recognise-trans-men-identity-surgery/",
+   "title": "Romania found guilty in European Court of Human Rights for refusing to recognise trans men without surgery",
+   "publisher": "PinkNews",
+   "date": "2021-01-19",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/romania/",
+   "title": "2021 Country Report on Human Rights Practices: Romania",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2024/10/04/eu-member-states-must-recognise-gender-identity-changes-top-court-rules/",
+   "title": "EU member states must recognise gender identity changes, top court rules",
+   "publisher": "PinkNews",
+   "date": "2024-10-04",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=119",
+   "title": "Annual Review 2025: Romania, p. 119 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Romania.pdf",
+   "title": "Annual Review 2026: Romania",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://tgeu.org/victory-at-last-romanian-courts-finally-implement-mirin-case/",
+   "title": "Victory at last! Romanian courts finally implement Mirin case",
+   "publisher": "TGEU",
+   "date": "2026-04-09",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.digi24.ro/stiri/actualitate/social/asociatia-accept-acuza-ca-o-femeie-trans-din-franta-a-fost-agresata-intr-o-sectie-de-politie-din-bucuresti-a-sesizat-parchetul-militar-3872011",
+   "title": "The ACCEPT Association alleges that a trans woman from France was assaulted in a police station in Bucharest. The reaction of the Bucharest Police",
+   "publisher": "Digi24",
+   "date": "2026-07-22",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tgeu.org/trans-murder-monitoring-2026-shows-that-every-32-hours-a-trans-person-was-murdered/",
+   "title": "Trans Murder Monitoring 2026",
+   "publisher": "TGEU",
+   "date": "2026-11-11",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/romania/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 14,
+   "to": 12,
+   "text": "two trans women report abuse by police."
+  },
+  {
+   "part": 7,
+   "from": 15,
+   "to": 13,
+   "text": "new reports of violence by police and others."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     2
+    ]
+   ],
+   "text": "No index covers this place."
+  }
+ ]
+}

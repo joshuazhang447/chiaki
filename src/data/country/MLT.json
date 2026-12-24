@@ -1,0 +1,276 @@
+{
+ "entries": 11,
+ "years": "2006 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Malta was the first country in Europe to protect gender identity in its constitution and, in 2015, to combine self-declaration, bodily integrity and free care in one law. It met 28 of 32 criteria in TGEU's 2026 index.",
+ "life": "The change in attitudes since 2010 has been fast. The community is small and services are concentrated in one clinic.",
+ "events": [
+  {
+   "id": "MLT-001",
+   "date": "Sep 2006",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Joanne Cassar is refused permission to marry. Her case lasts seven years and leads to a change in marriage law.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MLT-002",
+   "date": "Jun 2012",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Hate-crime law covers gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MLT-003",
+   "date": "14 Apr 2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The constitution bans discrimination by gender identity, a European first.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "MLT-004",
+   "date": "1 Apr 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Identity Act introduces self-declaration by affidavit.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "MLT-005",
+   "date": "Dec 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Malta becomes the first EU country to ban conversion practices.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MLT-006",
+   "date": "Sep 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "An X marker is offered on passports and ID cards.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MLT-007",
+   "date": "Nov 2018",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A free gender wellbeing clinic opens in the public health service.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MLT-008",
+   "date": "27 Jun 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament debates a bill on X markers and rights of non-binary people.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MLT-009",
+   "date": "30 Jul 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The European Court of Human Rights examines the case of a trans asylum seeker held in Malta since April 2023 and ordered to return to Bangladesh.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MLT-010",
+   "date": "5 Mar 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court acquits three people in the first case about advertising conversion practices.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MLT-011",
+   "date": "26 May 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Malta ranks second in the Trans Rights Index.",
+   "sources": [
+    11,
+    12
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2015. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "80/100 overall, 100 legal, 61 public opinion",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Freedom in the World 2026": "88/100, Free",
+  "Global Acceptance Index 2017–2020": "8.01 out of 10",
+  "Trans Rights Index 2026": "28 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     42
+    ],
+    [
+     "rare",
+     46
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/malta",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malta",
+   "title": "LGBTQ rights in Malta",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://www.parlament.mt/file.aspx?f=23445",
+   "title": "ATT Nru. VIII tal-2012",
+   "publisher": "parlament.mt",
+   "archive": "https://web.archive.org/web/20150419163202/http://parlament.mt/file.aspx?f=23445",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "http://www.parlament.mt/billdetails?bid=442&l=1&legcat=13",
+   "title": "Parlament Ta' Malta",
+   "publisher": "parlament.mt",
+   "archive": "https://web.archive.org/web/20160304191351/http://www.parlament.mt/billdetails?bid=442&l=1&legcat=13",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "http://www.maltatoday.com.mt/news/national/38027/transgender_europe_applauds_malta_for_naming_gender_identity",
+   "title": "Transgender Europe applauds Malta for naming gender identity",
+   "publisher": "Malta Today",
+   "date": "16 April 2014",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.reuters.com/article/us-gay-rights-malta/surgery-and-sterilization-scrapped-in-maltas-benchmark-lgbti-law-idUSKBN0MS4ZE20150401",
+   "title": "Surgery and sterilization scrapped in maltas benchmark lgbti law idUSKBN0MS4ZE20150401",
+   "publisher": "Reuters",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/malta-lgbti",
+   "title": "ILGA World Database: Malta",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.equaldex.com/region/malta",
+   "title": "Equaldex: Malta",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://timesofmalta.com/article/mps-debate-gender-x-bill.1094451",
+   "title": "MPs debate gender 'X' bill allowing official recognition of non-binary people",
+   "publisher": "Times of Malta",
+   "date": "2024-06-27",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.icj.org/ecthr-icj-and-partners-intervene-in-a-case-against-malta-concerning-a-transgender-asylum-seekers-risk-of-persecution-and-arbitrary-detention/",
+   "title": "ECtHR: ICJ and partners intervene in a case against Malta concerning a transgender asylum seeker’s risk of persecution and arbitrary detention",
+   "publisher": "International Commission of Jurists",
+   "date": "2025-07-30",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.independent.com.mt/articles/2026-03-04/local-news/Court-acquits-Matthew-Grech-and-two-others-over-interview-on-gay-conversion-therapy-6736287717",
+   "title": "Court acquits Matthew Grech and two others over interview on gay conversion therapy",
+   "publisher": "The Malta Independent",
+   "date": "2026-03-05",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2026/05/26/trans-rights-europe-iceland-2026/",
+   "title": "Iceland ranks top in 2026 map of most trans-friendly countries in Europe",
+   "publisher": "PinkNews",
+   "date": "2026-05-26",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://transrightsmap.tgeu.org/",
+   "title": "TGEU Trans Rights Index & Map 2026",
+   "publisher": "TGEU",
+   "date": "2026",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/malta/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Malta.pdf",
+   "title": "Annual Review 2026: Malta",
+   "publisher": "ILGA-Europe",
+   "date": "Feb 2026"
+  }
+ ]
+}

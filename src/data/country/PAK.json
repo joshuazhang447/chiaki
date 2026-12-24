@@ -1,0 +1,1500 @@
+{
+ "entries": 72,
+ "years": "2009 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (12), one or two people (7), police or state forces (5), government or officials (1), court (1), armed group (1), family (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2018 Transgender Persons Act was one of the strongest laws in the world. In May 2023 the Federal Shariat Court struck down its self-identification and inheritance parts, and appeals are still open. ID cards are issued again, but rights sit in a legal grey zone. Sex between men can bring life in prison.",
+ "life": "Khawaja sira communities have deep historical roots and media presence. Shootings and stabbings are constant, above all in Khyber Pakhtunkhwa and Karachi, and few killers are convicted.",
+ "events": [
+  {
+   "id": "PAK-001",
+   "date": "2009",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court orders equal rights and a third gender option on ID cards.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "PAK-002",
+   "date": "2015 to 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least 57 trans women are killed in Khyber Pakhtunkhwa province in this period, a local group reports.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "PAK-003",
+   "date": "May 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Alisha, 23, is shot eight times in Peshawar. She dies in hospital while staff argue about whether she belongs in the men's or the women's ward.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "PAK-004",
+   "date": "Jul 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are raped in Faisalabad.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "PAK-005",
+   "date": "Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is shot three times in Khyber Pakhtunkhwa when she resists kidnapping and rape. A district hospital refuses to admit her and she dies.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "PAK-006",
+   "date": "Nov 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gang of 20 men assaults five trans women in Sialkot.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "PAK-007",
+   "date": "Jun 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Pakistan issues its first passport with a trans gender category.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "PAK-008",
+   "date": "Aug 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gunmen shoot dead a trans woman in Karachi. Two gang rapes of trans women follow in the city in September.",
+   "who": "Group or mob",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "PAK-009",
+   "date": "Dec 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Armed men attack three trans rights activists in Peshawar.",
+   "who": "Group or mob",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "PAK-010",
+   "date": "2018 to 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The government counts 424 complaints of violence against trans people in Punjab in six years. Courts dispose of only 61 cases.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-011",
+   "date": "Jan 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans activists of the group TransAction are attacked within a week in Peshawar.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "PAK-012",
+   "date": "Mar 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Marvia Malik becomes the first trans newsreader. She survives a shooting in 2023.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "PAK-013",
+   "date": "4 May 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Muni is shot dead in Khyber Pakhtunkhwa after a wedding dance because she cannot change a banknote.",
+   "who": "One or two people",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "PAK-014",
+   "date": "May 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes the Transgender Persons (Protection of Rights) Act.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "PAK-015",
+   "date": "25 Jul 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans voters and election observers are blocked from polling stations. All five trans candidates lose.",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "PAK-016",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "TransAction counts 479 attacks on trans women in Khyber Pakhtunkhwa in one year.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "PAK-017",
+   "date": "2019 to 2021",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Project ADAL documents 956 abuses because of gender identity or orientation in three years. Three in four victims are trans, and only 17% of cases reach the authorities.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-018",
+   "date": "13 Apr 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 30-year-old trans person is stabbed to death in Karachi.",
+   "who": "Not stated",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "PAK-019",
+   "date": "Jul 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police find the bodies of two trans women who were tortured to death in Sahiwal, Punjab.",
+   "who": "Not stated",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "PAK-020",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Honey is shot dead in Mansehra district.",
+   "who": "Not stated",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "PAK-021",
+   "date": "2019 to 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Police in Khyber Pakhtunkhwa record 267 cases of violence against trans people in five years. Only one ends in a conviction.",
+   "who": "Court",
+   "sources": [
+    10,
+    19
+   ]
+  },
+  {
+   "id": "PAK-022",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rights groups report that prisons hold trans women with men, who harass them.",
+   "who": "Not stated",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "PAK-023",
+   "date": "Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Musa, a 15-year-old trans boy, is gang-raped and killed in Faisalabad district.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "PAK-024",
+   "date": "12 May 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Rawalpindi police open a protection centre for trans people, with a trans officer on staff.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "PAK-025",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Armed men in Rawalpindi force a group of trans women to strip and rape them at gunpoint. The attack is filmed and shared online.",
+   "who": "Group or mob",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "PAK-026",
+   "date": "9 Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Gul Panra is shot dead in Peshawar and her friend is wounded.",
+   "who": "Not stated",
+   "sources": [
+    22,
+    20
+   ]
+  },
+  {
+   "id": "PAK-027",
+   "date": "11 Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gunmen shoot two trans people in Gujranwala district.",
+   "who": "Not stated",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "PAK-028",
+   "date": "5 Apr 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Armed men break into the home of Mumtaz, a 65-year-old trans person in Karachi, and shoot her dead.",
+   "who": "Group or mob",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "PAK-029",
+   "date": "8 Apr 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 25-year-old trans woman is found burned to death in Lahore.",
+   "who": "Not stated",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "PAK-030",
+   "date": "12 Jul 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A government school for trans students opens in Multan.",
+   "who": "Government or parliament",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "PAK-031",
+   "date": "11 Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police find the body of a trans person in Rawalpindi district.",
+   "who": "Not stated",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "PAK-032",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police strip five trans women in Lahore, tie them to poles in the station and beat them, a rights project reports.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-033",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The census counts 21,774 trans people. Community groups say that the real number is far higher.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-034",
+   "date": "12 Mar 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gunman critically wounds five trans people in Mansehra.",
+   "who": "One or two people",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "PAK-035",
+   "date": "17 Mar 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gunmen on motorcycles fire at a car with trans passengers in Mardan. One dies and one is injured.",
+   "who": "Group or mob",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "PAK-036",
+   "date": "26 Mar 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans people are killed in separate shootings in Peshawar and Mardan.",
+   "who": "Not stated",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "PAK-037",
+   "date": "Jul 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Sindh passes a law that reserves 0.5% of public jobs for trans people.",
+   "who": "Government or parliament",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "PAK-038",
+   "date": "11 Nov 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government bans the film Joyland, a love story between a man and a trans woman. It lifts the ban five days later, but Punjab keeps it.",
+   "who": "Government or officials",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-039",
+   "date": "20 Nov 2022",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Karachi holds the first Sindh Moorat March for trans rights.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-040",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police unit for trans people in Islamabad receives 44 complaints. More than half are about violence or harassment.",
+   "who": "Not stated",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "PAK-041",
+   "date": "Jan 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Sindh reserves at least one seat for trans people on every local council.",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-042",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Sindh High Court refuses permission for a festival with trans performers in Karachi.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-043",
+   "date": "Apr 2023",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The Sindh Human Rights Commission tells police to stop harassing and arresting trans people.",
+   "sources": [
+    27,
+    10,
+    28
+   ]
+  },
+  {
+   "id": "PAK-044",
+   "date": "19 May 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Federal Shariat Court rules that key parts of the 2018 act are against Islam.",
+   "who": "Court",
+   "sources": [
+    29,
+    14
+   ]
+  },
+  {
+   "id": "PAK-045",
+   "date": "28 Sep 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "ID cards are issued again after a pause.",
+   "who": "Government or parliament",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "PAK-046",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans activist says the Pakistani Taliban threaten her, and that four trans people have fled the country because of such threats.",
+   "who": "Armed group",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "PAK-047",
+   "date": "Nov 2023",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Karachi hosts the first Hijra Festival, with trans people from across the country.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-048",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The Human Rights Commission of Pakistan counts nine \"honour\" crimes and eleven cases of sexual violence against trans people in the news.",
+   "who": "Family",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "PAK-049",
+   "date": "8 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Masked men on a motorcycle shoot four trans women in Peshawar. Police take two hours to arrive and taunt the women who called for help.",
+   "who": "Group or mob",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "PAK-050",
+   "date": "9 Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women protest in Peshawar against gangs that kidnap them for ransom. They say that attackers often go unpunished.",
+   "who": "Group or mob",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-051",
+   "date": "Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The International Commission of Jurists records at least 45 murders of trans people in Punjab and Khyber Pakhtunkhwa from August 2019 to March 2024. Most killers have not been brought to justice.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-052",
+   "date": "22 Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans women are killed at home in Mardan.",
+   "who": "Not stated",
+   "sources": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "PAK-053",
+   "date": "22 Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A campaign group says that 122 trans people have been killed in Khyber Pakhtunkhwa since 2009 and that nobody has been convicted.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-054",
+   "date": "30 Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans performer Dolphin Ayan of Peshawar tells police that a man forced her to make an intimate video, which is now spread online.",
+   "who": "One or two people",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "PAK-055",
+   "date": "Oct 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Amnesty International reports on a bill by Jamaat-e-Islami members. It would demand medical examinations, delete the word \"transgender\" from the law and make transition care a crime.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-056",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least seven trans women are killed in Khyber Pakhtunkhwa during the year.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "PAK-057",
+   "date": "8 Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gunmen shoot dead trans woman Asady at her home in Peshawar. Local groups count her as the eighth trans victim in the province that year.",
+   "who": "Group or mob",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "PAK-058",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Lahore open a case against 50 to 60 people over a private LGBT party and arrest two trans people. A magistrate later dismisses the case because there is no evidence.",
+   "who": "Police or state forces",
+   "sources": [
+    10,
+    38
+   ]
+  },
+  {
+   "id": "PAK-059",
+   "date": "11 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five trans people are among 226 people arrested in a night raid on a music show in Swabi district.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAK-060",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are shot dead in Karachi.",
+   "who": "Not stated",
+   "sources": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "PAK-061",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A committee of elders in Swabi decides to expel all trans people from the district. Activists say that police support the campaign.",
+   "who": "Group or mob",
+   "sources": [
+    41,
+    10
+   ]
+  },
+  {
+   "id": "PAK-062",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man stabs trans woman Nadira at Sea View beach in Karachi because she rejects him. She needs 35 stitches.",
+   "who": "One or two people",
+   "sources": [
+    42
+   ]
+  },
+  {
+   "id": "PAK-063",
+   "date": "15 Oct 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans people in Khyber Pakhtunkhwa accuse police of driving them out of their homes.",
+   "who": "Police or state forces",
+   "sources": [
+    43
+   ]
+  },
+  {
+   "id": "PAK-064",
+   "date": "30 Dec 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gunmen shoot dead a trans woman known as Bijli in Peshawar.",
+   "who": "Group or mob",
+   "sources": [
+    44
+   ]
+  },
+  {
+   "id": "PAK-065",
+   "date": "19 Jan 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gunmen attack the Karachi home of activists Bindiya Rana and Zehrish Khanzadi.",
+   "who": "Group or mob",
+   "sources": [
+    45
+   ]
+  },
+  {
+   "id": "PAK-066",
+   "date": "26 May 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Three years after the Shariat Court ruling, the Supreme Court has still not decided the appeal. Trans people live in legal limbo.",
+   "who": "Court",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "PAK-067",
+   "date": "17 Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gunman in Peshawar shoots dead Mishi, a trans person, and wounds her friend Tara after they went to collect a phone and money.",
+   "who": "One or two people",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "id": "PAK-068",
+   "date": "15 Aug 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Trans man Rajab Ali finishes a mosque in Okara and is harassed when he prays there.",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "PAK-069",
+   "date": "26 Sep 2026",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "Police in Khyber Pakhtunkhwa agree to open help desks for trans people after a rise in killings and attacks.",
+   "sources": [
+    49
+   ]
+  },
+  {
+   "id": "PAK-070",
+   "date": "20 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid a fair in Sahiwal and arrest 22 people, among them trans dancers, for \"obscene dances\".",
+   "who": "Police or state forces",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "PAK-071",
+   "date": "28 Oct 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Zoya, a young trans person who used to work at a police service centre, is beaten to death in Bahawalnagar. Police arrest two suspects.",
+   "who": "One or two people",
+   "sources": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "PAK-072",
+   "date": "12 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Komal, a trans person, is shot dead by a man on a motorcycle in Faisalabad while waiting for a rickshaw with her mother. Protesters block the road.",
+   "who": "One or two people",
+   "sources": [
+    53
+   ]
+  }
+ ],
+ "killings": {
+  "total": 134,
+  "since": "January 2025",
+  "byYear": [
+   [
+    2010,
+    3
+   ],
+   [
+    2011,
+    5
+   ],
+   [
+    2012,
+    4
+   ],
+   [
+    2014,
+    1
+   ],
+   [
+    2015,
+    2
+   ],
+   [
+    2016,
+    5
+   ],
+   [
+    2017,
+    7
+   ],
+   [
+    2018,
+    6
+   ],
+   [
+    2019,
+    10
+   ],
+   [
+    2020,
+    10
+   ],
+   [
+    2021,
+    18
+   ],
+   [
+    2022,
+    16
+   ],
+   [
+    2023,
+    9
+   ],
+   [
+    2024,
+    10
+   ],
+   [
+    2025,
+    21
+   ],
+   [
+    2026,
+    7
+   ]
+  ],
+  "other": 17,
+  "records": [
+   {
+    "date": "2 Feb 2025",
+    "place": "Bahawalnagar, South Punjab",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/02/chidia-chiriya_bahawalnagar-south-punjab-pakistan_b61f5903"
+   },
+   {
+    "date": "13 Feb 2025",
+    "place": "Charsadda, Khyber Pakhtunkhwa",
+    "how": "shot and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/13/gulalai_charsadda-khyber-pakhtunkhwa-pakistan_d9b2d9a2"
+   },
+   {
+    "date": "9 Mar 2025",
+    "place": "Narowal, Punjab",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/09/saba_narowal-punjab-pakistan_2f53cff8"
+   },
+   {
+    "date": "30 Mar 2025",
+    "place": "Charsadda, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/30/degai_charsadda-khyber-pakhtunkhwa-pakistan_cf6dbd48"
+   },
+   {
+    "date": "2 Apr 2025",
+    "place": "Nowshera, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/02/shagufta_nowshera-khyber-pakhtunkhwa-pakistan_dd4da55d"
+   },
+   {
+    "date": "10 Apr 2025",
+    "place": "Sialkot, Punjab",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/10/bablu-talha_sialkot-punjab-pakistan_93980e0a"
+   },
+   {
+    "date": "18 May 2025",
+    "place": "Lahore, Punjab",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/18/palwasha_lahore-punjab-pakistan_bb6637b6"
+   },
+   {
+    "date": "24 May 2025",
+    "place": "Lahore, Punjab",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/24/wafa_lahore-punjab-pakistan_a043019f"
+   },
+   {
+    "date": "13 Jun 2025",
+    "place": "Abbottabad, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/13/zaibi-malik_abbottabad-khyber-pakhtunkhwa-pakistan_a7a74edc"
+   },
+   {
+    "date": "2 Jul 2025",
+    "place": "Karachi, Sindh",
+    "how": "tortured and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/02/ali-khan_karachi-sindh-pakistan_5f5e35b6"
+   },
+   {
+    "date": "2 Jul 2025",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/02/titli_peshawar-khyber-pakhtunkhwa-pakistan_b59ac0dc"
+   },
+   {
+    "date": "8 Jul 2025",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/08/asady_peshawar-khyber-pakhtunkhwa-pakistan_affa3d80"
+   },
+   {
+    "date": "10 Aug 2025",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/10/name-unknown_peshawar-khyber-pakhtunkhwa-pakistan_9e5c08ec"
+   },
+   {
+    "date": "13 Aug 2025",
+    "place": "Nowshera, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/13/gouri_nowshera-khyber-pakhtunkhwa-pakistan_5eb2e9db"
+   },
+   {
+    "date": "6 Sep 2025",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/06/sabir_peshawar-khyber-pakhtunkhwa-pakistan_4f325bad"
+   },
+   {
+    "date": "21 Sep 2025",
+    "place": "Karachi, Sindh",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/21/ainee_karachi-sindh-pakistan_51834e09"
+   },
+   {
+    "date": "21 Sep 2025",
+    "place": "Karachi, Sindh",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/21/asma_karachi-sindh-pakistan_0883577e"
+   },
+   {
+    "date": "21 Sep 2025",
+    "place": "Karachi, Sindh",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/21/samina_karachi-sindh-pakistan_50ce2cd5"
+   },
+   {
+    "date": "9 Nov 2025",
+    "place": "Lakki Marwat, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/09/dollar_lakki-marwat-khyber-pakhtunkhwa-pakistan_b4ff6a6b"
+   },
+   {
+    "date": "9 Nov 2025",
+    "place": "Lakki Marwat, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/09/zakir-khan_lakki-marwat-khyber-pakhtunkhwa-pakistan_dae330df"
+   },
+   {
+    "date": "17 Nov 2025",
+    "place": "Nowshera, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/17/khkula_nowshera-khyber-pakhtunkhwa-pakistan_9f33059d"
+   },
+   {
+    "date": "2 Jan 2026",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/02/bijli_peshawar-khyber-pakhtunkhwa-pakistan_54617aab"
+   },
+   {
+    "date": "10 Jan 2026",
+    "place": "Sadiqabad, Punjab",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/10/alia_sadiqabad-punjab-pakistan_7488025b"
+   },
+   {
+    "date": "5 Apr 2026",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/05/sara_peshawar-khyber-pakhtunkhwa-pakistan_8d648bdc"
+   },
+   {
+    "date": "10 May 2026",
+    "place": "Bannu, Khyber Pakhtunkhwa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/10/mastani-dewaani_bannu-khyber-pakhtunkhwa-pakistan_f63e65f3"
+   },
+   {
+    "date": "13 Jul 2026",
+    "place": "Peshawar, Khyber Pakhtunkhwa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/13/meeshi_peshawar-khyber-pakhtunkhwa-pakistan_1edf6b8a"
+   },
+   {
+    "date": "7 Aug 2026",
+    "place": "Ferozwala, Punjab",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/07/mirza-shoukat-baig_ferozwala-punjab-pakistan_9fe0d060"
+   },
+   {
+    "date": "24 Oct 2026",
+    "place": "Bahawalnagar, Punjab",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/24/zoya_bahawalnagar-punjab-pakistan_3d0e4fcd"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: unclear. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Gender identity only",
+  "Hate crime law covers": "Varies by Region",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (up to life in prison as punishment)",
+  "Equality Index": "34/100 overall, 36 legal, 31 public opinion",
+  "Freedom in the World 2026": "32/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.66 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/pakistan-lgbti",
+   "title": "ILGA World Database: Pakistan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Pakistan",
+   "title": "LGBTQ rights in Pakistan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/world-report/2019/country-chapters/pakistan",
+   "title": "World Report 2019: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2017/country-chapters/pakistan",
+   "title": "World Report 2017: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2017",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2016 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2018/05/08/another-transgender-woman-killed-pakistan",
+   "title": "Another Transgender Woman Killed in Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "2018-05-08",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/pakistan",
+   "title": "World Report 2018: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2017 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2017/12/22/pakistan-trans-rights-defenders-attacked-in-peshawar/",
+   "title": "Pakistan: Trans rights defenders attacked in Peshawar",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-12-22",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.gov.uk/government/publications/pakistan-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-or-expression-pakistan-november-2025-accessible",
+   "title": "Country note on gender identity: Pakistan, paragraph 9.5.2",
+   "publisher": "UK Home Office",
+   "date": "November 2025",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2018/01/23/pakistani-trans-activists-under-attack-kidnapped-raped-shot/",
+   "title": "Pakistani trans activists under attack:   kidnapped, raped, shot",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-01-23",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.washingtonblade.com/2023/02/27/pakistans-first-transgender-tv-anchor-escapes-assassination-attempt/",
+   "title": "Pakistan’s first transgender TV anchor escapes assassination attempt",
+   "publisher": "Washington Blade",
+   "date": "2023-02-27",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2018/05/11/transgender-protection-bill-advances-in-pakistan/",
+   "title": "Transgender protection bill advances in Pakistan",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-05-11",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.equaldex.com/region/pakistan",
+   "title": "Equaldex: Pakistan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2018/08/07/setbacks-for-trans-pakistanis-in-july-election/",
+   "title": "Setbacks for trans Pakistanis in July election",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-08-07",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2018 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2019 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/pakistan",
+   "title": "World Report 2020: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.hrw.org/world-report/2025/country-chapters/pakistan",
+   "title": "World Report 2025: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2025",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/pakistan",
+   "title": "World Report 2021: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2020 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.thenews.com.pk/latest/712365-transgender-woman-gul-panra-shot-dead-friend-wounded-in-peshawar",
+   "title": "Transgender woman Gul Panra shot dead, friend wounded in Peshawar",
+   "publisher": "thenews.com.pk",
+   "date": "9 September 2020",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2021 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://76crimes.com/2021/07/12/pakistan-opens-school-for-transgender-youths/",
+   "title": "Pakistan opens school for transgender youths",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-07-12",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2022 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2024/07/05/general-country-of-origin-information-report-on-pakistan-july-2024/General+Country+of+Origin+Information+Report+on+Pakistan.pdf",
+   "title": "General Country of Origin Information Report: Pakistan",
+   "publisher": "Dutch Ministry of Foreign Affairs",
+   "date": "2024-07-05",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.hrw.org/news/2023/04/25/pakistans-sindh-province-backs-transgender-rights",
+   "title": "Pakistan’s Sindh Province Backs Transgender Rights",
+   "publisher": "Human Rights Watch",
+   "date": "2023-04-25",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://76crimes.com/2023/05/05/pakistans-sindh-province-is-a-model-for-trans-rights-in-south-asia/",
+   "title": "Pakistan’s Sindh province is a model for trans rights in South Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-05-05",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://76crimes.com/2023/06/02/pakistan-federal-shariat-court-rules-against-landmark-trans-rights-legislation/",
+   "title": "Pakistan: Federal Shariat Court rules against landmark trans rights law",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-06-02",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.washingtonblade.com/2023/09/28/pakistan-resumes-issuing-id-cards-to-transgender-people/",
+   "title": "Pakistan resumes issuing ID cards to transgender people",
+   "publisher": "Washington Blade",
+   "date": "2023-09-28",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/pakistan/",
+   "title": "2023 Country Report on Human Rights Practices: Pakistan",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.euaa.europa.eu/sites/default/files/publications/2024-12/2024_12_EUAA_COI_Report_Pakistan_Country_Focus.pdf",
+   "title": "Country Focus: Pakistan",
+   "publisher": "EUAA",
+   "date": "2024-12",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://voicepk.net/2024/01/targeted-attack-on-four-khawaja-siras-in-peshawar-sparks-outcry-for-justice/",
+   "title": "Targeted attack on four khawaja siras in Peshawar sparks outcry for justice",
+   "publisher": "voicepk.net",
+   "date": "2024-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.thepinknews.com/2024/10/22/trans-women-murder-pakistan/",
+   "title": "Two trans women killed in their home in Pakistan",
+   "publisher": "PinkNews",
+   "date": "2024-10-22",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://76crimes.com/2024/10/29/two-trans-women-stabbed-to-death-at-home-in-northwest-pakistan/",
+   "title": "Two trans women stabbed to death at home in Pakistan",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-10-29",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://english.aaj.tv/news/330386412",
+   "title": "Peshawar transgender Dolphin Ayan’s explicit video posted on social media",
+   "publisher": "Aaj English TV",
+   "date": "2024-10-30",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://voicepk.net/2025/07/trans-woman-killed-in-peshawar-eighth-murder-in-kp-this-year/",
+   "title": "Trans-woman killed in Peshawar; Eighth murder in KP this year",
+   "publisher": "voicepk.net",
+   "date": "2025-07-09",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://www.dawn.com/news/1937306",
+   "title": "NCCIA summons fashion designer Maria B in transperson tirade case",
+   "publisher": "Dawn",
+   "date": "2025-08-26",
+   "test": "blocked"
+  },
+  {
+   "n": 39,
+   "url": "https://www.thepinknews.com/2025/09/22/trans-pakistan-karachi-hate-crime/",
+   "title": "Bodies of three trans women found ‘bullet-riddled’ in Pakistan’s largest city",
+   "publisher": "PinkNews",
+   "date": "2025-09-22",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/pakistan",
+   "title": "World Report 2026: Pakistan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://voicepk.net/2025/09/we-are-not-expendable-transgender-community-resists-expulsion-in-swabi/",
+   "title": "“We are not expendable”: transgender community resists expulsion in Swabi",
+   "publisher": "voicepk.net",
+   "date": "2025-09-16",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.theguardian.com/global-development/2026/jan/27/pakistan-transgender-attacks-killings",
+   "title": "‘She narrowly escaped three bullets’: Pakistan’s trans community shaken by attacks and killings",
+   "publisher": "The Guardian",
+   "date": "2026-01-28",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.thefridaytimes.com/02-Dec-2025/forced-displacement-violence-transgender-community-kp",
+   "title": "Human Rights In Question: Forced Displacement And Violence Against Transgender Community In KP",
+   "publisher": "The Friday Times",
+   "date": "2025-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://voicepk.net/2026/01/trans-person-bijli-killed-in-peshawar/",
+   "title": "Trans person Bijli killed in Peshawar",
+   "publisher": "voicepk.net",
+   "date": "2026-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://76crimes.com/2026/02/03/anti-trans-officials-and-violence-reverse-progress-for-transgender-pakistanis/",
+   "title": "Anti-trans officials and violence reverse progress for transgender Pakistanis",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-02-03",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://www.voj.news/pakistan-transgender-fsc-supreme-court-may-2026/",
+   "title": "Transgender community awaits Supreme Court ruling on 2018 Act three years after Federal Shariat Court struck key provisions",
+   "publisher": "Voice of Journalists",
+   "date": "2026-05-26",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://www.thepinknews.com/2026/07/17/pakistan-shooting-trans-dead-injured/",
+   "title": "Pakistan shooting leaves one trans person dead and another injured",
+   "publisher": "PinkNews",
+   "date": "2026-07-17",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://globalvoices.org/2026/08/15/a-mosque-built-by-a-transgender-person-raises-questions-about-faith-and-belonging-in-pakistan/",
+   "title": "A mosque built by a transgender person raises questions about faith and belonging in Pakistan",
+   "publisher": "Global Voices",
+   "date": "2026-08-15",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://tribune.com.pk/story/2631521/k-p-police-to-establish-dedicated-help-desks-for-transgender-people",
+   "title": "K-P police to establish dedicated help desks for transgender people",
+   "publisher": "The Express Tribune",
+   "date": "2026-09-26",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.dawn.com/news/2038347",
+   "title": "Transpersons among 22 arrested over ‘obscene dances’ in Sahiwal",
+   "publisher": "Dawn",
+   "date": "2026-10-20",
+   "test": "blocked"
+  },
+  {
+   "n": 51,
+   "url": "https://www.thepinknews.com/2026/10/28/pakistan-transgender-killing-2026/",
+   "title": "Two suspects detained after transgender person dies following alleged attack in Pakistan",
+   "publisher": "PinkNews",
+   "date": "2026-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://www.nation.com.pk/27-Oct-2026/police-claim-arrests-transgender-person-s-murder-case",
+   "title": "Police claim arrests in transgender person's murder case",
+   "publisher": "The Nation (Pakistan)",
+   "date": "2026-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 53,
+   "url": "https://www.dawn.com/news/2051031",
+   "title": "Transperson gunned down in Faisalabad",
+   "publisher": "Dawn",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://freedomhouse.org/country/pakistan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "A",
+     9
+    ]
+   ],
+   "text": "The 2018 law is only partly in force after the 2023 Shariat Court ruling."
+  }
+ ]
+}

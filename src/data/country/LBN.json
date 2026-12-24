@@ -1,0 +1,402 @@
+{
+ "entries": 17,
+ "years": "1943 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (4), government or officials (1), group or mob (1), employer or business (1).",
+ "note": "",
+ "few": "",
+ "law": "Lebanon was once the region's most open country. Judges have refused to apply the sodomy law and one appeal court granted recognition in 2016, but cross-dressing is still an offence and state officials and militias have campaigned against LGBTQ people since 2022.",
+ "life": "Community groups run shelters and clinics under attack. In 2026, renewed bombing displaced more than a million people and many trans people were turned away from state shelters.",
+ "events": [
+  {
+   "id": "LBN-001",
+   "date": "1943",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code makes it a crime for men to disguise themselves as women to enter women's spaces.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LBN-002",
+   "date": "26 Jun 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch documents threats, beatings and torture of trans people and other detainees by the police.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LBN-003",
+   "date": "28 Jan 2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Jdeideh dismisses a case against a trans woman, finding no \"unnatural\" act.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "LBN-004",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Nine people, among them trans women, are arrested in Beirut because they are thought to be gay or trans.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LBN-005",
+   "date": "Jan 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Beirut appeal court lets a trans man change his official records.",
+   "who": "Court",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "LBN-006",
+   "date": "May 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Beirut Pride is cancelled after its organiser is arrested.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "LBN-007",
+   "date": "12 Jul 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An appeal court rules that same-sex relations between adults are not illegal.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LBN-008",
+   "date": "30 Mar 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A military court in Beirut clears four members of the armed forces accused of \"sodomy\" and says that the law does not punish it.",
+   "who": "Court",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "LBN-009",
+   "date": "3 Sep 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women tell Human Rights Watch about arrests, cells for men and forced confessions. A Syrian trans woman was held for five months, much of the time underground.",
+   "who": "Police or state forces",
+   "sources": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "LBN-010",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A hospital refuses a trans woman who is spitting blood because she is trans.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "LBN-011",
+   "date": "Jun 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The interior minister bans events that \"promote sexual perversion\".",
+   "who": "Government or officials",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "LBN-012",
+   "date": "23 Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Christian extremist group attacks a drag show in Beirut. Hezbollah's leader has called for violence weeks before.",
+   "who": "Group or mob",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "LBN-013",
+   "date": "Aug 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An appeal court finds that consensual gay sex is not a crime.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "LBN-014",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A minister and a lawmaker present bills with prison of up to three years for \"promoting homosexuality\".",
+   "who": "Government or parliament",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "LBN-015",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A trans woman is thrown out by her family, and then her landlord keeps threatening to evict her.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "LBN-016",
+   "date": "12 Oct 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans and queer people are turned away from wartime shelters.",
+   "who": "Employer or business",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "LBN-017",
+   "date": "16 Nov 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The newspaper AnNahar calls for the end of the anti-homosexuality law on its front page.",
+   "sources": [
+    20,
+    21
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Unclear. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Ambiguous",
+  "Equality Index": "14/100 overall, 13 legal, 15 public opinion",
+  "Freedom in the World 2026": "41/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.63 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/lebanon",
+   "title": "Equaldex: Lebanon",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/news/2013/06/26/lebanon-police-torturing-vulnerable-people",
+   "title": "Lebanon: Police Torturing Vulnerable People",
+   "publisher": "Human Rights Watch",
+   "date": "2013-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/02/03/lebanon-court-gay-sex-is-natural-anti-gay-law-weakens/",
+   "title": "Lebanon court: Gay sex is natural; anti-gay law weakens",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-02-03",
+   "archive": "https://web.archive.org/web/20180919160227/https://76crimes.com/2017/02/03/lebanon-court-gay-sex-is-natural-anti-gay-law-weakens/",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://web.archive.org/web/20170925055319/https://www.gaystarnews.com/article/lebanese-court-throws-out-case-against-transgender-woman-accused-%E2%80%98unnatural-sex%E2%80%99050314/",
+   "title": "Lebanese court throws out case against transgender woman accused ‘unnatural sex’050314",
+   "publisher": "Web archive",
+   "date": "25 September 2017",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/lebanon/",
+   "title": "2018 Country Report on Human Rights Practices: Lebanon",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.aljazeera.com/features/2016/2/6/transgender-ruling-in-lebanon-an-empowering-moment",
+   "title": "Transgender ruling in Lebanon an 'empowering' moment",
+   "publisher": "Al Jazeera",
+   "date": "6 February 2016",
+   "archive": "https://web.archive.org/web/20181202213139/https://www.aljazeera.com/indepth/features/2016/02/transgender-ruling-lebanon-empowering-moment-160206125311413.html",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "http://legal-agenda.com/article.php?id=1386&folder=articles&lang=ar",
+   "title": "تغيير الجنس في حكم قضائي جديد: احترام حق الفرد في تغيير حاله",
+   "publisher": "Legal Agenda",
+   "date": "11 January 2016",
+   "archive": "https://web.archive.org/web/20190319091615/http://www.legal-agenda.com/article.php?id=1386&folder=articles&lang=ar",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.mambaonline.com/2018/05/17/lebanon-pride-cancelled-organiser-arrested/",
+   "title": "Lebanon | Beirut Pride cancelled as organiser arrested",
+   "publisher": "MambaOnline",
+   "date": "2018-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/lebanon/",
+   "title": "2020 Country Report on Human Rights Practices: Lebanon",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.aljazeera.com/news/2019/3/30/lebanon-court-acquits-military-personnel-in-sodomy-case",
+   "title": "Lebanon court ‘acquits military personnel’ in sodomy case",
+   "publisher": "aljazeera.com",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/news/2019/09/03/lebanon-end-systemic-violence-against-transgender-women",
+   "title": "Lebanon: End Systemic Violence Against Transgender Women",
+   "publisher": "Human Rights Watch",
+   "date": "2019-09-03",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2019/09/03/advocates-seek-to-end-anti-trans-violence-in-lebanon/",
+   "title": "Advocates seek to end anti-trans violence in Lebanon",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-09-03",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2019/10/28/lebanon-transwomen-cant-live-here-with-dignity-safely/",
+   "title": "Lebanon: Transwomen can’t live here with dignity, safely",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/lebanon",
+   "title": "World Report 2026: Lebanon",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Lebanon",
+   "title": "LGBTQ rights in Lebanon",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.radiosawa.com/features/2023/08/01/%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AB%D9%84%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86%D8%B3%D9%88%D8%A8-%D8%A7%D9%84%D8%B9%D9%86%D9%81",
+   "title": "نصر الله يطلق معركة على المثليين في لبنان.. ومخاوف من \"منسوب العنف\"",
+   "publisher": "Radio Sawa",
+   "date": "1 August 2023",
+   "archive": "https://web.archive.org/web/20230801002150/https://www.radiosawa.com/features/2023/08/01/%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AB%D9%84%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86%D8%B3%D9%88%D8%A8-%D8%A7%D9%84%D8%B9%D9%86%D9%81",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/lebanon/",
+   "title": "2023 Country Report on Human Rights Practices: Lebanon",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://76crimes.com/2026/10/12/lebanon-queer-shut-out-shelters/",
+   "title": "Lebanon: Queer people shut out of wartime shelters",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-12",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://76crimes.com/2026/11/18/lebanon-arab-newspaper/",
+   "title": "In Lebanon, a major Arab newspaper says gay sex should be legal",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-18",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.washingtonblade.com/2026/11/17/top-lebanese-newspaper-calls-for-decriminalization-of-homosexuality/",
+   "title": "Top Lebanese newspaper calls for decriminalization of homosexuality",
+   "publisher": "Washington Blade",
+   "date": "2026-11-17",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://database.ilga.org/lebanon-lgbti",
+   "title": "ILGA World Database: Lebanon",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 23,
+   "url": "https://freedomhouse.org/country/lebanon/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 28
+}

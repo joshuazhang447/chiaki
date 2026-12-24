@@ -1,0 +1,976 @@
+{
+ "entries": 33,
+ "years": "2012 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (2), group or mob (2), police or state forces (2), in state custody (2).",
+ "note": "",
+ "few": "",
+ "law": "Argentina's 2012 law was the first in the world to base recognition on self-declaration alone, and it also guarantees care. Since 2024 the Milei government has cut programmes, attacked \"gender ideology\" and tried to ban youth care by decree. Courts suspended that decree nationwide in July 2026.",
+ "life": "Social acceptance and trans organising remain strong. Violence is rising: hate-crime monitors reported a 70% increase in the first half of 2025, and TMM recorded the country's highest yearly total of killings in 2026.",
+ "events": [
+  {
+   "id": "ARG-001",
+   "date": "9 May 2012",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Congress passes the Gender Identity Law: self-declared recognition for all ages and transition care in public and private health plans.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ARG-002",
+   "date": "2012",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Killing someone out of hatred of their gender identity carries life imprisonment.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "ARG-003",
+   "date": "Oct 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activist Diana Sacayán is murdered. The later conviction is the first to name the crime as travesticide.",
+   "who": "One or two people",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ARG-004",
+   "date": "18 Jun 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Buenos Aires court gives David Marino life in prison for the murder of Diana Sacayán. A verdict names \"travesticide\" for the first time.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ARG-005",
+   "date": "1 May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three men rape trans man Lucas Gargiulo during a robbery in Tucumán when they notice that he is trans.",
+   "who": "Group or mob",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ARG-006",
+   "date": "Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A national observatory counts 68 hate crimes in six months, among them six killings of trans people.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ARG-007",
+   "date": "Oct 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "An appeal court removes the hate motive from the verdict for the murder of trans activist Diana Sacayán.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ARG-008",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A national law reserves 1% of public sector jobs for travesti and trans people, and decree 476 adds a non-binary option to national ID.",
+   "who": "Government or parliament",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "ARG-009",
+   "date": "18 May 2022",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "The national census asks about gender identity for the first time.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ARG-010",
+   "date": "24 Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Well-known trans activist Alejandra Ironici is found killed in her home in Santa Fe.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ARG-011",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The LGBT federation counts 129 hate crimes, after 120 in 2021. Trans women are the largest group of victims.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ARG-012",
+   "date": "16 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "About 500 people march with candles in La Carlota after the murder of young trans activist Sofía Bravo.",
+   "who": "Not stated",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "ARG-013",
+   "date": "Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans nursing student Sofía Fernández, 39, is killed in a police station in Pilar.",
+   "who": "Police or state forces",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "ARG-014",
+   "date": "3 Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is killed in Burzaco, in the province of Buenos Aires.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "ARG-015",
+   "date": "5 Jul 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A man receives life in prison for the murder of trans woman Cuqui Bonetto in Rincón in 2018.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "ARG-016",
+   "date": "22 Mar 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Santa Fe court gives life in prison for the murder of Alejandra Ironici. For the first time it calls such a killing a transfemicide.",
+   "who": "Court",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "ARG-017",
+   "date": "5 Feb 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "President Milei signs decree 62/2025, which bans hormones and surgery for under-18s.",
+   "sources": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "ARG-018",
+   "date": "10 Apr 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans groups describe a chaotic and desperate situation as public support and jobs disappear.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "ARG-019",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court refuses to restore the hate motive in the Diana Sacayán case.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ARG-020",
+   "date": "May 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man throws stones and bottles at the home of trans activist Claudia Vásquez Haro in La Plata. It is the third attack in eight years.",
+   "who": "One or two people",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "ARG-021",
+   "date": "3 Jun 2025",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Two trans women publish documentation of how the military dictatorship persecuted trans people.",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "ARG-022",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The hate-crimes observatory counts 17 killings and 85 injuries in six months, 70% more than a year earlier.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "ARG-023",
+   "date": "26 Nov 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Fernanda Arias, 34, dies in a police station in Salta three hours after police take her there from a square.",
+   "who": "In state custody",
+   "sources": [
+    26,
+    15
+   ]
+  },
+  {
+   "id": "ARG-024",
+   "date": "8 Apr 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Claudia Gabriela Gómez, 33, dies in Puerto Iguazú from a blow to the head.",
+   "who": "Not stated",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "ARG-025",
+   "date": "9 Jun 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Ten police officers, charged in 2024, go on trial for the murder of Sofía Fernández, a trans woman who died in a police cell.",
+   "who": "Court",
+   "sources": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": "ARG-026",
+   "date": "25 Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police detain three sex workers who hold a candle vigil in Buenos Aires for Rachell, a trans migrant who has just died.",
+   "who": "Police or state forces",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "ARG-027",
+   "date": "21 Jul 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal appeals court suspends decree 62/2025 for the whole country. The Gender Identity Law applies in full again.",
+   "who": "Court",
+   "sources": [
+    31,
+    21
+   ]
+  },
+  {
+   "id": "ARG-028",
+   "date": "1 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of cyclists attacks trans sex workers in a Buenos Aires park and posts the videos online.",
+   "who": "Group or mob",
+   "sources": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "ARG-029",
+   "date": "11 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "TMM records 16 killings in Argentina, the most since monitoring began.",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "ARG-030",
+   "date": "9 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Two parties propose limiting youth transition care in the city of Buenos Aires.",
+   "who": "Government or parliament",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "ARG-031",
+   "date": "15 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "María José López Balderrama, a 53-year-old trans woman held in Cacheuta prison in Mendoza, dies from an electric shock. Prosecutors open an investigation.",
+   "who": "In state custody",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "ARG-032",
+   "date": "17 Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A man is convicted for attacking a trans person with a stone.",
+   "who": "Court",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "ARG-033",
+   "date": "17 Dec 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The lower house of Buenos Aires province approves a pension for trans people over 40 who survived state persecution.",
+   "who": "Government or parliament",
+   "sources": [
+    38
+   ]
+  }
+ ],
+ "killings": {
+  "total": 144,
+  "since": "January 2025",
+  "byYear": [
+   [
+    2000,
+    1
+   ],
+   [
+    2002,
+    1
+   ],
+   [
+    2004,
+    1
+   ],
+   [
+    2005,
+    2
+   ],
+   [
+    2009,
+    3
+   ],
+   [
+    2010,
+    3
+   ],
+   [
+    2011,
+    10
+   ],
+   [
+    2012,
+    1
+   ],
+   [
+    2013,
+    4
+   ],
+   [
+    2014,
+    5
+   ],
+   [
+    2015,
+    6
+   ],
+   [
+    2016,
+    12
+   ],
+   [
+    2017,
+    9
+   ],
+   [
+    2018,
+    8
+   ],
+   [
+    2019,
+    12
+   ],
+   [
+    2020,
+    12
+   ],
+   [
+    2021,
+    11
+   ],
+   [
+    2022,
+    11
+   ],
+   [
+    2023,
+    5
+   ],
+   [
+    2024,
+    11
+   ],
+   [
+    2025,
+    5
+   ],
+   [
+    2026,
+    11
+   ]
+  ],
+  "other": 36,
+  "records": [
+   {
+    "date": "30 Jul 2025",
+    "place": "Merlo, Buenos Aires",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/30/leyla-alejandra-parra_merlo-buenos-aires-argentina_b04d6efb"
+   },
+   {
+    "date": "28 Sep 2025",
+    "place": "Venado Tuerto, Santa Fe",
+    "how": "hit and run",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/28/vanesa-jazmin-quiroga-yuliana-aguilar-torres-yaya_venado-tuerto-santa-fe-argentina_d96e3cc5"
+   },
+   {
+    "date": "15 Oct 2025",
+    "place": "Neuquén",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/15/azul-semenenko_neuquen-argentina_d3fcd198"
+   },
+   {
+    "date": "18 Nov 2025",
+    "place": "Ciudad Evita, Buenos Aires",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/18/treinti_ciudad-evita-buenos-aires-argentina_989a05ef"
+   },
+   {
+    "date": "26 Nov 2025",
+    "place": "Rosario de Lerma, Salta",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/26/daniela-fernanda-arias_rosario-de-lerma-salta-argentina_d54c9fac"
+   },
+   {
+    "date": "20 Jan 2026",
+    "place": "Quilmes Oeste, Buenos Aires",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/20/claudia-priscila-galvan_quilmes-oeste-buenos-aires-argentina_3b46a9a3"
+   },
+   {
+    "date": "8 Apr 2026",
+    "place": "Posadas, Misiones",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/08/claudia-gabriela-gomez-cai_posadas-misiones-argentina_841886a4"
+   },
+   {
+    "date": "15 Apr 2026",
+    "place": "Córdoba",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/15/vica-monteros_cordoba-argentina_1cf4dfd0"
+   },
+   {
+    "date": "22 Apr 2026",
+    "place": "Virrey del Pino, Buenos Aires",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/22/valeria-micaela-benitez_virrey-del-pino-buenos-aires-argentina_978f230c"
+   },
+   {
+    "date": "1 May 2026",
+    "place": "Gualeguay, Entre Rios",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/01/cecilia-cardona_gualeguay-entre-rios-argentina_66289a3a"
+   },
+   {
+    "date": "24 Jun 2026",
+    "place": "Buenos Aires",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/24/lizzy-rachel_buenos-aires-argentina_581cc5c6"
+   },
+   {
+    "date": "26 Jun 2026",
+    "place": "Buenos Aires",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/26/rachell_buenos-aires-argentina_c54be8cb"
+   },
+   {
+    "date": "10 Aug 2026",
+    "place": "Quilmes Oeste, Buenos Aires",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/10/karina-isabela-meliandi_quilmes-oeste-buenos-aires-argentina_392b4395"
+   },
+   {
+    "date": "11 Aug 2026",
+    "place": "Rosario, Santa Fe",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/11/gabriela-denisse-banach_rosario-santa-fe-argentina_595cf87b"
+   },
+   {
+    "date": "13 Aug 2026",
+    "place": "Villa Nueva, Córdoba",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/13/jessica-nunez_villa-nueva-cordoba-argentina_b321947f"
+   },
+   {
+    "date": "26 Sep 2026",
+    "place": "San Ramón de la Nueva Orán, Salta",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/26/cafu_san-ramon-de-la-nueva-oran-salta-argentina_25b5b8fe"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2012. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Varies by Region",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Equality Index": "75/100 overall, 89 legal, 60 public opinion",
+  "Freedom in the World 2026": "85/100, Free",
+  "Global Acceptance Index 2017–2020": "7.07 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     26
+    ],
+    [
+     "support",
+     62
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     30
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     31
+    ],
+    [
+     "support",
+     57
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/argentina",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/195000-199999/197860/norma.htm",
+   "title": "InfoLEG - Ministerio de Economa y Finanzas Pblicas - Argentina",
+   "publisher": "servicios.infoleg.gob.ar",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.washingtonpost.com/world/the_americas/argentina-approves-transgender-rights-id-changes-sex-change-operations-and-hormone-therapy/2012/05/09/gIQAToWAEU_story.html",
+   "title": "Argentina OKs transgender rights: ID changes, sex-change operations and hormone therapy",
+   "publisher": "The Washington Post",
+   "date": "9 May 2012",
+   "archive": "https://web.archive.org/web/20190331071108/https://www.washingtonpost.com/world/the_americas/argentina-approves-transgender-rights-id-changes-sex-change-operations-and-hormone-therapy/2012/05/09/gIQAToWAEU_story.html",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "https://globalvoices.org/2012/05/12/argentina-lawmakers-approve-gender-identity-law/",
+   "title": "Argentina: Lawmakers Approve Gender Identity Law",
+   "publisher": "Global Voices",
+   "date": "2012-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/205000-209999/206018/norma.htm",
+   "title": "CODIGO PENAL Ley 26.791",
+   "publisher": "servicios.infoleg.gob.ar",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm#15",
+   "title": "CODIGO PENAL DE LA NACION ARGENTINA",
+   "publisher": "servicios.infoleg.gob.ar",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://globalvoices.org/2015/10/25/transgender-activists-death-shows-that-argentinas-fight-against-gender-violence-is-far-from-over/",
+   "title": "Transgender Activist's Death Shows That Argentina’s Fight Against Gender Violence Is Far From Over",
+   "publisher": "Global Voices",
+   "date": "2015-10-25",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://agenciapresentes.org/2025/04/04/la-corte-desestimo-el-recurso-por-el-travesticidio-de-diana-sacayan-que-implica/",
+   "title": "La Corte desestimó el recurso por el travesticidio de Diana Sacayan: qué implica",
+   "publisher": "Agencia Presentes",
+   "date": "2025-04-04",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/argentina/",
+   "title": "2019 Country Report on Human Rights Practices: Argentina",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thebubble.com/transgender-rights-in-argentina-a-story-of-progress-turbulence-and-contradictions/",
+   "title": "Transgender Rights in Argentina: A Story of Progress, Turbulence, and Contradictions",
+   "publisher": "The Bubble",
+   "date": "June 27, 2018",
+   "archive": "https://web.archive.org/web/20200531204004/https://www.thebubble.com/transgender-rights-in-argentina-a-story-of-progress-turbulence-and-contradictions/",
+   "test": "gone"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ambito.com/politica/dni/alberto-fernandez-pondra-marcha-el-personas-no-binarias-n5228351",
+   "title": "Alberto Fernández pondrá en marcha el DNI para personas no binarias",
+   "publisher": "Ámbito Financiero",
+   "date": "20 July 2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://globalvoices.org/2022/05/04/argentinas-census-to-include-questions-on-gender-identity-and-ethnicity/",
+   "title": "Argentina's census to include questions on gender identity and ethnicity",
+   "publisher": "Global Voices",
+   "date": "2022-05-04",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/argentina/",
+   "title": "2022 Country Report on Human Rights Practices: Argentina",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://agenciapresentes.org/2022/12/27/argentina-2022-las-victorias-lgbt-y-las-deudas-pendientes/",
+   "title": "Argentina 2022: las victorias LGBT+ y las deudas pendientes",
+   "publisher": "Agencia Presentes",
+   "date": "2022-12-27",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://agenciapresentes.org/2023/01/17/cordoba-marcha-de-antorchas-y-un-detenido-por-el-transfemicidio-de-la-joven-sofia-bravo/",
+   "title": "Córdoba: marcha de antorchas y un detenido por el transfemicidio de la joven Sofía Bravo",
+   "publisher": "Agencia Presentes",
+   "date": "2023-01-17",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://agenciapresentes.org/2026/10/11/crimenes-de-odio-lgbt-cuando-es-la-policia-la-que-mata/",
+   "title": "Crímenes de odio LGBT: cuando es la policía la que mata",
+   "publisher": "Agencia Presentes",
+   "date": "2026-10-11",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+   "title": "2023 Country Report on Human Rights Practices: Argentina",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://agenciapresentes.org/2023/07/07/condenaron-a-prision-perpetua-al-transfemicida-de-cuqui-bonetto-en-santa-fe/",
+   "title": "Condenaron a prisión perpetua al transfemicida de Cuqui Bonetto en Santa Fe",
+   "publisher": "Agencia Presentes",
+   "date": "2023-07-07",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://agenciapresentes.org/2024/03/22/condena-historica-en-santa-fe-prision-perpetua-por-el-transfemicidio-de-alejandra-ironici/",
+   "title": "Condena en Santa Fe: prisión perpetua por el transfemicidio de Alejandra Ironici",
+   "publisher": "Agencia Presentes",
+   "date": "2024-03-22",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.washingtonblade.com/2025/02/13/argentine-president-restricts-transgender-minors-access-to-hormone-treatments-surgeries/",
+   "title": "Argentine president restricts transgender minors access to hormone treatments, surgeries",
+   "publisher": "Washington Blade",
+   "date": "2025-02-13",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.thepinknews.com/2025/02/11/javier-milei-trans-healthcare-under-18s/",
+   "title": "Argentina’s right-wing government bans gender-affirming care for under-18s",
+   "publisher": "PinkNews",
+   "date": "2025-02-11",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.lavoz.com.ar/ciudadanos/justicia-suspendio-decreto-impedia-tratamientos-cambio-genero-menores-18-anos_0_vQwAn4vq9T.html",
+   "title": "La Justicia suspendió el decreto que impedía tratamientos de cambio de género a menores de 18 años",
+   "publisher": "lavoz.com.ar",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.washingtonblade.com/2025/04/10/argentinas-transgender-community-confronts-chaotic-desperate-situation/",
+   "title": "Argentina’s transgender community confronts ‘chaotic, desperate’ situation",
+   "publisher": "Washington Blade",
+   "date": "2025-04-10",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://agenciapresentes.org/2025/05/12/atacaron-la-casa-de-la-activista-trans-claudia-vasquez-haro-en-la-plata/",
+   "title": "Atacaron la casa de la activista trans Claudia Vasquez Haro en La Plata",
+   "publisher": "Agencia Presentes",
+   "date": "2025-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.washingtonblade.com/2025/06/03/two-trans-women-document-military-dictatorships-persecution/",
+   "title": "Two trans women document Argentina military dictatorship’s persecution",
+   "publisher": "Washington Blade",
+   "date": "2025-06-03",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/argentina",
+   "title": "World Report 2026: Argentina",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://agenciapresentes.org/2025/12/05/tres-muertes-de-jovenes-lgbt-en-8-dias-involucran-a-policias-de-salta-cordoba-y-buenos-aires/",
+   "title": "Tres muertes de jóvenes LGBT en 8 días involucran a policías de Salta, Córdoba y Buenos Aires",
+   "publisher": "Agencia Presentes",
+   "date": "2025-12-05",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://agenciapresentes.org/2026/04/13/justicia-por-cai-una-mujer-trans-de-33-anos-fue-asesinada-a-golpes-en-misiones-y-marcharon-para-pedir-no-quede-impune/",
+   "title": "Justicia por Caí: una mujer trans de 33 años fue asesinada a golpes en Misiones y marcharon para pedir no quede impune",
+   "publisher": "Agencia Presentes",
+   "date": "2026-04-13",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://agenciapresentes.org/2026/06/09/diez-policias-a-juicio-por-el-travesticidio-de-sofia-fernandez/",
+   "title": "Diez policías a juicio por el travesticidio de Sofía Fernandez",
+   "publisher": "Agencia Presentes",
+   "date": "2026-06-09",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.thepinknews.com/2024/05/22/sofia-fernandez-police-officers-charged-trans-woman-argentina/",
+   "title": "10 police officers charged in connection with killing of trans woman in Argentina",
+   "publisher": "PinkNews",
+   "date": "2024-05-22",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://agenciapresentes.org/2026/06/25/denuncian-detencion-arbitraria-a-georgina-orellano-tras-asamblea-por-muerte-dudosa-de-una-companera-trans/",
+   "title": "Georgina Orellano liberada: la detuvieron tras asamblea por muerte dudosa de una compañera trans",
+   "publisher": "Agencia Presentes",
+   "date": "2026-06-25",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://agenciapresentes.org/2026/07/21/la-justicia-suspendio-el-decreto-de-milei-contra-las-infancias-y-las-adolescencias-trans/",
+   "title": "Vuelve a regir plenamente la Ley de Identidad de Género: la Justicia suspendió el decreto de Milei contra adolescencias trans",
+   "publisher": "Agencia Presentes",
+   "date": "2026-07-21",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://agenciapresentes.org/2026/11/03/como-fue-el-ataque-a-las-trabajadoras-sexuales-trans-en-los-bosques-de-palermo/",
+   "title": "Cómo fue el ataque a las trabajadoras sexuales trans en los Bosques de Palermo",
+   "publisher": "Agencia Presentes",
+   "date": "2026-11-03",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://observador.cr/el-miedo-que-persiste-entre-las-mujeres-trans-de-buenos-aires-luego-del-reciente-ataque-contra-ellas/",
+   "title": "The fear that persists among trans women in Buenos Aires after the recent attack against them",
+   "publisher": "El Observador (Costa Rica)",
+   "date": "2026-12-03",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://tgeu.org/trans-murder-monitoring-2026-shows-that-every-32-hours-a-trans-person-was-murdered/",
+   "title": "Trans Murder Monitoring 2026",
+   "publisher": "TGEU",
+   "date": "2026-11-11",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.lanacion.com.ar/politica/la-libertad-avanza-y-pro-buscan-limitar-el-cambio-de-genero-en-menores-de-edad-en-la-ciudad-nid09122026/",
+   "title": "La Libertad Avanza and Pro seek to limit gender reassignment for minors in the City",
+   "publisher": "La Nación (Argentina)",
+   "date": "2026-12-09",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.losandes.com.ar/policiales/una-mujer-trans-fallecio-la-carcel-cacheuta-al-recibir-una-descarga-electrica-un-ventilador-n6017787",
+   "title": "A trans woman died in Cacheuta prison after receiving an electric shock from a fan.",
+   "publisher": "Los Andes",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.pagina12.com.ar/2026/12/17/condenaron-a-un-hombre-de-rio-tercero-por-agredir-con-una-piedra-a-una-persona-trans/",
+   "title": "A man from Río Tercero was sentenced for attacking a trans person with a stone.",
+   "publisher": "Página 12",
+   "date": "2026-12-17",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://agenciapresentes.org/2026/12/18/reconocer-es-reparar-media-sancion-a-la-pension-para-trans-y-travestis-sobrevivientes-en-provincia-de-buenos-aires/",
+   "title": "Qué es Reconocer es reparar: la pensión para trans y travestis sobrevivientes aprobada por Diputados bonaerenses",
+   "publisher": "Agencia Presentes",
+   "date": "2026-12-18",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://database.ilga.org/argentina-lgbti",
+   "title": "ILGA World Database: Argentina",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 40,
+   "url": "https://www.equaldex.com/region/argentina",
+   "title": "Equaldex: Argentina",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 41,
+   "url": "https://freedomhouse.org/country/argentina/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 42,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Argentina",
+   "title": "LGBTQ rights in Argentina",
+   "publisher": "Wikipedia"
+  },
+  {
+   "n": 43,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_Argentina",
+   "title": "Transgender rights in Argentina",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 13,
+   "to": 11,
+   "text": "ten police officers are on trial for a killing in a police station, and another woman died in one."
+  },
+  {
+   "part": 7,
+   "from": 14,
+   "to": 11,
+   "text": "107 recorded killings since 2016 in a population of about 46 million."
+  }
+ ]
+}

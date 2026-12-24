@@ -1,0 +1,723 @@
+{
+ "entries": 31,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (8), one or two people (4), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2024 \"family values\" law bans legal recognition, transition care and positive depictions of trans people. In 2025 gender identity was deleted from hate-crime and equality law. Foreign-agent and funding laws are closing the groups that helped trans people.",
+ "life": "Model Kesaria Abramidze was murdered the day after the 2024 law passed. Many activists have left the country.",
+ "events": [
+  {
+   "id": "GEO-001",
+   "date": "2008",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "People can change documents after surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GEO-002",
+   "date": "Mar 2012",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament makes hatred of gender identity an aggravating factor in Article 53 of the Criminal Code.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "GEO-003",
+   "date": "17 May 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Thousands of counter-protesters attack about 30 activists who try to mark the day against homophobia and transphobia in Tbilisi.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GEO-004",
+   "date": "2013",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Staff at two Tbilisi clinics mock trans patients who come in after street attacks. Both leave without treatment.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "GEO-005",
+   "date": "May 2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes an anti-discrimination law that covers gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "GEO-006",
+   "date": "10 Nov 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Sabi Beriani is murdered in Tbilisi. A court first acquits the accused man. The Supreme Court later gives him ten years.",
+   "who": "One or two people",
+   "sources": [
+    6,
+    4,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "GEO-007",
+   "date": "Nov 2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A member of parliament for the ruling coalition comments on the murder of a trans woman by saying that LGBTI people \"provoke society\".",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "GEO-008",
+   "date": "13 Jun 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers pour petrol over two trans women, who escape.",
+   "who": "Group or mob",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "GEO-009",
+   "date": "14 Oct 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 32-year-old trans woman is beaten and stabbed in the neck in Tbilisi. She dies in hospital in November.",
+   "who": "One or two people",
+   "sources": [
+    8,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "GEO-010",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The group WISG records almost 20 attacks on trans people during the year.",
+   "sources": [
+    11,
+    13
+   ]
+  },
+  {
+   "id": "GEO-011",
+   "date": "Aug 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Strangers assault three trans women and two activists of the Equality Movement in Batumi.",
+   "who": "Group or mob",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "GEO-012",
+   "date": "28 Jan 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Miranda Pagava is assaulted in Tbilisi. The attacker later only pays a fine for petty hooliganism.",
+   "who": "One or two people",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "GEO-013",
+   "date": "12 Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans women, one of them an activist of WISG, are attacked in central Tbilisi.",
+   "who": "Not stated",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "GEO-014",
+   "date": "Apr 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans women protest because they have lost their income and cannot pay rent. One of them, 19 years old, harms herself at the protest and survives.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "GEO-015",
+   "date": "31 Mar 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Tbilisi registry records a trans woman as female, the first such case.",
+   "who": "Court",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "GEO-016",
+   "date": "30 Apr 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two attackers beat a 17-year-old trans girl and shout transphobic insults.",
+   "who": "Group or mob",
+   "sources": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "GEO-017",
+   "date": "5 Jul 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob attacks the office of Tbilisi Pride and burns rainbow flags.",
+   "who": "Group or mob",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "GEO-018",
+   "date": "31 Oct 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man enters a massage parlour in Tbilisi and stabs two trans women, one of whom dies. Prosecutors say he wanted to kill trans people.",
+   "who": "One or two people",
+   "sources": [
+    19,
+    21
+   ]
+  },
+  {
+   "id": "GEO-019",
+   "date": "May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "About 30 men attack five trans women at their home in Tbilisi.",
+   "who": "Group or mob",
+   "sources": [
+    22,
+    23
+   ]
+  },
+  {
+   "id": "GEO-020",
+   "date": "Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "About 20 men attack trans women on Tamar Mepe Avenue in Tbilisi and injure two people.",
+   "who": "Group or mob",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "GEO-021",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A foreign trans woman is killed in Tbilisi and another trans woman is injured.",
+   "who": "Not stated",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "GEO-022",
+   "date": "1 Dec 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights rules that Georgia violated the rights of three trans men by refusing recognition without surgery.",
+   "who": "Court",
+   "sources": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "GEO-023",
+   "date": "8 Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob storms Tbilisi's Pride festival.",
+   "who": "Group or mob",
+   "weak": "reference",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "GEO-024",
+   "date": "17 Sep 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament passes the law against \"LGBT propaganda\". It bans recognition, medical transition and public events.",
+   "who": "Government or parliament",
+   "sources": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "GEO-025",
+   "date": "18 Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans model Kesaria Abramidze is stabbed to death at home.",
+   "who": "Not stated",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "GEO-026",
+   "date": "Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Nata Talikishvili is hit with a brick and suffers a concussion, a month after the anti-LGBT law passed.",
+   "who": "Not stated",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "GEO-027",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Clinics begin to refuse services to trans people even before the anti-LGBT law takes effect.",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "GEO-028",
+   "date": "16 Apr 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The killer of Kesaria Abramidze is sentenced to life in prison. It is the last case where gender identity is accepted as a hate motive.",
+   "who": "Court",
+   "sources": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "GEO-029",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament removes gender identity from the criminal code, equality law and other legislation.",
+   "who": "Government or parliament",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "GEO-030",
+   "date": "15 Aug 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Dmitry Menyaev, a 21-year-old trans man from Russia, is found dead in Batumi. His family suspects murder.",
+   "who": "Not stated",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "GEO-031",
+   "date": "17 Oct 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The ombudsman's gender equality department is closed.",
+   "who": "Government or parliament",
+   "sources": [
+    35
+   ]
+  }
+ ],
+ "killings": {
+  "total": 4,
+  "other": 2,
+  "records": [
+   {
+    "date": "10 Nov 2014",
+    "place": "Tbilisi",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/11/10/sabi-beriani_tbilisi-georgia_371cd259"
+   },
+   {
+    "date": "14 Oct 2016",
+    "place": "Tbilisi",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/14/zizi-shekiladze_tbilisi-georgia_65e7b9c8"
+   },
+   {
+    "date": "31 Oct 2021",
+    "place": "Tbilisi",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/10/31/a-g_tbilisi-georgia_11dcacba"
+   },
+   {
+    "date": "18 Sep 2024",
+    "place": "Tbilisi",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/09/18/kesaria-abramidze_tbilisi-georgia_8a4ac79c"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Same-sex relations": "Legal",
+  "Equality Index": "30/100 overall, 46 legal, 13 public opinion",
+  "Freedom in the World 2026": "51/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.94 out of 10",
+  "Trans Rights Index 2026": "1 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://iwpr.net/global-voices/georgian-laws-discriminate-transgender-rights",
+   "title": "Georgian Laws Discriminate on Transgender Rights",
+   "publisher": "Institute for War and Peace Reporting",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2013.pdf#page=104",
+   "title": "Annual Review 2013: Georgia, p. 104 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2013",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://web.archive.org/web/20131208201608/http://www.ilga-europe.org/home/guide_europe/country_by_country/georgia/president_of_georgia_signs_anti_discrimination_amendment",
+   "title": "President of georgia signs anti discrimination amendment",
+   "publisher": "Web archive",
+   "date": "8 December 2013",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=74",
+   "title": "Annual Review 2016: Georgia, p. 74 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=76",
+   "title": "Annual Review 2014: Georgia, p. 76 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=78",
+   "title": "Annual Review 2015: Georgia, p. 78 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2015/country-chapters/georgia",
+   "title": "World Report 2015: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2015",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=101",
+   "title": "Annual Review 2017: Georgia, p. 101 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://tdor.translivesmatter.info/reports/2014/11/10/sabi-beriani_tbilisi-georgia_371cd259",
+   "title": "Memorial record: Tbilisi, 2014-11-10",
+   "publisher": "Remembering Our Dead",
+   "date": "2014-11-10",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=100",
+   "title": "Annual Review 2017: Georgia, p. 100 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/georgia/",
+   "title": "2016 Country Report on Human Rights Practices: Georgia",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://tdor.translivesmatter.info/reports/2016/10/14/zizi-shekiladze_tbilisi-georgia_65e7b9c8",
+   "title": "Memorial record: Tbilisi, 2016-10-14",
+   "publisher": "Remembering Our Dead",
+   "date": "2016-10-14",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2017/country-chapters/georgia",
+   "title": "World Report 2017: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2017",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/georgia",
+   "title": "World Report 2018: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=45",
+   "title": "Annual Review 2019: Georgia, p. 45 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=52",
+   "title": "Annual Review 2020: Georgia, p. 52 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/georgia",
+   "title": "World Report 2021: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://agenda.ge/en/news/2021/863",
+   "title": "Georgia registers transgender person as female for first time",
+   "publisher": "agenda.ge",
+   "date": "31 March 2021",
+   "test": "blocked"
+  },
+  {
+   "n": 19,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/georgia/",
+   "title": "2021 Country Report on Human Rights Practices: Georgia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=62",
+   "title": "Annual Review 2022: Georgia, p. 62 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://tdor.translivesmatter.info/reports/2021/10/31/a-g_tbilisi-georgia_11dcacba",
+   "title": "Memorial record: Tbilisi, 2021-10-31",
+   "publisher": "Remembering Our Dead",
+   "date": "2021-10-31",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/georgia/",
+   "title": "2022 Country Report on Human Rights Practices: Georgia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/georgia",
+   "title": "World Report 2023: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/georgia",
+   "title": "World Report 2024: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Georgia_(country)",
+   "title": "LGBTQ rights in Georgia (country)",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.politico.eu/article/georgia-signs-sweeping-anti-lgbtq-bill-into-law/",
+   "title": "Georgia signs sweeping anti-LGBTQ+ bill into law",
+   "publisher": "politico.eu",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.aljazeera.com/amp/news/2024/9/17/georgias-parliament-approves-law-curbing-lgbtq-rights",
+   "title": "Georgia’s parliament approves law curbing LGBTQ rights",
+   "publisher": "aljazeera.com",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.equaldex.com/region/georgia",
+   "title": "Equaldex: Georgia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.bbc.com/news/articles/cy0lnpn019xo.amp",
+   "title": "Trans woman killed in Georgia day after anti-LGBT law passed",
+   "publisher": "BBC",
+   "date": "2024-09-19",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=62",
+   "title": "Annual Review 2025: Georgia, p. 62 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=64",
+   "title": "Annual Review 2025: Georgia, p. 64 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://76crimes.com/2025/04/21/man-gets-life-in-prison-for-killing-trans-model-in-the-nation-of-georgia/",
+   "title": "Man gets life in prison for killing trans model in the nation of Georgia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-04-21",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Georgia.pdf",
+   "title": "Annual Review 2026: Georgia",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://civil.ge/archives/748889",
+   "title": "Family Suspects Murder in Death of 21-Year-Old Trans Man in Batumi",
+   "publisher": "civil.ge",
+   "date": "2026-08-24",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.apsny.ge/politics/1792147516/",
+   "title": "The Georgian Ombudsman's Office is abolishing the Department of Gender Equality.",
+   "publisher": "Apsny",
+   "date": "2026-10-17",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://database.ilga.org/georgia-lgbti",
+   "title": "ILGA World Database: Georgia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 37,
+   "url": "https://freedomhouse.org/country/georgia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 38,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/georgia",
+   "title": "World Report 2026: Georgia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 9,
+   "to": 6,
+   "text": "3 recorded killings since 2016 in a population of about 4 million."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     2
+    ]
+   ],
+   "text": "Gender identity was removed from hate-crime and equality law in 2025."
+  }
+ ]
+}

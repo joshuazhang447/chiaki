@@ -1,0 +1,158 @@
+{
+ "entries": 5,
+ "years": "1995 to 2023",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The 2022 judgment that ended the sodomy law went further than most: it said protection from sex discrimination in the constitution also covers gender identity. Documents still cannot be changed.",
+ "life": "The community is small, and trans women describe heavy social judgment.",
+ "events": [
+  {
+   "id": "ATG-001",
+   "date": "2 Nov 1995",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Sexual Offences Act criminalises same-sex intimacy.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ATG-002",
+   "date": "Oct 2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Antiguan trans activists help found a Caribbean trans network.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ATG-003",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A regional court campaign against Caribbean sodomy laws is announced.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ATG-004",
+   "date": "5 Jul 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Eastern Caribbean Supreme Court strikes down the ban on gay sex and reads gender identity into the constitutional ban on sex discrimination.",
+   "who": "Court",
+   "sources": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ATG-005",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "No law bans discrimination by gender identity, and local groups report that LGBTQI+ people struggle to find work.",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "29 Aug 2018",
+    "place": "Potters Vllage, Antigua",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/29/angel-joseph_potters-vllage-antigua-antigua-and-barbuda_7ae507ee"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "39/100 overall, 60 legal, 17 public opinion",
+  "Freedom in the World 2026": "83/100, Free",
+  "Global Acceptance Index 2017–2020": "3.52 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/antigua-and-barbuda",
+   "title": "Equaldex: Antigua and Barbuda",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2017/10/13/caribbean-trans-activists-form-advocacy-group/",
+   "title": "Caribbean trans activists form advocacy group",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2019/11/01/lawsuits-target-5-caribbean-nations-anti-gay-laws/",
+   "title": "Lawsuits target 5 Caribbean nations’ anti-gay laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-11-01",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2022/07/11/antigua-and-barbuda-high-court-decriminalizes-gay-sex",
+   "title": "Antigua and Barbuda: High Court Decriminalizes Gay Sex",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2022/july/20220707_PS_repeal_law_LGBTI_antigua_barbuda",
+   "title": "UNAIDS welcomes the repeal of laws that criminalise and discriminate against LGBT people in Antigua and Barbuda | UNAIDS",
+   "publisher": "unaids.org",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Antigua_and_Barbuda",
+   "title": "LGBTQ rights in Antigua and Barbuda",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/antigua-and-barbuda/",
+   "title": "2023 Country Report on Human Rights Practices: Antigua and Barbuda",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/antigua-and-barbuda-lgbti",
+   "title": "ILGA World Database: Antigua and Barbuda",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/antigua-and-barbuda/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

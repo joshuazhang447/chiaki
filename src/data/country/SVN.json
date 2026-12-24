@@ -1,0 +1,184 @@
+{
+ "entries": 8,
+ "years": "1991 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The registry accepts a medical certificate and the health ministry confirmed in 2024 that treatment is not required. A promised change of the law did not come in 2025. Discrimination cover is broad.",
+ "life": "Attitudes are among the most positive in the former Yugoslavia. A 2026 study still found that half of trans people had faced suicidal thoughts.",
+ "events": [
+  {
+   "id": "SVN-001",
+   "date": "25 Jun 1991",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "LGBTQ topics have been free of state censorship since independence.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SVN-002",
+   "date": "2005",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The registry act allows a change of sex with a medical certificate.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SVN-003",
+   "date": "17 Feb 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new anti-discrimination law covers gender identity and expression.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SVN-004",
+   "date": "8 Jul 2022",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Constitutional Court opens marriage and adoption to all couples.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SVN-005",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The health ministry confirms that no treatment is needed for recognition.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SVN-006",
+   "date": "Dec 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "No change to the recognition law is made in 2025, despite earlier promises.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SVN-007",
+   "date": "10 Sep 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Ljubljana hosts 200 trans activists at the TGEU council.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SVN-008",
+   "date": "25 Nov 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study reports high levels of distress and transphobia in public places.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2005. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "64/100 overall, 80 legal, 48 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "6.21 out of 10",
+  "Conversion practices": "Not banned",
+  "Trans Rights Index 2026": "18 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     40
+    ],
+    [
+     "rare",
+     47
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/slovenia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/slovenia",
+   "title": "Equaldex: Slovenia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/slovenia-lgbti",
+   "title": "ILGA World Database: Slovenia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Slovenia",
+   "title": "LGBTQ rights in Slovenia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Slovenia.pdf",
+   "title": "Annual Review 2026: Slovenia",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://tgeu.org/200-trans-activists-gather-in-ljubljana-amid-growing-political-backlash-against-trans-rights/",
+   "title": "200 trans activists gather in Ljubljana amid growing political backlash against trans rights",
+   "publisher": "TGEU",
+   "date": "2026-09-10",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.sta.si/3626166/s-samomorilnostjo-se-po-rezultatih-raziskave-sooca-polovica-transspolnih-oseb",
+   "title": "Half of transgender people face suicide, study finds",
+   "publisher": "sta.si",
+   "date": "2026-11-25",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://freedomhouse.org/country/slovenia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

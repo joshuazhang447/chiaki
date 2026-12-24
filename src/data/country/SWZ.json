@@ -1,0 +1,267 @@
+{
+ "entries": 10,
+ "years": "2018 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Sex between men is an unwritten common law crime. The Supreme Court ruled in June 2023 that the refusal to register the group ESGM was unlawful, but the government refused again and the case is back in court. There is no recognition.",
+ "life": "The king and ministers speak against LGBT people. Pride has been held since 2018 and activists are visible.",
+ "events": [
+  {
+   "id": "SWZ-001",
+   "date": "Jun 2018",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The first Pride is held near Mbabane.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SWZ-002",
+   "date": "15 Aug 2019",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Eswatini Sexual and Gender Minorities sues the government over registration.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SWZ-003",
+   "date": "15 Sep 2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government formally rejects registration of Eswatini Sexual and Gender Minorities.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "SWZ-004",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans prisoner reports abuse by other prisoners and by guards.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SWZ-005",
+   "date": "24 Jun 2020",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The group Eswatini Sexual and Gender Minorities goes to court because the registrar says that equality does not cover LGBT people.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SWZ-006",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The High Court supports the refusal to register Eswatini Sexual and Gender Minorities.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SWZ-007",
+   "date": "16 Jun 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court rules unanimously that the refusal to register Eswatini Sexual and Gender Minorities is unlawful. It gives the minister 60 days to decide again.",
+   "who": "Court",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "SWZ-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A study finds that 60 percent of LGBTQI people in Eswatini have experienced violence in their lives.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "SWZ-009",
+   "date": "2 Feb 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The education minister makes threats about LGBTI students.",
+   "who": "Government or officials",
+   "weak": "headline",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "SWZ-010",
+   "date": "30 Jul 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government still refuses to register Eswatini Sexual and Gender Minorities, and the group challenges this in the High Court.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "23/100 overall, 19 legal, 27 public opinion",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "17/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.02 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Eswatini",
+   "title": "LGBTQ rights in Eswatini",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.mambaonline.com/2018/12/10/eswatini-violence-infringes-on-lgbtiq-rights/",
+   "title": "Eswatini: Violence infringes on LGBTIQ rights",
+   "publisher": "MambaOnline",
+   "date": "2018-12-10",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.mambaonline.com/2019/08/15/lgbti-group-sues-eswatini-government/",
+   "title": "LGBTI group sues Eswatini government",
+   "publisher": "MambaOnline",
+   "date": "2019-08-15",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.mambaonline.com/2019/09/15/eswatini-government-officially-rejects-lgbti-group/",
+   "title": "Eswatini government officially rejects LGBTI group",
+   "publisher": "MambaOnline",
+   "date": "2019-09-15",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/eswatini/",
+   "title": "2019 Country Report on Human Rights Practices: Eswatini",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.thepinknews.com/2020/06/24/swaziland-lgbt-group-eswatani-sexual-gender-minorities-high-couty/",
+   "title": "This Swaziland LGBT+ group is fighting for the right to exist in a country that calls gay people ‘satanic’",
+   "publisher": "PinkNews",
+   "date": "2020-06-24",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2023/01/04/2022-world-lgbt-rights-progress-part-3-africa-and-oceania/",
+   "title": "2022 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-04",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.southernafricalitigationcentre.org/supreme-court-of-eswatini-unanimously-finds-registrars-decision-on-lgbtiq-organisation-unconstitutional/",
+   "title": "Supreme Court of Eswatini unanimously finds Registrar’s decision on LGBTIQ+ organisation unconstitutional - Southern Africa Litigation Centre",
+   "publisher": "southernafricalitigationcentre.org",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/eswatini/",
+   "title": "2023 Country Report on Human Rights Practices: Eswatini",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.jurist.org/news/2026/02/rights-group-raises-concerns-over-eswatini-education-ministers-comments-on-lgbti-students/",
+   "title": "Rights group raises concerns over Eswatini Education Minister's comments on LGBTI students",
+   "publisher": "Jurist",
+   "date": "2026-02-02",
+   "test": "blocked"
+  },
+  {
+   "n": 12,
+   "url": "https://www.mambaonline.com/2026/07/30/were-not-asking-for-new-rights-eswatini-lgbtq-rights-group-continues-registration-court-battle/",
+   "title": "“We’re Not Asking for New Rights”: Eswatini LGBTQ+ Rights Group Continues Registration Court Battle",
+   "publisher": "MambaOnline",
+   "date": "2026-07-30",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://database.ilga.org/eswatini-lgbti",
+   "title": "ILGA World Database: Eswatini",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 14,
+   "url": "https://www.equaldex.com/region/swaziland",
+   "title": "Equaldex: Eswatini",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/eswatini/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/eswatini",
+   "title": "World Report 2026: Eswatini",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 9,
+   "to": 8,
+   "text": "60 percent of LGBTQI people have experienced violence."
+  }
+ ],
+ "line": 28
+}

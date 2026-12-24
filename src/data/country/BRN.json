@@ -1,0 +1,162 @@
+{
+ "entries": 5,
+ "years": "2014 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Syariah Penal Code punishes \"posing as the opposite sex\" and provides for death by stoning for sex between men, although a moratorium applies. Transition care and document changes are not allowed.",
+ "life": "People conceal themselves and some have fled to Canada. Hardly any local reporting exists.",
+ "events": [
+  {
+   "id": "BRN-001",
+   "date": "May 2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The first phase of the Syariah Penal Code takes effect and covers cross-dressing.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BRN-002",
+   "date": "11 Mar 2015",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A civil servant is fined 1,000 Brunei dollars for cross-dressing.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BRN-003",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans teenager flees and later asks for asylum in Canada.",
+   "who": "Not stated",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "BRN-004",
+   "date": "3 Apr 2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The full code takes effect with stoning for gay sex. After global protest, the sultan extends a moratorium.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "BRN-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No change in law is recorded.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "4/100 overall, 4 legal, no data public opinion",
+  "Freedom in the World 2026": "27/100, Not Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/brunei",
+   "title": "Equaldex: Brunei",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://www.bt.com.bn/news-national/2015/03/11/bruneian-civil-servant-fined-1-000-cross-dressing",
+   "title": "Bruneian civil servant fined $1,000 for cross-dressing",
+   "publisher": "Brunei Times",
+   "date": "11 March 2015",
+   "archive": "https://web.archive.org/web/20150313161723/http://www.bt.com.bn/news-national/2015/03/11/bruneian-civil-servant-fined-1-000-cross-dressing",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.thepinknews.com/2019/04/17/transgender-teenager-flees-brunei-canada/",
+   "title": "Transgender teenager from Brunei seeks asylum in Canada",
+   "publisher": "PinkNews",
+   "date": "2019-04-17",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.washingtonblade.com/2019/04/17/more-lgbti-bruneians-speak-out-against-countrys-penal-code/",
+   "title": "More LGBTI Bruneians speak out against country’s penal code",
+   "publisher": "Washington Blade",
+   "date": "2019-04-17",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2019/04/08/brunei-law-spurs-anti-gay-violence-boosts-fears/",
+   "title": "Brunei law spurs anti-gay violence, boosts fears",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-04-08",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2019/06/07/roundup-after-brunei-win-will-george-clooney-target-indonesia/",
+   "title": "Roundup: After Brunei win, will George Clooney target Indonesia?",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-06-07",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/brunei-lgbti",
+   "title": "ILGA World Database: Brunei",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/brunei/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brunei",
+   "title": "LGBTQ rights in Brunei",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "G",
+     6
+    ]
+   ],
+   "text": "No survey; based on law and reporting."
+  }
+ ]
+}

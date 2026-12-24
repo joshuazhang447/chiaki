@@ -1,0 +1,698 @@
+{
+ "entries": 20,
+ "years": "2012 to 2027",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Federal law is among the strongest anywhere: gender identity and expression are protected grounds, conversion practices are a crime, and passports use self-identification with an X option. The weak point is the provinces. Alberta and Saskatchewan have used the notwithstanding clause to shield anti-trans laws from Charter challenges, and British Columbia elected a government in October 2026 that has promised to scrap SOGI school resources.",
+ "life": "Most Canadians support trans people's safety and equal treatment, communities are large and visible in the big cities, and lethal violence is rare. Acceptance has slipped in recent surveys, and organised campaigns against trans youth and schools are louder than five years ago.",
+ "events": [
+  {
+   "id": "CAN-001",
+   "date": "11 Apr 2012",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Ontario's Human Rights Tribunal rules that the province cannot require surgery before changing the sex on a birth certificate. Other provinces drop their surgery rules over the next five years.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "CAN-002",
+   "date": "Jun 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Bill C-16 adds gender identity and expression to the Canadian Human Rights Act and to the Criminal Code's hate-crime and hate-propaganda provisions.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "CAN-003",
+   "date": "4 Jun 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Canadians can print an X as the gender identifier on passports and other federal immigration documents.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CAN-004",
+   "date": "Jan 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A national criminal ban on conversion practices (Bill C-4) takes effect after passing Parliament without opposition. It covers gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "CAN-005",
+   "date": "27 Apr 2022",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Canada becomes the first country to publish census counts of transgender and non-binary people.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CAN-006",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans advocate Fae Johnstone faces mass harassment online after she appears in a chocolate advert for International Women's Day.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CAN-007",
+   "date": "8 Jun 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "New Brunswick rewrites Policy 713 so that pupils under 16 need a parent's consent before schools formally use their chosen name or pronouns.",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "CAN-008",
+   "date": "20 Oct 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Saskatchewan passes its \"Parents' Bill of Rights\", requiring parental consent for name and pronoun changes under 16, and uses the notwithstanding clause to protect it.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "CAN-009",
+   "date": "23 Oct 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "New Brunswick premier Blaine Higgs, who had campaigned on restricting trans pupils, loses the election and his own seat.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "CAN-010",
+   "date": "3 Dec 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Alberta passes three laws at once: limits on gender-affirming care for minors, parental consent rules for names and pronouns in school, and a ban on trans girls and women in female amateur sport.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "CAN-011",
+   "date": "27 Jun 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A judge pauses Alberta's care ban before it can take full effect, finding a risk of irreparable harm to young people.",
+   "who": "Court",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "CAN-012",
+   "date": "Aug 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Saskatchewan's Court of Appeal says judges may still rule on whether the pronoun law breaches the Charter, even with the notwithstanding clause in place.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "CAN-013",
+   "date": "18 Sep 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Nunavut becomes the last jurisdiction to offer an X marker, so non-binary ID exists across the country.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    18
+   ]
+  },
+  {
+   "id": "CAN-014",
+   "date": "10 Dec 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Alberta's Bill 9 applies the notwithstanding clause to all three 2024 laws. The court injunction falls away and the youth care restrictions come into force on 18 December.",
+   "who": "Government or parliament",
+   "sources": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "CAN-015",
+   "date": "Dec 2025",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "Skate Canada says it will stop holding national and international events in Alberta because of the province's sport law.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "CAN-016",
+   "date": "13 May 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Alberta passes a law that stops schools from displaying Pride flags in classrooms.",
+   "who": "Government or officials",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "CAN-017",
+   "date": "Aug 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Statistics Canada reports falling support for free gender expression between 2018 and 2025: from 85% to 77% among women and from 78% to 70% among men.",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "CAN-018",
+   "date": "9 Sep 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Saddle Lake Cree Nation says it will use its own jurisdiction to keep gender-affirming care available to young people despite Alberta's ban.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "CAN-019",
+   "date": "24 Oct 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Conservatives win British Columbia's election. The new premier repeats a promise to remove SOGI learning resources from schools, by legislation if needed.",
+   "sources": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "CAN-020",
+   "date": "22 Mar 2027",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Supreme Court of Canada hears the Saskatchewan pronoun-law case on 22-23 March 2027. It will shape how far provinces can use the notwithstanding clause against trans pupils.",
+   "who": "Court",
+   "upcoming": true,
+   "sources": [
+    29
+   ]
+  }
+ ],
+ "killings": {
+  "total": 18,
+  "other": 22,
+  "records": [
+   {
+    "date": "5 Feb 2002",
+    "place": "Prince George, British Columbia",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2002/02/05/faye-urry-paquette_prince-george-british-columbia-canada_785f8494"
+   },
+   {
+    "date": "31 May 2003",
+    "place": "North Vancouver, British Columbia",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2003/05/31/shelby-tracey-tom_north-vancouver-british-columbia-canada_fa0702f6"
+   },
+   {
+    "date": "25 Aug 2003",
+    "place": "Toronto, Ontario",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2003/08/25/cassandra-do-tula_toronto-ontario-canada_93259d48"
+   },
+   {
+    "date": "3 Nov 2004",
+    "place": "Portage la Prairie, Manitoba",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2004/11/03/divas-boulanger-divas-b_portage-la-prairie-manitoba-canada_48ff0c21"
+   },
+   {
+    "date": "29 Sep 2012",
+    "place": "New Westminster, British Columbia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/09/29/january-marie-lapuz_new-westminster-british-columbia-canada_6e2dd157"
+   },
+   {
+    "date": "24 Nov 2013",
+    "place": "Edmonton, Alberta",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/11/24/rosa-syad-ribut_edmonton-alberta-canada_2f5b82f7"
+   },
+   {
+    "date": "18 Sep 2017",
+    "place": "Montreal, Québec",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/09/18/sisi-thibert_montreal-quebec-canada_83c998b3"
+   },
+   {
+    "date": "21 Dec 2019",
+    "place": "Montreal, Québec",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/12/21/name-unknown_montreal-quebec-canada_a7f9fd53"
+   },
+   {
+    "date": "22 Dec 2019",
+    "place": "Toronto, Ontario",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/12/22/julie-berman_toronto-ontario-canada_d1342184"
+   },
+   {
+    "date": "23 Aug 2020",
+    "place": "Hamilton, Ontario",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2020/08/23/kristen-shawanda_hamilton-ontario-canada_740d5adb"
+   },
+   {
+    "date": "26 Oct 2020",
+    "place": "Toronto, Canada",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/26/coco-richie_toronto-canada-canada_3bd324fd"
+   },
+   {
+    "date": "12 Nov 2022",
+    "place": "Vancouver, British Colombia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/12/maiken-dani-cooper_vancouver-british-colombia-canada_c887c179"
+   },
+   {
+    "date": "5 May 2023",
+    "place": "Edmonton, Alberta",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/05/jayden-miller_edmonton-alberta-canada_949029ea"
+   },
+   {
+    "date": "6 Feb 2024",
+    "place": "Toronto, Ontario",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/06/jade-osei_toronto-ontario-canada_19f49566"
+   },
+   {
+    "date": "28 May 2024",
+    "place": "Hamilton, Ontario",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2024/05/28/jamie-dooley_hamilton-ontario-canada_c872bdb7"
+   },
+   {
+    "date": "26 Apr 2025",
+    "place": "Vancouver, British Colombia",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/26/kira-salim_vancouver-british-colombia-canada_d50bf774"
+   },
+   {
+    "date": "28 Nov 2025",
+    "place": "Vancouver, British Columbia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/28/markella-roasa_vancouver-british-columbia-canada_45ee82ff"
+   },
+   {
+    "date": "23 May 2026",
+    "place": "Toronto, Ontario",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/23/jasmine_toronto-ontario-canada_ddeba5bb"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible. Self-declaration: varies. Surgery: not required. Minors: available",
+  "Change of legal gender": "Varies by Region",
+  "Non-binary recognition": "Recognized",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Gender-affirming care": "Varies by Region",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Equality Index": "78/100 overall, 94 legal, 61 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "9.02 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     36
+    ],
+    [
+     "support",
+     48
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     37
+    ],
+    [
+     "support",
+     45
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     41
+    ],
+    [
+     "support",
+     40
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/canada",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://canlii.ca/t/fqxvb",
+   "title": "XY v. Ontario, Human Rights Tribunal of Ontario, 2012",
+   "publisher": "canlii.ca",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://www.cbc.ca/news/canada/toronto/legal-sex-change-doesn-t-require-surgery-tribunal-says-1.1219942",
+   "title": "Legal sex change doesn't require surgery, tribunal says",
+   "publisher": "CBC News",
+   "date": "19 April 2012",
+   "archive": "https://web.archive.org/web/20250803023618/https://www.cbc.ca/news/canada/toronto/legal-sex-change-doesn-t-require-surgery-tribunal-says-1.1219942",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://openparliament.ca/bills/42-1/C-16/",
+   "title": "Bill C-16 (Historical) | openparliament.ca",
+   "publisher": "openparliament.ca",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-16/royal-assent",
+   "title": "Government Bill (House of Commons) C-16 (42-1) - Royal Assent - An Act to amend the Canadian Human Rights Act and the Criminal Code - Parliament of Canada",
+   "publisher": "parl.ca",
+   "archive": "https://web.archive.org/web/20261211124552/https://www.parl.ca/DocumentViewer/en/42-1/bill/C-16/royal-assent",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/gender-x-documents.html",
+   "title": "Canadians can now identify as gender \"X\" on their passports",
+   "publisher": "canada.ca",
+   "date": "2019-06-04",
+   "archive": "https://web.archive.org/web/20261031072206/https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/gender-x-documents.html",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://www.parl.ca/LegisInfo/en/bill/44-1/C-4?view=about",
+   "title": "Bill C-4 (44-1), An Act to amend the Criminal Code (conversion therapy)",
+   "publisher": "parl.ca",
+   "archive": "https://web.archive.org/web/20250802230116/https://www.parl.ca/LegisInfo/en/bill/44-1/C-4?view=about",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.cbc.ca/news/politics/senate-conversion-therapy-adoption-1.6277097",
+   "title": "Senate agrees to fast-track bill banning conversion therapy | CBC News",
+   "publisher": "cbc.ca",
+   "archive": "https://web.archive.org/web/20260111081106/https://www.cbc.ca/news/politics/senate-conversion-therapy-adoption-1.6277097",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/220427/dq220427b-eng.htm",
+   "title": "Canada is the first country to provide census data on transgender and non-binary people",
+   "publisher": "Statistics Canada",
+   "date": "27 April 2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/canada/",
+   "title": "2023 Country Report on Human Rights Practices: Canada",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.gnb.ca/en/news/n-b.2023.06.revised-2f-policy-713-clarified-after-consultations-recognizes-role-of-parents.html",
+   "title": "REVISED / Policy 713 clarified after consultations, recognizes role of parents",
+   "publisher": "Government of New Brunswick",
+   "date": "2023-06-08",
+   "archive": "https://web.archive.org/web/20261007132847/https://www.gnb.ca/en/news/n-b.2023.06.revised-2f-policy-713-clarified-after-consultations-recognizes-role-of-parents.html",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.saskatchewan.ca/government/news-and-media/2023/october/20/parents-bill-of-rights-passed-and-enshrined-in-legislation",
+   "title": "\"Parents' Bill Of Rights\" Passed And Enshrined In Legislation",
+   "publisher": "Government of Saskatchewan",
+   "archive": "https://web.archive.org/web/20261121071739/https://www.saskatchewan.ca/government/news-and-media/2023/october/20/parents-bill-of-rights-passed-and-enshrined-in-legislation",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.erininthemorning.com/p/conservative-canadian-premier-blaine",
+   "title": "Conservative Canadian Premier Blaine Higgs Loses Election After Calling Anti-Trans Stances \"A Political Winner\"",
+   "publisher": "Erin in the Morning",
+   "date": "2024-10-23",
+   "archive": "https://web.archive.org/web/20261220074010/https://www.erininthemorning.com/p/conservative-canadian-premier-blaine",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://globalnews.ca/video/10900435/alberta-passes-gender-policy-bills",
+   "title": "Alberta passes gender policy bills | Watch News Videos Online",
+   "publisher": "globalnews.ca",
+   "archive": "https://web.archive.org/web/20250925235724/https://globalnews.ca/video/10900435/alberta-passes-gender-policy-bills",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.alberta.ca/protecting-youth-supporting-parents-and-safeguarding-female-sport",
+   "title": "Protecting youth, supporting parents, and safeguarding female sport",
+   "publisher": "alberta.ca",
+   "date": "2026-09-27",
+   "archive": "https://web.archive.org/web/20261121063007/https://www.alberta.ca/protecting-youth-supporting-parents-and-safeguarding-female-sport",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://xtramagazine.com/video/alberta-injunction-danielle-smith-trans-274777",
+   "title": "Alberta government will challenge injunction against gender-affirming care ban | Xtra Magazine",
+   "publisher": "xtramagazine.com",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://m.economictimes.com/news/international/canada/alberta-court-halts-ban-on-gender-affirming-care-for-youth-as-premier-vows-to-fight-decision/amp_articleshow/122137701.cms",
+   "title": "Alberta court halts ban on gender affirming care for youth as Premier vows to fight decision - The Economic Times",
+   "publisher": "economictimes.com",
+   "archive": "https://web.archive.org/web/20250802230112/https://m.economictimes.com/news/international/canada/alberta-court-halts-ban-on-gender-affirming-care-for-youth-as-premier-vows-to-fight-decision/amp_articleshow/122137701.cms",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://globalnews.ca/news/11329960/saskatchewan-appeal-court-pronoun-law-challenge/",
+   "title": "Saskatchewan Appeal Court says challenge of province’s pronoun law can continue",
+   "publisher": "Global News",
+   "archive": "https://web.archive.org/web/20260928212042/https://globalnews.ca/news/11329960/saskatchewan-appeal-court-pronoun-law-challenge/",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.cbc.ca/news/canada/north/nunavut-non-binary-birth-certificate-1.7636903",
+   "title": "Nunavut becomes last jurisdiction to create non-binary option on birth certificate | CBC News",
+   "publisher": "cbc.ca",
+   "archive": "https://web.archive.org/web/20251228122256/https://www.cbc.ca/news/canada/north/nunavut-non-binary-birth-certificate-1.7636903",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.erininthemorning.com/p/alberta-lawmakers-pass-law-to-restrict",
+   "title": "Alberta Lawmakers Pass Law to Restrict Trans Youths’ “Right to Life”—For Now",
+   "publisher": "Erin in the Morning",
+   "date": "2025-12-11",
+   "archive": "https://web.archive.org/web/20261023004341/https://www.erininthemorning.com/p/alberta-lawmakers-pass-law-to-restrict",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://egale.ca/egale-in-action/injunction-update-dec18",
+   "title": "The Injunction Against Bill 26 Has Been Lifted: Statement from Egale Canada and Skipping Stone - Egale Canada",
+   "publisher": "egale.ca",
+   "archive": "https://web.archive.org/web/20260609225000/https://egale.ca/egale-in-action/injunction-update-dec18/",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://xtramagazine.com/power/politics/danielle-smith-notwithstanding-clause-278028",
+   "title": "The lies Danielle Smith is telling to overturn trans kids’ rights",
+   "publisher": "xtramagazine.com",
+   "date": "2025-11-18",
+   "archive": "https://web.archive.org/web/20261111061147/https://xtramagazine.com/power/politics/danielle-smith-notwithstanding-clause-278028",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://globalnews.ca/news/11580359/skate-canada-alberta-sport-transgender-law/",
+   "title": "Skate Canada to stop hosting events in Alberta due to sports gender law",
+   "publisher": "Global News",
+   "archive": "https://web.archive.org/web/20260929014932/https://globalnews.ca/news/11580359/skate-canada-alberta-sport-transgender-law/",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.alberta.ca/removing-politics-and-ideology-from-alberta-classrooms",
+   "title": "Removing politics and ideology from Alberta classrooms",
+   "publisher": "alberta.ca",
+   "archive": "https://web.archive.org/web/20261107005243/https://www.alberta.ca/removing-politics-and-ideology-from-alberta-classrooms",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://xtramagazine.com/power/politics/statistics-canada-gender-expression-284104",
+   "title": "Canadians have become less accepting of gender expression. How come?",
+   "publisher": "xtramagazine.com",
+   "date": "2026-08-27",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.erininthemorning.com/p/canada-first-nation-leaders-announce",
+   "title": "Canada First Nation Leaders Announce They Won’t Comply With Alberta Trans Care Ban",
+   "publisher": "Erin in the Morning",
+   "date": "2026-09-11",
+   "archive": "https://web.archive.org/web/20261023015950/https://www.erininthemorning.com/p/canada-first-nation-leaders-announce",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://xtramagazine.com/uncategorized/trans-rights-2026-study-canada-285457",
+   "title": "Canadians overwhelmingly support trans rights. Why do politicians keep coming for them?",
+   "publisher": "xtramagazine.com",
+   "date": "2026-11-19",
+   "archive": "https://web.archive.org/web/20261120085420/https://xtramagazine.com/uncategorized/trans-rights-2026-study-canada-285457",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://dushi.singtao.ca/toronto/%E7%A7%BB%E6%B0%91%E7%94%9F%E6%B4%BB/%E5%8D%91%E8%AF%97%E5%BA%9F%E9%99%A4sogi%E6%80%A7%E5%88%AB%E8%AE%A4%E5%90%8C%E6%95%99%E6%9D%90%E5%8A%BF%E5%9C%A8%E5%BF%85%E8%A1%8C%E3%80%80%E7%9C%81%E9%95%BF%E6%89%AC%E8%A8%80%E4%B8%8D%E6%83%9C/",
+   "title": "The repeal of the SOGI gender identity textbook in British Columbia is imperative; the Premier has vowed to legislate its implementation.",
+   "publisher": "Sing Tao Canada",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://xtramagazine.com/power/politics/bc-sogi-conservatives-education-285365",
+   "title": "SOGI could’ve changed my B.C. high school experience. Losing it would be devastating",
+   "publisher": "xtramagazine.com",
+   "date": "2026-11-16",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.cp24.com/news/canada/2026/11/19/hearing-date-set-for-sask-pronoun-policy-case-at-supreme-court-of-canada/",
+   "title": "Hearing date set for Sask. pronoun policy case at Supreme Court of Canada",
+   "publisher": "cp24.com",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://database.ilga.org/canada-lgbti",
+   "title": "ILGA World Database: Canada",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 31,
+   "url": "https://www.equaldex.com/region/canada",
+   "title": "Equaldex: Canada",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 32,
+   "url": "https://freedomhouse.org/country/canada/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 33,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/canada",
+   "title": "World Report 2026: Canada",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 34,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Canada",
+   "title": "LGBTQ rights in Canada",
+   "publisher": "Wikipedia"
+  },
+  {
+   "n": 35,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_Canada",
+   "title": "Transgender rights in Canada",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "A",
+     16
+    ]
+   ],
+   "text": "Self-ID and X on federal documents; seven jurisdictions still ask for a professional's letter."
+  },
+  {
+   "text": "Where you live matters: Ontario, Quebec, the Atlantic provinces and the territories have no care ban, while Alberta does."
+  }
+ ]
+}

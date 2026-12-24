@@ -1,0 +1,106 @@
+{
+ "entries": 5,
+ "years": "2012 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex relations have been legal since 2012 and the age of consent is equal since 2021. There is no way to change gender markers and no protection by gender identity.",
+ "life": "Community life is private and there is little reporting.",
+ "events": [
+  {
+   "id": "STP-001",
+   "date": "Nov 2012",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code makes same-sex relations legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "STP-002",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The age of consent becomes equal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "STP-003",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No law allows a change of legal gender.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "STP-004",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Healthcare",
+   "text": "No transition care is recorded.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "STP-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "The army is recorded as closed to trans people.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "45/100 overall, 47 legal, 44 public opinion",
+  "Freedom in the World 2026": "Not scored in the dataset used",
+  "Global Acceptance Index 2017–2020": "3.15 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "title": "LGBTQ rights in São Tomé and Príncipe",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/sao-tome-and-principe",
+   "title": "Equaldex: São Tomé and Príncipe",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/sao-tome-e-principe-lgbti",
+   "title": "ILGA World Database: Sao Tome e Principe",
+   "publisher": "ILGA World Database"
+  }
+ ]
+}

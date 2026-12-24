@@ -1,0 +1,729 @@
+{
+ "entries": 30,
+ "years": "1982 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: religious leaders (5), police or state forces (4), government or officials (3), group or mob (2), partner or former partner (1), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Every state has Islamic rules that punish Muslim trans women for \"posing as a woman\", and Kelantan also punishes changing gender. Court wins on ID and on cross-dressing were reversed. The federal government funds camps meant to change trans people and blocks LGBTQ apps and content.",
+ "life": "Trans women have organised for decades, but raids, religious police and hate attacks shape daily life. Non-Muslims face less legal risk than Muslims.",
+ "events": [
+  {
+   "id": "MYS-001",
+   "date": "1982",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The National Fatwa Council forbids gender-affirming surgery for Muslims.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "MYS-002",
+   "date": "2011",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Religious officials in Negeri Sembilan strip and sexually assault a trans woman during an arrest.",
+   "who": "Religious leaders",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MYS-003",
+   "date": "9 Jun 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Religious officials raid a wedding and arrest 16 trans women and a trans child. They choke and kick one woman. A court later sends the women to prison for seven days.",
+   "who": "Religious leaders",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MYS-004",
+   "date": "24 Sep 2014",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents beatings, sexual abuse and extortion of trans women by religious officials and police in four states and Kuala Lumpur.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MYS-005",
+   "date": "7 Nov 2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An appeal court strikes down Negeri Sembilan's cross-dressing law.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MYS-006",
+   "date": "Jun 2015",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Sharia court in Kelantan convicts nine trans women. Two of them receive prison terms of one month.",
+   "who": "Court",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "MYS-007",
+   "date": "10 Sep 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men with iron bars beat trans activist Nisha Ayub outside her home. She is taken to hospital.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MYS-008",
+   "date": "8 Oct 2015",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Federal Court restores Negeri Sembilan's cross-dressing law on procedural grounds.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MYS-009",
+   "date": "Apr 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Religious officials raid a trans beauty event. Lawyer Siti Kasim, who questions them, is later charged with obstruction.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MYS-010",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A High Court lets a trans man change his ID. The decision is overturned in January 2017.",
+   "who": "Court",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "MYS-011",
+   "date": "Feb 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Sameera Krishnan is murdered in Kuantan days before a trial over an earlier attack on her.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MYS-012",
+   "date": "Jan 2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A state-backed programme promises to help trans women \"return to normal\".",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MYS-013",
+   "date": "18 Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Eight men beat a trans woman in Negeri Sembilan and break her ribs.",
+   "who": "Group or mob",
+   "sources": [
+    13,
+    14,
+    5
+   ]
+  },
+  {
+   "id": "MYS-014",
+   "date": "Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are killed between November 2018 and January 2019.",
+   "who": "Not stated",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "MYS-015",
+   "date": "Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest a man on suspicion of killing his trans girlfriend in Perak.",
+   "who": "Partner or former partner",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "MYS-016",
+   "date": "Jan 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 39-year-old trans woman is found dead in Klang. She is thought to have been killed because of her gender identity.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "MYS-017",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The national human rights commission finds that 57% of trans women interviewed in Kuala Lumpur and Selangor have faced discrimination.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "MYS-018",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The religious affairs minister gives officials \"full licence\" to arrest trans people and bring them \"back to the right path\".",
+   "who": "Government or officials",
+   "sources": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "MYS-019",
+   "date": "Oct 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A raid on a trans women's event in Kedah ends with 30 arrests.",
+   "who": "Religious leaders",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "MYS-020",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Entrepreneur Nur Sajat flees after religious charges for wearing women's clothes. She receives asylum in Australia.",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MYS-021",
+   "date": "Jun 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Selangor arrest several trans women who danced at a party for the end of Ramadan, and the organiser.",
+   "who": "Police or state forces",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "MYS-022",
+   "date": "29 Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Religious police raid a Halloween party in Kuala Lumpur and arrest 20 Muslims for cross-dressing.",
+   "who": "Religious leaders",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "MYS-023",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police question seven people from the women's march over signs such as \"Trans Women Are Women\".",
+   "who": "Police or state forces",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "MYS-024",
+   "date": "May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Officials seize rainbow watches and threaten prison for owners.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MYS-025",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is found dead with head and face injuries in a tunnel in Johor. She is one of five trans people known to have died unnaturally that year.",
+   "who": "Not stated",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "MYS-026",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least four trans women are murdered between January and November, twice as many as in the year before.",
+   "who": "Not stated",
+   "sources": [
+    18,
+    21
+   ]
+  },
+  {
+   "id": "MYS-027",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Local groups report that imprisoned trans women are held with men and are sexually abused by police and prisoners.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "MYS-028",
+   "date": "25 Feb 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government blocks Grindr and other sites and looks for ways to remove the apps.",
+   "who": "Government or officials",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "MYS-029",
+   "date": "Sep 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Religious authorities summon a Malaysian who took part in a trans pageant in Bangkok.",
+   "who": "Religious leaders",
+   "weak": "headline",
+   "sources": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "MYS-030",
+   "date": "22 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A 40-year-old trans woman pleads not guilty in a sharia court in Kota Bharu to \"posing as a woman\". Justice for Sisters asks for the charge to be dropped.",
+   "who": "Court",
+   "sources": [
+    25
+   ]
+  }
+ ],
+ "killings": {
+  "total": 15,
+  "other": 1,
+  "records": [
+   {
+    "date": "13 Sep 2004",
+    "place": "George Town, Penang",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2004/09/13/andre_george-town-penang-malaysia_b5979c33"
+   },
+   {
+    "date": "11 Nov 2005",
+    "place": "Kuala Lumpur",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2005/11/11/name-unknown_kuala-lumpur-malaysia_1c086258"
+   },
+   {
+    "date": "22 Jan 2008",
+    "place": "Kota Kinabalu, Sabah",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2008/01/22/fedra_kota-kinabalu-sabah-malaysia_02ce4995"
+   },
+   {
+    "date": "1 Feb 2009",
+    "place": "Johor Bahru",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/02/01/noor-azlan-khamis_johor-bahru-malaysia_cf51df78"
+   },
+   {
+    "date": "23 Jul 2009",
+    "place": "Penang",
+    "how": "head trauma",
+    "url": "https://tdor.translivesmatter.info/reports/2009/07/23/name-unknown_penang-malaysia_035ff3ca"
+   },
+   {
+    "date": "25 Aug 2009",
+    "place": "Setapak",
+    "how": "raped and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/08/25/suppiah_setapak-malaysia_284618af"
+   },
+   {
+    "date": "31 Dec 2009",
+    "place": "Johor Baharu",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/12/31/wong_johor-baharu-malaysia_67263550"
+   },
+   {
+    "date": "15 Feb 2011",
+    "place": "Georgetown, Penang",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/15/poh-hiao-peng--pondan-peng_georgetown-penang-malaysia_02301f90"
+   },
+   {
+    "date": "4 Dec 2012",
+    "place": "Kampung Kasipillay, Kuala Lumpur",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2012/12/04/dicky-othman_kampung-kasipillay-kuala-lumpur-malaysia_669f227a"
+   },
+   {
+    "date": "13 Oct 2013",
+    "place": "Bagan Ajam, Penang",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/10/13/s-athiswaran_bagan-ajam-penang-malaysia_2f539a6b"
+   },
+   {
+    "date": "9 Mar 2016",
+    "place": "Subang Jaya, Selangor",
+    "how": "defenestrated",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/09/zhukran-supu_subang-jaya-selangor-malaysia_f618df8b"
+   },
+   {
+    "date": "23 Feb 2017",
+    "place": "Kuala Lumpur, Selangor",
+    "how": "shot and stabbed and slashed in the head",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/23/sameera-khrishnan_kuala-lumpur-selangor-malaysia_e4fe9a57"
+   },
+   {
+    "date": "5 May 2017",
+    "place": "Flat Sri Plateau, Bandar Sri Permaisuri, Cheras, Kuala Lumpur",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2017/05/05/name-unknown_flat-sri-plateau-bandar-sri-permaisuri-cheras-kuala-lumpur-malaysia_821741a0"
+   },
+   {
+    "date": "12 Dec 2018",
+    "place": "Klang, Selangor",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/12/12/name-unknown_klang-selangor-malaysia_abbd3ddd"
+   },
+   {
+    "date": "1 Jan 2019",
+    "place": "Klang, Selangor",
+    "how": "thrown from a vehicle",
+    "url": "https://tdor.translivesmatter.info/reports/2019/01/01/name-unknown_klang-selangor-malaysia_fe3fc180"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible (exceptions documented)",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "17/100 overall, 7 legal, 27 public opinion",
+  "Freedom in the World 2026": "53/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.48 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Attitude toward transgender people",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     42
+    ],
+    [
+     "agree",
+     46
+    ]
+   ]
+  },
+  {
+   "asked": "Attitude toward gender reassignment surgery",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     57
+    ],
+    [
+     "agree",
+     35
+    ]
+   ]
+  },
+  {
+   "asked": "Allowing transgender people to adopt",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     41
+    ],
+    [
+     "agree",
+     48
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/malaysia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.nationthailand.com/in-focus/30223119",
+   "title": "Cross-dressing outlawed in Malaysian state",
+   "publisher": "nationthailand.com",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/malaysia",
+   "title": "Equaldex: Malaysia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/news/2014/09/24/malaysia-transgender-people-under-threat",
+   "title": "Malaysia: Transgender People Under Threat",
+   "publisher": "Human Rights Watch",
+   "date": "2014-09-24",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2014/06/23/malaysia-end-arrests-transgender-women",
+   "title": "Malaysia: End Arrests of Transgender Women",
+   "publisher": "Human Rights Watch",
+   "date": "2014-06-23",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+   "title": "LGBTQ rights in Malaysia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2015/06/22/malaysia-court-convicts-9-transgender-women",
+   "title": "Malaysia: Court Convicts 9 Transgender Women",
+   "publisher": "Human Rights Watch",
+   "date": "2015-06-22",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2016/country-chapters/malaysia",
+   "title": "World Report 2016: Malaysia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2016",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/malaysia",
+   "title": "World Report 2018: Malaysia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.elaw.my/LatestLaw.aspx?id=IWijDkofPbc2Ncp77m7+dg==",
+   "title": "eLaw - TAN POOI YEE v. KETUA PENGARAH JABATAN PENDAFTARAN NEGARA",
+   "publisher": "elaw.my",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2017/01/17/ignorant-malaysian-court-rebuffs-trans-mans-plea/",
+   "title": "'Ignorant' Malaysian court rebuffs trans man's plea",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-01-17",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2017/02/28/malaysian-probe-of-trans-murder-could-help-regain-trust/",
+   "title": "Malaysian probe of trans murder could help rebuild trust",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-02-28",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2018/01/06/malaysian-project-asks-trans-women-to-return-to-normal/",
+   "title": "Malaysian project asks trans women to ‘return to normal’",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-01-06",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2019/country-chapters/malaysia",
+   "title": "World Report 2019: Malaysia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2019",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/malaysia",
+   "title": "World Report 2020: Malaysia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/malaysia/",
+   "title": "2018 Country Report on Human Rights Practices: Malaysia",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/malaysia/",
+   "title": "2019 Country Report on Human Rights Practices: Malaysia",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/news/2021/06/22/malaysia-should-legally-recognize-transgender-people",
+   "title": "Malaysia Should Legally Recognize Transgender People",
+   "publisher": "Human Rights Watch",
+   "date": "2021-06-22",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.gov.uk/government/publications/malaysia-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-or-expression-malaysia-june-2020-accessible",
+   "title": "Country note on gender identity: Malaysia, paragraph 8.1.6",
+   "publisher": "UK Home Office",
+   "date": "July 2024",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/malaysia/",
+   "title": "2020 Country Report on Human Rights Practices: Malaysia",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/malaysia/",
+   "title": "2022 Country Report on Human Rights Practices: Malaysia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/malaysia/",
+   "title": "2023 Country Report on Human Rights Practices: Malaysia",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.washingtonblade.com/2026/03/12/malaysia-blocks-access-to-grindr-other-gay-dating-websites/",
+   "title": "Malaysia blocks access to Grindr, other gay dating websites",
+   "publisher": "Washington Blade",
+   "date": "2026-03-12",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://mykmu.net/2026/09/02/jakim-to-summon-individual-who-joined-transgender-beauty-pageant-in-bangkok/",
+   "title": "Jakim to summon individual who joined transgender beauty pageant in Bangkok",
+   "publisher": "mykmu.net",
+   "date": "2026-09-03",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.chinapress.com.my/20260901/%E8%B7%A8%E6%80%A7%E4%BA%BA%E9%82%BB%E5%9B%BD%E5%8F%82%E5%8A%A0%E9%80%89%E7%BE%8E-%E5%AE%97%E6%95%99%E9%83%A8%E9%95%BF%E8%B0%B4%E8%B4%A3-%E6%9C%89%E6%8D%9F%E5%A4%A7%E9%A9%AC%E5%9B%BD%E9%99%85%E5%BD%A2/",
+   "title": "The Minister of Religious Affairs condemned the participation of a trans individual in a beauty pageant from neighboring country, saying it damaged Malaysia's internation",
+   "publisher": "China Press",
+   "date": "2026-09-02",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/22/rights-group-calls-for-charge-against-trans-woman-in-kelantan-to-be-dropped",
+   "title": "Rights group calls for charge against trans woman in Kelantan to be dropped",
+   "publisher": "Free Malaysia Today",
+   "date": "2026-11-22",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://database.ilga.org/malaysia-lgbti",
+   "title": "ILGA World Database: Malaysia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 27,
+   "url": "https://freedomhouse.org/country/malaysia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 28,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/malaysia",
+   "title": "World Report 2026: Malaysia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 11,
+   "to": 9,
+   "text": "5 recorded killings since 2016 in a population of about 34 million."
+  }
+ ]
+}

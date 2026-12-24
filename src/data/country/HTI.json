@@ -1,0 +1,464 @@
+{
+ "entries": 22,
+ "years": "2016 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (6), armed group (2), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Haiti has no law against being trans, but also no recognition, no protection and very little functioning state. In 2017 the Senate voted for a ban on public support for homosexuality, which was never settled.",
+ "life": "Gang control, displacement and strong stigma make daily life dangerous. Trans leaders say killings are met with silence.",
+ "events": [
+  {
+   "id": "HTI-001",
+   "date": "29 Sep 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A festival of Afro-Caribbean LGBT culture in Port-au-Prince is cancelled after threats and an order from a government official.",
+   "who": "Government or officials",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "HTI-002",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Senate votes for a bill banning public support for homosexuality. Its status remains unclear.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": "HTI-003",
+   "date": "25 Apr 2018",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A newspaper reports that trans people in Haiti have no way to change their legal gender.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "HTI-004",
+   "date": "Mar 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans man is attacked and a trans woman dies, prompting an emergency safety appeal.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "HTI-005",
+   "date": "1 Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Motorcycle taxi drivers attack a trans woman in the street.",
+   "who": "Group or mob",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "HTI-006",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob throws stones and shoots at a shelter for trans people.",
+   "who": "Group or mob",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "HTI-007",
+   "date": "17 Oct 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans police officer is murdered.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "HTI-008",
+   "date": "9 Feb 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A shelter for trans people who lost their families, Kay Trans Ayiti, is open in Haiti.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "HTI-009",
+   "date": "Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "After the August earthquake, LGBTQI Haitians rely on their own fundraising because aid does not reach them.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "HTI-010",
+   "date": "17 May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four men attack four trans people in a nightclub in Les Cayes. Two victims go to hospital. Police do not act on the complaint.",
+   "who": "Group or mob",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "HTI-011",
+   "date": "May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans people are killed during fighting between gangs near Port-au-Prince.",
+   "who": "Group or mob",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "HTI-012",
+   "date": "Jun 2022",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new penal code that would punish hate crimes is delayed again.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "HTI-013",
+   "date": "Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The UN human rights office has documented dozens of sexual attacks on LGBT people by gang members since January.",
+   "who": "Group or mob",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "HTI-014",
+   "date": "30 Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gang members kidnap a trans person, who is raped and beaten, the shelter Kay Trans Haiti reports.",
+   "who": "Group or mob",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "HTI-015",
+   "date": "5 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans leader Dominique Rebel Saint-Vil has fled his home because of gang violence and lives in the office of his group.",
+   "who": "Armed group",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "HTI-016",
+   "date": "25 Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Eight trans and non-binary people have left their homes because of gang violence. They sleep on the floor of an office.",
+   "who": "Armed group",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "HTI-017",
+   "date": "5 May 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Hormones for a transition cannot be found in Haiti, and the border to the Dominican Republic is almost closed.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "HTI-018",
+   "date": "17 Feb 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "After the freeze of US aid, health groups are told unofficially to stop working with trans groups.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "HTI-019",
+   "date": "6 Apr 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Activists mark Trans Day of Visibility while in mourning and under gang fire.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "HTI-020",
+   "date": "20 Apr 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Almost twenty LGBT groups have closed within a year. Activists say that hotels throw out effeminate or trans guests.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "HTI-021",
+   "date": "14 May 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans leader accuses media and society of staying silent about killings of trans Haitians.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "HTI-022",
+   "date": "20 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Postponed elections leave LGBTQ groups unsure what a new government would mean for them.",
+   "sources": [
+    22
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "17 Oct 2020",
+    "place": "Pétion-Ville, Port-au-Prince",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/17/mickerlange-francois_petion-ville-port-au-prince-haiti_b51398dd"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "29/100 overall, 46 legal, 11 public opinion",
+  "Freedom in the World 2026": "22/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.32 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/haiti",
+   "title": "Equaldex: Haiti",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.washingtonblade.com/2016/09/29/haitian-government-orders-cancellation-lgbt-festival/",
+   "title": "Haitian government orders cancellation lgbt festival",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/haiti-lgbti",
+   "title": "ILGA World Database: Haiti",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458151",
+   "title": "Response to information request HTI200283.FE: Haiti: The situation of sexual and gender minorities, including legislation, treatment by society and the authorities, state",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2020-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2020/03/31/emotional-appeal-to-keep-haitian-trans-people-safe/",
+   "title": "Emotional appeal to keep Haitian trans people safe",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-03-31",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/haiti/",
+   "title": "2020 Country Report on Human Rights Practices: Haiti",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2020/12/08/lgbt-community-mourns-a-transphobic-murder-in-haiti/",
+   "title": "LGBT+ community mourns a transphobic murder in Haiti",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-12-08",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2021/02/09/in-a-nation-wracked-by-violence-kay-trans-ayiti-welcomes-trans-haitians/",
+   "title": "In a nation wracked by violence, Kay Trans Ayiti welcomes trans Haitians",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2021/09/06/fund-drive-supports-lgbtqi-haitians-hard-hit-by-earthquake/",
+   "title": "Fund drive supports LGBTQI Haitians hard hit by earthquake",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-09-06",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2023/01/08/haitian-community-is-more-tolerant-but-homophobic-violence-continues/",
+   "title": "Haitian community is more tolerant, but homophobic violence continues",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/haiti/",
+   "title": "2022 Country Report on Human Rights Practices: Haiti",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2023/01/03/46137/",
+   "title": "2022 LGBT rights progress: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/haiti",
+   "title": "World Report 2024: Haiti",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/haiti/",
+   "title": "2023 Country Report on Human Rights Practices: Haiti",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2024/01/05/haiti-trans-activist-amidst-gang-hell-in-port-au-prince/",
+   "title": "Trans activist endures gang hell in Port-au-Prince, Haiti",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://76crimes.com/2024/03/25/haiti-famine-and-hiv-drugs/",
+   "title": "Haiti: Anarchy, risk of famine, difficulty accessing HIV drugs",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2024/05/05/new-headline-haiti-we-risk-spending-idahot-amid-shortages/",
+   "title": "Shortages of doctors and drugs bedevil LGBT+ Haitians -- and everyone else",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://76crimes.com/2025/02/17/increasingly-desperate-haiti-and-its-lgbtq-citizens-face-u-s-aid-cuts/",
+   "title": "Haiti faces the dismantling of USAID",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://76crimes.com/2026/04/06/in-mourning-and-under-fire-haitians-mark-international-trans-visibility-day/",
+   "title": "In mourning and under fire, Haitians mark International Trans Visibility Day",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-04-06",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://76crimes.com/2026/04/20/after-trump-cuts-20-lgbt-organizations-in-haiti-had-to-close/",
+   "title": "Haiti: LGBT+ economic rights and the challenges of reality",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://76crimes.com/2026/05/14/confronting-the-silence-that-kills-transgender-haitians/",
+   "title": "Confronting the silence that kills transgender Haitians",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-05-14",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://76crimes.com/2026/10/20/haiti-elections-postponed/",
+   "title": "Postponement of elections worries Haitian LGBT+ rights advocates",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-20",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://freedomhouse.org/country/haiti/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 24,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/haiti",
+   "title": "World Report 2026: Haiti",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 25,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Haiti",
+   "title": "LGBTQ rights in Haiti",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "text": "The level reflects the general collapse of safety as well as hostility to trans people."
+  }
+ ]
+}

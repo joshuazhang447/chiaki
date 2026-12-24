@@ -1,0 +1,986 @@
+{
+ "entries": 49,
+ "years": "1987 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (7), family (7), in state custody (3), government or officials (3), one or two people (2), group or mob (2), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Iran allows and partly funds transition because of a 1987 religious ruling, but on the state's terms: psychiatric approval, sterilisation and surgery are required, and anyone who has not completed the process can be prosecuted. Same-sex acts can carry the death penalty, so some gay people are pushed into surgery.",
+ "life": "Even recognised trans people face family violence, poverty and poor-quality surgery. War, a deadly crackdown on protests and internet shutdowns in 2026 made everything harder to document.",
+ "events": [
+  {
+   "id": "IRN-001",
+   "date": "1987",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Ayatollah Khomeini issues a ruling that permits transition for Maryam Khatoon Molkara and others.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "IRN-002",
+   "date": "24 Jun 2014",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Justice for Iran and 6Rang document sterilisation, surgery and \"reparative\" treatment forced on trans, lesbian and gay people as the price of legal status.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "IRN-003",
+   "date": "Jul 2014",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Activists report growing pressure on gay people to undergo surgery.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "IRN-004",
+   "date": "4 Jun 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police raid a tea house in Tehran at dawn and arrest 70 people. Six of them are trans.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "IRN-005",
+   "date": "Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is found murdered on a street in Tehran. News reports say the killer had learned that she was trans.",
+   "who": "One or two people",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "IRN-006",
+   "date": "21 Dec 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans woman Arsham films daily harassment by strangers and questioning by the morality police over the hijab.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "IRN-007",
+   "date": "21 May 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans people tell reporters that they are beaten and disowned despite the religious ruling that permits transition.",
+   "who": "Not stated",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "IRN-008",
+   "date": "Nov 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rights agency reports that trans prisoners in Evin prison are held for years in conditions like solitary confinement, without phone calls or fresh air.",
+   "who": "In state custody",
+   "sources": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "IRN-009",
+   "date": "4 Dec 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Singer Mohsen Lorestani is charged with \"corruption on earth\", which can carry the death penalty. His lawyer says the case is about an Instagram group for trans people.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "IRN-010",
+   "date": "18 Feb 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A hospital in Tehran refuses to operate on a trans woman because she has HIV, although she has an appointment.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "IRN-011",
+   "date": "28 Apr 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans people describe the way to official approval: virginity tests, court hearings and long questioning. It usually takes one to two years.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "IRN-012",
+   "date": "2 Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Saba tells how her father cut off her hair and later almost beat her to death. Trans people speak of the constant threat of \"honour\" killings.",
+   "who": "Family",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "IRN-013",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gay and trans detainees in Tehran are reported to be held in ward 240 of Evin prison, isolated, beaten and short of food and light.",
+   "who": "In state custody",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-014",
+   "date": "31 Jan 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Delbar Amerifar loses her work licence at a government agency. The reason is her military exemption, which records that she is trans.",
+   "who": "Government or officials",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "IRN-015",
+   "date": "27 May 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans women who were thrown out by their families say that sex work is their only income. They pay fines and bail to keep the police away.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "IRN-016",
+   "date": "May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Alireza Fazeli Monfared, 20, is killed by relatives after his military exemption card reveals his identity.",
+   "who": "Family",
+   "sources": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": "IRN-017",
+   "date": "11 Jan 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Trans people in Tehran report that a judge obstructs new identity documents. The law already forces them to have surgery first.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "IRN-018",
+   "date": "7 Feb 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A 20-year-old trans woman in Marivan dies by suicide after a local cleric rules that her surgery is not allowed.",
+   "sources": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "IRN-019",
+   "date": "27 Jul 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 19-year-old trans man in Razavi Khorasan says that his family forced him to marry at 17, although they knew that he was trans.",
+   "who": "Family",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IRN-020",
+   "date": "31 Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A woman and a man attack a trans woman in a Tehran shopping mall. Police refuse to take her complaint, although there is video evidence.",
+   "who": "One or two people",
+   "sources": [
+    26,
+    27
+   ]
+  },
+  {
+   "id": "IRN-021",
+   "date": "3 Sep 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man in Sanandaj stabs his trans sibling in the hand, arm and back over family \"honour\".",
+   "who": "Family",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "IRN-022",
+   "date": "26 Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Security agents violently arrest trans activist Raha Ajoudani in Tehran without a warrant and force her to confess on camera. Agents arrest her again in December and hold her for a month.",
+   "who": "Police or state forces",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "IRN-023",
+   "date": "17 May 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "6Rang publishes \"Torture dressed as treatment\", based on answers from 210 LGBTI people in 25 provinces. It says that authorities use \"conversion\" treatment on them.",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "IRN-024",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five trans people are arrested in the Afsariyeh district of Tehran after a religious vigilante attacks them over their clothes. A video of their forced confession is published.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-025",
+   "date": "Jul 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A trans woman who was arrested during the national protests is sentenced to prison in Tehran. The sentence becomes a fine because no prison can hold her suitably.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-026",
+   "date": "23 Nov 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The UN Human Rights Committee says Iranian officials frequently harass and detain trans and other LGBT people under public decency laws.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-027",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study finds that 80% of trans women in Tehran do sex work because they have no money and no family support.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-028",
+   "date": "31 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A father in Tabriz stabs his 17-year-old child Parsa to death over \"feminine\" make-up and behaviour, after years of abuse.",
+   "who": "Family",
+   "sources": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": "IRN-029",
+   "date": "4 Mar 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Tehran's city council spokesman says trans people should stay away from busy places in the capital. He calls being trans a \"special\" mental condition.",
+   "who": "Government or officials",
+   "sources": [
+    33,
+    17
+   ]
+  },
+  {
+   "id": "IRN-030",
+   "date": "25 Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Gonbad-e Kavus arrest a trans person who rode with a group of young motorcyclists and accuse them of \"promoting indecency\".",
+   "who": "Police or state forces",
+   "sources": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "IRN-031",
+   "date": "25 Mar 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Tehran city official says the city accepts \"no responsibility\" for homeless trans people who use drugs, because the health ministry does not cooperate.",
+   "who": "Government or officials",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "IRN-032",
+   "date": "21 May 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The father who killed Parsa receives only three years in prison. Iranian law spares fathers who kill their own children from severe punishment.",
+   "who": "Court",
+   "sources": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "IRN-033",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A UN expert says trans women in Iran face life-threatening violence. In a 2022 study, more than half of 127 trans women had attempted suicide.",
+   "who": "Not stated",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-034",
+   "date": "6 Sep 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The father who killed Parsa is released after six months in prison.",
+   "who": "Court",
+   "sources": [
+    39
+   ]
+  },
+  {
+   "id": "IRN-035",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A trans teenager flees to Germany to escape a forced transition surgery and prosecution for her activism.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-036",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A German government report notes that some trans people cannot find housing or work even after surgery and new documents.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-037",
+   "date": "14 Mar 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "UN investigators report on persecution of LGBTIQ people linked to protests.",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "IRN-038",
+   "date": "23 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An Israeli air strike hits Evin prison in Tehran. About 100 trans prisoners are reported missing.",
+   "who": "Not stated",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "IRN-039",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Sogand Pakdel, 27, is shot dead by her uncle at a wedding in Kavar. Her family had tried to keep her away in the name of \"honour\".",
+   "who": "Family",
+   "sources": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "IRN-040",
+   "date": "14 Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A former prisoner tells Human Rights Watch that many trans prisoners in Evin have no family contact. If they are hurt or killed, no one may ever know.",
+   "who": "In state custody",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-041",
+   "date": "10 Oct 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Reporting from Iran's gender clinics describes unsafe operations. Many gay people say they felt forced into surgery.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-042",
+   "date": "19 Dec 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The UK's country guidance says state-approved surgery is invasive and often of poor quality, and treats LGBT+ Iranians as a group at risk.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IRN-043",
+   "date": "8 Jan 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government cuts the internet during mass protests and carries out what the UN calls its deadliest crackdown since 1979.",
+   "who": "Government or officials",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "IRN-044",
+   "date": "9 Jan 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Government forces shoot dead Nima Abbasi, a 23-year-old trans man, during protests in Isfahan. Another trans man, Saman Abdi, is killed the day before.",
+   "who": "Police or state forces",
+   "sources": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": "IRN-045",
+   "date": "12 Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman in Tabriz named Hasti says neighbours broke her windows, injured her father and forced the family to sell their home. She says the police registered the family as the suspects.",
+   "who": "Group or mob",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "IRN-046",
+   "date": "21 Aug 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Ghazal Marzban, a trans woman in Evin prison, says she was raped in detention by intelligence agents in 2023.",
+   "who": "Police or state forces",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "id": "IRN-047",
+   "date": "2 Sep 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans girl Liana, 17, dies in Shiraz after years of abuse by her family. 6Rang asks for an independent investigation.",
+   "who": "Family",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "IRN-048",
+   "date": "2 Dec 2026",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "6Rang says any future democratic transition must include enforceable protection for LGBTQ people.",
+   "sources": [
+    49
+   ]
+  },
+  {
+   "id": "IRN-049",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Researchers publish interviews in which trans people in Iran describe harassment and what makes it possible.",
+   "sources": [
+    50
+   ]
+  }
+ ],
+ "killings": {
+  "total": 4,
+  "other": 1,
+  "records": [
+   {
+    "date": "31 Jan 2024",
+    "place": "Tabriz, East Azerbaijan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/01/31/parsa_tabriz-east-azerbaijan-iran_b01c1e14"
+   },
+   {
+    "date": "13 Jun 2025",
+    "place": "Kavar, Fars",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/13/sogand-pakdel_kavar-fars-iran_853de4fc"
+   },
+   {
+    "date": "8 Jan 2026",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/08/saman-abdi_iran_447ab4fc"
+   },
+   {
+    "date": "9 Jan 2026",
+    "place": "Isfahan",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/09/nima-abbasi_isfahan-iran_c3cc6cac"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1987. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Death penalty as punishment",
+  "Same-sex relations": "Illegal (death penalty as punishment)",
+  "Equality Index": "6/100 overall, 9 legal, 3 public opinion",
+  "Freedom in the World 2026": "10/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.11 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.salon.com/2005/07/28/iran_transsexuals/",
+   "title": "A fatwa for transsexuals - Salon.com",
+   "publisher": "salon.com",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/iran-lgbti",
+   "title": "ILGA World Database: Iran",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://justice4iran.org/9234/",
+   "title": "Torture in the name of treatment: Breaking the silence on medical abuse against transgender, lesbian and gay people in Iran",
+   "publisher": "justice4iran.org",
+   "date": "24 June 2014",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2014/07/31/iran-campaign-seeks-end-to-coerced-lgbt-sex-changes/",
+   "title": "Iran campaign seeks end to coerced LGBT sex changes",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2014/07/31/iran-data-show-growing-coercion-of-lgbt-sex-changes/",
+   "title": "Iran data show growing coercion of LGBT sex changes",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hra-news.org/2016/hranews/a-6015/",
+   "title": "تکمیلی؛ از 70 بازداشت شده سفره خانه 6 نفر ترنس هستند",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hra-news.org/2016/hranews/a-7222/",
+   "title": "قتل یک ترنسکشوال پس از اطلاع از هویت جنسی او",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.rferl.org/a/iran-transgender/28931543.html",
+   "title": "Transgender In Tehran: Arsham's Story",
+   "publisher": "rferl.org",
+   "date": "21 December 2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.pinknews.co.uk/2018/05/21/irans-transgender-community-are-being-beaten-and-disowned-in-spite-of-legal-protections/",
+   "title": "Iran's transgender community are being beaten and disowned in spite of legal protections",
+   "publisher": "PinkNews",
+   "date": "2018-05-21",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.voanews.com/a/despite-fatwa-transgender-people-in-iran-face-harassment/4402998.html",
+   "title": "Despite Fatwa, Transgender People in Iran Face Harassment",
+   "publisher": "voanews.com",
+   "date": "21 May 2018",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.en-hrana.org/report-transgender-prisoners-evin-prison/",
+   "title": "A Report about the Transgender Prisoners in Evin Prison",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hra-news.org/articles/a-534/",
+   "title": "گزارشی از وضعیت زندانیان ترنس جندر در بند ۲۴۰ زندان اوین/رها مددی",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hra-news.org/2019/hranews/a-22842/",
+   "title": "«مدیریت گروه اینستاگرامی ترنس‌ها» مبنای اتهام محسن لرستانی، خواننده ایرانی",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hra-news.org/2020/hranews/a-23882/",
+   "title": "تبعیض علیه اشخاص مبتلا به اچ آی وی؛ ممانعت از انجام عمل جراحی تغییر جنس یک ترنس زن",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.dw.com/en/how-irans-anti-lgbt-policies-put-transgender-people-at-risk/a-53270136",
+   "title": "How Iran's anti-LGBT policies put transgender people at risk",
+   "publisher": "dw.com",
+   "date": "2020-04-28",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://iranwire.com/en/features/67398/",
+   "title": "A Dark History: Honor Killings of Iran's LGBTQ Citizens",
+   "publisher": "IranWire",
+   "date": "2020-08-02",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-or-expression-iran-june-2022-accessible",
+   "title": "Country policy and information note: sexual orientation and gender identity or expression, Iran, December 2025 (accessible) - GOV.UK",
+   "publisher": "UK Home Office",
+   "date": "December 2025",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hra-news.org/2021/hranews/a-28616/",
+   "title": "در پی بیماری انگاری وضعیت ترنس؛ دلبر عامری فر از ادامه اشتغال بازماند",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://iranwire.com/en/blogs/69623/",
+   "title": "Disowned by Their Families, Iranian Trans Women Turn to Sex Work",
+   "publisher": "IranWire",
+   "date": "2021-05-27",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Iran",
+   "title": "LGBTQ rights in Iran",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.washingtonblade.com/2021/05/11/gay-iranian-man-murdered-in-so-called-honor-killing/",
+   "title": "Gay iranian man murdered in so called honor killing",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hra-news.org/2022/hranews/a-33256/",
+   "title": "نقض حقوق شهروندان ترنس؛ سنگ اندازی در مسیر تغییر مدارک",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://kurdistanhumanrights.org/en/news/rights/lgbt-rights/2022/02/10/hanars-suicide-the-tragic-state-of-transgender-community-in-kurdistan",
+   "title": "Hanar’s suicide: The tragic state of transgender community in Kurdistan",
+   "publisher": "Kurdistan Human Rights Network",
+   "date": "2022-02-10",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.radiofarda.com/a/rebovar-ebrahimi-transgender-iran-suicide/31696185.html",
+   "title": "خودکشی فرد تراجنسی در پی فتوای عالِم دینی مبنی بر مجاز نبودن عمل تغییر جنسیت",
+   "publisher": "Radio Farda",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.hra-news.org/2022/hranews/a-36146/",
+   "title": "از ازدواج اجباری تا مخالفت با عمل بازتایید جنسیت؛ روایتی از زندگی یک پسر نوجوان ترنس",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.en-hrana.org/police-refuse-to-record-transgender-individuals-complaint/",
+   "title": "Police Refuse to Record Transgender Individual's Complaint - Hrana",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.hra-news.org/2022/hranews/a-36791/",
+   "title": "ممانعت نیروی انتظامی از ثبت شکایت یک شهروند ترنس",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.hra-news.org/2022/hranews/a-36860/",
+   "title": "خشونت ناموسی؛ ضرب و جرح یک شهروند ترنس توسط برادرش در سنندج",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://iranwire.com/fa/rngyn-khmn-yrn/120490-%D8%AC%D8%B2%DB%8C%DB%8C%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D8%A2%D9%86%DA%86%D9%87-%D8%AF%D8%B1-%D8%B2%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%B1-%D8%B1%D9%87%D8%A7-%D8%A2%D8%AC%D9%88%D8%AF%D8%A7%D9%86%DB%8C-%D8%B2%D9%86-%D8%AA%D8%B1%D9%86%D8%B3-%DA%AF%D8%B0%D8%B4%D8%AA/",
+   "title": "جزییات بازداشت و آن‌چه در زندان بر رها آجودانی، زن‌ ترنس گذشت",
+   "publisher": "iranwire.com",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.radiofarda.com/a/lgbt-iran-treatment/32416756.html",
+   "title": "هشدار شبکه «شش‌رنگ» درباره آزار گسترده اقلیت‌های جنسی و جنسیتی در ایران از راه درمان‌",
+   "publisher": "Radio Farda",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://ir.voanews.com/a/murder-in-tabriz-i-killed-my-son-because-of-women-makeup/7464556.html",
+   "title": "فرزندکشی در تبریز؛ قاتل: پسرم را بهزیستی نپذیرفت؛ به خاطر آرایش زنانه کشتمش",
+   "publisher": "ir.voanews.com",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://tdor.translivesmatter.info/reports/2024/01/31/parsa_tabriz-east-azerbaijan-iran_b01c1e14",
+   "title": "Memorial record: Tabriz, East Azerbaijan, 2024-01-31",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-01-31",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.rferl.org/a/iran-transgender-warning-lgbt-tehran/32849165.html",
+   "title": "Tehran Tells Transgender People To Avoid 'Busy' Areas, Highlighting Difficulties Faced By LGBT Community",
+   "publisher": "Radio Farda",
+   "date": "March 5, 2024",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.en-hrana.org/transgender-individual-arrested-in-gonbad-e-kavus-for-alleged-promotion-of-indecency/",
+   "title": "Transgender Individual Arrested in Gonbad-e Kavus for Alleged Promotion of Indecency - Hrana",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.hra-news.org/2024/hranews/a-47599/",
+   "title": "یک شهروند ترنس در گنبد کاووس بازداشت شد",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.radiofarda.com/a/transgenders-iran-addicted-municipality-tehran/32876219.html",
+   "title": "شهرداری تهران: در قبال معتادان تراجنسی هیچ مسئولیتی قبول نمی‌کنیم",
+   "publisher": "Radio Farda",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.en-hrana.org/father-sentenced-to-three-years-for-murder-of-transgender-son/",
+   "title": "Father Sentenced to Three Years for Murder of Transgender Son - Hrana",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://www.hra-news.org/2024/hranews/a-48670/",
+   "title": "پدری که پسر ترنس خود را به قتل رسانده بود، به سه سال حبس محکوم شد",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.hra-news.org/2024/hranews/a-50340/",
+   "title": "پدری که فرزند ترنس خود را به قتل رسانده بود، از زندان آزاد شد",
+   "publisher": "HRANA",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://ilgaasia.org/news/IranJan2026",
+   "title": "Iran: Unrest continues as economic protests escalate throughout the country — ILGA Asia",
+   "publisher": "ilgaasia.org",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://www.thepinknews.com/2025/07/07/israel-iran-evin-prison-trans-inmates/",
+   "title": "More than 100 trans inmates ‘missing and presumed dead’ after Israeli strike on Iranian prison",
+   "publisher": "PinkNews",
+   "date": "2025-07-07",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://tdor.translivesmatter.info/reports/2025/06/13/sogand-pakdel_kavar-fars-iran_853de4fc",
+   "title": "Memorial record: Kavar, Fars, 2025-06-13",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-06-13",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://hengaw.net/en/reports-and-statistics-1/2025/07/article-7",
+   "title": "Home | Hengaw Organization for Human Rights Website",
+   "publisher": "hengaw.net",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://tdor.translivesmatter.info/reports/2026/01/09/nima-abbasi_isfahan-iran_c3cc6cac",
+   "title": "Memorial record: Isfahan, 2026-01-09",
+   "publisher": "Remembering Our Dead",
+   "date": "2026-01-09",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://tdor.translivesmatter.info/reports/2026/01/08/saman-abdi_iran_447ab4fc",
+   "title": "Memorial record: -, 2026-01-08",
+   "publisher": "Remembering Our Dead",
+   "date": "2026-01-08",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://www.bbc.com/persian/articles/cgk6v24pl35o",
+   "title": "«ایران بهشت ترنس‌ها نیست»؛ چرا حمله به خانه یک زن ترنس در تبریز خبرساز شد؟ - BBC News فارسی",
+   "publisher": "BBC",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://www.iranintl.com/en/202608212581",
+   "title": "Trans woman prisoner says she was raped in Iran Intelligence Ministry detention",
+   "publisher": "iranintl.com",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://6rang.org/english/4118/",
+   "title": "6Rang Calls for an Independent Investigation into the Suspicious Death of Liana, a 17-Year-Old Trans Girl in Shiraz - 6rang",
+   "publisher": "6Rang",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.washingtonblade.com/2026/11/30/iranian-advocacy-group-post-revolution-government-must-protect-lgbtq-rights/",
+   "title": "Iranian advocacy group: post-revolution government must protect LGBTQ rights",
+   "publisher": "Washington Blade",
+   "date": "2026-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://link.springer.com/article/10.1186/s12889-026-30875-y",
+   "title": "Exploring the perceived facilitating factors associated with harassment among transgender individuals in Iran: a descriptive phenomenological study - BMC Public Health",
+   "publisher": "Springer (Link)",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.equaldex.com/region/iran",
+   "title": "Equaldex: Iran",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 52,
+   "url": "https://freedomhouse.org/country/iran/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 53,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/iran",
+   "title": "World Report 2026: Iran",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 54,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_Iran",
+   "title": "Transgender rights in Iran",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "entries": 12,
+ "years": "1973 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "",
+ "law": "Singapore allowed recognition after surgery in 1973, among the first in Asia. In May 2026 it banned hormones and puberty blockers for under-18s. The 2025 workplace fairness law leaves out gender identity on purpose, and positive media portrayals are restricted.",
+ "life": "Street crime is low, and trans people live openly within limits. The T Project shelter and pageants give some visibility.",
+ "events": [
+  {
+   "id": "SGP-001",
+   "date": "1973",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "People who have had surgery can change their ID card.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SGP-002",
+   "date": "1996",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament confirms that trans people who have had surgery may marry in their new gender.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SGP-003",
+   "date": "6 May 2010",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Trans women start a public campaign against discrimination.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SGP-004",
+   "date": "Apr 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Britain gives protection to a Singaporean trans woman who feared military reserve duty.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SGP-005",
+   "date": "Feb 2020",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A court case about legal protection leads the state to confirm that being trans is not criminal.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SGP-006",
+   "date": "26 Jan 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest three people who protest in front of the education ministry for trans pupils.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SGP-007",
+   "date": "Jan 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans student says her school blocked hormone therapy and required a boys' haircut.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SGP-008",
+   "date": "29 Nov 2022",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Parliament repeals the ban on sex between men.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SGP-009",
+   "date": "2 Sep 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Qatrisha Zairyah becomes the first trans finalist at Miss Universe Singapore.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SGP-010",
+   "date": "8 Jan 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Workplace Fairness Bill passes without cover for gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "SGP-011",
+   "date": "7 Mar 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A member of parliament asks for guidance on gender identity at work.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SGP-012",
+   "date": "6 May 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Hormone therapy and puberty blockers are banned for people under 18.",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 1990. Self-declaration: no. Surgery: required. Minors: unclear",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but banned for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Same-sex relations": "Legal",
+  "Equality Index": "45/100 overall, 40 legal, 50 public opinion",
+  "Freedom in the World 2026": "48/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "5.86 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     20
+    ],
+    [
+     "support",
+     66
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     29
+    ],
+    [
+     "support",
+     53
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     33
+    ],
+    [
+     "support",
+     50
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/singapore",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Singapore",
+   "title": "LGBTQ rights in Singapore",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/singapore-lgbti",
+   "title": "ILGA World Database: Singapore",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/singapore",
+   "title": "Equaldex: Singapore",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://globalvoices.org/2010/05/06/singapore-transgender-women-campaign-vs-discrimination/",
+   "title": "Singapore: Transgender women campaign vs discrimination",
+   "publisher": "Global Voices",
+   "date": "2010-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://coconuts.co/singapore/news/singaporean-transgender-woman-granted-sanctuary-uk-protect-her-reservist-duty/",
+   "title": "Singaporean transgender woman granted sanctuary in UK to protect her from reservist duty",
+   "publisher": "Coconuts",
+   "date": "2016-04-28",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2021/02/09/singapore-arrests-activists-supporting-trans-students",
+   "title": "Singapore Arrests Activists Supporting Trans Students",
+   "publisher": "Human Rights Watch",
+   "date": "2021-02-09",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2021/01/24/millenia-institute-singapore-trans-student-banned-attending-school-cuts-hair-boys-uniform/",
+   "title": "Trans student cruelly banned from school unless she cuts her hair and wears boys’ uniform",
+   "publisher": "PinkNews",
+   "date": "2021-01-24",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2024/09/02/miss-universe-singapore-transgender-woman-finalist-qatrisha-zairyah/",
+   "title": "Transgender woman makes it to Miss Universe Singapore final for the first time in history",
+   "publisher": "PinkNews",
+   "date": "2024-09-02",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.straitstimes.com/singapore/politics/landmark-bill-tackling-workplace-discrimination-passed-in-parliament",
+   "title": "Landmark Bill tackling workplace discrimination passed in Parliament",
+   "publisher": "Straits Times",
+   "date": "2025-01-08",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.theonlinecitizen.com/2025/01/04/safe-voices-concern-over-workplace-fairness-bills-exclusion-of-lgbtq-protections/",
+   "title": "SAFE+ voices concern over workplace fairness bill's exclusion of LGBTQ+ protections",
+   "publisher": "The Online Citizen",
+   "date": "2025-01-04",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/singapore",
+   "title": "World Report 2026: Singapore",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.channelnewsasia.com/watch/committee-supply-2025-debate-day-6-louis-ng-covering-sexual-orientations-and-gender-identities-tafep-website-and-legislating-parent-care-leave-4984031",
+   "title": "Committee of Supply 2025 debate, Day 6: Louis Ng on covering sexual orientations and gender identities on TAFEP website and legislating parent care leave",
+   "publisher": "Channel News Asia",
+   "date": "2025-03-07",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.moh.gov.sg/newsroom/supporting-youths-with-gender-dysphoria/",
+   "title": "SUPPORTING YOUTHS WITH GENDER DYSPHORIA",
+   "publisher": "moh.gov.sg",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/singapore/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 50
+}

@@ -1,0 +1,333 @@
+{
+ "entries": 15,
+ "years": "1936 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1), one or two people (1).",
+ "note": "",
+ "few": "",
+ "law": "The Constitutional Court ended forced sterilisation, and since July 2025 the health ministry accepts a diagnosis without surgery. No law secures this yet. In June 2026 the Senate stopped a bill that would have added a bathroom ban and new barriers.",
+ "life": "Everyday tolerance is relatively high for the region, with less support for equality in law. Trans groups have shown they can mobilise fast.",
+ "events": [
+  {
+   "id": "CZE-001",
+   "date": "1936",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Athlete Zdeněk Koubek transitions and becomes internationally known.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CZE-002",
+   "date": "17 Jun 2009",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "An anti-discrimination law covers gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "CZE-003",
+   "date": "1 Oct 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Council of Europe committee rules that the Czech sterilisation requirement violates the right to health.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CZE-004",
+   "date": "27 Jun 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "President Miloš Zeman calls trans people disgusting in a TV interview.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CZE-005",
+   "date": "Apr 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Ostrava orders a school to issue new certificates to a trans graduate.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "CZE-006",
+   "date": "Jul 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court orders a new decision on compensation for a trans girl who was raped several times in a psychiatric hospital.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "CZE-007",
+   "date": "7 May 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that compulsory surgery and sterilisation are unconstitutional.",
+   "who": "Court",
+   "sources": [
+    7,
+    3
+   ]
+  },
+  {
+   "id": "CZE-008",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A university hospital in Brno opens the first gynaecology clinic for trans people.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CZE-009",
+   "date": "Feb 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Universities must issue diplomas in a graduate's current legal gender.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CZE-010",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A politician files a complaint over a children's series that shows Pride.",
+   "who": "Government or officials",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CZE-011",
+   "date": "12 Jun 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights finds that the old sterilisation rule breached human rights.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "CZE-012",
+   "date": "1 Jul 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The health ministry stops requiring surgery or hormones.",
+   "who": "Government or parliament",
+   "sources": [
+    11,
+    2
+   ]
+  },
+  {
+   "id": "CZE-013",
+   "date": "18 Jun 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Senate blocks a bill on bathrooms, compulsory therapy and recognition hurdles after 5,000 people sign a petition in a day.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "CZE-014",
+   "date": "14 Oct 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Hundreds protest against anti-LGBTQI+ appointments to government advisory bodies.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "CZE-015",
+   "date": "18 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A court in Brno sentences a couple to 16 years in prison each. They cut the throat of a homeless trans woman and stabbed her.",
+   "who": "One or two people",
+   "sources": [
+    14
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 1981. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "72/100 overall, 81 legal, 64 public opinion",
+  "Freedom in the World 2026": "95/100, Free",
+  "Global Acceptance Index 2017–2020": "5.87 out of 10",
+  "Trans Rights Index 2026": "16 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     23
+    ],
+    [
+     "rare",
+     59
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/czech-republic",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://content.time.com/time/magazine/article/0,9171,756527,00.html",
+   "title": "Medicine: Change of Sex - TIME",
+   "publisher": "content.time.com",
+   "archive": "https://web.archive.org/web/20210416002549/http://content.time.com/time/magazine/article/0,9171,756527,00.html",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/czech-republic",
+   "title": "Equaldex: Czech Republic",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Czech_Republic",
+   "title": "LGBTQ rights in the Czech Republic",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=37",
+   "title": "Annual Review 2019: Czech Republic, p. 37 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thepinknews.com/2021/06/28/czech-president-trans-disgusting-hungary-viktor-orb/",
+   "title": "Czech president launches disgusting attack on trans people while defending Hungary’s Viktor Orbán",
+   "publisher": "PinkNews",
+   "date": "2021-06-28",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=55",
+   "title": "Annual Review 2024: Czech Republic, p. 55 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2024/05/15/czech-trans-woman-forced-sterilisation/",
+   "title": "‘I was really scared’: Czech trans woman on the reality of forced sterilisation",
+   "publisher": "PinkNews",
+   "date": "2024-05-15",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=52",
+   "title": "Annual Review 2025: Czech Republic, p. 52 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Czechia.pdf",
+   "title": "Annual Review 2026: Czech Republic",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2025/06/12/czech-republic-forced-sterilisation-european-court-of-human-rights/",
+   "title": "Czech Republic’s forced sterilisation of trans people violates human rights, court rules",
+   "publisher": "PinkNews",
+   "date": "2025-06-12",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://tgeu.org/tgeu-demands-full-self-determination-in-czechia/",
+   "title": "A step forward, but not far enough: TGEU demands full self-determination in Czechia",
+   "publisher": "TGEU",
+   "date": "2025-07-22",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://tgeu.org/big-win-defeat-for-anti-trans-bill-in-czechia/",
+   "title": "Big win: Defeat for anti-trans bill in Czechia",
+   "publisher": "TGEU",
+   "date": "2026-06-18",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://romea.cz/en/czech-republic/hundreds-protest-civil-society-appointments-of-ultra-conservative-anti-abortion-and-anti-lgbtqi-activists-to-the-czech-government-council-on-human-rights",
+   "title": "Hundreds protest civil society appointments of ultra-conservative anti-abortion and anti-LGBTQI+ activists to the Czech Government Council on Human Rights",
+   "publisher": "Romea",
+   "date": "2026-10-14",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.novinky.cz/clanek/krimi-on-rezal-zezadu-do-krku-ona-bodala-za-brutalni-utok-na-transgender-bezdomovkyni-dostala-dvojice-16-let-40609334",
+   "title": "He cut her throat from behind, she stabbed her. Couple gets 16 years for brutal attack on homeless transgender woman",
+   "publisher": "Novinky",
+   "date": "2026-11-18",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://database.ilga.org/czechia-lgbti",
+   "title": "ILGA World Database: Czechia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/czechia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 70
+}

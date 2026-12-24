@@ -1,0 +1,608 @@
+{
+ "entries": 24,
+ "years": "2006 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (2), police or state forces (1), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Spain's 2023 trans law gives self-declaration from age 16, bans conversion practices and guarantees care. The November 2026 election changed the outlook: the People's Party won with the far-right Vox surging, and its leader has said he will repeal the law. The law is still in force for now.",
+ "life": "Social acceptance and trans visibility are among the best in the world. Assaults and online abuse have risen, and trans asylum seekers in Ceuta face return to danger.",
+ "events": [
+  {
+   "id": "ESP-001",
+   "date": "Nov 2006",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes a first law allowing a change of registered sex without surgery, on the basis of a diagnosis.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ESP-002",
+   "date": "Oct 2013",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Barcelona names a park path after Sonia, a trans woman whom Nazi sympathisers killed there in 1991.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ESP-003",
+   "date": "Dec 2013",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Andalusia takes action against a school that is accused of expelling a trans pupil.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ESP-004",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Andalusia and Catalonia begin a wave of regional trans laws.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ESP-005",
+   "date": "Jul 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A Brazilian trans person is beaten to death in Alicante. Police arrest two tourists.",
+   "who": "One or two people",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ESP-006",
+   "date": "May 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Andalusia gives tax benefits to companies that hire trans people.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ESP-007",
+   "date": "2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Ángela Ponce becomes the first trans Miss Universe Spain.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ESP-008",
+   "date": "Jul 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that mature minors may change their documents.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ESP-009",
+   "date": "21 Sep 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A client murders a trans sex worker in Avilés.",
+   "who": "One or two people",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ESP-010",
+   "date": "Jan 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Madrid opens the first job centre for trans people.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ESP-011",
+   "date": "May 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two police officers are suspended after they insult and humiliate a trans woman.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ESP-012",
+   "date": "Jul 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that discrimination against trans people is unconstitutional.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ESP-013",
+   "date": "16 Feb 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Congress passes the \"Trans Law\": self-declaration from 16, a route for 12 to 15 year-olds, and a ban on conversion practices.",
+   "who": "Government or parliament",
+   "sources": [
+    10,
+    11,
+    2
+   ]
+  },
+  {
+   "id": "ESP-014",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered in Barcelona.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ESP-015",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A 12-year-old trans boy dies after transphobic bullying at school.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ESP-016",
+   "date": "Dec 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Madrid regional government repeals protections for trans people.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ESP-017",
+   "date": "May 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Granada court rules that a media outlet violated the honour of two trans activists by mocking and misgendering them.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ESP-018",
+   "date": "22 Jul 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Carla Antonelli, the first trans senator, defends her use of the women's bathroom in the Senate.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "ESP-019",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four minors are convicted of sustained abuse of a trans boy in the Vall d'Albaida area.",
+   "who": "Group or mob",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ESP-020",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Madrid and other regions run by the right weaken their own trans laws and school programmes.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    15
+   ]
+  },
+  {
+   "id": "ESP-021",
+   "date": "15 Oct 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "TGEU asks Spain to protect trans asylum seekers in Ceuta instead of returning them.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "ESP-022",
+   "date": "29 Nov 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Right-wing parties win the general election.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "ESP-023",
+   "date": "11 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "People's Party leader Alberto Núñez Feijóo, the likely next prime minister, says he will repeal the self-declaration law.",
+   "who": "Government or parliament",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "ESP-024",
+   "date": "15 Dec 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans people tell reporters they fear being made scapegoats by a People's Party and Vox government.",
+   "sources": [
+    19
+   ]
+  }
+ ],
+ "killings": {
+  "total": 17,
+  "other": 13,
+  "records": [
+   {
+    "date": "29 Aug 2007",
+    "place": "Madrid",
+    "how": "beaten and tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2007/08/29/roberto-gonzalez-onrubia_madrid-spain_a90597a1"
+   },
+   {
+    "date": "11 Jul 2008",
+    "place": "Sevilla",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2008/07/11/rosa-pazos_sevilla-spain_5a6aa7ef"
+   },
+   {
+    "date": "24 Mar 2009",
+    "place": "Aldaia, Valencia",
+    "how": "stabbed and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2009/03/24/smail-l_aldaia-valencia-spain_deaf6ea4"
+   },
+   {
+    "date": "8 Oct 2009",
+    "place": "Burgos",
+    "how": "strangled and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/08/linsia-cc_burgos-spain_d52006b5"
+   },
+   {
+    "date": "4 Nov 2011",
+    "place": "Madrid, Comunidad de Madrid",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/11/04/astrid-carolina-lopez-cruz_madrid-comunidad-de-madrid-spain_e50f4467"
+   },
+   {
+    "date": "21 Jul 2015",
+    "place": "Alicante",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2015/07/21/name-unknown_alicante-spain_b3bd83d7"
+   },
+   {
+    "date": "24 Oct 2016",
+    "place": "Santa Cruz de Ténérife, Canaries",
+    "how": "beaten, stabbed and fell",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/24/lorena-reyes-mantilla_santa-cruz-de-tenerife-canaries-spain_d3b7afce"
+   },
+   {
+    "date": "22 Sep 2018",
+    "place": "Valladolid, Castilla y León",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/09/22/eli_valladolid-castilla-y-leon-spain_69ef91d5"
+   },
+   {
+    "date": "24 Feb 2019",
+    "place": "Castellón de la Plana, Valencia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2019/02/24/isa_castellon-de-la-plana-valencia-spain_998812d9"
+   },
+   {
+    "date": "20 Sep 2019",
+    "place": "Avilés, Asturias",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/09/20/sara-fernandez-paloma-barreto_aviles-asturias-spain_bf453948"
+   },
+   {
+    "date": "13 Sep 2020",
+    "place": "Oviedo, Principado de Asturias",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2020/09/13/susana-criado-anton_oviedo-principado-de-asturias-spain_a7cce5a0"
+   },
+   {
+    "date": "24 Dec 2020",
+    "place": "Costa del Silencio, Arona, Santa Cruz de Tenerife",
+    "how": "stabbed and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2020/12/24/iratxe-otero_costa-del-silencio-arona-santa-cruz-de-tenerife-spain_e54a6f5c"
+   },
+   {
+    "date": "24 Dec 2022",
+    "place": "Bilbao, Biscay",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2022/12/24/name-unknown_bilbao-biscay-spain_a281ffc7"
+   },
+   {
+    "date": "7 Feb 2023",
+    "place": "Barcelona, Catalonia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/07/sandra_barcelona-catalonia-spain_ffa2d2b8"
+   },
+   {
+    "date": "9 Oct 2024",
+    "place": "Pamplona, Navarre",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/09/kaile-villar-pons_pamplona-navarre-spain_0fc87a18"
+   },
+   {
+    "date": "19 May 2026",
+    "place": "Figueres, Girona",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/19/kimberli-duran-garcia_figueres-girona-spain_1623d526"
+   },
+   {
+    "date": "10 Aug 2026",
+    "place": "Marbella, Málaga",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/10/kimberlyn-molina_marbella-malaga-spain_7a134a8e"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2007. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Varies by Region",
+  "Gender-affirming care": "Varies by Region",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "83/100 overall, 100 legal, 66 public opinion",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Freedom in the World 2026": "91/100, Free",
+  "Global Acceptance Index 2017–2020": "8.77 out of 10",
+  "Trans Rights Index 2026": "27.2 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     25
+    ],
+    [
+     "support",
+     63
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     27
+    ],
+    [
+     "support",
+     57
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     28
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/spain",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Spain",
+   "title": "LGBTQ rights in Spain",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/spain-lgbti",
+   "title": "ILGA World Database: Spain",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=157",
+   "title": "Annual Review 2014: Spain, p. 157 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=156",
+   "title": "Annual Review 2014: Spain, p. 156 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=155",
+   "title": "Annual Review 2016: Spain, p. 155 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=91",
+   "title": "Annual Review 2019: Spain, p. 91 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=101",
+   "title": "Annual Review 2020: Spain, p. 101 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=105",
+   "title": "Annual Review 2021: Spain, p. 105 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/spain/",
+   "title": "2022 Country Report on Human Rights Practices: Spain",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366",
+   "title": "BOE-A-2023-5366 Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.",
+   "publisher": "boe.es",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.newtral.es/aprobada-ley-trans-lgtbi/20230216/",
+   "title": "Qué regula y qué ha dejado fuera la ley trans y LGTBI aprobada definitivamente",
+   "publisher": "newtral.es",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=142",
+   "title": "Annual Review 2024: Spain, p. 142 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Spain.pdf",
+   "title": "Annual Review 2026: Spain",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2025/07/22/carla-antonelli-defies-proposed-uk-bathroom-ban/",
+   "title": "Spain’s first out trans senator declares ‘F*** Rowling’ as she uses women’s bathroom",
+   "publisher": "PinkNews",
+   "date": "2025-07-22",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/spain",
+   "title": "Equaldex: Spain",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tgeu.org/ceuta-spain-must-protect-trans-asylum-seekers-not-return-them-to-danger/",
+   "title": "Ceuta: Spain must protect trans asylum seekers, not return them to danger",
+   "publisher": "TGEU",
+   "date": "2026-10-15",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2026/11/30/conservative-right-wing-parties-win-spanish-election/",
+   "title": "Conservative, right-wing parties win Spanish election",
+   "publisher": "Washington Blade",
+   "date": "2026-11-30",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.thepinknews.com/2026/12/11/spain-trans-law-2026/",
+   "title": "Spain’s likely next prime minister vows to repeal trans self-ID law after far-right surge",
+   "publisher": "PinkNews",
+   "date": "2026-12-11",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://shangay.com/lgtb/miedo-gobierno-pp-vox-adelanta-los-procesos-de-cambio-de-sexo-entre-las-personas-trans/",
+   "title": "Trans people's fear of the PP and Vox government: \"They are using trans people as scapegoats\"",
+   "publisher": "shangay.com",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/spain/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/spain",
+   "title": "World Report 2026: Spain",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "text": "The score reflects today's law, not the repeal that the winning parties have promised."
+  }
+ ]
+}

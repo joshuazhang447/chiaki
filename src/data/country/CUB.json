@@ -1,0 +1,702 @@
+{
+ "entries": 27,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), in state custody (3), partner or former partner (3), group or mob (2), one or two people (2), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Cuba has some of the most trans-inclusive written law in the region: constitutional protection since 2019, free transition surgery since 2008 and, from September 2026, marker changes without surgery. Two limits matter. Applicants still need a report coordinated by the state sexual education centre, and independent activism is not tolerated.",
+ "life": "Public campaigns against transphobia have run since 2008 and acceptance is above the Caribbean average. Shortages, police harassment and prison for dissent affect trans people like everyone else. Trans women report group attacks that police do not follow up.",
+ "events": [
+  {
+   "id": "CUB-001",
+   "date": "Jun 2008",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Resolution 126 makes gender-affirming surgery free in the public health system.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "CUB-002",
+   "date": "2012",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Adela Hernández becomes the first known trans person elected to public office in Cuba.",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "CUB-003",
+   "date": "10 Apr 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new constitution bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "CUB-004",
+   "date": "11 May 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Security forces break up an independent LGBTI march in Havana. They beat and detain several people.",
+   "who": "Police or state forces",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "CUB-005",
+   "date": "Jul 2019",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A trans man and a trans woman marry, reported as the first wedding of its kind on the island.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CUB-006",
+   "date": "Jul 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Brenda Díaz, a trans woman, is detained after the July 2021 protests and later held in a men's prison. She is freed in January 2025.",
+   "who": "Police or state forces",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "CUB-007",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Trans woman Brenda Díaz is sentenced to 14 years in prison for taking part in an anti-government protest.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "CUB-008",
+   "date": "12 Feb 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Guards put trans political prisoner Brenda Díaz in a punishment cell. Another prisoner reports that they beat her.",
+   "who": "In state custody",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "CUB-009",
+   "date": "18 Apr 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court adds seven months to the 14-year sentence of Brenda Díaz. A guard accuses her of disrespect after an incident in which she was beaten.",
+   "who": "Court",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "CUB-010",
+   "date": "4 May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The head of the state sex education centre calls the story of Brenda Díaz \"full of fantasies\". Her mother says that everything is true and that Brenda gets no medical care.",
+   "who": "Government or officials",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "CUB-011",
+   "date": "17 Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Samira Lescar, 30, is stabbed to death in Camagüey by a former partner who did not accept the end of the relationship.",
+   "who": "Partner or former partner",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "CUB-012",
+   "date": "20 Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men throw stones and bottles at six trans women in Cárdenas and break the finger of one of them. The women cannot file a complaint.",
+   "who": "Group or mob",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "CUB-013",
+   "date": "22 Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The mother of Brenda Díaz says that her daughter has been cut off from calls for two months. She is held in a men's prison for people with HIV.",
+   "who": "In state custody",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "CUB-014",
+   "date": "4 Nov 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Roxana Suárez, 22, is found unconscious with stab wounds in Cárdenas.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "CUB-015",
+   "date": "12 Nov 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 17-year-old trans girl is badly injured at a meeting place for LGBT people in Matanzas. Police arrest the attacker.",
+   "who": "One or two people",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "CUB-016",
+   "date": "31 Dec 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Guards grab Brenda Díaz by the neck and lock her in a punishment cell for several hours.",
+   "who": "In state custody",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "CUB-017",
+   "date": "31 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A former partner stabs a 23-year-old trans woman to death in a Havana street.",
+   "who": "Partner or former partner",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "CUB-018",
+   "date": "2 Feb 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered by her partner in Camagüey, two days after a similar killing in Havana.",
+   "who": "Partner or former partner",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "CUB-019",
+   "date": "30 Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A UN committee says trans women in Cuba face violence, police brutality and few jobs. It finds that trans women are held in men's prisons.",
+   "who": "Police or state forces",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "CUB-020",
+   "date": "18 Jan 2025",
+   "kind": "Mixed",
+   "topic": "Violence",
+   "text": "Brenda Díaz leaves prison on parole after three and a half years. Her freedom stays limited.",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "CUB-021",
+   "date": "Jul 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes a civil registry law that ends the surgery requirement.",
+   "who": "Government or parliament",
+   "sources": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "CUB-022",
+   "date": "2 Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Young trans woman Claudia Dayanis Acosta is stabbed to death in a bar in Remedios by a man who had threatened her.",
+   "who": "One or two people",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "CUB-023",
+   "date": "30 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of trans women is attacked in Havana. Activists say that police do nothing about attackers but are quick to arrest trans women.",
+   "who": "Group or mob",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "CUB-024",
+   "date": "22 Apr 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "US agents fly to Havana to recover a child in an international custody case involving a trans parent.",
+   "who": "Court",
+   "sources": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "CUB-025",
+   "date": "6 May 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A Cuban news service collects cases from two years: a cancelled reading for trans visibility, trans women who cannot find work, and an attack on a trans artist by the guards of a bar.",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "CUB-026",
+   "date": "17 Sep 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The registry law takes effect. Adults can correct their registered sex without surgery, and courts handle requests from minors.",
+   "who": "Government or parliament",
+   "sources": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "CUB-027",
+   "date": "6 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Daniela Fuentes, 32, a Cuban trans woman deported by the United States to the Central African Republic, asks to go home. She says she has to hide who she is there.",
+   "who": "Government or parliament",
+   "sources": [
+    37
+   ]
+  }
+ ],
+ "killings": {
+  "total": 10,
+  "other": 1,
+  "records": [
+   {
+    "date": "6 Oct 2009",
+    "place": "Havana, La Habana",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/06/name-unknown_havana-la-habana-cuba_7e32c114"
+   },
+   {
+    "date": "4 Jan 2012",
+    "place": "Guaimaro, Camagüey",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/01/04/jessica-leidel-luis_guaimaro-camaguey-cuba_0820d51a"
+   },
+   {
+    "date": "26 Apr 2015",
+    "place": "Pinar del Río",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2015/04/26/diosvany-munoz-robaina-la-eternal_pinar-del-rio-cuba_4c2c13a9"
+   },
+   {
+    "date": "17 Jun 2023",
+    "place": "Camagüey",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/17/samira-lescar_camaguey-cuba_d183b679"
+   },
+   {
+    "date": "22 Jun 2023",
+    "place": "Havana, La Habana",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/22/flavia-herrera-rodriguez_havana-la-habana-cuba_e3ede904"
+   },
+   {
+    "date": "16 Dec 2023",
+    "place": "Santiago de las Vegas, La Habana",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/16/rudy-blancanieves_santiago-de-las-vegas-la-habana-cuba_2c3fa78e"
+   },
+   {
+    "date": "31 Jan 2024",
+    "place": "San Miguel del Padrón, Havana",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/01/31/dianny-caballero-gonzales_san-miguel-del-padron-havana-cuba_0467aa6c"
+   },
+   {
+    "date": "2 Feb 2024",
+    "place": "Camagüey",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/02/helen-garcia-artelles_camaguey-cuba_4deb53b5"
+   },
+   {
+    "date": "10 Nov 2024",
+    "place": "San Miguel del Padrón, La Habana",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/11/10/disneys-borrero_san-miguel-del-padron-la-habana-cuba_1a90abda"
+   },
+   {
+    "date": "2 Aug 2025",
+    "place": "Remedios, Villa Clara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/02/claudia-dayansy-acosta_remedios-villa-clara-cuba_01bdfe11"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2025. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "79/100 overall, 91 legal, 66 public opinion",
+  "Freedom in the World 2026": "9/100, Not Free",
+  "Global Acceptance Index 2017–2020": "5.80 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.reuters.com/article/idUSN06395397",
+   "title": "Cuba approves sex change operations",
+   "publisher": "Reuters",
+   "date": "6 June 2008",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://news.bbc.co.uk/2/hi/americas/7441448.stm",
+   "title": "Cuba to provide free sex-change",
+   "publisher": "news.bbc.co.uk",
+   "date": "7 June 2008",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "http://www.thejakartapost.com/news/2012/11/17/transgender-woman-1st-win-office-cuba.html",
+   "title": "\"Transgender woman 1st to win office in Cuba\", The Associated Press, reported by Andrea Rodriguez, carried on The Jakarta Post website, 17 November 2012",
+   "publisher": "thejakartapost.com",
+   "archive": "https://web.archive.org/web/20160304090022/http://www.thejakartapost.com/news/2012/11/17/transgender-woman-1st-win-office-cuba.html",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Cuba",
+   "title": "LGBTQ rights in Cuba",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://havanatimes.org/?p=139909",
+   "title": "Some Traps in Cuba's New Constitution",
+   "publisher": "The Havana Times",
+   "date": "21 August 2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.granma.cu/file/pdf/gaceta/Nueva%20Constituci%C3%B3n%20240%20KB-1.pdf",
+   "title": "granma.cu document",
+   "publisher": "granma.cu",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/cuba/",
+   "title": "2019 Country Report on Human Rights Practices: Cuba",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/cuba",
+   "title": "World Report 2020: Cuba",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2019/07/22/cuba-first-transgender-couple-get-married/",
+   "title": "Cuba: first transgender couple get married",
+   "publisher": "PinkNews",
+   "date": "2019-07-22",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2023/07/11/transgender-woman-remains-in-prison-two-years-after-protesting-against-cuban-government/",
+   "title": "Transgender woman remains in prison two years after protesting against Cuban government",
+   "publisher": "Washington Blade",
+   "date": "2023-07-11",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.washingtonblade.com/2025/01/18/transgender-woman-who-protested-against-cuban-government-released-from-prison/",
+   "title": "Transgender woman who protested against Cuban government released from prison",
+   "publisher": "Washington Blade",
+   "date": "2025-01-18",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/cuba/",
+   "title": "2022 Country Report on Human Rights Practices: Cuba",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.martinoticias.com/a/madres-denuncian-abusos-en-prisi%C3%B3n-contra-manifestantes-del-11j-encarcelados/351080.html",
+   "title": "Madres denuncian abusos en prisión contra manifestantes del 11J encarcelados",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.martinoticias.com/a/presa-pol%C3%ADtica-trans-brenda-d%C3%ADaz-condenada-a-7-meses-m%C3%A1s-de-c%C3%A1rcel-/357572.html",
+   "title": "Presa política trans Brenda Díaz condenada a 7 meses más de cárcel",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.martinoticias.com/a/se-complica-la-salud-de-presa-pol%C3%ADtica-trans-seropositiva-video/361197.html",
+   "title": "Se complica la salud de presa política trans seropositiva (VIDEO)",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.martinoticias.com/a/la-madre-de-la-presa-pol%C3%ADtica-cubana-brenda-d%C3%ADaz-desmiente-declaraciones-de-mariela-castro-sobre-la-situaci%C3%B3n-de-su-hija/358638.html",
+   "title": "Madre de trans encarcelada desmiente declaraciones de Mariela Castro sobre la situación de su hija",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://tdor.translivesmatter.info/reports/2023/06/17/samira-lescar_camaguey-cuba_d183b679",
+   "title": "Memorial record: Camagüey, 2023-06-17",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-06-17",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.martinoticias.com/a/mujeres-trans-agredidas-y-lesionadas-en-cuba-sin-derecho-a-presentar-denuncia/362688.html",
+   "title": "Mujeres trans agredidas y lesionadas en Cuba, sin derecho a presentar denuncia",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.martinoticias.com/a/hace-dos-meses-que-est%C3%A1-incomunicada-denuncia-la-madre-de-presa-pol%C3%ADtica-trans-brenda-d%C3%ADaz/367632.html",
+   "title": "\"Hace dos meses que está incomunicada\", denuncia la madre de presa política trans (VIDEO)",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.martinoticias.com/a/asaltan-con-arma-blanca-a-joven-trans-en-c%C3%A1rdenas-denuncian-ola-de-violencia/376593.html",
+   "title": "Asaltan con arma blanca a joven trans en Cárdenas; denuncian ola de violencia",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.martinoticias.com/a/adolescente-trans-sufre-brutal-agresi%C3%B3n-en-matanzas-piden-al-gobierno-que-tome-cartas-en-el-asunto/377446.html",
+   "title": "Adolescente trans sufre brutal agresión en Matanzas; piden al gobierno que tome cartas en el asunto",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.martinoticias.com/a/encierran-en-celda-de-castigo-a-presa-pol%C3%ADtica-trans-denuncia-su-madre/380686.html",
+   "title": "Encierran en celda de castigo a presa política trans, denuncia su madre (VIDEO)",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://tdor.translivesmatter.info/reports/2024/01/31/dianny-caballero-gonzales_san-miguel-del-padron-havana-cuba_0467aa6c",
+   "title": "Memorial record: San Miguel del Padrón, Havana, 2024-01-31",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-01-31",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://tdor.translivesmatter.info/reports/2024/02/02/helen-garcia-artelles_camaguey-cuba_4deb53b5",
+   "title": "Memorial record: Camagüey, 2024-02-02",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-02-02",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.euaa.europa.eu/sites/default/files/publications/2026-09/2026_09_EUAA_COI_Query_Response_Q26_Cuba_Situation_of_LGBTIQ_people.pdf",
+   "title": "COI Query: situation of LGBTIQ people in Cuba",
+   "publisher": "EUAA",
+   "date": "2026-09",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.martinoticias.com/a/las-ideas-no-se-matan-aunque-nos-encarcelen-sale-de-prision-la-joven-trans-brenda-d%C3%ADaz-/407747.html",
+   "title": "“Las ideas no se matan, aunque nos encarcelen”: sale de prisión la joven trans Brenda Díaz",
+   "publisher": "Martí Noticias",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.thepinknews.com/2025/07/28/cubas-huge-leap-forward-in-trans-rights/",
+   "title": "Cuba's huge leap forward in trans rights– citizens can now legally choose gender",
+   "publisher": "PinkNews",
+   "date": "2025-07-28",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.washingtonblade.com/2025/07/29/cuban-lawmakers-simplify-process-for-trans-people-to-change-ids/",
+   "title": "Cuban lawmakers simplify process for trans people to change IDs",
+   "publisher": "Washington Blade",
+   "date": "2025-07-29",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/cuba",
+   "title": "World Report 2026: Cuba",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://tdor.translivesmatter.info/reports/2025/08/02/claudia-dayansy-acosta_remedios-villa-clara-cuba_01bdfe11",
+   "title": "Memorial record: Remedios, Villa Clara, 2025-08-02",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-08-02",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://en.cibercuba.com/noticias/2025-10-02-u1-e208933-s27061-nid312190-mujeres-trans-sufren-agresion-inmediaciones-ciudad",
+   "title": "Trans women suffer assaults in the vicinity of the Ciudad Deportiva de La Habana",
+   "publisher": "CiberCuba",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.nytimes.com/2026/04/21/world/americas/cuba-us-child-justice-department-transgender.html",
+   "title": "U.S. Sends Plane to Cuba to Get Child in Transgender Custody Case",
+   "publisher": "The New York Times",
+   "date": "2026-04-22",
+   "test": "blocked"
+  },
+  {
+   "n": 33,
+   "url": "https://www.washingtonblade.com/2026/04/22/trans-parent-charged-with-kidnapping-allegedly-fled-to-cuba-with-child/",
+   "title": "Trans parent charged with kidnapping, allegedly fled to Cuba with child",
+   "publisher": "Washington Blade",
+   "date": "2026-04-22",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.ipscuba.net/genero/voces-lgbtiqa-denuncian-discriminacion-en-cuba/",
+   "title": "Voces LGBTIQA+ denuncian discriminación en Cuba",
+   "publisher": "IPS Cuba",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.equaldex.com/region/cuba",
+   "title": "Equaldex: Cuba",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.fugues.com/2026/10/14/cuba-le-changement-de-la-mention-du-sexe-a-letat-civil-facilite-pour-les-personnes-trans/",
+   "title": "Cuba: Changing the gender marker on civil status documents made easier for transgender people",
+   "publisher": "Fugues",
+   "date": "2026-10-15",
+   "test": "blocked"
+  },
+  {
+   "n": 37,
+   "url": "https://www.infobae.com/cuba/2026/12/05/cubana-transgenero-deportada-a-la-republica-centroafricana-espera-regresar-a-cuba-aqui-todo-es-dificil-porque-tengo-que-ocultar-quien-soy/",
+   "title": "Cuban transgender woman deported to the Central African Republic hopes to return to Cuba",
+   "publisher": "Infobae",
+   "date": "2026-12-06",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://database.ilga.org/cuba-lgbti",
+   "title": "ILGA World Database: Cuba",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 39,
+   "url": "https://freedomhouse.org/country/cuba/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 10,
+   "to": 9,
+   "text": "a trans protester was sentenced to 14 years."
+  },
+  {
+   "part": 7,
+   "from": 15,
+   "to": 12,
+   "text": "group attacks and stabbings, and victims report that police do not act."
+  }
+ ]
+}

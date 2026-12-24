@@ -1,0 +1,9 @@
+---
+interface Props {
+  code: string;
+}
+---
+
+<svg class="mini" aria-hidden="true">
+  <use href={`#s-${Astro.props.code}`}></use>
+</svg>

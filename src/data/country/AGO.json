@@ -1,0 +1,180 @@
+{
+ "entries": 6,
+ "years": "2013 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: family (1), police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Angola legalised gay sex and banned discrimination by sexual orientation in a penal code in force since 2021. Gender identity is not named.",
+ "life": "Trans singer Titica is one of the country's biggest stars. Family rejection and police abuse of trans women who are sex workers remain common.",
+ "events": [
+  {
+   "id": "AGO-001",
+   "date": "8 Oct 2013",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "UNAIDS makes trans singer Titica a goodwill ambassador.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AGO-002",
+   "date": "23 Jan 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament removes the ban on gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "AGO-003",
+   "date": "Feb 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new penal code takes effect.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "AGO-004",
+   "date": "15 Feb 2023",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "A local archive group works on jobs for LGBTIQ+ people.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "AGO-005",
+   "date": "19 May 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists report discrimination by family and police abuse.",
+   "who": "Family, Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "AGO-006",
+   "date": "21 May 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "An archive records queer lives and struggles.",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "42/100 overall, 50 legal, 35 public opinion",
+  "Freedom in the World 2026": "28/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.66 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.mambaonline.com/2013/10/08/angolas-trans-un-ambassador/",
+   "title": "ANGOLA’S TRANS UN AMBASSADOR",
+   "publisher": "MambaOnline",
+   "date": "2013-10-08",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.mambaonline.com/2019/01/24/angola-decriminalises-homosexuality-bans-lgbtq-discrimination/",
+   "title": "Angola decriminalises homosexuality, bans LGBTQ discrimination",
+   "publisher": "MambaOnline",
+   "date": "2019-01-24",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2019/01/25/angola-another-african-nation-drops-colonial-masters-anti-gay-law/",
+   "title": "Angola: Another African nation nixes colonial masters’ anti-gay law",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-01-25",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/angola",
+   "title": "Equaldex: Angola",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2022/04/13/u-n-development-program-lauds-angola-government-for-progress-on-lgbtq-rights/",
+   "title": "U.N. Development Program lauds Angola government for progress on LGBTQ rights",
+   "publisher": "Washington Blade",
+   "date": "2022-04-13",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.mambaonline.com/2023/02/15/angola-a-journey-to-lgbtiq-inclusion-and-economic-participation/",
+   "title": "Angola: A journey to LGBTIQ+ economic inclusion and participation",
+   "publisher": "MambaOnline",
+   "date": "2023-02-15",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.angola24horas.com/sociedade/item/26942-comunidade-lgbtiq-em-angola-ainda-e-alvo-de-discriminacao-na-familia-e-abusos-policiais",
+   "title": "LGBTIQ+ community in Angola is still the target of family discrimination and police abuse",
+   "publisher": "Angola 24 Hours",
+   "date": "2023-05-19",
+   "test": "blocked"
+  },
+  {
+   "n": 8,
+   "url": "https://www.mambaonline.com/2024/05/21/angolas-untold-history-archive-project-explores-lgbtiq-lives-and-struggles/",
+   "title": "Angola’s Untold History: Archive Project Explores LGBTIQ+ Lives and Struggles",
+   "publisher": "MambaOnline",
+   "date": "2024-05-21",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/angola-lgbti",
+   "title": "ILGA World Database: Angola",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/angola/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/angola",
+   "title": "World Report 2026: Angola",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Angola",
+   "title": "LGBTQ rights in Angola",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "entries": 7,
+ "years": "2004 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "San Marino has no recognition law, although some changes have been accepted case by case. In 2025 health officials and a local group drafted guidance, and in 2026 citizens petitioned for a clear procedure.",
+ "life": "The country is safe and changing quickly from a conservative base. Same-sex intimacy was a crime until 2004.",
+ "events": [
+  {
+   "id": "SMR-001",
+   "date": "2004",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The last law against homosexuality is repealed.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SMR-002",
+   "date": "5 Dec 2018",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Civil unions become available, including to trans couples.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SMR-003",
+   "date": "Jun 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Voters add sexual orientation to the constitutional equality clause. Gender identity is left out.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SMR-004",
+   "date": "Nov 2019",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "San Marino accepts UN recommendations to ban discrimination by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SMR-005",
+   "date": "2025",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The health authority completes draft guidance on recognition and trans health care.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SMR-006",
+   "date": "Apr 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A citizens' petition asks Parliament for a legal procedure with safeguards.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SMR-007",
+   "date": "22 Sep 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Two petitions, one on trans people and one on same-sex families, are accepted.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "67/100 overall, 63 legal, 71 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered",
+  "Trans Rights Index 2026": "4 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.gay.it/san-marino-accolte-2-istanze-su-persone-trans-e-famiglie-omogenitoriali-che-possa-essere-desempio-per-litaliasan-marino-accolte-2-istanze-su-persone-trans-e-famiglie-omogenitoriali",
+   "title": "San Marino: Two requests for transgender individuals and same-sex families accepted",
+   "publisher": "gay.it",
+   "date": "2026-09-22",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_San_Marino",
+   "title": "LGBTQ rights in San Marino",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/san-marino",
+   "title": "Equaldex: San Marino",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://ilga.org/downloads/34th_UPR_working_group_session_SOGIESC_recommendations.pdf",
+   "title": "San Marino, UPR SOGIESC Recommendations",
+   "publisher": "ILGA Europe",
+   "date": "6 November 2019",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-San-Marino.pdf",
+   "title": "Annual Review 2026: San Marino",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/san-marino-lgbti",
+   "title": "ILGA World Database: San Marino",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://freedomhouse.org/country/san-marino/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

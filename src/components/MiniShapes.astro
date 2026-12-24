@@ -1,0 +1,18 @@
+---
+import { atlas } from '../data/atlas.ts';
+import { silhouette } from '../data/shapes.js';
+
+const SIZE = 80;
+const TOLERANCE = 0.9;
+---
+
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+  {atlas.map(({ code }) => {
+    const { width, height, path } = silhouette(code, SIZE, TOLERANCE);
+    return (
+      <symbol id={`s-${code}`} viewBox={`0 0 ${width} ${height}`}>
+        <path d={path}></path>
+      </symbol>
+    );
+  })}
+</svg>

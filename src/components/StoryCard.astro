@@ -1,0 +1,46 @@
+---
+import type { Story } from '../data/stories.ts';
+import Evidence from './Evidence.astro';
+import Icon from './Icon.astro';
+import Shape from './Shape.astro';
+
+interface Props {
+  story: Story;
+  size?: string;
+}
+
+const { story, size = 'third' } = Astro.props;
+const { entry, code, href, date, kind, text, sources, land, headline, rest, year } = story;
+---
+
+<article
+  class="story"
+  id={entry}
+  data-size={size}
+  data-year={year}
+  data-k={kind}
+  data-title={`${land}, ${date} (${entry}). ${kind}`}
+  data-text={text}
+>
+  <div class="picture">
+    <Shape code={code} />
+  </div>
+  <p class="where">
+    <b>
+      <a href={href}>{land}</a>
+    </b>
+    <span>
+      <Icon name={kind} />
+      {kind}
+    </span>
+  </p>
+  <div class="say">
+    <time>{date}</time>
+    <h3>
+      <span class="sr">{land}:</span>
+      {headline}
+    </h3>
+    {rest && <p>{rest}</p>}
+  </div>
+  <Evidence sources={sources} />
+</article>

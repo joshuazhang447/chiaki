@@ -1,0 +1,121 @@
+{
+ "entries": 5,
+ "years": "1940 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Republic of the Congo has never banned same-sex relations between adults. There is no recognition or protection.",
+ "life": "Stigma leads people to hide. Young people who are found out often lose their homes.",
+ "events": [
+  {
+   "id": "COG-001",
+   "date": "1940",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The penal code sets a higher age of consent for same-sex relations.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COG-002",
+   "date": "2020",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A law on online crime protects data about a person's sexual life.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COG-003",
+   "date": "7 Nov 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A young man describes the abuse that forced him to flee to France.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "COG-004",
+   "date": "2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Rules on passenger data protect sexual orientation.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COG-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No law allows a change of legal gender.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "28/100 overall, 40 legal, 17 public opinion",
+  "Freedom in the World 2026": "17/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.27 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Republic_of_the_Congo",
+   "title": "LGBTQ rights in the Republic of the Congo",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://lesechos-congobrazza.com/faits-divers/10605-le-calvaire-d-un-jeune-homosexuel-congolais-se-poursuit-en-france",
+   "title": "The ordeal of a young Congolese homosexual continues in France",
+   "publisher": "Les Echos (Congo)",
+   "date": "2024-11-07",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/republic-of-the-congo",
+   "title": "Equaldex: Republic of the Congo",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/congo-lgbti",
+   "title": "ILGA World Database: Congo",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 5,
+   "url": "https://freedomhouse.org/country/republic-congo/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 28
+}

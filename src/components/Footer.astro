@@ -1,0 +1,128 @@
+---
+import { RESEARCH } from '../data/site.ts';
+import { url } from '../data/url.ts';
+
+const columns = [
+  {
+    title: 'Chiaki',
+    links: [
+      ['/en/', 'Map'],
+      ['/en/#findings', 'What stands out'],
+      ['/en/news/', 'News'],
+      ['/en/countries/', 'All countries'],
+      ['/en/how-we-score/', 'How we score'],
+    ],
+  },
+  {
+    title: 'One Among Us',
+    links: [
+      ['https://oneamongus.ca/about', 'About us'],
+      ['https://oneamongus.ca/people', 'People'],
+      ['https://oneamongus.ca/events', 'Events'],
+      ['https://oneamongus.ca/docs', 'Docs and resources'],
+      ['https://oneamongus.ca/posts', 'Announcements'],
+    ],
+  },
+  {
+    title: 'Our other sites',
+    wide: true,
+    links: [
+      ['https://one-among.us/', 'one-among.us', 'Our memorial for trans people who have died'],
+      ['https://rle.oau.app/', 'RLE.wiki', 'Resources for living as a trans person'],
+      [
+        'https://lavenderbook-about.oau.app/',
+        'LavenderBook',
+        'LGBTQ+ friendly places, reviewed by the community',
+      ],
+      [
+        'https://oneamongus.ca/docs/community',
+        'Local services',
+        'Support groups, mainly in Greater Toronto',
+      ],
+    ],
+  },
+  {
+    title: 'Contact',
+    links: [
+      ['mailto:info@oneamongus.ca', 'info@oneamongus.ca'],
+      ['tel:+18555275628', '+1 (855) 527-5628'],
+      ['https://oneamongus.ca/contact', 'All contacts'],
+    ],
+  },
+  {
+    title: 'Follow us',
+    links: [
+      ['https://instagram.com/oneamongus_ca', 'Instagram'],
+      ['https://bsky.app/profile/oneamongus.bsky.social', 'Bluesky'],
+      ['https://twitter.com/oneamong_us_en', 'Twitter'],
+      ['https://www.youtube.com/@OneAmongUsPride', 'YouTube'],
+      ['https://t.me/s/onechannel4alltrans', 'Telegram'],
+      ['https://github.com/one-among-us', 'GitHub'],
+    ],
+  },
+];
+---
+
+<footer class="foot">
+  <div class="foot__pair">
+    <a href={url('/en/')}>
+      <img class="pic" src={url('/logo/mark-color-on-dark.svg')} alt="" />
+      <span>
+        <img class="word" src={url('/logo/lettering-white.svg')} alt="知秋" />
+        <b>Chiaki</b>
+        <span class="line">How trans people are treated, in 199 countries and territories</span>
+      </span>
+    </a>
+    <a class="oau" href="https://oneamongus.ca/">
+      <img class="pic" src={url('/logo/oneamongus.png')} alt="" />
+      <span>
+        <b>
+          <span class="nb">One Among Us</span>
+        </b>
+        <span class="line">Support and community for East Asian trans people</span>
+        <small>Registered not-for-profit in Toronto, Canada</small>
+      </span>
+    </a>
+  </div>
+  <div class="foot__say">
+    <h2>
+      Chiaki is a <span class="nb">One Among Us</span> project. We made it, and we maintain it.
+    </h2>
+    <div>
+      <p>
+        One Among Us began in 2021 as a memorial for trans friends who had died. Today we are an
+        East Asian transgender support organization, with local groups, shared resources, art and
+        open-source projects. The memorial is still at the heart of it.
+      </p>
+      <div class="row">
+        <a class="btn btn--white" href="https://oneamongus.ca/contact#support">
+          <span>Support our work</span>
+        </a>
+        <a class="btn btn--dim" href="https://oneamongus.ca/about">
+          <span>About us</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="foot__cols">
+    {columns.map(({ title, wide, links }) => (
+      <nav class={wide ? 'wide' : undefined} aria-label={title}>
+        <h3>{title}</h3>
+        <ul>
+          {links.map(([href, label, about]) => (
+            <li>
+              <a href={url(href)}>
+                <span>{label}</span>
+                {about && <small>{about}</small>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    ))}
+  </div>
+  <div class="foot__base">
+    <span>© 2026 One Among Us, Toronto, Ontario, Canada</span>
+    <span>{RESEARCH}. This is information, not legal advice.</span>
+  </div>
+</footer>

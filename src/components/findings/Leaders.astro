@@ -1,0 +1,19 @@
+---
+import Shape from '../Shape.astro';
+
+const places = [
+  ['USA', 'United States'],
+  ['GBR', 'United Kingdom'],
+  ['IND', 'India'],
+  ['ARG', 'Argentina'],
+];
+---
+
+<ul class="shapes" aria-hidden="true">
+  {places.map(([code, name]) => (
+    <li>
+      <Shape code={code} />
+      <span>{name}</span>
+    </li>
+  ))}
+</ul>

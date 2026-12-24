@@ -1,0 +1,146 @@
+{
+ "entries": 5,
+ "years": "2019 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Monaco has no recognition law, but a court changed the marker and name of a trans man in July 2022. Trans-specific care is only available abroad, and discrimination law does not name gender identity.",
+ "life": "Physical safety is high, visibility is low and there is no local trans organisation of note.",
+ "events": [
+  {
+   "id": "MCO-001",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "ILGA-Europe ranks Monaco 45th of 49 countries for LGBTQ law.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MCO-002",
+   "date": "4 Jul 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Court of First Instance orders the first change of civil status for a trans person, a man who holds French and Monegasque nationality.",
+   "who": "Court",
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "MCO-003",
+   "date": "23 Mar 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "World Athletics, based in Monaco, bans trans women from women's events worldwide.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MCO-004",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "ILGA lists legal gender recognition as not available by law.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MCO-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Healthcare",
+   "text": "No transition care is offered inside the country.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "55/100 overall, 59 legal, 51 public opinion",
+  "Freedom in the World 2026": "82/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered",
+  "Trans Rights Index 2026": "0 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Monaco",
+   "title": "LGBTQ rights in Monaco",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.monaco-tribune.com/2022/07/pour-la-toute-premiere-fois-la-justice-monegasque-reconnait-le-changement-de-sexe/",
+   "title": "Pour la toute premiere fois la justice monegasque reconnait le changement de sexe",
+   "publisher": "monaco-tribune.com",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/monaco-lgbti",
+   "title": "ILGA World Database: Monaco",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://outrightinternational.org/our-work/europe-and-central-asia/monaco",
+   "title": "Europe and central asia",
+   "publisher": "outrightinternational.org",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thepinknews.com/2023/03/23/world-athletics-trans-women-female/",
+   "title": "World Athletics bans trans women from female events",
+   "publisher": "PinkNews",
+   "date": "2023-03-23",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.coe.int/t/Commissioner/Source/LGBT/MonacoLegal_E.pdf",
+   "title": "coe.int document",
+   "publisher": "coe.int",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://www.equaldex.com/region/monaco",
+   "title": "Equaldex: Monaco",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/monaco/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Monaco.pdf",
+   "title": "Annual Review 2026: Monaco",
+   "publisher": "ILGA-Europe",
+   "date": "Feb 2026"
+  }
+ ],
+ "line": 50
+}

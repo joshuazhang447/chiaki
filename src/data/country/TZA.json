@@ -1,0 +1,235 @@
+{
+ "entries": 10,
+ "years": "1998 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (3), police or state forces (2).",
+ "note": "",
+ "few": "",
+ "law": "Sex between men can bring life in prison. The government has closed groups and clinics since 2016 and says it will make the law tougher. There is no recognition.",
+ "life": "A 2025 community study describes expulsion from school, dismissal and family rejection as normal events. Zanzibar is no exception.",
+ "events": [
+  {
+   "id": "TZA-001",
+   "date": "1 Jul 1998",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new law raises the penalty to life in prison.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TZA-002",
+   "date": "3 Feb 2015",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans man and his partner are arrested.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TZA-003",
+   "date": "8 May 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans sex worker in Tanzania says that she is afraid for the first time since the government began a crackdown in March 2016.",
+   "who": "Government or officials",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TZA-004",
+   "date": "Oct 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government deports staff of HIV groups for \"promoting homosexuality\".",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TZA-005",
+   "date": "25 Jun 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The home affairs minister threatens to close organisations and to deport foreigners who work for LGBT rights.",
+   "who": "Government or officials",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TZA-006",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A \"witch hunt\" is declared in Dar es Salaam, and people are forced into anal examinations.",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TZA-007",
+   "date": "3 Feb 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Human Rights Watch reports that the government closed friendly clinics, banned lubricant and raided health meetings for LGBT people.",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "TZA-008",
+   "date": "2 Oct 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A survey of 367 people documents violence and exclusion.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "TZA-009",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government says it will widen the ban on same-sex relations.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TZA-010",
+   "date": "11 Dec 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Polish group Ordo Iuris opens an office in Tanzania and asks contacts in 32 countries for names of LGBTQ activists. Local defenders fear arrests.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (up to life in prison as punishment)",
+  "Equality Index": "15/100 overall, 16 legal, 14 public opinion",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation only",
+  "Freedom in the World 2026": "28/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.27 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/tanzania",
+   "title": "Equaldex: Tanzania",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.mambaonline.com/2015/02/03/tanzania-trans-man-female-partner-arrested/",
+   "title": "Tanzania: Trans man and female partner arrested",
+   "publisher": "MambaOnline",
+   "date": "2015-02-03",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/05/08/lgbt-sex-worker-on-tanzania-crackdown-im-afraid/",
+   "title": "LGBT sex worker on Tanzania crackdown: I'm afraid",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-05-08",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tanzania",
+   "title": "LGBTQ rights in Tanzania",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/tanzania",
+   "title": "World Report 2018: Tanzania",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2020/02/03/tanzania-obstructions-lgbt-health-rights",
+   "title": "Tanzania: Obstructions to LGBT Health, Rights",
+   "publisher": "Human Rights Watch",
+   "date": "2020-02-03",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/report/2020/02/03/if-we-dont-get-services-we-will-die/tanzanias-anti-lgbt-crackdown-and-right",
+   "title": "“If We Don’t Get Services, We Will Die”",
+   "publisher": "Human Rights Watch",
+   "date": "2020-02-03",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2025/10/02/report-anti-lgbt-laws-tanzanians/",
+   "title": "Report shows impact of anti-LGBT laws on queer Tanzanians",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-10-02",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://queer.pl/news/207527/ordo-iuris-bedzie-tropic-aktywistow-lgbt-w-tanzanii",
+   "title": "Will Ordo Iuris track down LGBT activists in Tanzania?",
+   "publisher": "queer.pl",
+   "date": "2026-12-11",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/tanzania-lgbti",
+   "title": "ILGA World Database: Tanzania",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/tanzania/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/tanzania",
+   "title": "World Report 2026: Tanzania",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

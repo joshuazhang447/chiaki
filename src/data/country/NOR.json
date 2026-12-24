@@ -1,0 +1,266 @@
+{
+ "entries": 13,
+ "years": "2013 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1).",
+ "note": "",
+ "few": "",
+ "law": "Self-declaration has been available from age 16 since 2016, and from 6 with parents. Discrimination, hate crime and conversion practices are all covered. The weak point is health care: one national service rejects most patients.",
+ "life": "Acceptance is very high and still rising in official surveys. The 2022 attack on Oslo's Pride venues and organised anti-trans groups show that threats remain.",
+ "events": [
+  {
+   "id": "NOR-001",
+   "date": "2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A dedicated law bans discrimination by gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NOR-002",
+   "date": "1 Jul 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Self-declared legal gender takes effect, replacing a sterilisation rule from the 1970s.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "NOR-003",
+   "date": "Jun 2020",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The Health Directorate publishes the first national guideline on gender incongruence. It covers binary and non-binary people and recommends care closer to home.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "NOR-004",
+   "date": "Mar 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "An appeal court rejects the claim of a trans man who had to be sterilised for gender recognition.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NOR-005",
+   "date": "Dec 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court convicts a man of transphobic hate speech on social media.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NOR-006",
+   "date": "25 Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gunman kills two people outside gay bars in Oslo on the night before Pride.",
+   "who": "One or two people",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NOR-007",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Esben Esther Pirelli Benestad, a leading trans health doctor, loses their licence.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NOR-008",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health investigation board says evidence for youth treatment is insufficient.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NOR-009",
+   "date": "1 Jan 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A conversion practices ban takes effect.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NOR-010",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Four new regional centres for trans people open, but they do not offer hormones or surgery.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "NOR-011",
+   "date": "Mar 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Norway changes its travel advice for the United States and the Green Party proposes a fast track for trans refugees.",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "NOR-012",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The garage of a trans Pride organiser in Vinje burns down in a suspected attack.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NOR-013",
+   "date": "21 Oct 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Emma Ellingsen becomes the first trans woman to compete on Norway's version of Strictly.",
+   "sources": [
+    11
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2016. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "89/100 overall, 90 legal, 87 public opinion",
+  "Freedom in the World 2026": "99/100, Free",
+  "Global Acceptance Index 2017–2020": "9.38 out of 10",
+  "Trans Rights Index 2026": "25.5 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://app.uio.no/ub/ujur/oversatte-lover/data/lov-20130621-058-eng.pdf",
+   "title": "Act relating to a prohibition against discrimination on the basis of sexual orientation, gender identity and gender expression (the Sexual Orientation Anti-Discrimination",
+   "publisher": "app.uio.no",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://helsenorge.no/rettigheter/endring-av-juridisk-kjonn",
+   "title": "Endring av juridisk kjønn",
+   "publisher": "helsenorge.no",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Norway",
+   "title": "LGBTQ rights in Norway",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.helsedirektoratet.no/retningslinjer/kjonnsinkongruens/om-retningslinjen",
+   "title": "helsedirektoratet.no page",
+   "publisher": "helsedirektoratet.no",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.helsedirektoratet.no/retningslinjer/kjonnsinkongruens/organisering-og-funksjonsfordeling-av-helsetjenestetilbudet",
+   "title": "Organisering og funksjonsfordeling av helsetjenestetilbudet",
+   "publisher": "helsedirektoratet.no",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=109",
+   "title": "Annual Review 2022: Norway, p. 109 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.equaldex.com/region/norway",
+   "title": "Equaldex: Norway",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=109",
+   "title": "Annual Review 2025: Norway, p. 109 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Norway.pdf",
+   "title": "Annual Review 2026: Norway",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2025/04/11/norway-transgender-us-trump-trans/",
+   "title": "Politician calls for transgender Americans to be offered asylum in Norway: ‘We have to act’",
+   "publisher": "PinkNews",
+   "date": "2025-04-11",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2025/10/21/emma-ellingsen-makes-history-as-first-trans-woman-to-compete-on-strictly-in-norway/",
+   "title": "Emma Ellingsen makes history as first trans woman to compete on Strictly in Norway",
+   "publisher": "PinkNews",
+   "date": "2025-10-21",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://database.ilga.org/norway-lgbti",
+   "title": "ILGA World Database: Norway",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/norway/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

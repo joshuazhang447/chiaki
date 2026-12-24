@@ -1,0 +1,316 @@
+{
+ "entries": 14,
+ "years": "1966 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), government or officials (3).",
+ "note": "",
+ "few": "",
+ "law": "A law signed on 27 March 2026 names \"transsexuality\" among \"acts against nature\", doubles the maximum prison term to 10 years and punishes support or \"promotion\". Judges may not suspend sentences. Mass arrests began at once. In June 2026 parliament also wrote a ban on same-sex marriage into the constitution.",
+ "life": "Fear is general. People hide, avoid HIV testing and treatment, and struggle to find a lawyer who will defend them.",
+ "events": [
+  {
+   "id": "SEN-001",
+   "date": "1966",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code punishes \"acts against nature\" with up to five years in prison.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SEN-002",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Mass arrests begin after magazine photos of a party. Many flee to Mauritania and The Gambia.",
+   "who": "Police or state forces",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "SEN-003",
+   "date": "Nov 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The authorities close several LGBTI organisations after a private group publishes a list of them.",
+   "who": "Government or officials",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SEN-004",
+   "date": "17 Mar 2022",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Trans stylist Issa Diatta tells of life in Senegal and exile.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SEN-005",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government makes the UN and the Dutch embassy cancel a film event.",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SEN-006",
+   "date": "Feb 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest 12 men in Dakar, including public figures.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SEN-007",
+   "date": "11 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament votes 135 to 0 to raise the maximum penalty for same-sex acts to ten years. The law also names \"transsexuality\".",
+   "who": "Government or parliament",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "SEN-008",
+   "date": "27 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Faye signs Law 2026-08. It doubles prison terms for same-sex acts and bans \"promotion\".",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "SEN-009",
+   "date": "10 Apr 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A 24-year-old man is the first to be convicted and receives six years.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "SEN-010",
+   "date": "29 Jun 2026",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Parliament votes 129 to 0 to ban same-sex marriage in the constitution.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SEN-011",
+   "date": "7 Aug 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Prosecutors confirm that 71 men have been charged.",
+   "who": "Government or officials",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "SEN-012",
+   "date": "12 Oct 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents mass arrests, forced HIV tests and barriers to legal help.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "SEN-013",
+   "date": "15 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Senegal reports 35 more arrests for homosexuality.",
+   "who": "Police or state forces",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "SEN-014",
+   "date": "15 Dec 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Thirty-two men go on trial.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "5/100 overall, 7 legal, 3 public opinion",
+  "Freedom in the World 2026": "70/100, Free",
+  "Global Acceptance Index 2017–2020": "1.85 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/senegal",
+   "title": "Equaldex: Senegal",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Senegal",
+   "title": "LGBTQ rights in Senegal",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2026/01/16/spotlight-on-mauritania-where-lgbt-people-hide-their-identities-for-fear-of-stigma/",
+   "title": "Spotlight on Mauritania, where LGBT people hide their identities for fear of stigma",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-16",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/senegal/",
+   "title": "2020 Country Report on Human Rights Practices: Senegal",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2022/03/17/i-issa-transgender-person-from-senegal/",
+   "title": "I, Issa, transgender person from Senegal",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-03-17",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ecoi.net/en/document/2143169.html",
+   "title": "IRB – Immigration and Refugee Board of Canada (Author): “Senegal: Situation and treatment by authorities and by society of individuals with diverse sexual orientation, ge",
+   "publisher": "ecoi.net",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2026/03/12/senegal-parliament-doubles-gay-sex-penalty-homosexuals-will-no-longer-breathe-in-this-country/",
+   "title": "Senegal parliament doubles gay sex penalty: ‘Homosexuals will no longer breathe in this country’",
+   "publisher": "PinkNews",
+   "date": "2026-03-12",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.dailymaverick.co.za/article/senegal-doubles-maximum-penalty-for-samesex-activity-to-10-years-jail",
+   "title": "Senegal doubles maximum penalty for same-sex activity to 10 years",
+   "publisher": "dailymaverick.co.za",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.humandignitytrust.org/resources/law-no-2026-08-of-march-27-2026-amending-article-319-of-law-no-65-60-of-july-21-1965/",
+   "title": "Law no 2026 08 of march 27 2026 amending article 319 of law no 65 60 of july 21 1965",
+   "publisher": "humandignitytrust.org",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2026/04/15/senegal-anti-lgbt-conviction-2026/",
+   "title": "Senegal’s new anti-LGBTQ+ law used for first conviction as man jailed for six years",
+   "publisher": "PinkNews",
+   "date": "2026-04-15",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2026/07/08/senegal-lgbt-same-sex-marriage-ban/",
+   "title": "Senegal amends constitution to ban same-sex marriage after landslide vote",
+   "publisher": "PinkNews",
+   "date": "2026-07-08",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2026/08/11/senegal-men-arrested-gay-sex-unnatural-acts-law/",
+   "title": "71 Senegal men arrested for having gay sex in ‘unnatural acts’ crackdown",
+   "publisher": "PinkNews",
+   "date": "2026-08-11",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/fr/news/2026/10/12/senegal-une-repression-brutale-bafoue-les-droits-des-personnes-lgbt",
+   "title": "Sénégal : Une répression brutale bafoue les droits des personnes LGBT",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2026/10/15/senegal-adds-35-arrests-to-its-ongoing-anti-gay-repression/",
+   "title": "Senegal adds 35 arrests to its ongoing anti-gay repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-15",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.qx.se/samhalle/varlden/15432177/32-man-infor-ratta-i-senegal-samma-dag-tog-ghana-steg-mot-ny-antihomolag/",
+   "title": "32 men on trial in Senegal – on the same day Ghana took steps against new anti-gay law",
+   "publisher": "qx.se",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://database.ilga.org/senegal-lgbti",
+   "title": "ILGA World Database: Senegal",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 18,
+   "url": "https://freedomhouse.org/country/senegal/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

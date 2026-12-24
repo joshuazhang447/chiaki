@@ -1,0 +1,110 @@
+{
+ "entries": 5,
+ "years": "2011 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Discrimination by sexual orientation has been banned since 2018, but gender identity is not named. There is no way to change gender markers.",
+ "life": "Chuuk has a traditional third gender term, winin mwaan. Public discussion is limited.",
+ "events": [
+  {
+   "id": "FSM-001",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Micronesia signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FSM-002",
+   "date": "2016",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Five states recommend protection by gender identity.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FSM-003",
+   "date": "2017",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "UNAIDS estimates HIV at 4.2% among trans people.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FSM-004",
+   "date": "Nov 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Congress adds sexual orientation to the discrimination law, without gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "FSM-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal gender recognition procedure exists.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "44/100 overall, 44 legal, no data public opinion",
+  "Freedom in the World 2026": "92/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Federated_States_of_Micronesia",
+   "title": "LGBTQ rights in the Federated States of Micronesia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/federated-states-of-micronesia",
+   "title": "Equaldex: Federated States of Micronesia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/micronesia-lgbti",
+   "title": "ILGA World Database: Micronesia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 4,
+   "url": "https://freedomhouse.org/country/micronesia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

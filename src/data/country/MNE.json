@@ -1,0 +1,342 @@
+{
+ "entries": 16,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (2).",
+ "note": "",
+ "few": "",
+ "law": "Montenegro still requires sterilisation. A self-declaration law was drafted with EU support and promised for 2024, but it remains blocked. Insurance has covered care since 2012, though hormone supply is unreliable.",
+ "life": "Pride is peaceful in Podgorica, but the community centre has been attacked repeatedly.",
+ "events": [
+  {
+   "id": "MNE-001",
+   "date": "4 Aug 2008",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A law allows a new sex entry after surgery.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MNE-002",
+   "date": "27 Jul 2010",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "An anti-discrimination law covers gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MNE-003",
+   "date": "2012",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Public insurance starts to pay for transition care.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MNE-004",
+   "date": "2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Hate crime and hate speech by gender identity become offences.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MNE-005",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A protocol for gender recognition exists for the first time, and several people use it.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MNE-006",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three men drag a trans man out of his home in Kolašin and beat him.",
+   "who": "Group or mob",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "MNE-007",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The group Spektra publishes the first survey on discrimination against trans pupils in high schools.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MNE-008",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A man is convicted of violence with elements of a hate crime for an attack on a trans person in 2017.",
+   "who": "Court",
+   "sources": [
+    8,
+    5
+   ]
+  },
+  {
+   "id": "MNE-009",
+   "date": "1 Jul 2020",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Registered partnerships pass, the first in the western Balkans outside the EU.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MNE-010",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A higher court rules that the attack on a trans man in Kolašin was not a hate crime.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MNE-011",
+   "date": "2020",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The Clinical Centre adopts the first guidelines for trans healthcare, based on informed consent.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MNE-012",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Masked youths attack the LGBTQ+ centre in Podgorica.",
+   "who": "Group or mob",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MNE-013",
+   "date": "2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Two men receive four and six months in prison for the 2019 attack on a trans man.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MNE-014",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The European Parliament criticises the failure to adopt the recognition law.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "MNE-015",
+   "date": "29 Sep 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Jovan Ulićević of the group Spektra says people must still be sterilised to change their ID.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "MNE-016",
+   "date": "13 Nov 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The recognition law is still pending and hormone therapy is interrupted.",
+   "sources": [
+    15,
+    16
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2008. Self-declaration: no. Surgery: required. Minors: available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "56/100 overall, 77 legal, 35 public opinion",
+  "Freedom in the World 2026": "68/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.53 out of 10",
+  "Trans Rights Index 2026": "16 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/montenegro",
+   "title": "Equaldex: Montenegro",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Montenegro",
+   "title": "LGBTQ rights in Montenegro",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://nomadit.co.uk/conference/63/paper/47040",
+   "title": "Who should access public healthcare? Nationalism, innocence, and trans people in Montenegro",
+   "publisher": "nomadit.co.uk",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=122",
+   "title": "Annual Review 2015: Montenegro, p. 122 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/montenegro/",
+   "title": "2019 Country Report on Human Rights Practices: Montenegro",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=102",
+   "title": "Annual Review 2025: Montenegro, p. 102 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=78",
+   "title": "Annual Review 2020: Montenegro, p. 78 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/montenegro/",
+   "title": "2018 Country Report on Human Rights Practices: Montenegro",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=82",
+   "title": "Annual Review 2021: Montenegro, p. 82 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=83",
+   "title": "Annual Review 2021: Montenegro, p. 83 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://globalvoices.org/2022/12/23/another-attack-on-lgbtq-center-in-podgorica-highlights-the-need-to-protect-human-rights-in-montenegro/",
+   "title": "Another attack on LGBTQ+ center in Podgorica highlights the need to protect human rights in Montenegro",
+   "publisher": "Global Voices",
+   "date": "2022-12-23",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=107",
+   "title": "Annual Review 2024: Montenegro, p. 107 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Montenegro.pdf",
+   "title": "Annual Review 2026: Montenegro",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.transserbia.org/vesti/2545-crna-gora-trans-osobe-moraju-da-budu-sterilisane-da-bi-licnu-kartu-uskladile-sa-svojim-identitetom",
+   "title": "Montenegro: Trans people must be sterilized to match their identity card",
+   "publisher": "transserbia.org",
+   "date": "2026-09-29",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.portalanalitika.me/clanak/zakon-o-pravnom-prepoznavanju-roda-i-dalje-na-cekanju-problemi-i-sa-hormonskom-terapijom",
+   "title": "Law on Legal Gender Recognition Still Pending, Problems with Hormone Therapy",
+   "publisher": "Analitika",
+   "date": "2026-11-13",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.antenam.net/clanak/kalezic-javne-podrske-vlade-prajdu-gotovo-da-nema-prava-trans-osoba-godinama-blokirana",
+   "title": "Kalezić: There is almost no public support from the government for Pride, the rights of trans people have been blocked for years",
+   "publisher": "Antema M",
+   "date": "2026-10-05",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://database.ilga.org/montenegro-lgbti",
+   "title": "ILGA World Database: Montenegro",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 18,
+   "url": "https://freedomhouse.org/country/montenegro/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

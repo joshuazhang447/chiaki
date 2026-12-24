@@ -1,0 +1,331 @@
+{
+ "entries": 17,
+ "years": "1991 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), armed group (3).",
+ "note": "",
+ "few": "",
+ "law": "The state has collapsed in civil war. The law still allows life in prison for repeated homosexual acts and punishes \"indecent\" dress, which includes gender expression. The death penalty for this was removed in 2020.",
+ "life": "Armed groups commit sexual violence on a massive scale. LGBTQ groups work only from exile.",
+ "events": [
+  {
+   "id": "SDN-001",
+   "date": "1991",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code punishes homosexual acts and \"indecent\" clothing.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SDN-002",
+   "date": "4 Aug 2010",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A court in Omdurman has 19 people flogged in public for wearing women's clothes and make-up at a private party. Each receives 30 lashes and a fine.",
+   "who": "Police or state forces",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "SDN-003",
+   "date": "8 Dec 2010",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Khartoum court fines male models for \"indecency\", because they wore make-up at a fashion show.",
+   "who": "Court",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "SDN-004",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Authorities detain and beat a man because they think that he belongs to an LGBT group.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SDN-005",
+   "date": "Mar 2020",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "A crowd with sticks and stones attacks an alleged gay wedding in a gold market in Abu Hamad. Reports speak of one to three deaths.",
+   "who": "Group or mob",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "SDN-006",
+   "date": "9 Jul 2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Sudan ends the death penalty and flogging for gay sex but keeps prison.",
+   "who": "Government or parliament",
+   "sources": [
+    10,
+    2,
+    11
+   ]
+  },
+  {
+   "id": "SDN-007",
+   "date": "Oct 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The army takes power. LGBT people in Khartoum lose the small freedom that they had gained since the revolution.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SDN-008",
+   "date": "9 Oct 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A newspaper investigation calls people who dress as the other sex a \"dangerous phenomenon\" and an abnormality to be treated.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "SDN-009",
+   "date": "2023 to 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fighters of the Rapid Support Forces whip a non-binary person and friends in their flat in Khartoum and hang one of them from the balcony. They force them to leave without clothes.",
+   "who": "Armed group",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SDN-010",
+   "date": "2023 to 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fighters at a checkpoint of the Rapid Support Forces near El-Obeid threaten to rape a person because they \"look and act like a woman\".",
+   "who": "Armed group",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SDN-011",
+   "date": "Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Civil war begins and community networks break up.",
+   "who": "Not stated",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SDN-012",
+   "date": "21 Nov 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An LGBT person in a destroyed city says that the Rapid Support Forces hold him in sexual slavery. Records of aid groups contain no figures on such abuse.",
+   "who": "Armed group",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SDN-013",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman from Sudan is arrested in a neighbouring country because she used a dating app. She had fled the war.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SDN-014",
+   "date": "8 Aug 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Wad Madani arrest a 20-year-old in public on the charge of \"imitating women\" and prepare a court case.",
+   "who": "Police or state forces",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "SDN-015",
+   "date": "1 Dec 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A Dutch government report finds that Sudan does not recognise trans people and that they cannot change their legal gender. A trans woman in Port Sudan has no access to hormones.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SDN-016",
+   "date": "1 Dec 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The same report says that police blackmail LGBT people and that checkpoints search their phones. Activists risk life in prison. Because of the war, nobody records the attacks any more.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SDN-017",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Freedom House gives Sudan 1 point out of 100.",
+   "weak": "reference",
+   "sources": [
+    15
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (up to life in prison as punishment)",
+  "Equality Index": "13/100 overall, 8 legal, 19 public opinion",
+  "Freedom in the World 2026": "1/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.99 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/sudan",
+   "title": "World Report 2026: Sudan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/sudan",
+   "title": "Equaldex: Sudan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://sudantribune.com/article/35603",
+   "title": "sudantribune.com page",
+   "publisher": "Sudan Tribune",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://corpun.com/10archive/sdj01008.htm",
+   "title": "Flogging in Sudan, Aug 2010 - CORPUN ARCHIVE sdj01008",
+   "publisher": "World Corporal Punishment Research",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.irishtimes.com/news/sudan-fines-7-male-models-over-makeup-1.868500",
+   "title": "Sudan fines 7 male models over makeup",
+   "publisher": "The Irish Times",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.alarabiya.net/articles/2010%2F12%2F08%2F128928",
+   "title": "خطوة إضافية واحدة",
+   "publisher": "Al Arabiya",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/sudan/",
+   "title": "2016 Country Report on Human Rights Practices: Sudan",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://wp.mykalimag.com/en/2024/11/21/the-reality-of-sexual-and-gender-minorities-in-the-sudan-war/",
+   "title": "The Reality of Sexual and Gender Minorities in the Sudan War",
+   "publisher": "My.Kali",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.sudanakhbar.com/695487",
+   "title": "زواج مثليين بأبو حمد .. تفاصيل ماحدث",
+   "publisher": "Sudan Akhbar",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Sudan",
+   "title": "LGBTQ rights in Sudan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2020/07/15/sudan-drops-death-penalty-for-homosexuality/",
+   "title": "Sudan drops death penalty for homosexuality",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2025/12/01/general-country-of-origin-information-report-on-sudan-december-2025/General+Country+of+Origin+Information+Report+on+Sudan+December+2025.pdf",
+   "title": "General Country of Origin Information Report: Sudan",
+   "publisher": "Dutch Ministry of Foreign Affairs",
+   "date": "2025-12-01",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.sudanakhbar.com/1244344",
+   "title": "تحقيق يناقش ظاهرة اجتماعية.. خطيرة مسكوت عنها.. الجــ نس الثالث في السودان",
+   "publisher": "Sudan Akhbar",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.sudanakhbar.com/1679430",
+   "title": "شرطة ولاية الجزيرة توقف شابًا بتهمة التشبه بالنساء في ود مدني",
+   "publisher": "Sudan Akhbar",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/sudan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://database.ilga.org/sudan-lgbti",
+   "title": "ILGA World Database: Sudan",
+   "publisher": "ILGA World Database"
+  }
+ ]
+}

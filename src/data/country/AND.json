@@ -1,0 +1,150 @@
+{
+ "entries": 5,
+ "years": "2019 to 2025",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "A family law that took effect in January 2023 allows a change of name and gender without medical evidence. Since October 2025 hormones from 16 and surgery from 18 are covered by social security.",
+ "life": "Andorra is safe and small. The local association Diversand wants transphobia named in the penal code and in school protocols.",
+ "events": [
+  {
+   "id": "AND-001",
+   "date": "15 Feb 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "An equality law bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AND-002",
+   "date": "21 Jul 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes the country's first gender recognition law.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "AND-003",
+   "date": "21 Jan 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new family code takes effect and lets trans people change legal gender without medical treatment.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "AND-004",
+   "date": "22 Aug 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The government approves public funding for transition care.",
+   "weak": "headline",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "AND-005",
+   "date": "1 Oct 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The health decree takes effect. Under-16s can have consultations but not covered medication.",
+   "sources": [
+    7,
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2018. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "80/100 overall, 86 legal, 74 public opinion",
+  "Freedom in the World 2026": "93/100, Free",
+  "Global Acceptance Index 2017–2020": "7.48 out of 10",
+  "Trans Rights Index 2026": "16 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Andorra",
+   "title": "LGBTQ rights in Andorra",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://tgeu.org/andorra-adopts-first-gender-recognition-law/",
+   "title": "Andorra Adopts First Gender Recognition Law",
+   "publisher": "TGEU",
+   "date": "2022-07-25",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://m.andorradifusio.ad/noticies/facilitats-canvi-sexe-registral-supressio-incapacitacio",
+   "title": "Facilitats canvi sexe registral supressio incapacitacio",
+   "publisher": "andorradifusio.ad",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/andorra/",
+   "title": "Andorra - United States Department of State",
+   "publisher": "state.gov",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/andorra",
+   "title": "Equaldex: Andorra",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://forum.ad/aprovat-el-financament-public-de-les-prestacions-per-a-la-transicio-de-genere/",
+   "title": "Public funding of gender transition benefits approved",
+   "publisher": "FÒRUM Andorra",
+   "date": "2025-08-22",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Andorra.pdf",
+   "title": "Annual Review 2026: Andorra",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/andorra-lgbti",
+   "title": "ILGA World Database: Andorra",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/andorra/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

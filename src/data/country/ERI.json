@@ -1,0 +1,123 @@
+{
+ "entries": 5,
+ "years": "2003 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Eritrea has no free press, no elections and no independent groups. Homosexuality brings up to seven years in prison. No trans person can live openly.",
+ "life": "Nothing is reported from inside the country except through refugees. Forced national service adds further danger.",
+ "events": [
+  {
+   "id": "ERI-001",
+   "date": "2003",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest six gay men in Asmara and move them to a prison known for political detainees.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ERI-002",
+   "date": "29 May 2012",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A US report describes severe harassment.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ERI-003",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code keeps prison for homosexuality.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ERI-004",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A US report finds no LGBTQ groups and tight control of speech.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ERI-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Human Rights Watch confirms prison terms of up to seven years.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "11/100 overall, 11 legal, no data public opinion",
+  "Freedom in the World 2026": "3/100, Not Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Eritrea",
+   "title": "LGBTQ rights in Eritrea",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2012/05/29/u-s-tells-how-4-countries-harass-lgbts-in-east-africa/",
+   "title": "U.S. tells how 4 countries harass LGBTs in East Africa",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2012-05-29",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/eritrea-lgbti",
+   "title": "ILGA World Database: Eritrea",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/eritrea",
+   "title": "World Report 2026: Eritrea",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/eritrea",
+   "title": "Equaldex: Eritrea",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/eritrea/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

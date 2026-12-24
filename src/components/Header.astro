@@ -1,0 +1,96 @@
+---
+import { url } from '../data/url.ts';
+import Icon from './Icon.astro';
+
+interface Props {
+  nav: { href: string; label: string }[];
+  current?: string;
+  section?: string;
+}
+
+const { nav, current, section } = Astro.props;
+const here = (href: string) => (href === current ? 'page' : href === section ? 'true' : undefined);
+---
+
+<div class="topbar">
+  <div class="site">
+    <a class="logo" href={url('/en/')}>
+      <img src={url('/logo/mark-color.svg')} alt="" />
+      <img src={url('/logo/lettering.svg')} alt="知秋, Chiaki" />
+    </a>
+    <nav aria-label="Main">
+      {nav.map(({ href, label }) => (
+        <a href={url(href)} aria-current={here(href)}>
+          {label}
+        </a>
+      ))}
+    </nav>
+    <button
+      class="seg look"
+      type="button"
+      aria-label="Search 199 countries"
+      data-find
+      aria-expanded="false"
+      aria-controls="search"
+    >
+      <Icon name="search" />
+      <span>Search 199 countries</span>
+    </button>
+    <label class="seg tongue">
+      <Icon name="globe" />
+      <select aria-label="Language">
+        <option selected>English</option>
+        <option disabled lang="ar">
+          العربية (soon)
+        </option>
+        <option disabled lang="zh-Hant">
+          繁體中文 (soon)
+        </option>
+        <option disabled lang="ja">
+          日本語 (soon)
+        </option>
+      </select>
+    </label>
+    <button class="seg menu" type="button" aria-expanded="false" aria-label="Menu">
+      <Icon name="menu" />
+      <Icon name="close" class="x" />
+    </button>
+    <a class="seg leave" href="https://www.google.com/" rel="noreferrer">
+      Leave site
+    </a>
+  </div>
+</div>
+
+<div id="search" class="find" role="search" hidden>
+  <label for="q">
+    <span class="eye">
+      <Icon name="search" />
+    </span>
+    <span class="sr">Country name</span>
+    <input id="q" type="text" autocomplete="off" placeholder="Which country?" />
+  </label>
+  <ul id="res"></ul>
+  <div class="row">
+    <span>Search in English, Arabic, Chinese or Japanese.</span>
+    <button class="btn btn--small btn--soft" id="shut" type="button">
+      <span>Close</span>
+    </button>
+  </div>
+</div>
+
+<noscript>
+  <style>
+    .site .look,
+    .site .tongue,
+    .site .menu {
+      display: none !important;
+    }
+    .site .leave {
+      margin-inline-start: auto;
+    }
+  </style>
+</noscript>
+
+<script>
+  import '../scripts/header.js';
+</script>

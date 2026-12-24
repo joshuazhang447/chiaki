@@ -1,0 +1,515 @@
+{
+ "entries": 20,
+ "years": "1979 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Federal law has protected gender identity since 2013, and all states now allow recognition without surgery. In September 2026 the High Court refused to reopen a ruling that protects trans women from exclusion. Healthcare for under-18s is banned in the public systems of Queensland and the Northern Territory, against the advice of the national medical research council.",
+ "life": "Most people live openly, especially in cities, with strong community services. Anti-trans rallies and media campaigns have grown, and religious schools may still discriminate.",
+ "events": [
+  {
+   "id": "AUS-001",
+   "date": "1979",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The first trans rights groups are founded in Melbourne.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AUS-002",
+   "date": "1988",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "South Australia passes the country's first gender recognition law.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "AUS-003",
+   "date": "1 Aug 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Federal law bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "AUS-004",
+   "date": "Apr 2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court says New South Wales must record \"non-specific\" sex for Norrie.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AUS-005",
+   "date": "Nov 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Family Court ends compulsory court approval for young people's hormones.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "AUS-006",
+   "date": "Aug 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Tickle v Giggle: the Federal Court rules that a women-only app unlawfully excluded a trans woman.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "AUS-007",
+   "date": "18 Oct 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "New South Wales ends the surgery rule and adds trans people to more protections.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "AUS-008",
+   "date": "28 Jan 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Queensland stops new patients under 18 from getting blockers and hormones.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "AUS-009",
+   "date": "Feb 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Federal hate crime law names gender identity, with up to seven years in prison.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "AUS-010",
+   "date": "28 Oct 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Queensland's Supreme Court overturns the state's freeze on puberty blockers for new young patients. The health minister issues a new ban hours later.",
+   "who": "Court",
+   "sources": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "AUS-011",
+   "date": "21 Dec 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Northern Territory bans blockers and hormones for under-18s in public care.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "AUS-012",
+   "date": "18 Jan 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Queensland changes its order and keeps it in place until at least 2031.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "AUS-013",
+   "date": "15 Apr 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A court lets a lesbian group appeal for the right to exclude trans women.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "AUS-014",
+   "date": "12 Jul 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "A large counter-protest meets an anti-trans rally in Brisbane.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "AUS-015",
+   "date": "3 Sep 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "South Australia's parliament rejects prison terms for doctors who treat trans youth.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "AUS-016",
+   "date": "10 Sep 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court refuses the last appeal in the Giggle case.",
+   "who": "Court",
+   "sources": [
+    4,
+    13
+   ]
+  },
+  {
+   "id": "AUS-017",
+   "date": "21 Sep 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "One hundred groups warn against a push to define \"biological sex\" in law.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "AUS-018",
+   "date": "16 Nov 2026",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The National Health and Medical Research Council supports access to puberty blockers.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "AUS-019",
+   "date": "25 Nov 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Tasmania's conversion practices ban is set to become law.",
+   "who": "Government or parliament",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "AUS-020",
+   "date": "25 Nov 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The government apologises to LGBTQIA+ members of the armed forces.",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 9,
+  "other": 8,
+  "records": [
+   {
+    "date": "4 Nov 2001",
+    "place": "Adelaide, South Australia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2001/11/04/joanne-lillecrapp_adelaide-south-australia-australia_0879c56d"
+   },
+   {
+    "date": "7 Mar 2003",
+    "place": "Frenchville, Rockhampton, Queensland",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2003/03/07/ronald-andrew-brown_frenchville-rockhampton-queensland-australia_e0abb99e"
+   },
+   {
+    "date": "30 Nov 2003",
+    "place": "Sydney, New South Wales",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2003/11/30/china-zainal_sydney-new-south-wales-australia_2c83ddc8"
+   },
+   {
+    "date": "16 Mar 2009",
+    "place": "Sydney, New South Wales",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2009/03/16/veronica-baxter_sydney-new-south-wales-australia_c946eb91"
+   },
+   {
+    "date": "4 Oct 2014",
+    "place": "Brisbane",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2014/10/04/mayang-prasetyo_brisbane-australia_7784ac30"
+   },
+   {
+    "date": "22 Sep 2019",
+    "place": "Wagga Wagga, New South Wales",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2019/09/22/mhelody-polan-bruno-mhel_wagga-wagga-new-south-wales-australia_77da38e1"
+   },
+   {
+    "date": "14 Jan 2020",
+    "place": "Sydney, New South Wales",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/14/kimberley-mcrae-sabrina_sydney-new-south-wales-australia_9aa94483"
+   },
+   {
+    "date": "7 Oct 2024",
+    "place": "Darwin, Northern Territory",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/07/name-withheld_darwin-northern-territory-australia_1dea8903"
+   },
+   {
+    "date": "30 Dec 2025",
+    "place": "Goulburn, New South Wales",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/30/shayne-cook_goulburn-new-south-wales-australia_02ec910d"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible. Self-declaration: varies. Surgery: varies. Minors: available",
+  "Change of legal gender": "Varies by Region",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Varies by Region",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Varies by Region",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Equality Index": "78/100 overall, 95 legal, 60 public opinion",
+  "Freedom in the World 2026": "94/100, Free",
+  "Global Acceptance Index 2017–2020": "8.03 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     32
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     33
+    ],
+    [
+     "support",
+     51
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     36
+    ],
+    [
+     "support",
+     51
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/australia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_Australia",
+   "title": "Transgender rights in Australia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/australia",
+   "title": "Equaldex: Australia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Australia",
+   "title": "LGBTQ rights in Australia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.starobserver.com.au/news/high-court-rejects-sall-grovers-final-appeal-in-giggle-v-tickle-trans-discrimination-case/243856",
+   "title": "High Court Rejects Sall Grover’s Final Appeal In Giggle v Tickle Trans Discrimination Case",
+   "publisher": "Star Observer",
+   "date": "2026-09-11",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.starobserver.com.au/news/nsw-passes-equality-bill-granting-landmark-changes-for-the-trans-community/233447",
+   "title": "NSW Passes Equality Bill, Granting Landmark Changes For The Trans Community",
+   "publisher": "Star Observer",
+   "date": "2024-10-18",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2025/01/16/2024-lgbtq-rights-global-update-progress-and-reversals-in-oceania-and-australia/",
+   "title": "2024 LGBTQ rights global update: Progress and reversals in Oceania and Australia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-16",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.abc.net.au/news/2025-10-29/qld-health-minister-puberty-blockers-youth-supreme-court/105944876",
+   "title": "Snap new Queensland ban on puberty blockers for transgender adolescents",
+   "publisher": "abc.net.au",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.starobserver.com.au/news/nt-government-backflips-and-bans-puberty-blockers-for-trans-youth/240258",
+   "title": "NT Government Backflips And Bans Puberty Blockers For Trans Youth",
+   "publisher": "Star Observer",
+   "date": "2025-12-21",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.starobserver.com.au/news/qld-health-minister-changes-directive-on-gender-affirming-care-for-trans-youth/240538",
+   "title": "Qld Health Minister Amends Directive On Gender Affirming Care For Trans Youth",
+   "publisher": "Star Observer",
+   "date": "2026-01-18",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2026/04/15/australia-melbourne-lesbian-action-group-trans-women/",
+   "title": "Court allows lesbian group appeal to exclude trans women from events",
+   "publisher": "PinkNews",
+   "date": "2026-04-15",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.starobserver.com.au/news/incredible-turn-out-at-brisbane-counter-protest-to-anti-trans-rally/242646",
+   "title": "‘Incredible’ Turn Out At Brisbane Counter Protest To Anti-Trans Rally",
+   "publisher": "Star Observer",
+   "date": "2026-07-12",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.starobserver.com.au/news/south-australia-parliament-rejects-one-nation-bill-criminalising-gender-affirming-care-for-trans-youth/243669",
+   "title": "South Australia Rejects One Nation Bill Criminalising Gender-Affirming Care For Trans Youth",
+   "publisher": "Star Observer",
+   "date": "2026-09-03",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2026/09/11/final-high-court-decision-giggle-for-girls-v-tickle-trans-discrimination-case/",
+   "title": "Female-only app Giggle For Girls loses appeal in trans discrimination case",
+   "publisher": "PinkNews",
+   "date": "2026-09-11",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2026/09/21/australia-sex-definition-2026/",
+   "title": "100 groups warn ‘biological sex’ push would strip protections from trans and intersex Australians",
+   "publisher": "PinkNews",
+   "date": "2026-09-21",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.starobserver.com.au/news/lgbtq-orgs-welcome-endorsement-of-puberty-blockers-for-trans-youth/245170",
+   "title": "Aus Govt’s Leading Medical Research Body Endorses Puberty Blockers For Trans Youth",
+   "publisher": "Star Observer",
+   "date": "2026-11-16",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://cedarnews.net/newstasks/1192033/conversion-practices-set-banned-tasmania-ending-decade/",
+   "title": "Conversion practices set to be banned in Tasmania, ending decade-long fight",
+   "publisher": "Cedar News",
+   "date": "2026-11-25",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.sheppnews.com.au/national/monumentous-day-as-conversion-ban-to-become-law/",
+   "title": "'Monumentous day' as conversion ban to become law -",
+   "publisher": "Shepparton News",
+   "date": "2026-11-25",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.thepinknews.com/2026/11/25/adf-lgbtq-apology-2026/",
+   "title": "Australia formally apologises to LGBTQIA+ military personnel for decades of discrimination",
+   "publisher": "PinkNews",
+   "date": "2026-11-25",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://database.ilga.org/australia-lgbti",
+   "title": "ILGA World Database: Australia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/australia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/australia",
+   "title": "World Report 2026: Australia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

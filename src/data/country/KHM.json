@@ -1,0 +1,230 @@
+{
+ "entries": 9,
+ "years": "2014 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Nothing in law bans being trans, and nothing protects or recognises it. The government has accepted UN recommendations on equality without passing a law.",
+ "life": "Buddhist tradition leaves some space, and a first queer community centre opened in Phnom Penh in 2024. Trans women report police abuse and very limited job options.",
+ "events": [
+  {
+   "id": "KHM-001",
+   "date": "11 Feb 2014",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Activist Sou Sotheavy, a trans survivor of the Khmer Rouge, is honoured internationally.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "KHM-002",
+   "date": "2015",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "More clinics start to offer hormone treatment.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KHM-003",
+   "date": "Sep 2016",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A national report finds that 92% of trans women had been verbally abused and 43% physically attacked.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "KHM-004",
+   "date": "Jul 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Eight in ten queer women and trans men report emotional abuse by family.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "KHM-005",
+   "date": "15 Apr 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is found strangled in a home in Phnom Penh.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "KHM-006",
+   "date": "2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The government discusses marriage equality with activists.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KHM-007",
+   "date": "Sep 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The first queer community space opens in the capital.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "KHM-008",
+   "date": "Feb 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Guidelines on gender safety and respectful reporting are issued for media.",
+   "weak": "headline",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "KHM-009",
+   "date": "1 Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest four men over the murders of a trans woman and a taxi driver, whose bodies were hidden in a drain in Phnom Penh.",
+   "who": "Group or mob",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "other": 1,
+  "records": [
+   {
+    "date": "15 Apr 2022",
+    "place": "Phnom Penh",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2022/04/15/name-unknown_phnom-penh-cambodia_c63caef2"
+   },
+   {
+    "date": "23 May 2026",
+    "place": "Chbar Ampov, Phnom Penh",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/23/taing-simeng-leilei_chbar-ampov-phnom-penh-cambodia_7fde9553"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Equality Index": "48/100 overall, 45 legal, 51 public opinion",
+  "Freedom in the World 2026": "22/100, Not Free",
+  "Global Acceptance Index 2017–2020": "4.96 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2014/02/11/lgbt-cambodian-activist-slain-cameroonian-honored/",
+   "title": "LGBT Cambodian activist, slain Cameroonian honored",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-02-11",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/cambodia",
+   "title": "Equaldex: Cambodia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Cambodia",
+   "title": "LGBTQ rights in Cambodia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2019/07/20/young-cambodian-queer-women-trans-men-family-violence/",
+   "title": "8 in 10 Cambodian queer women and trans men emotionally abused by family",
+   "publisher": "PinkNews",
+   "date": "2019-07-20",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://tdor.translivesmatter.info/reports/2022/04/15/name-unknown_phnom-penh-cambodia_c63caef2",
+   "title": "Memorial record: Phnom Penh, 2022-04-15",
+   "publisher": "Remembering Our Dead",
+   "date": "2022-04-15",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.washingtonblade.com/2024/10/06/out-in-the-world-lgbtq-news-from-asia-europe-and-canada/",
+   "title": "Out in the World: LGBTQ news from Asia, Europe, and Canada",
+   "publisher": "Washington Blade",
+   "date": "2024-10-06",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.khmertimeskh.com/501640910/dmc-promotes-gender-safety-guidelines-for-cambodias-media/",
+   "title": "DMC promotes gender safety guidelines for Cambodia's media",
+   "publisher": "Khmer Times",
+   "date": "2025-02-17",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://www.khmertimeskh.com/501911380/four-arrested-over-murders-of-transgender-woman-taxi-driver/",
+   "title": "Four arrested over murders of transgender woman, taxi driver",
+   "publisher": "Khmer Times",
+   "date": "2026-06-03",
+   "test": "blocked"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/cambodia-lgbti",
+   "title": "ILGA World Database: Cambodia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 11,
+   "url": "https://freedomhouse.org/country/cambodia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/cambodia",
+   "title": "World Report 2026: Cambodia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

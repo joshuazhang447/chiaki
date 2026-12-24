@@ -1,0 +1,147 @@
+{
+ "entries": 7,
+ "years": "2008 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Maldives applies Islamic law for all citizens. Sex between men or between women is punished, public statements \"contrary to Islam\" are illegal, and a trans identity cannot be recorded.",
+ "life": "People hide completely or live abroad. Tourist islands are a separate world and say nothing about life for residents.",
+ "events": [
+  {
+   "id": "MDV-001",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The country opposes a UN statement on sexual orientation and gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MDV-002",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code keeps prison for same-sex relations.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MDV-003",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government refuses UN advice to ban discrimination.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MDV-004",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A beauty salon worker receives many threats after a client claims online that the worker is trans.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MDV-005",
+   "date": "19 Oct 2023",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The Maldives is listed among 29 Commonwealth states that still ban gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MDV-006",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Therapists report that parents force LGBTQ children into talk therapy or to \"religious healers\" to change them.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MDV-007",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal way to change gender is recorded.",
+   "sources": [
+    2,
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "8/100 overall, 8 legal, 8 public opinion",
+  "Freedom in the World 2026": "41/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Maldives",
+   "title": "LGBTQ rights in the Maldives",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/maldives-lgbti",
+   "title": "ILGA World Database: Maldives",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/maldives/",
+   "title": "2023 Country Report on Human Rights Practices: Maldives",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2023/10/19/31-commonwealth-nations-still-have-laws-against-gay-sex/",
+   "title": "29 Commonwealth nations still have laws against gay sex",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-10-19",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/maldives",
+   "title": "Equaldex: Maldives",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/maldives/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

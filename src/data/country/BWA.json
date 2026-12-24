@@ -1,0 +1,255 @@
+{
+ "entries": 11,
+ "years": "2016 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Two High Court rulings in 2017 said that the state must let trans people change their ID. Officials have been slow to put this into practice. Gay sex has been legal since 2019, confirmed in 2021.",
+ "life": "Botswana is calmer than most of the region, but churches put pressure on trans people and healthcare is hard to reach.",
+ "events": [
+  {
+   "id": "BWA-001",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Courts order the state to register the group LEGABIBO.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BWA-002",
+   "date": "29 Sep 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court rules that a trans man must receive a corrected ID.",
+   "who": "Court",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "BWA-003",
+   "date": "12 Dec 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A second High Court ruling recognises trans woman Ricki Kgositau.",
+   "who": "Court",
+   "sources": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": "BWA-004",
+   "date": "Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is attacked in public, and activists protest.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BWA-005",
+   "date": "11 Jun 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court ends the ban on gay sex.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BWA-006",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A traditional court sentences a trans woman to flogging for insulting another person.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BWA-007",
+   "date": "16 Jun 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Advocates criticise unexplained delays in changing IDs.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BWA-008",
+   "date": "2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A bill to remove the old ban on gay sex from the penal code leads to protests and is withdrawn.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BWA-009",
+   "date": "10 Mar 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A non-binary person describes seven years of searching for hormone care in Botswana without clear rules or a guide.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BWA-010",
+   "date": "31 Mar 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "An essay describes pressure from churches.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BWA-011",
+   "date": "12 Nov 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Palapye holds its Pride march.",
+   "sources": [
+    12
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: unclear. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "53/100 overall, 55 legal, 51 public opinion",
+  "Freedom in the World 2026": "75/100, Free",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Global Acceptance Index 2017–2020": "4.30 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Botswana",
+   "title": "LGBTQ rights in Botswana",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2017/10/04/high-court-oks-gender-change-on-botswana-ids/",
+   "title": "High Court OKs gender change on Botswana IDs",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-10-04",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.mambaonline.com/2017/09/30/botswana-court-victory-transgender-man-boost-lgbti-rights/",
+   "title": "Botswana | Court victory for transgender man a boost for LGBTI rights",
+   "publisher": "MambaOnline",
+   "date": "2017-09-30",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.mambaonline.com/2017/12/13/botswana-another-victory-transgender-rights/",
+   "title": "Botswana | Another victory for transgender rights",
+   "publisher": "MambaOnline",
+   "date": "2017-12-13",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2018/11/19/botswana-activists-deplore-anti-trans-attack/",
+   "title": "Botswana activists deplore anti-trans attack",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-11-19",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/botswana",
+   "title": "Equaldex: Botswana",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/botswana/",
+   "title": "2020 Country Report on Human Rights Practices: Botswana",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.washingtonblade.com/2023/06/16/legal-gender-recognition-an-unexplained-delay-by-the-botswana-government/",
+   "title": "Legal gender recognition: An unexplained delay by the Botswana government",
+   "publisher": "Washington Blade",
+   "date": "2023-06-16",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.mambaonline.com/2025/03/10/a-battle-for-dignity-my-journey-to-access-gender-affirming-care-in-botswana/",
+   "title": "A Battle for Dignity: My Journey to Access Gender-Affirming Care in Botswana",
+   "publisher": "MambaOnline",
+   "date": "2025-03-10",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.mambaonline.com/2025/03/31/fighting-for-god-the-churchs-war-on-trans-people-in-botswana/",
+   "title": "Fighting for God: The Church’s War on Trans People in Botswana",
+   "publisher": "MambaOnline",
+   "date": "2025-03-31",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.mambaonline.com/2026/11/12/botswana-palapye-pride-2026-queer-community-marches-despite-challenges/",
+   "title": "Botswana’s Palapye Pride 2026: Queer Community Marches Despite Challenges",
+   "publisher": "MambaOnline",
+   "date": "2026-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://database.ilga.org/botswana-lgbti",
+   "title": "ILGA World Database: Botswana",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/botswana/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 50
+}

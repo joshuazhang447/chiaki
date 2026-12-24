@@ -1,0 +1,179 @@
+{
+ "entries": 7,
+ "years": "2016 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Suriname has no recognition law, but the High Court confirmed in 2022 that a trans woman's registration must be changed and that missing legislation is no excuse. The approach still expects surgery. A 2022 law bans workplace discrimination by gender identity.",
+ "life": "Social life is comparatively tolerant and Paramaribo has annual LGBT events. Data are thin.",
+ "events": [
+  {
+   "id": "SUR-001",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans sex workers report arbitrary arrests and beatings by police. Those arrested are put in cells with men, who attack them.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SUR-002",
+   "date": "11 Jan 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court orders the registry to recognise a trans woman as female.",
+   "who": "Court",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "SUR-003",
+   "date": "22 Sep 2017",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Activists join the first Caribbean LGBTI leadership training.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SUR-004",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court rejects the state's appeal and says trans people have the same fundamental rights.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SUR-005",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Employment Equal Treatment Act bans discrimination by gender identity at work.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SUR-006",
+   "date": "25 Feb 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A trans woman writes about tracing her roots in Suriname and meeting local trans communities.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SUR-007",
+   "date": "Feb 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A review panel orders registration of two same-sex couples.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible (exceptions documented)",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "41/100 overall, 60 legal, 23 public opinion",
+  "Freedom in the World 2026": "81/100, Free",
+  "Global Acceptance Index 2017–2020": "4.64 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/suriname/",
+   "title": "2016 Country Report on Human Rights Practices: Suriname",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://rechtspraak.sr/sru-k1-2017-2/",
+   "title": "Case SRU-K1-2017-2",
+   "publisher": "rechtspraak.sr",
+   "date": "11 January 2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/suriname-lgbti",
+   "title": "ILGA World Database: Suriname",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2017/09/22/new-initiative-trains-caribbean-lgbti-leaders/",
+   "title": "New initiative trains Caribbean LGBTI leaders",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-09-22",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/suriname",
+   "title": "Equaldex: Suriname",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/07/experts-human-rights-committee-commend-suriname-its-commitment",
+   "title": "Experts of the Human Rights Committee Commend Suriname for its Commitment to Judicial Independence, Ask about the National Human Rights Institute and the Rights of Tribal",
+   "publisher": "ungeneva.org",
+   "date": "2024-07-11",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/02/25/one-trans-womans-journey-to-find-her-cultural-roots-in-suriname/",
+   "title": "One trans woman’s journey to find her cultural roots in Suriname",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-02-25",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2026/01/01/2025-lgbtq-rights-update-progress-and-backsliding-in-latin-america-and-caribbean/",
+   "title": "2025 LGBTQ rights update: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-01",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/suriname/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 10,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Suriname",
+   "title": "LGBTQ rights in Suriname",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "line": 50
+}

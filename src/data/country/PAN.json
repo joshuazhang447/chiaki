@@ -1,0 +1,405 @@
+{
+ "entries": 15,
+ "years": "2006 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), one or two people (2), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "The law lets people change the sex on their birth record only after surgery and a forensic examination. No law bans discrimination by gender identity.",
+ "life": "Panama's 2020 lockdown, which let men and women out on different days, exposed trans people to arrest and abuse and drew international criticism.",
+ "events": [
+  {
+   "id": "PAN-001",
+   "date": "31 Jul 2006",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The Civil Registry Law allows a change of sex, but only with a forensic doctor's certificate after surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "PAN-002",
+   "date": "14 Apr 2015",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Trans groups speak at the Summit of the Americas in Panama.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "PAN-003",
+   "date": "May 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A 22-year-old trans woman becomes the first person allowed to change her name without surgery.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "PAN-004",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A public hospital in Changuinola refuses to treat a trans person.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "PAN-005",
+   "date": "9 Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police detain a trans woman at a supermarket on a day for men, although her ID card says male. She reports sexual assault at the police station.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "PAN-006",
+   "date": "Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gender-based quarantine days lead to trans people being stopped, fined and humiliated by police.",
+   "who": "Police or state forces",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "PAN-007",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists say that many trans people have not left their homes for five months because they fear harassment.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "PAN-008",
+   "date": "Oct 2020",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Researchers conclude that the gendered lockdown failed trans people and made inequality worse.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "PAN-009",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The Supreme Court publishes its refusal of same-sex marriage.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PAN-010",
+   "date": "18 Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Estrella, a 27-year-old trans woman, is beaten in Panama City and left in a coma with brain damage. Five embassies condemn the attack.",
+   "who": "One or two people",
+   "sources": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "PAN-011",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Activists report arbitrary detention of trans women in Panama City.",
+   "who": "Government or officials",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "PAN-012",
+   "date": "20 Apr 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The ombudsman says mismatched ID photos should not stop trans people from voting.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "PAN-013",
+   "date": "16 Jul 2024",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Trans and gay groups hand the National Assembly a draft law to add gender identity to the anti-discrimination law.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "PAN-014",
+   "date": "7 Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man stabs trans woman Amanda to death in the street in Panama City.",
+   "who": "One or two people",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "PAN-015",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group AHMNP counts seven murders in 2023 and 2024: five of gay men and two of trans people.",
+   "who": "Not stated",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "killings": {
+  "total": 6,
+  "other": 1,
+  "records": [
+   {
+    "date": "17 Feb 2011",
+    "place": "24 de Diciembre, Ciudad de Panamá",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/17/mireya-ramiro-solano-jimenez_-de-diciembre-ciudad-de-panama-panama_911a8998"
+   },
+   {
+    "date": "2 Apr 2012",
+    "place": "Doleguita, David, Chiriquí",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/04/02/debora-javier-arango_doleguita-david-chiriqui-panama_77080745"
+   },
+   {
+    "date": "12 Nov 2021",
+    "place": "Cativá, Colón",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/11/12/kitty-russo_cativa-colon-panama_1fbdfa65"
+   },
+   {
+    "date": "29 Dec 2023",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/29/name-unknown_panama_fc9b5d53"
+   },
+   {
+    "date": "31 Dec 2023",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/31/name-unknown_panama_eaabe8bc"
+   },
+   {
+    "date": "7 Aug 2024",
+    "place": "Panama City, Panamá",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/08/07/amanda-lucia-martinez_panama-city-panama-panama_080c80ac"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2006. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "40/100 overall, 45 legal, 34 public opinion",
+  "Freedom in the World 2026": "82/100, Free",
+  "Global Acceptance Index 2017–2020": "5.28 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.refworld.org/legal/legislation/natlegbod/2007/es/96448",
+   "title": "refworld.org page",
+   "publisher": "refworld.org",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "http://www.elespectador.com/noticias/elmundo/primera-vez-una-transexual-logra-panama-cambiar-su-nomb-articulo-632056",
+   "title": "Primera vez una transexual logra panama cambiar su nomb articulo 632056",
+   "publisher": "elespectador.com",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2015/04/14/panama-summit-concludes/",
+   "title": "Panama summit concludes as LGBTI struggles continue",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-04-14",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.elespectador.com/noticias/elmundo/primera-vez-una-transexual-logra-panama-cambiar-su-nomb-articulo-632056",
+   "title": "Por primera vez, una transexual logra en Panamá cambiar su nombre en la cédula",
+   "publisher": "elespectador.com",
+   "date": "12 May 2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/panama/",
+   "title": "2019 Country Report on Human Rights Practices: Panama",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/panama/",
+   "title": "2020 Country Report on Human Rights Practices: Panama",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2020/04/06/panama-trans-community-gender-quarantine-rules-coronavirus/",
+   "title": "Transgender people in Panama alarmed by gender-based coronavirus quarantine rules",
+   "publisher": "PinkNews",
+   "date": "2020-04-06",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2020/05/18/panama-trans-woman-groped-taunted-gender-based-lockdown-rules-coronavirus/",
+   "title": "Transgender woman groped and taunted by police as queer community ‘damned’ by gender-based lockdown rules",
+   "publisher": "PinkNews",
+   "date": "2020-05-18",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2020/10/04/panama-gendered-lockdown-trans-coronavirus-london-school-economics-study/",
+   "title": "Aggressive gender-based lockdowns fail the trans community and heighten injustices, report finds",
+   "publisher": "PinkNews",
+   "date": "2020-10-04",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2023/12/31/49992/",
+   "title": "2023 LGBT rights progress: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-12-31",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.losangelesblade.com/2023/08/24/us-embassy-in-panama-condemns-brutal-attack-of-trans-woman/",
+   "title": "US Embassy in Panama condemns brutal attack of Trans woman",
+   "publisher": "Los Angeles Blade",
+   "date": "2023-08-26",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.critica.com.pa/nacional/defensoria-rechaza-actos-de-violencia-tras-ataque-un-trans-657039",
+   "title": "Ombudsman rejects acts of violence after attack on a trans",
+   "publisher": "Crítica",
+   "date": "2023-08-19",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/panama/",
+   "title": "2023 Country Report on Human Rights Practices: Panama",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.tvn-2.com/nacionales/defensoria-pueblo-voto-colectivo-trans_1_2130132.html",
+   "title": "Ombudsman's Office: Trans collective vote should not be a problem",
+   "publisher": "TVN (Panama)",
+   "date": "2024-04-20",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.prensa.com/sociedad/propuesta-legislativa-busca-proteger-los-derechos-de-las-personas-lgbtiq-en-panama/",
+   "title": "Legislative proposal seeks to protect the rights of Lgbtiq+ people in Panama",
+   "publisher": "La Prensa (Panama)",
+   "date": "2024-07-16",
+   "test": "blocked"
+  },
+  {
+   "n": 16,
+   "url": "https://tdor.translivesmatter.info/reports/2024/08/07/amanda-lucia-martinez_panama-city-panama-panama_080c80ac",
+   "title": "Memorial record: Panama City, Panamá, 2024-08-07",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-08-07",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://tdor.translivesmatter.info/reports/2023/12/29/name-unknown_panama_fc9b5d53",
+   "title": "Memorial record: -, 2023-12-29",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-12-29",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/panama-lgbti",
+   "title": "ILGA World Database: Panama",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://www.equaldex.com/region/panama",
+   "title": "Equaldex: Panama",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/panama/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 21,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Panama",
+   "title": "LGBTQ rights in Panama",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 13,
+   "to": 11,
+   "text": "a trans woman reports sexual assault at a police station during the pandemic rules."
+  },
+  {
+   "part": 7,
+   "from": 16,
+   "to": 12,
+   "text": "4 recorded killings since 2016 in a population of about 4 million."
+  }
+ ]
+}

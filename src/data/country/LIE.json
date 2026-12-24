@@ -1,0 +1,140 @@
+{
+ "entries": 5,
+ "years": "2016 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Liechtenstein has no recognition law. Some people have changed their documents through the courts, but the outcome is unpredictable. Marriage opened to same-sex couples in 2025.",
+ "life": "The country is very safe, very small and offers no local trans services. A 2026 report noted that no study of queer life there exists.",
+ "events": [
+  {
+   "id": "LIE-001",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Penal code reforms add sexual orientation to hate-speech rules. Cover for gender identity is unclear.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LIE-002",
+   "date": "15 May 2024",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Parliament approves marriage equality, which also helps trans couples.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LIE-003",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "ILGA records that recognition remains ad hoc, inconsistent and hard to obtain.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "LIE-004",
+   "date": "5 Oct 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A local association points out that nobody has studied the lives of queer people in the country.",
+   "weak": "headline",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "LIE-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "TGEU's index lists the country without a reliable recognition process.",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Ambiguous",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Ambiguous",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "69/100 overall, 70 legal, 68 public opinion",
+  "Freedom in the World 2026": "90/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered",
+  "Trans Rights Index 2026": "4 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/liechtenstein",
+   "title": "Equaldex: Liechtenstein",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.washingtonblade.com/2024/05/20/out-in-the-world-lgbtq-news-from-europe-and-asia-25/",
+   "title": "Out in the World: LGBTQ news from Europe and Asia",
+   "publisher": "Washington Blade",
+   "date": "2024-05-20",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/liechtenstein-lgbti",
+   "title": "ILGA World Database: Liechtenstein",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.vaterland.li/liechtenstein/politik/doch-keine-studie-zur-lebenssituation-queerer-personen-in-liechtenstein-art-764383",
+   "title": "However, no study on the living situation of queer people in Liechtenstein has been conducted.",
+   "publisher": "Liechtensteiner Vaterland",
+   "date": "2026-10-05",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://transrightsmap.tgeu.org/",
+   "title": "TGEU Trans Rights Index & Map 2026",
+   "publisher": "TGEU",
+   "date": "2026",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/liechtenstein/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Liechtenstein.pdf",
+   "title": "Annual Review 2026: Liechtenstein",
+   "publisher": "ILGA-Europe",
+   "date": "Feb 2026"
+  },
+  {
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Liechtenstein",
+   "title": "LGBTQ rights in Liechtenstein",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+---
+import { regions } from '../../data/atlas.ts';
+import Mini from '../Mini.astro';
+---
+
+<ul class="regions">
+  {regions.map(({ name, places, law, life }, i) => (
+    <li>
+      <h3>
+        <a href="#list" data-region={i}>
+          {name}
+        </a>
+        <small>{places.length} places</small>
+      </h3>
+      <div class="tiles">
+        {places.map((place) => (
+          <a
+            class="tile"
+            data-l={place.level}
+            href={place.href}
+            aria-label={`${place.name}, ${place.overall.toFixed(1)}`}
+          >
+            <Mini code={place.code} />
+            <span aria-hidden="true">
+              {place.name} <b>{place.overall.toFixed(1)}</b>
+            </span>
+          </a>
+        ))}
+      </div>
+      <dl>
+        <div>
+          <dt>The law</dt>
+          <dd>{law}</dd>
+        </div>
+        <div>
+          <dt>Daily life</dt>
+          <dd>{life}</dd>
+        </div>
+      </dl>
+    </li>
+  ))}
+</ul>

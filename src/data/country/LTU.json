@@ -1,0 +1,313 @@
+{
+ "entries": 14,
+ "years": "2007 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Lithuania has never passed the law that its civil code promises, so people go to court. Judges stopped requiring surgery in 2017 after the European Court of Human Rights ruled against the country in 2007. Names can be changed administratively since 2022.",
+ "life": "Attitudes are improving from a low base. Trans people still report refusal of jobs and services.",
+ "events": [
+  {
+   "id": "LTU-001",
+   "date": "Sep 2007",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "L. v. Lithuania: the European Court of Human Rights says the missing law violates a trans man's rights.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LTU-002",
+   "date": "7 Apr 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Vilnius court orders the registry to correct the papers of a trans man. A second man wins on 2 May.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LTU-003",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Courts start to approve changes without surgery.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "LTU-004",
+   "date": "Jan 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that the constitution forbids discrimination based on gender identity.",
+   "who": "Court",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "LTU-005",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans people regularly experience extreme violence and death threats, the US State Department reports.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LTU-006",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new order lets trans people change their legal name with a medical diagnosis and without surgery.",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "LTU-007",
+   "date": "4 Aug 2022",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A first protocol for trans health care is published.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "LTU-008",
+   "date": "Dec 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court strikes down a law that restricted information about non-traditional families for minors.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LTU-009",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Police refuse to open an investigation into threats posted after Baltic Pride.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "LTU-010",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court declines to examine the missing recognition procedure.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "LTU-011",
+   "date": "Oct 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Parliament committees discuss access to recognition and trans healthcare.",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "LTU-012",
+   "date": "26 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Constitutional Court prepares to decide whether trans people can stay married after recognition.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "LTU-013",
+   "date": "8 Dec 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A defendant is acquitted over remarks about trans people but convicted over remarks about Jews.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "LTU-014",
+   "date": "15 Dec 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The LGL group reveals that a medical board found a trans man unfit for police service because of his identity. He had served in the army without problems.",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2017. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "47/100 overall, 67 legal, 28 public opinion",
+  "Freedom in the World 2026": "90/100, Free",
+  "Global Acceptance Index 2017–2020": "4.38 out of 10",
+  "Trans Rights Index 2026": "5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     36
+    ],
+    [
+     "rare",
+     37
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/lithuania",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Lithuania",
+   "title": "LGBTQ rights in Lithuania",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/lithuania/",
+   "title": "2017 Country Report on Human Rights Practices: Lithuania",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/lithuania-lgbti",
+   "title": "ILGA World Database: Lithuania",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=63",
+   "title": "Annual Review 2019: Lithuania, p. 63 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=71",
+   "title": "Annual Review 2020: Lithuania, p. 71 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/lithuania/",
+   "title": "2019 Country Report on Human Rights Practices: Lithuania",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2022/01/03/lithuania-trans-rights-change-name/",
+   "title": "Lithuania will finally allow trans people to change name without surgery",
+   "publisher": "PinkNews",
+   "date": "2022-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/lithuania/",
+   "title": "2022 Country Report on Human Rights Practices: Lithuania",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://tgeu.org/lithuanian-protocol-on-trans-specific-healthcare/",
+   "title": "Lithuania Releases Protocol on Trans-specific Healthcare",
+   "publisher": "TGEU",
+   "date": "2022-10-12",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Lithuania.pdf",
+   "title": "Annual Review 2026: Lithuania",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.gayline.lt/node/7363",
+   "title": "The Constitutional Court will rule on the right of transgender people to preserve their marriage: what consequences await families?",
+   "publisher": "Gay Line",
+   "date": "2026-10-26",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://ve.lt/kriminalai/irma-gajauskaite-isteisinta-del-pasisakymu-apie-transseksualus-taciau-nuteista-del-zydu",
+   "title": "Irma Gajauskaitė acquitted of remarks about transgender people, but convicted of remarks about Jews",
+   "publisher": "Vakaru Ekspresas",
+   "date": "2026-12-08",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.gayline.lt/index.php/node/6564",
+   "title": "Lithuanian service finds trans man unfit for police service",
+   "publisher": "Gay Line",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.equaldex.com/region/lithuania",
+   "title": "Equaldex: Lithuania",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/lithuania/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

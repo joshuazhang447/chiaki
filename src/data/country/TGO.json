@@ -1,0 +1,131 @@
+{
+ "entries": 6,
+ "years": "2015 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex relations bring up to three years in prison and advocacy can be punished. Trans people are arrested for \"offences against decency\". No recognition exists.",
+ "life": "Police blackmail and sexual abuse have been documented. Few groups work openly.",
+ "events": [
+  {
+   "id": "TGO-001",
+   "date": "24 Nov 2015",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code keeps the ban on gay sex and punishes advocacy.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "TGO-002",
+   "date": "Mar 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans person is arrested for clothing.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TGO-003",
+   "date": "6 May 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "West African activists report that governments in the region deny that LGBT people exist, while lynchings and arrests continue.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TGO-004",
+   "date": "Nov 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police follow a trans person home and demand sex.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TGO-005",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "TikTok performer Bobo Perita is arrested for \"public indecency\".",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TGO-006",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No procedure for changing gender markers exists.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "12/100 overall, 12 legal, 12 public opinion",
+  "Freedom in the World 2026": "37/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.15 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/togo",
+   "title": "Equaldex: Togo",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Togo",
+   "title": "LGBTQ rights in Togo",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2019/05/06/lgbt-in-west-africa-arrests-lynchings-discrimination-denial/",
+   "title": "LGBT in West Africa: Arrests, lynchings, discrimination, denial",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/togo-lgbti",
+   "title": "ILGA World Database: Togo",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 5,
+   "url": "https://freedomhouse.org/country/togo/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

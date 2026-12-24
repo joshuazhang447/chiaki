@@ -1,0 +1,150 @@
+{
+ "entries": 5,
+ "years": "2010 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Homosexuality is not banned, but \"public expression of love\" between people of the same sex is punishable. There is no recognition. The country has received people deported by the United States, among them a trans woman from Cuba.",
+ "life": "War, poverty and strong stigma leave no safe services. UN reports mention abuse of sexual minorities.",
+ "events": [
+  {
+   "id": "CAF-001",
+   "date": "6 Jan 2010",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code punishes public displays of same-sex affection.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "CAF-002",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The constitution limits marriage to a man and a woman.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "CAF-003",
+   "date": "9 Sep 2021",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The AIDS response adopts a plan for gender equality.",
+   "weak": "headline",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CAF-004",
+   "date": "29 Aug 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The United States deports Cuban trans woman Daniela Fuentes to Bangui, where she hides who she is.",
+   "who": "Not stated",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "CAF-005",
+   "date": "6 Dec 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Deported trans woman Daniela Fuentes asks for a way to return to Cuba.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Legal",
+  "Equality Index": "29/100 overall, 29 legal, no data public opinion",
+  "Freedom in the World 2026": "5/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.62 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/central-african-republic",
+   "title": "Equaldex: Central African Republic",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Central_African_Republic",
+   "title": "LGBTQ rights in the Central African Republic",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.africanews.com/2021/09/08/central-african-republic-adopts-plan-to-address-gender-inequality-in-the-aids-response//",
+   "title": "Central African Republic adopts plan to address gender inequality in the AIDS response",
+   "publisher": "Africanews",
+   "date": "2021-09-09",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2026/10/13/trump-deports-trans-woman-to-african-nation-where-shes-at-risk/",
+   "title": "Trump deports trans woman to African nation where she’s at risk",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.nydailynews.com/2026/10/08/immigration-deporation-third-country-transgender/",
+   "title": "A transgender woman from Miami is hiding after deportation to Africa",
+   "publisher": "New York Daily News",
+   "date": "2026-10-09",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.infobae.com/cuba/2026/12/05/cubana-transgenero-deportada-a-la-republica-centroafricana-espera-regresar-a-cuba-aqui-todo-es-dificil-porque-tengo-que-ocultar-quien-soy/",
+   "title": "Cuban transgender woman deported to the Central African Republic hopes to return to Cuba",
+   "publisher": "Infobae",
+   "date": "2026-12-06",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/central-african-republic-lgbti",
+   "title": "ILGA World Database: Central African Republic",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/central-african-republic/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic",
+   "title": "World Report 2026: Central African Republic",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

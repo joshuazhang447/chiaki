@@ -1,0 +1,24 @@
+---
+import RegionMap from './RegionMap.astro';
+
+const UNION = [
+  'AUT BEL BGR CYP CZE DEU DNK ESP EST FIN FRA GRC HRV HUN',
+  'IRL ITA LTU LUX LVA MLT NLD POL PRT ROU SVK SVN SWE',
+]
+  .join(' ')
+  .split(' ');
+---
+
+<RegionMap
+  centre={[63, 31.5]}
+  span={2.62}
+  ratio={1.58}
+  shown={[...UNION, 'KEN', 'JPN', 'HKG']}
+  labels={[
+    { name: 'European Union', at: [-1, 65] },
+    { name: 'Bulgaria', at: [43, 43] },
+    { name: 'Kenya', at: [53, 0] },
+    { name: 'Japan', at: [142, 29.5] },
+    { name: 'Hong Kong', at: [123, 17], dot: 'HKG' },
+  ]}
+/>

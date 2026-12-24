@@ -1,0 +1,164 @@
+{
+ "entries": 5,
+ "years": "2018 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex intimacy is still a crime, with up to ten years in prison, and the High Court refused to change this in 2024. There is no legal gender recognition or care.",
+ "life": "Attacks on gender-nonconforming young people have drawn police and even prosecution attention onto the victims.",
+ "events": [
+  {
+   "id": "VCT-001",
+   "date": "Sep 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three young men in women's clothes are attacked in public.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "VCT-002",
+   "date": "Apr 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gender-nonconforming teenager is attacked and then charged with fraud for \"pretending to be a woman\". Prosecutors drop the charge in May.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "VCT-003",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Two men living abroad challenge the laws, part of a regional group of cases.",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "VCT-004",
+   "date": "16 Feb 2024",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The High Court dismisses the challenge and keeps criminalisation.",
+   "who": "Court",
+   "sources": [
+    5,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "VCT-005",
+   "date": "Nov 2026",
+   "kind": "Mixed",
+   "topic": "Wider LGBTI law",
+   "text": "The Privy Council's Trinidad ruling raises hopes that remaining Caribbean laws can be overturned.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "19/100 overall, 30 legal, 8 public opinion",
+  "Freedom in the World 2026": "90/100, Free",
+  "Global Acceptance Index 2017–2020": "3.04 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+   "title": "LGBTQ rights in Saint Vincent and the Grenadines",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.iwnsvg.com/2019/05/24/fraud-charge-against-cross-dressing-gay-teen-withdrawn/",
+   "title": "Fraud charge against 'cross-dressing' 'gay' teen withdrawn",
+   "publisher": "iWitness News",
+   "date": "2019-05-24",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2025/01/04/2024-lgbtq-rights-global-progress-latin-america-and-caribbean/",
+   "title": "2024 LGBTQ Rights Global Progress: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-04",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/saint-vincent-and-the-grenadines",
+   "title": "Equaldex: Saint Vincent and the Grenadines",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2024/02/16/st-vincent-and-the-grenadines-high-court-rejects-challenge-to-anti-lgbtq-laws/",
+   "title": "Caribbean: High court in St. Vincent rejects challenge to anti-LGBTQ+ laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-02-17",
+   "archive": "https://web.archive.org/web/20260422023818/https://76crimes.com/2024/02/16/st-vincent-and-the-grenadines-high-court-rejects-challenge-to-anti-lgbtq-laws/",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.lemonde.fr/international/article/2024/02/27/dans-les-caraibes-la-lutte-contrariee-des-militants-lgbt-pour-la-depenalisation-de-l-homosexualite_6218850_3210.html",
+   "title": "In the Caribbean, the thwarted struggle of LGBT activists for the decriminalization of homosexuality",
+   "publisher": "Le Monde",
+   "date": "2024-02-27",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2026/11/12/trinidad-consequences/",
+   "title": "Ruling against Trinidad's anti-gay laws sets precedent for others",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/saint-vincent-and-the-grenadines-lgbti",
+   "title": "ILGA World Database: Saint Vincent and the Grenadines",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/st-vincent-and-grenadines/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "C",
+     2
+    ]
+   ],
+   "text": "Cover comes from domestic-violence law only."
+  }
+ ],
+ "line": 28
+}

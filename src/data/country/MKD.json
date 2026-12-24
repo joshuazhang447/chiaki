@@ -1,0 +1,312 @@
+{
+ "entries": 14,
+ "years": "1995 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: religious leaders (1).",
+ "note": "",
+ "few": "",
+ "law": "The European Court of Human Rights ruled in 2019 that the country must create a clear procedure. A bill was withdrawn after church-led protests and reform has been frozen since. Discrimination law does cover gender identity.",
+ "life": "Skopje Pride continues every year. Disinformation about \"gender\" has grown since 2023.",
+ "events": [
+  {
+   "id": "MKD-001",
+   "date": "15 Feb 1995",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The civil registry law starts to allow a changed sex entry in practice only after surgery.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MKD-002",
+   "date": "19 Sep 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court orders the justice ministry to change the gender entry of a trans woman.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MKD-003",
+   "date": "22 Sep 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Administrative Court orders the justice ministry to correct a trans person's sex in the birth register.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MKD-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans man is insulted in a job interview. The discrimination commission finds no discrimination.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MKD-005",
+   "date": "17 Jan 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "X v. North Macedonia: the European Court says the lack of a procedure violates a trans man's rights.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MKD-006",
+   "date": "Mar 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes an anti-discrimination law. It is annulled and passed again in 2020.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MKD-007",
+   "date": "Oct 2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The registry changes the gender of the applicant X, almost two years after the European Court's ruling.",
+   "who": "Government or parliament",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "MKD-008",
+   "date": "29 Apr 2021",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A bill to allow recognition without surgery is presented.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MKD-009",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Four trans people receive gender recognition in one year.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MKD-010",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Orthodox Church leads a mass protest against gender equality and registry bills.",
+   "who": "Religious leaders",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MKD-011",
+   "date": "13 Oct 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The World Bank reports how anti-LGBTQ discrimination harms the economy.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MKD-012",
+   "date": "30 Mar 2024",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Activists hold a march for Trans Day of Visibility.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "MKD-013",
+   "date": "Nov 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Gender identity is left out of the draft law on secondary education.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "MKD-014",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Pride organisers criticise a two-year suspension of recognition reforms.",
+   "who": "Government or parliament",
+   "sources": [
+    15
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "49/100 overall, 66 legal, 33 public opinion",
+  "Freedom in the World 2026": "67/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.13 out of 10",
+  "Trans Rights Index 2026": "9 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/macedonia",
+   "title": "Equaldex: North Macedonia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=157",
+   "title": "Annual Review 2017: North Macedonia, p. 157 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/macedonia/",
+   "title": "2017 Country Report on Human Rights Practices: North Macedonia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=82",
+   "title": "Annual Review 2020: North Macedonia, p. 82 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_North_Macedonia",
+   "title": "LGBTQ rights in North Macedonia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.mtsp.gov.mk/content/pdf/zakoni/2019/27,5-Zakon%20za%20zastita%20od%20diskriminacija.pdf",
+   "title": "СОБРАНИЕ НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА",
+   "publisher": "mtsp.gov.mk",
+   "date": "May 22, 2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=87",
+   "title": "Annual Review 2021: North Macedonia, p. 87 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/north-macedonia/",
+   "title": "2020 Country Report on Human Rights Practices: North Macedonia",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2021/04/29/north-macedonia-transgender-legal-recognition-gender-identity/",
+   "title": "North Macedonia set to give trans people legal recognition without surgery requirement",
+   "publisher": "PinkNews",
+   "date": "2021-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=108",
+   "title": "Annual Review 2022: North Macedonia, p. 108 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://globalvoices.org/2023/08/10/disinformation-fuels-church-protest-against-gender-equality-in-north-macedonia/",
+   "title": "Disinformation fuels church protest against gender equality in North Macedonia",
+   "publisher": "Global Voices",
+   "date": "2023-08-10",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.washingtonblade.com/2023/10/13/anti-lgbtq-discrimination-harms-economies-of-serbia-north-macedonia/",
+   "title": "Anti-LGBTQ discrimination harms economies of Serbia, North Macedonia",
+   "publisher": "Washington Blade",
+   "date": "2023-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://globalvoices.org/2024/03/30/we-march-bravely-transgender-day-of-visibility-marked-in-north-macedonia/",
+   "title": "‘We march bravely': Transgender Day of Visibility marked in North Macedonia",
+   "publisher": "Global Voices",
+   "date": "2024-03-30",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.vesti.mk/article/672496734db4400f59f94a5a",
+   "title": "The platform for gender equality rules: Sexual orientation and gender identity are not even included in the draft law on secondary education",
+   "publisher": "vesti.mk",
+   "date": "2024-11-01",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-North-Macedonia.pdf",
+   "title": "Annual Review 2026: North Macedonia",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://database.ilga.org/north-macedonia-lgbti",
+   "title": "ILGA World Database: North Macedonia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/north-macedonia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 50
+}

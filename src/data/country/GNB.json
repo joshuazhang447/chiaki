@@ -1,0 +1,130 @@
+{
+ "entries": 6,
+ "years": "1993 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex relations have been legal since 1993 and the country signed UN statements on gender identity. There is no recognition or protection.",
+ "life": "Attitudes are milder than in most neighbours, but poverty and political crisis leave no services.",
+ "events": [
+  {
+   "id": "GNB-001",
+   "date": "1993",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Same-sex relations become legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GNB-002",
+   "date": "Dec 2008",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The country signs a UN statement on sexual orientation and gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GNB-003",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A domestic violence law covers all victims.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GNB-004",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man is attacked because of his sexual orientation. He does not go to the police because he fears revenge.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GNB-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No procedure to change documents exists.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "GNB-006",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Healthcare",
+   "text": "No trained staff offer transition care.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "38/100 overall, 40 legal, 37 public opinion",
+  "Freedom in the World 2026": "33/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Guinea-Bissau",
+   "title": "LGBTQ rights in Guinea-Bissau",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/guinea-bissau/",
+   "title": "2020 Country Report on Human Rights Practices: Guinea-Bissau",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/guinea-bissau",
+   "title": "Equaldex: Guinea-Bissau",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/guinea-bissau-lgbti",
+   "title": "ILGA World Database: Guinea-Bissau",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 5,
+   "url": "https://freedomhouse.org/country/guinea-bissau/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

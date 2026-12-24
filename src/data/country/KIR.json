@@ -1,0 +1,132 @@
+{
+ "entries": 5,
+ "years": "2015 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Sex between men is a crime with up to 14 years in prison, but there are no recent cases. Work law covers sexual orientation only.",
+ "life": "Binabinaaine have a traditional third gender role, and a local association, BIMBA, organises trans women. A trans woman was reported killed in 2023, and fear keeps people from reporting violence.",
+ "events": [
+  {
+   "id": "KIR-001",
+   "date": "7 Aug 2015",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "UN states urge Kiribati to treat LGBTI people better.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "KIR-002",
+   "date": "2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new labour law bans discrimination by sexual orientation.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KIR-003",
+   "date": "Nov 2016",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Kiribati votes against keeping the UN expert on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KIR-004",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is reported killed. A suspect is identified, but the trial planned for December does not open.",
+   "who": "One or two people",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "KIR-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No way to change legal gender is recorded.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "26/100 overall, 26 legal, no data public opinion",
+  "Freedom in the World 2026": "89/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2015/08/07/focus-on-anti-lgbti-stance-of-kuwait-kiribati/",
+   "title": "Focus on anti-LGBTI stance of Kuwait, Kiribati",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-08-07",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Kiribati",
+   "title": "LGBTQ rights in Kiribati",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/kiribati/",
+   "title": "2023 Country Report on Human Rights Practices: Kiribati",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/kiribati-lgbti",
+   "title": "ILGA World Database: Kiribati",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/kiribati",
+   "title": "Equaldex: Kiribati",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/kiribati/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 13,
+   "to": 10,
+   "text": "a trans woman was reported killed in 2023, in a population of about 0.13 million, and fear keeps people from reporting violence."
+  }
+ ]
+}

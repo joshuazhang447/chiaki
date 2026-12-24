@@ -1,0 +1,184 @@
+{
+ "entries": 7,
+ "years": "2016 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Male homosexuality and cross-dressing are still crimes in law, a legacy of British influence. They are rarely enforced. There is no recognition.",
+ "life": "Leitis have a known social role and royal supporters, and the Miss Galaxy pageant is an annual event with public sponsors. The leader of their association was murdered in 2021.",
+ "events": [
+  {
+   "id": "TON-001",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The Tonga Leitis Association starts talks with officials on ending the old laws.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TON-002",
+   "date": "21 Feb 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A cyclone destroys the association's centre and shelter.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TON-003",
+   "date": "19 May 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A film about leitis and the Miss Galaxy pageant wins praise abroad, while the reaction at home is muted.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TON-004",
+   "date": "6 Jul 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Leitis speak to world media about resisting colonial laws.",
+   "sources": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": "TON-005",
+   "date": "1 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Polikalepo Kefu, president of the association, is killed.",
+   "who": "One or two people",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "TON-006",
+   "date": "8 May 2023",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "UN members ask Tonga to improve its LGBTQ record.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "TON-007",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Parliament bans same-sex marriage by law.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "14/100 overall, 14 legal, no data public opinion",
+  "Freedom in the World 2026": "79/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tonga",
+   "title": "LGBTQ rights in Tonga",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.washingtonblade.com/2018/02/21/cyclone-seriously-damages-tonga-lgbti-center-shelter/",
+   "title": "Cyclone seriously damages Tonga LGBTI center, shelter",
+   "publisher": "Washington Blade",
+   "date": "2018-02-21",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.rnz.co.nz/international/pacific-news/357746/a-time-to-shine-for-tonga-s-silenced-leitis",
+   "title": "A time to shine for Tonga's silenced leitis",
+   "publisher": "RNZ",
+   "date": "19 May 2018",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2018/07/06/transgender-community-tongan-islands-leitis-in-waiting/",
+   "title": "Meet the transgender community resisting anti-trans Colonial-era laws on the remote Tongan islands",
+   "publisher": "PinkNews",
+   "date": "2018-07-06",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2021/05/05/president-of-tonga-lgbtq-rights-group-murdered/",
+   "title": "President of Tonga LGBTQ rights group murdered",
+   "publisher": "Washington Blade",
+   "date": "2021-05-05",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.thepinknews.com/2021/05/03/tonga-lgbt-activist-polynesia-murder-polikalepo-kefu/",
+   "title": "‘Beloved, selfless’ Tongan LGBT+ activist found murdered on beach after ‘very violent attack’",
+   "publisher": "PinkNews",
+   "date": "2021-05-03",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.rnz.co.nz/international/pacific-news/489490/nations-urge-tonga-to-give-women-land-rights-and-improve-lgbtq-record",
+   "title": "Nations urge Tonga to give women land rights and improve LGBTQ record",
+   "publisher": "RNZ",
+   "date": "2023-05-08",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2026/01/06/2025-lgbtq-rights-update-mixed-results-in-oceania/",
+   "title": "2025 LGBTQ rights update: Mixed results in Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-06",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/tonga-lgbti",
+   "title": "ILGA World Database: Tonga",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 10,
+   "url": "https://www.equaldex.com/region/tonga",
+   "title": "Equaldex: Tonga",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 11,
+   "url": "https://freedomhouse.org/country/tonga/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

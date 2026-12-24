@@ -1,0 +1,266 @@
+{
+ "entries": 9,
+ "years": "2016 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Privy Council ended the criminalisation of same-sex intimacy in November 2026 after a ten-year case. There is still no legal gender recognition and gender identity is not covered by equality law.",
+ "life": "Trans activism has a visible history, including a trans woman sworn in as a temporary senator in 2022. Public hostility remains common.",
+ "events": [
+  {
+   "id": "TTO-001",
+   "date": "23 Jun 2016",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The prime minister defends the old sodomy laws.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TTO-002",
+   "date": "Feb 2017",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Activist Jason Jones files the case against the sodomy laws.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TTO-003",
+   "date": "Apr 2018",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The High Court rules the sodomy laws unconstitutional.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "TTO-004",
+   "date": "Oct 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Brandy Rodriguez, a leading trans health advocate, dies.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TTO-005",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Jowelle de Souza is sworn in as the country's first trans senator, for a temporary sitting. The celebration is met with online abuse.",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "TTO-006",
+   "date": "15 Oct 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is stabbed to death in Port of Spain and left beside the road.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "TTO-007",
+   "date": "25 Mar 2025",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The Court of Appeal brings the sodomy laws back.",
+   "who": "Court",
+   "sources": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "TTO-008",
+   "date": "9 Jul 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The country returns to the list of states that ban gay sex.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TTO-009",
+   "date": "10 Nov 2026",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Privy Council, the final court, decides in favour of decriminalisation.",
+   "who": "Court",
+   "sources": [
+    11,
+    4,
+    12
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "5 Dec 2017",
+    "place": "Port of Spain",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/12/05/sasha-alister-patterson_port-of-spain-trinidad-and-tobago_a1684d53"
+   },
+   {
+    "date": "15 Oct 2023",
+    "place": "Port Au Spain",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/10/15/goldie-alleyne_port-au-spain-trinidad-and-tobago_a58f28df"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "36/100 overall, 45 legal, 27 public opinion",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "83/100, Free",
+  "Global Acceptance Index 2017–2020": "4.70 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2016/06/23/despite-his-claims-trinidad-leader-clings-to-anti-lgbt-laws/",
+   "title": "Despite his claims, Trinidad leader clings to anti-LGBT laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-06-23",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2017/02/24/legal-challenge-confronts-trinidads-anti-gay-laws/",
+   "title": "Legal challenge confronts Trinidad's anti-gay laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-02-24",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2018/04/06/upcoming-court-decision-puts-trinidad-on-edge/",
+   "title": "Trinidadians protest as court ruling looms",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-04-06",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/trinidad-and-tobago",
+   "title": "Equaldex: Trinidad and Tobago",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://globalvoices.org/2021/10/28/brandy-rodriguez-fearless-advocate-for-trinidad-and-tobagos-lgbtq-community-dies/",
+   "title": "Brandy Rodriguez, ‘fearless’ advocate for Trinidad and Tobago's LGBTQ+ community, dies",
+   "publisher": "Global Voices",
+   "date": "2021-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.washingtonblade.com/2022/02/21/trinidad-and-tobagos-first-transgender-senator-sworn-in/",
+   "title": "Trinidad and Tobago’s first transgender senator sworn in",
+   "publisher": "Washington Blade",
+   "date": "2022-02-21",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://globalvoices.org/2022/03/01/trinidad-and-tobago-gets-a-transgender-senator-for-a-day-but-a-series-of-tweets-turns-congratulations-into-chaos/",
+   "title": "Trinidad and Tobago gets a transgender senator for a day, but a series of tweets turns congratulations into chaos",
+   "publisher": "Global Voices",
+   "date": "2022-03-01",
+   "archive": "https://web.archive.org/web/20260216142531/https://globalvoices.org/2022/03/01/trinidad-and-tobago-gets-a-transgender-senator-for-a-day-but-a-series-of-tweets-turns-congratulations-into-chaos/",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://tdor.translivesmatter.info/reports/2023/10/15/goldie-alleyne_port-au-spain-trinidad-and-tobago_a58f28df",
+   "title": "Memorial record: Port Au Spain, 2023-10-15",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-10-15",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/01/2025-lgbtq-rights-update-progress-and-backsliding-in-latin-america-and-caribbean/",
+   "title": "2025 LGBTQ rights update: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-01",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2025/07/09/how-many-countries-is-it-illegal-to-be-gay/",
+   "title": "All 65 countries where it’s illegal to be LGBTQ+ in 2025, including the UAE and Mali",
+   "publisher": "PinkNews",
+   "date": "2025-07-09",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2026/11/12/trinidad-consequences/",
+   "title": "Ruling against Trinidad's anti-gay laws sets precedent for others",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.royalgazette.com/court/news/article/20261118/outbermuda-celebrates-caribbean-privy-council-judgment/",
+   "title": "OutBermuda celebrates Caribbean Privy Council judgment",
+   "publisher": "Royal Gazette",
+   "date": "2026-11-19",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://database.ilga.org/trinidad-and-tobago-lgbti",
+   "title": "ILGA World Database: Trinidad and Tobago",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/trinidad-and-tobago/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+   "title": "LGBTQ rights in Trinidad and Tobago",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 14,
+   "to": 12,
+   "text": "2 recorded killings since 2016 in a population of about 1.5 million."
+  }
+ ]
+}

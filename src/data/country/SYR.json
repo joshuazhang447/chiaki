@@ -1,0 +1,276 @@
+{
+ "entries": 10,
+ "years": "2015 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: armed group (2), police or state forces (1), government or parliament (1), family (1).",
+ "note": "",
+ "few": "",
+ "law": "Sex between men is punishable by up to three years in prison. The fall of the Assad government in December 2024 did not bring legal protection, and armed groups enforce their own moral rules.",
+ "life": "Trans women describe hiding completely. War, displacement and revenge violence leave almost no support inside the country.",
+ "events": [
+  {
+   "id": "SYR-001",
+   "date": "24 Aug 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The UN Security Council holds its first meeting on killings of LGBTI people by the Islamic State group in Syria and Iraq.",
+   "who": "Armed group",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SYR-002",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is arrested by the armed group HTS right after Turkey deports her to Idlib.",
+   "who": "Armed group",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SYR-003",
+   "date": "29 Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch documents rape and torture of trans women in Syrian detention centres. One woman was gang-raped in a central prison when she was a child.",
+   "who": "Police or state forces",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "SYR-004",
+   "date": "Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans refugee faces deportation from Turkey back to the war zone.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SYR-005",
+   "date": "Dec 2024",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "The Assad government falls. The approach of the new rulers to LGBT people is unclear.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SYR-006",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Authorities in the northwest reportedly murder a trans woman with the help of her family, a regional report says.",
+   "who": "Government or parliament, Family",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SYR-007",
+   "date": "7 Oct 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Activists try to revive Mawaleh, a Syrian LGBTQ magazine.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SYR-008",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Article 520 is still in force under the new authorities.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SYR-009",
+   "date": "26 Jun 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Global Voices profiles trans women near Damascus who survive by staying hidden.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "SYR-010",
+   "date": "Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Leila Sawan, 26, is found dead in her Damascus flat after her return from exile. The cause is unclear.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 1,
+  "records": [
+   {
+    "date": "22 Jul 2024",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/22/m-e_syria_356b024a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "18/100 overall, 9 legal, 27 public opinion",
+  "Freedom in the World 2026": "10/100, Not Free",
+  "Global Acceptance Index 2017–2020": "5.22 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2015/08/24/u-n-session-on-lgbti-killings-by-isis-historic-or-mistake/",
+   "title": "U.N. session on LGBTI killings by ISIS — ‘historic’ or mistake?",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-08-24",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/syria/",
+   "title": "2019 Country Report on Human Rights Practices: Syria",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/news/2020/07/29/sexual-violence-against-men-trans-women-syria-conflict",
+   "title": "Sexual Violence Against Men, Trans Women in Syria Conflict",
+   "publisher": "Human Rights Watch",
+   "date": "2020-07-29",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.mambaonline.com/2020/07/30/lgbtq-people-subjected-to-monstrous-sexual-violence-in-syria-conflict/",
+   "title": "LGBTQ people subjected to “monstrous” sexual violence in Syria conflict",
+   "publisher": "MambaOnline",
+   "date": "2020-07-30",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thepinknews.com/2021/08/05/turkey-trans-refugee-deported-syria-sofia/",
+   "title": "Trans refugee in danger of being deported to Syrian war zone amid Turkey’s ‘illegal crackdown’",
+   "publisher": "PinkNews",
+   "date": "2021-08-05",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2025/01/11/global-update-the-struggle-for-lgbtq-rights-continues-in-asia/",
+   "title": "2024 LGBTQ rights update: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2025/09/26/trans-people-face-violence-across-middle-east-and-north-africa-new-report-finds/",
+   "title": "Trans people face violence across Middle East and North Africa, new report finds",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-09-26",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2025/10/07/supporters-of-lgbtq-syrians-aim-to-revive-mawaleh-a-defiant-glitterbomb-of-resistance/",
+   "title": "Supporters of LGBTQ Syrians aim to revive Mawaleh, ‘a defiant glitterbomb of resistance’",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-10-07",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/syria",
+   "title": "World Report 2026: Syria",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://globalvoices.org/2026/06/26/living-better-living-hidden-the-struggle-of-trans-women-in-syria/",
+   "title": "Living better, living hidden: The struggle of trans women in Syria",
+   "publisher": "Global Voices",
+   "date": "2026-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://tdor.translivesmatter.info/reports/2026/06/26/leila-sawan_damascus-syria_90c04c31",
+   "title": "Memorial record: Damascus, 2026-06-26",
+   "publisher": "Remembering Our Dead",
+   "date": "2026-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://database.ilga.org/syria-lgbti",
+   "title": "ILGA World Database: Syria",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 13,
+   "url": "https://www.equaldex.com/region/syria",
+   "title": "Equaldex: Syria",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/syria/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Syria",
+   "title": "LGBTQ rights in Syria",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 3,
+   "to": 2,
+   "text": "killings by armed groups and relatives."
+  },
+  {
+   "hand": [
+    [
+     "G",
+     6
+    ]
+   ],
+   "text": "The index score of 5.22 predates the current situation and is not plausible as a guide."
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "entries": 16,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Homosexual acts can bring long prison terms. In 2023 the government opened a hotline to report hotels and bars. The influential Orthodox Church supports harsh treatment. There is no recognition.",
+ "life": "Ethiopia has one of the lowest acceptance scores in the world. Online exposure leads to beatings and murder, and war has forced many to flee.",
+ "events": [
+  {
+   "id": "ETH-001",
+   "date": "2008",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Hundreds of people sign a petition for equal rights.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ETH-002",
+   "date": "15 Mar 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists receive death threats online.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ETH-003",
+   "date": "17 May 2013",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Rainbow Ethiopia warns that a coalition of religious leaders demands the death penalty for gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ETH-004",
+   "date": "Aug 2013",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Religious campaigners ask the government to act against a health group because it works with LGBT people.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ETH-005",
+   "date": "21 Mar 2014",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Lawmakers propose to exclude people convicted of homosexual acts from pardons.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ETH-006",
+   "date": "Apr 2014",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The government drops the plan to exclude homosexual acts from pardons and cancels a large anti-gay rally in the capital.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ETH-007",
+   "date": "Jul 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Germany orders the deportation of an Ethiopian trans woman and says she could \"pass\".",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ETH-008",
+   "date": "Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men attack a non-binary person in Addis Ababa. The person flees to Kenya.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ETH-009",
+   "date": "11 Aug 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Videos on TikTok call for homosexual and trans people to be whipped, stabbed and killed. Users publish names and photos of LGBTQ Ethiopians.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ETH-010",
+   "date": "11 Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "State media report that a guest house accused of hosting queer events is closed. Police ask the public to report places that allow \"homosexual activities\".",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ETH-011",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid hotels and bars after a campaign against homosexuality.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ETH-012",
+   "date": "4 Sep 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The non-binary co-founder of the group House of Guramayle, Faris Cuchi Gezahegn, lives in exile in Vienna and says that families watch their LGBTQ relatives.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ETH-013",
+   "date": "7 Mar 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Orthodox Church condemns LGBTQ people.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ETH-014",
+   "date": "17 Apr 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Activist Robel Meseret Hailu tells how his family, his friends and his church rejected him after he entered a gay contest abroad.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ETH-015",
+   "date": "23 Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gay journalist survives a brutal attack.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ETH-016",
+   "date": "9 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBT refugees from new fighting face violence in Kenya and South Sudan.",
+   "who": "Not stated",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "12/100 overall, 12 legal, 13 public opinion",
+  "Freedom in the World 2026": "18/100, Not Free",
+  "Global Acceptance Index 2017–2020": "1.63 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Ethiopia",
+   "title": "LGBTQ rights in Ethiopia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2013/03/15/ethiopia-online-death-threats-against-lgbt-people/",
+   "title": "Ethiopia: Online death threats against LGBT people",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2013-03-15",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2013/05/17/seeking-help-for-lgbt-ethiopians-not-the-death-penalty/",
+   "title": "Seeking help for LGBT Ethiopians, not the death penalty",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2013-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2013/08/14/ethiopia-anti-gay-forces-seek-action-against-anti-hiv-agency/",
+   "title": "Ethiopia: Anti-gay forces seek action against anti-HIV agency",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://borkena.com/ethiopia-proposes-make-homosexual-acts-non-pardonable-offense/",
+   "title": "Ethiopia proposes to make homosexual acts a non-pardonable offense",
+   "publisher": "Borkena",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2014/04/17/anti-gay-ethiopia-eases-away-from-new-crackdown/",
+   "title": "Anti-gay Ethiopia eases away from new crackdown",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.africanews.com/2023/08/11/lgbtq-people-in-ethiopia-blame-attacks-on-their-community-on-inciteful-and-lingering-tikto/",
+   "title": "LGBTQ+ people in Ethiopia blame attacks on their community on inciteful and lingering TikTok videos",
+   "publisher": "Africanews",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://africanfeminism.com/ethiopian-lgbtqia-activists-remain-bold-amidst-heightened-violence/",
+   "title": "Ethiopian LGBTQIA+ Activists Remain Bold amidst Heightened Violence",
+   "publisher": "African Feminism",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2023/09/04/ethiopian-lgbtq-people-fighting-for-their-lives-amid-government-crackdown/",
+   "title": "Ethiopian LGBTQ people fighting for their lives amid government crackdown",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-09-04",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2024/03/07/ethiopias-largest-church-condemns-lgbtq-community/",
+   "title": "Ethiopia’s largest church condemns LGBTQ community",
+   "publisher": "Washington Blade",
+   "date": "2024-03-07",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2026/04/17/ethiopias-fearless-gay-activist-chooses-to-keep-the-faith/",
+   "title": "Ethiopia’s fearless gay activist chooses to keep the faith",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-04-17",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2026/06/23/gay-ethiopian-journalist-assaulted/",
+   "title": "Gay Ethiopian journalist assaulted in horrifying attack",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-23",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2026/11/09/fleeing-conflict-in-ethiopia-lgbt-refugees-find-violence-in-kenya-and-s-sudan/",
+   "title": "Fleeing conflict in Ethiopia, LGBT refugees find violence in Kenya and S. Sudan",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-09",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/ethiopia-lgbti",
+   "title": "ILGA World Database: Ethiopia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/ethiopia",
+   "title": "Equaldex: Ethiopia",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/ethiopia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/ethiopia",
+   "title": "World Report 2026: Ethiopia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

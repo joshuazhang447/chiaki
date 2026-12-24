@@ -1,0 +1,249 @@
+{
+ "entries": 9,
+ "years": "2017 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Courts struck down the sodomy laws in 2022, but the 2020 employment equality law left out gender identity, and a tribunal later rejected a trans woman's dismissal claim. There is no recognition of gender changes.",
+ "life": "Surveys show the most positive attitudes in the Caribbean. Trans activists have still faced serious violence and exclusion at school and at work.",
+ "events": [
+  {
+   "id": "BRB-001",
+   "date": "24 Nov 2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Barbados holds its first public trans remembrance event during its first Pride.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BRB-002",
+   "date": "Feb 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Alexa Hoffmann is attacked with a meat cleaver. The attacker avoids prison the following year.",
+   "who": "One or two people",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "BRB-003",
+   "date": "Jun 2018",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Hoffmann and two others take the sodomy laws to the Inter-American Commission.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "BRB-004",
+   "date": "Jul 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A song called \"Sex Change\" that mocks trans people is entered in the national festival competition.",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "BRB-005",
+   "date": "Sep 2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A school refuses to let a trans girl wear the girls' uniform.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BRB-006",
+   "date": "Aug 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The employment discrimination law passes without protection for gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BRB-007",
+   "date": "12 Dec 2022",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The High Court rules the sodomy and indecency laws unconstitutional.",
+   "who": "Court",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "BRB-008",
+   "date": "28 Mar 2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The community meets to discuss how the new national ID card affects trans people.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BRB-009",
+   "date": "12 Aug 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Employment Rights Tribunal dismisses Hoffmann's claim that a law firm fired her for being trans.",
+   "who": "Court",
+   "sources": [
+    13,
+    14
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "55/100 overall, 40 legal, 71 public opinion",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "94/100, Free",
+  "Global Acceptance Index 2017–2020": "4.43 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2018/11/24/barbados-a-brush-with-death-a-vigil-for-trans-murder-victims/",
+   "title": "Barbados: A brush with death, a vigil for trans murder victims",
+   "publisher": "Erasing 76 Crimes",
+   "date": "24 November 2018",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Barbados",
+   "title": "LGBTQ rights in Barbados",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2019/04/09/barbados-no-jail-time-for-violent-attack-on-trans-activist/",
+   "title": "Barbados: No jail time for violent attack on trans activist",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-04-09",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.dailyxtra.com/lgbt-activists-file-challenge-of-barbados-anti-gay-laws-87494",
+   "title": "LGBT activists file challenge of Barbados' anti-gay laws",
+   "publisher": "Xtra",
+   "date": "2018-06-18",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2018/06/07/heres-why-activists-need-international-help-vs-barbados/",
+   "title": "Here’s why activists need international help vs. Barbados",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-06-07",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2018/07/20/barbados-lgbt-community-targets-anti-transgender-song/",
+   "title": "Barbados: LGBT community targets anti-transgender song",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-07-20",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2018/07/20/barbados-to-stop-violence-first-stop-anti-lgbtq-music/",
+   "title": "Barbados: To stop violence, first stop anti-LGBTQ music",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2018-07-20",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2019/09/12/barbados-school-wont-let-trans-girl-wear-girls-uniform/",
+   "title": "Barbados school won’t let trans girl wear girls’ uniform",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-09-12",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2020/08/09/barbados-tells-bosses-its-ok-to-fire-trans-workers-without-cause/",
+   "title": "Barbados tells bosses it’s OK to fire trans workers without cause",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-08-09",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.equaldex.com/region/barbados",
+   "title": "Equaldex: Barbados",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.oas.org/en/IACHR/jsForm/?File=/en/iachr/media_center/PReleases/2023/126.asp",
+   "title": "IACHR welcomes decision declaring criminalization of consensual same-sex relations unconstitutional in Barbados",
+   "publisher": "oas.org",
+   "date": "2023-06-19",
+   "test": "blocked"
+  },
+  {
+   "n": 12,
+   "url": "https://www.open.uwi.edu/wand/news/implication-new-identification-card-trident-identity-card-barbadian-transgender-people",
+   "title": "THE IMPLICATION OF THE NEW IDENTIFICATION CARD - THE TRIDENT IDENTITY CARD - ON BARBADIAN TRANSGENDER PEOPLE, ALLIES AND FAMILY MEMBERS",
+   "publisher": "University of West Indies (Open Campus)",
+   "date": "2023-03-28",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://caribbean.loopnews.com/content/barbados-tribunal-rules-against-transgender-dismissal-law-firm",
+   "title": "Barbados: Tribunal rules against transgender dismissal by law firm",
+   "publisher": "Loopnews (Caribbean)",
+   "date": "2024-08-13",
+   "test": "blocked"
+  },
+  {
+   "n": 14,
+   "url": "https://barbadostoday.bb/2024/08/15/rights-bodies-back-erts-dismissal-of-transgender-case/",
+   "title": "Rights bodies back ERT's dismissal of transgender case",
+   "publisher": "Barbados Today",
+   "date": "2024-08-16",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://database.ilga.org/barbados-lgbti",
+   "title": "ILGA World Database: Barbados",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/barbados/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

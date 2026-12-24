@@ -1,0 +1,230 @@
+{
+ "entries": 8,
+ "years": "2017 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Self-declaration has applied since 2018, for minors too. Discrimination and hate-crime laws cover trans people. A psychiatric certificate is still needed to begin medical care.",
+ "life": "A small, safe and wealthy country with limited trans-specific services and little organised hostility.",
+ "events": [
+  {
+   "id": "LUX-001",
+   "date": "12 May 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government approves a bill to end surgery and divorce requirements.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "LUX-002",
+   "date": "Jul 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A national LGBTI action plan includes trans health and education.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LUX-003",
+   "date": "16 Sep 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new gender recognition law takes effect with an administrative, self-declared process.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "LUX-004",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The human rights commission says the new national plan does nothing to end psychiatric gatekeeping.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LUX-005",
+   "date": "26 May 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "The country keeps a strong place in the TGEU Trans Rights Index.",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "LUX-006",
+   "date": "12 Jun 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Reporting shows that insurance rules push trans people to buy hormones illegally.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "LUX-007",
+   "date": "19 Aug 2026",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The health minister says trans people were wrongly told that hormone therapy requires one or two years of psychiatric follow-up.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "LUX-008",
+   "date": "18 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The human rights commission asks for an end to the ban on blood donation by gay men.",
+   "sources": [
+    11
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2018. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "67/100 overall, 82 legal, 52 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "7.82 out of 10",
+  "Trans Rights Index 2026": "26 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     23
+    ],
+    [
+     "rare",
+     45
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/luxembourg",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.gouvernement.lu/6969543",
+   "title": "Résumé des travaux du 12 mai 2017",
+   "publisher": "gouvernement.lu",
+   "archive": "https://web.archive.org/web/20170801211942/https://www.gouvernement.lu/6969543",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Luxembourg",
+   "title": "LGBTQ rights in Luxembourg",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://tgeu.org/wp-content/uploads/2018/05/MapB_TGEU2018_Online.pdf",
+   "title": "MapB TGEU2018 Online",
+   "publisher": "TGEU",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/luxembourg-lgbti",
+   "title": "ILGA World Database: Luxembourg",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://tgeu.org/luxembourg-adopts-self-determination-law/",
+   "title": "Luxembourg Adopts Self-Determination Law",
+   "publisher": "TGEU",
+   "date": "2019-03-07",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Luxembourg.pdf",
+   "title": "Annual Review 2026: Luxembourg",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2026/05/26/trans-rights-europe-iceland-2026/",
+   "title": "Iceland ranks top in 2026 map of most trans-friendly countries in Europe",
+   "publisher": "PinkNews",
+   "date": "2026-05-26",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://transrightsmap.tgeu.org/",
+   "title": "TGEU Trans Rights Index & Map 2026",
+   "publisher": "TGEU",
+   "date": "2026",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.tageblatt.lu/Nachrichten/Das-aktuelle-CNS-System-treibt-Trans-Personen-auf-den-Schwarzmarkt-65483.html",
+   "title": "Transition in Luxembourg | The current CNS system is driving trans people to the black market",
+   "publisher": "Tageblatt",
+   "date": "2026-06-12",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://today.rtl.lu/news/luxembourg/no-mandatory-psychiatric-follow-up-for-hormone-therapy-deprez-says-639729709",
+   "title": "Gender-affirming healthcare: No mandatory psychiatric follow-up for hormone therapy, Deprez says",
+   "publisher": "RTL Today",
+   "date": "2026-08-19",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://today.rtl.lu/news/luxembourg/human-rights-commission-calls-to-end-blood-donation-ban-for-gay-men-1815399696",
+   "title": "Human rights commission calls to end blood donation ban for gay men",
+   "publisher": "RTL Today",
+   "date": "2026-11-18",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.equaldex.com/region/luxembourg",
+   "title": "Equaldex: Luxembourg",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/luxembourg/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

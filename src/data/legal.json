@@ -1,0 +1,1594 @@
+{
+  "AFG": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (death penalty as punishment)",
+    "equaldex": "afghanistan"
+  },
+  "AGO": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "angola"
+  },
+  "ALB": {
+    "gender": "No",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "albania"
+  },
+  "AND": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "andorra"
+  },
+  "ARE": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "united-arab-emirates"
+  },
+  "ARG": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Varies by Region",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "argentina"
+  },
+  "ARM": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "armenia"
+  },
+  "ATG": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "antigua-and-barbuda"
+  },
+  "AUS": {
+    "gender": "Varies by Region",
+    "care": "Varies by Region",
+    "work": "Gender identity and orientation",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "australia"
+  },
+  "AUT": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "austria"
+  },
+  "AZE": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "azerbaijan"
+  },
+  "BDI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Fine as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "burundi"
+  },
+  "BEL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "belgium"
+  },
+  "BEN": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "benin"
+  },
+  "BFA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "burkina-faso"
+  },
+  "BGD": {
+    "gender": "Ambiguous",
+    "care": "Legal, but banned for minors",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (up to life in prison as punishment)",
+    "equaldex": "bangladesh"
+  },
+  "BGR": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "bulgaria"
+  },
+  "BHR": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "bahrain"
+  },
+  "BHS": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "bahamas"
+  },
+  "BIH": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "bosnia-and-herzegovina"
+  },
+  "BLR": {
+    "gender": "Yes, with diagnosis",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Fine as punishment",
+    "relations": "Legal",
+    "equaldex": "belarus"
+  },
+  "BLZ": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "belize"
+  },
+  "BOL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "bolivia"
+  },
+  "BRA": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "brazil"
+  },
+  "BRB": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "barbados"
+  },
+  "BRN": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "brunei"
+  },
+  "BTN": {
+    "gender": "Yes, with diagnosis",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "bhutan"
+  },
+  "BWA": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "botswana"
+  },
+  "CAF": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "central-african-republic"
+  },
+  "CAN": {
+    "gender": "Varies by Region",
+    "care": "Varies by Region",
+    "work": "Gender identity and orientation",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "canada"
+  },
+  "CHE": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "switzerland"
+  },
+  "CHL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "chile"
+  },
+  "CHN": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "china"
+  },
+  "CIV": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "cote-divoire"
+  },
+  "CMR": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "cameroon"
+  },
+  "COD": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "democratic-republic-of-the-congo"
+  },
+  "COG": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "republic-of-the-congo"
+  },
+  "COL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "colombia"
+  },
+  "COM": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "comoros"
+  },
+  "CPV": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "cape-verde"
+  },
+  "CRI": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "costa-rica"
+  },
+  "CUB": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "cuba"
+  },
+  "CYP": {
+    "gender": "Varies by Region",
+    "care": "Varies by Region",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "cyprus"
+  },
+  "CZE": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "czech-republic"
+  },
+  "DEU": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "germany"
+  },
+  "DJI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "djibouti"
+  },
+  "DMA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "dominica"
+  },
+  "DNK": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "denmark"
+  },
+  "DOM": {
+    "gender": "No",
+    "care": "Legal, but banned for minors",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "dominican-republic"
+  },
+  "DZA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "algeria"
+  },
+  "ECU": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "ecuador"
+  },
+  "EGY": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "egypt"
+  },
+  "ERI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "eritrea"
+  },
+  "ESP": {
+    "gender": "Yes, no restrictions",
+    "care": "Varies by Region",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "spain"
+  },
+  "EST": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "estonia"
+  },
+  "ETH": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "ethiopia"
+  },
+  "FIN": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "finland"
+  },
+  "FJI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "fiji"
+  },
+  "FRA": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "france"
+  },
+  "FSM": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "federated-states-of-micronesia"
+  },
+  "GAB": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "gabon"
+  },
+  "GBR": {
+    "gender": "Yes, with diagnosis",
+    "care": "Varies by Region",
+    "work": "Gender identity and orientation",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "united-kingdom"
+  },
+  "GEO": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "Gender identity and orientation",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "georgia"
+  },
+  "GHA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female legal",
+    "equaldex": "ghana"
+  },
+  "GIN": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "guinea"
+  },
+  "GMB": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (up to life in prison as punishment)",
+    "equaldex": "gambia"
+  },
+  "GNB": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "guinea-bissau"
+  },
+  "GNQ": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "equatorial-guinea"
+  },
+  "GRC": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "greece"
+  },
+  "GRD": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "grenada"
+  },
+  "GTM": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "guatemala"
+  },
+  "GUY": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "guyana"
+  },
+  "HKG": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but restricted for minors",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "hong-kong"
+  },
+  "HND": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "honduras"
+  },
+  "HRV": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "croatia"
+  },
+  "HTI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "haiti"
+  },
+  "HUN": {
+    "gender": "No",
+    "care": "Legal, but restricted for minors",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "hungary"
+  },
+  "IDN": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Varies by Region",
+    "equaldex": "indonesia"
+  },
+  "IND": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity only",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "india"
+  },
+  "IRL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "ireland"
+  },
+  "IRN": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Death penalty as punishment",
+    "relations": "Illegal (death penalty as punishment)",
+    "equaldex": "iran"
+  },
+  "IRQ": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "iraq"
+  },
+  "ISL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "iceland"
+  },
+  "ISR": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "israel"
+  },
+  "ITA": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "italy"
+  },
+  "JAM": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "jamaica"
+  },
+  "JOR": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "jordan"
+  },
+  "JPN": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but restricted for minors",
+    "work": "Varies by Region",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "japan"
+  },
+  "KAZ": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but banned for minors",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "kazakhstan"
+  },
+  "KEN": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female legal",
+    "equaldex": "kenya"
+  },
+  "KGZ": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but banned for minors",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "kyrgyzstan"
+  },
+  "KHM": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "cambodia"
+  },
+  "KIR": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "kiribati"
+  },
+  "KNA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "saint-kitts-and-nevis"
+  },
+  "KOR": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "Varies by Region",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "south-korea"
+  },
+  "KWT": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female uncertain",
+    "equaldex": "kuwait"
+  },
+  "LAO": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "laos"
+  },
+  "LBN": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Ambiguous",
+    "equaldex": "lebanon"
+  },
+  "LBR": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "liberia"
+  },
+  "LBY": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "libya"
+  },
+  "LCA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "saint-lucia"
+  },
+  "LIE": {
+    "gender": "Ambiguous",
+    "care": "Ambiguous",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "liechtenstein"
+  },
+  "LKA": {
+    "gender": "Yes, with diagnosis",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "sri-lanka"
+  },
+  "LSO": {
+    "gender": "Yes, with diagnosis",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "lesotho"
+  },
+  "LTU": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "lithuania"
+  },
+  "LUX": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "luxembourg"
+  },
+  "LVA": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "latvia"
+  },
+  "MAC": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "macau"
+  },
+  "MAR": {
+    "gender": "Ambiguous",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "morocco"
+  },
+  "MCO": {
+    "gender": "Ambiguous",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "monaco"
+  },
+  "MDA": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "moldova"
+  },
+  "MDG": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "madagascar"
+  },
+  "MDV": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "maldives"
+  },
+  "MEX": {
+    "gender": "Varies by Region",
+    "care": "Legal",
+    "work": "Varies by Region",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "mexico"
+  },
+  "MHL": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "marshall-islands"
+  },
+  "MKD": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "macedonia"
+  },
+  "MLI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "mali"
+  },
+  "MLT": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "malta"
+  },
+  "MMR": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "myanmar"
+  },
+  "MNE": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "montenegro"
+  },
+  "MNG": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "mongolia"
+  },
+  "MOZ": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "mozambique"
+  },
+  "MRT": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "mauritania"
+  },
+  "MUS": {
+    "gender": "Ambiguous",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "mauritius"
+  },
+  "MWI": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "malawi"
+  },
+  "MYS": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "malaysia"
+  },
+  "NAM": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "namibia"
+  },
+  "NER": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "niger"
+  },
+  "NGA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Varies by Region",
+    "equaldex": "nigeria"
+  },
+  "NIC": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "nicaragua"
+  },
+  "NLD": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "netherlands"
+  },
+  "NOR": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "norway"
+  },
+  "NPL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "nepal"
+  },
+  "NRU": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "nauru"
+  },
+  "NZL": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "new-zealand"
+  },
+  "OMN": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "oman"
+  },
+  "PAK": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity only",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (up to life in prison as punishment)",
+    "equaldex": "pakistan"
+  },
+  "PAN": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "panama"
+  },
+  "PER": {
+    "gender": "Ambiguous",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "peru"
+  },
+  "PHL": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Varies by Region",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "philippines"
+  },
+  "PLW": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "palau"
+  },
+  "PNG": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "papua-new-guinea"
+  },
+  "POL": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "poland"
+  },
+  "PRK": {
+    "gender": "Ambiguous",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "north-korea"
+  },
+  "PRT": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "portugal"
+  },
+  "PRY": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "paraguay"
+  },
+  "PSE": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "Varies by Region",
+    "relations": "Varies by Region",
+    "equaldex": "palestine"
+  },
+  "QAT": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "qatar"
+  },
+  "ROU": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but restricted for minors",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "romania"
+  },
+  "RUS": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Legal",
+    "equaldex": "russia"
+  },
+  "RWA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "rwanda"
+  },
+  "SAU": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (death penalty as punishment)",
+    "equaldex": "saudi-arabia"
+  },
+  "SDN": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (up to life in prison as punishment)",
+    "equaldex": "sudan"
+  },
+  "SEN": {
+    "gender": "No",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "senegal"
+  },
+  "SGP": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but banned for minors",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "singapore"
+  },
+  "SLB": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "solomon-islands"
+  },
+  "SLE": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "sierra-leone"
+  },
+  "SLV": {
+    "gender": "Ambiguous",
+    "care": "Restricted",
+    "work": "Gender identity and orientation",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "el-salvador"
+  },
+  "SMR": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "san-marino"
+  },
+  "SOM": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (death penalty as punishment)",
+    "equaldex": "somalia"
+  },
+  "SRB": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "serbia"
+  },
+  "SSD": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "south-sudan"
+  },
+  "STP": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "sao-tome-and-principe"
+  },
+  "SUR": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "suriname"
+  },
+  "SVK": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "slovakia"
+  },
+  "SVN": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "slovenia"
+  },
+  "SWE": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "sweden"
+  },
+  "SWZ": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female legal",
+    "equaldex": "swaziland"
+  },
+  "SYC": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "seychelles"
+  },
+  "SYR": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "syria"
+  },
+  "TCD": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "chad"
+  },
+  "TGO": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "togo"
+  },
+  "THA": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Gender identity only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "thailand"
+  },
+  "TJK": {
+    "gender": "Yes, after surgery",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "tajikistan"
+  },
+  "TKM": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female legal",
+    "equaldex": "turkmenistan"
+  },
+  "TLS": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "east-timor"
+  },
+  "TON": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Male illegal, female legal",
+    "equaldex": "tonga"
+  },
+  "TTO": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "trinidad-and-tobago"
+  },
+  "TUN": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "tunisia"
+  },
+  "TUR": {
+    "gender": "Yes, after surgery",
+    "care": "Legal, but banned for minors",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Legal",
+    "equaldex": "turkey"
+  },
+  "TUV": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Male illegal, female legal",
+    "equaldex": "tuvalu"
+  },
+  "TWN": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "taiwan"
+  },
+  "TZA": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (up to life in prison as punishment)",
+    "equaldex": "tanzania"
+  },
+  "UGA": {
+    "gender": "Ambiguous",
+    "care": "Banned",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (death penalty as punishment)",
+    "equaldex": "uganda"
+  },
+  "UKR": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal, but restricted for minors",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "ukraine"
+  },
+  "URY": {
+    "gender": "Yes, no restrictions",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "uruguay"
+  },
+  "USA": {
+    "gender": "Varies by Region",
+    "care": "Varies by Region",
+    "work": "Varies by Region",
+    "limits": "Varies by Region",
+    "relations": "Legal",
+    "equaldex": "united-states"
+  },
+  "UZB": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female legal",
+    "equaldex": "uzbekistan"
+  },
+  "VAT": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "Other punishment",
+    "relations": "Legal",
+    "equaldex": "vatican-city"
+  },
+  "VCT": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Illegal (imprisonment as punishment)",
+    "equaldex": "saint-vincent-and-the-grenadines"
+  },
+  "VEN": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "Orientation only",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "venezuela"
+  },
+  "VNM": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "vietnam"
+  },
+  "VUT": {
+    "gender": "No",
+    "care": "Legal",
+    "work": "No protections",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "vanuatu"
+  },
+  "WSM": {
+    "gender": "No",
+    "care": "N/A",
+    "work": "Gender identity and orientation",
+    "limits": "State-enforced",
+    "relations": "Male illegal, female legal",
+    "equaldex": "samoa"
+  },
+  "XKX": {
+    "gender": "Yes, after surgery",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "kosovo"
+  },
+  "YEM": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "State-enforced",
+    "relations": "Illegal (death penalty as punishment)",
+    "equaldex": "yemen"
+  },
+  "ZAF": {
+    "gender": "Yes, with diagnosis",
+    "care": "Legal",
+    "work": "Gender identity and orientation",
+    "limits": "No censorship",
+    "relations": "Legal",
+    "equaldex": "south-africa"
+  },
+  "ZMB": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Illegal (up to life in prison as punishment)",
+    "equaldex": "zambia"
+  },
+  "ZWE": {
+    "gender": "No",
+    "care": "Restricted",
+    "work": "No protections",
+    "limits": "Imprisonment as punishment",
+    "relations": "Male illegal, female legal",
+    "equaldex": "zimbabwe"
+  }
+}

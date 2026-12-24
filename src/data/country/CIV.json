@@ -1,0 +1,272 @@
+{
+ "entries": 11,
+ "years": "1994 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (3).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex relations have never been a crime, and the country was long seen as a refuge in the region. That changed in 2024, when an online hate campaign led to attacks and the president promised a law against the \"expansion\" of homosexuality. There is no recognition.",
+ "life": "Abidjan has old trans and gay communities, known as woubis. Since August 2024 trans women have been hunted in the street and online.",
+ "events": [
+  {
+   "id": "CIV-001",
+   "date": "1994",
+   "kind": "Mixed",
+   "topic": "Violence",
+   "text": "A group of trans women attacks a newspaper office over mocking reports about them.",
+   "who": "Group or mob",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CIV-002",
+   "date": "22 Jan 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd of about sixty people attacks the headquarters of the group Alternative Côte d'Ivoire.",
+   "who": "Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "CIV-003",
+   "date": "11 Dec 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Vandals attack an international AIDS conference.",
+   "who": "Group or mob",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CIV-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans people are killed in Abidjan, one in February and one in May. Nobody is in custody at the end of the year.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CIV-005",
+   "date": "20 Mar 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A refugee from Senegal says that the country is not safe.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CIV-006",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans man is beaten in the Abobo district of Abidjan, and a video of the attack spreads online.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "CIV-007",
+   "date": "Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Influencers start a campaign against \"woubis\", and attacks follow in Abidjan.",
+   "who": "Not stated",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "CIV-008",
+   "date": "5 Sep 2024",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "The National Human Rights Council calls for an end to the violence.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "CIV-009",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Ouattara promises a bill against the spread of homosexuality.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CIV-010",
+   "date": "5 Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Jennifer, a trans woman who had fled from Benin, is murdered.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CIV-011",
+   "date": "24 May 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A sociologist says that violence against LGBT+ people is common in Abidjan, above all against trans women.",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "30 Sep 2024",
+    "place": "Abidjan",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2024/09/30/asmara_abidjan-ivory-coast_efbfe4bd"
+   },
+   {
+    "date": "5 Apr 2025",
+    "place": "Abidjan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/05/jennifer_abidjan-ivory-coast_69f90542"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Unclear. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Conversion practices": "Not banned",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "23/100 overall, 32 legal, 14 public opinion",
+  "Freedom in the World 2026": "46/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.55 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Ivory_Coast",
+   "title": "LGBTQ rights in Ivory Coast",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2014/04/04/ivory-coast-humiliating-and-degrading-treatment/",
+   "title": "Ivory Coast: Humiliating and degrading treatment",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-04-04",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/12/11/ivory-coast-anti-gay-vandals-hit-anti-aids-conference/",
+   "title": "Ivory Coast: Anti-gay vandals hit anti-AIDS conference",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-12-11",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/cote-divoire/",
+   "title": "2018 Country Report on Human Rights Practices: Ivory Coast",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2023/03/20/senegalese-refugee-says-cote-divoire-is-not-safe-for-lgbti-people/",
+   "title": "Senegalese refugee says Ivory Coast is not safe for LGBTI+ people",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-03-20",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/cote-divoire/",
+   "title": "2023 Country Report on Human Rights Practices: Ivory Coast",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/09/06/ivory-coast-human-rights-defenders-seek-to-block-wave-of-anti-lgbt-hatred/",
+   "title": "Ivory Coast: Human rights defenders seek to block wave of anti-LGBT hatred",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-09-06",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.gay.it/caccia-aperta-a-gay-e-trans-in-costa-davorio-e-virale-una-campagna-dodio-social-contro-la-comunita-lgbtqia",
+   "title": "“Open hunt for gays and trans”, the social hate campaign against the LGBTQIA+ community in Ivory Coast goes viral",
+   "publisher": "gay.it",
+   "date": "2024-09-14",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2025/04/14/transfemicide-in-abidjan-shakes-ivory-coast/",
+   "title": "Murder of trans woman shakes Ivory Coast",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-04-14",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.gay.it/anche-la-costa-davorio-potrebbe-avere-una-legge-anti-lgbtiq",
+   "title": "Ivory Coast, Homosexual and Transphobic Violence on the Rise: The Shadow of an Anti-LGBTIQ+ Law",
+   "publisher": "gay.it",
+   "date": "2025-05-24",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/cote-divoire-lgbti",
+   "title": "ILGA World Database: Cote d'Ivoire",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://www.equaldex.com/region/cote-divoire",
+   "title": "Equaldex: Ivory Coast",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/cote-divoire/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 8,
+   "to": 7,
+   "text": "two killings in 2018, a murder in 2025 and group attacks."
+  }
+ ],
+ "line": 28
+}

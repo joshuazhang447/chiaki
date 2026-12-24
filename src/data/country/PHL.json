@@ -1,0 +1,1249 @@
+{
+ "entries": 36,
+ "years": "2004 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (4), school or university (1), police or state forces (1), government or officials (1), group or mob (1), partner or former partner (1).",
+ "note": "",
+ "few": "",
+ "law": "A 2007 Supreme Court ruling still blocks any change of legal sex. A national equality bill has failed for more than 25 years, but it moved to the House floor in November 2026. About 30 cities and provinces have their own rules, while a few towns punish cross-dressing.",
+ "life": "Trans women are highly visible in beauty, media and politics. Acceptance often depends on fitting expected roles, and killings still happen: at least four trans women were killed between June and August 2026.",
+ "events": [
+  {
+   "id": "PHL-001",
+   "date": "2004",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Marawi City passes a rule against \"cross-dressing\".",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "PHL-002",
+   "date": "Oct 2007",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Silverio v. Republic: the Supreme Court refuses to change a trans woman's records.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "PHL-003",
+   "date": "11 Oct 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Jennifer Laude is killed by a US marine in Olongapo.",
+   "who": "One or two people",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "PHL-004",
+   "date": "May 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Geraldine Roman becomes the first trans member of Congress.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "PHL-005",
+   "date": "22 Jun 2017",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Human Rights Watch reports that schools force trans students to wear the wrong uniform and cut their hair, and that some are suspended or expelled.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "PHL-006",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Passports show only the sex on the birth certificate. Some trans travellers have been made to leave aircraft.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "PHL-007",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gabby, a 16-year-old trans girl in Bayombong, tells Human Rights Watch that other students locked her in a school toilet and sexually assaulted her.",
+   "who": "School or university",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "PHL-008",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Recruiters tell trans women that they will only be hired if they cut their hair and dress as men.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "PHL-009",
+   "date": "Aug 2018",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A restaurant refuses to let in a trans woman and her friends.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PHL-010",
+   "date": "Jun 2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans professor at the University of the Philippines says that the university refused her a permanent post.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "PHL-011",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gretchen Diez is arrested after trying to use a women's toilet in a mall. The case renews calls for the equality bill.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "PHL-012",
+   "date": "Sep 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Jessa Remiendo is brutally killed in Pangasinan. Two suspects give themselves up on 24 September.",
+   "who": "One or two people",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "PHL-013",
+   "date": "Nov 2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Kabacan in Cotabato bans cross-dressing and homosexual relations for Muslims.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "PHL-014",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "An airline employs two trans women as cabin crew, believed to be the first in the country.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "PHL-015",
+   "date": "15 Feb 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Makati stop trans women on the street for \"profiling\" in an operation called Oplan X-Men.",
+   "who": "Police or state forces",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "PHL-016",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "President Duterte pardons the US marine who killed Jennifer Laude.",
+   "who": "Government or officials",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "PHL-017",
+   "date": "18 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans man Ebeng Mayor is raped, beaten and killed. Police arrest three men who knew him.",
+   "who": "Group or mob",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "PHL-018",
+   "date": "20 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The body of trans woman Junjie Bangkiao is found in a cemetery in Leyte.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "PHL-019",
+   "date": "17 May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is found stabbed to death in the province of Tawi-Tawi.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "PHL-020",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The microphone and lights are switched off during a trans speaker's talk at a graduation in a church in Cavite.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "PHL-021",
+   "date": "13 Mar 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A video shows a trans student in Manila whose hair is cut in a classroom so that she can enrol at a public college.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "PHL-022",
+   "date": "10 Jun 2024",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Quezon City starts a free health programme for trans people.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "PHL-023",
+   "date": "29 Aug 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Civil Service Commission lets government workers dress according to their gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "PHL-024",
+   "date": "21 Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Shalani Dolina, a 37-year-old trans woman, is found dead in Caloocan. Her body has been cut up.",
+   "who": "Not stated",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "PHL-025",
+   "date": "23 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A masked gunman shoots dead trans activist and journalist Ali Jejhon Macalintal in General Santos City.",
+   "who": "One or two people",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "PHL-026",
+   "date": "30 Jun 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Trans groups present a bill that would let people change their name and gender marker by a simple process.",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "PHL-027",
+   "date": "13 Jul 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Quezon City passes a rule that health services must treat people regardless of gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "PHL-028",
+   "date": "29 Apr 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Groups question a health deal with the United States that affects HIV care for trans women.",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "PHL-029",
+   "date": "7 Jun 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A community clinic in Manila says that about 95 per cent of its trans patients started hormones without a doctor.",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "PHL-030",
+   "date": "19 Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Bella Lutap, 20, is found dead in a canal in Nueva Ecija. Her former boyfriend is charged with murder.",
+   "who": "Partner or former partner",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "PHL-031",
+   "date": "15 Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Teddy Federico, a trans woman and Indigenous youth leader, is found dead in Veruela eight days after she disappeared.",
+   "who": "Not stated",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "PHL-032",
+   "date": "28 Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Betty Benito is found dead in a forest in Bukidnon. A suspect is arrested.",
+   "who": "One or two people",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "PHL-033",
+   "date": "10 Aug 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Jang Caes Macawili is shot dead in an internet café in Cebu City.",
+   "who": "Not stated",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "PHL-034",
+   "date": "4 Oct 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The higher education commission says it is open to letting trans students use their lived names at graduation.",
+   "who": "Government or parliament",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "PHL-035",
+   "date": "15 Nov 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The SOGIE Equality Bill advances to the full House.",
+   "who": "Government or parliament",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "PHL-036",
+   "date": "24 Nov 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A separate House bill proposes a simple process for recognising gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    34
+   ]
+  }
+ ],
+ "killings": {
+  "total": 90,
+  "other": 1,
+  "records": [
+   {
+    "date": "19 Nov 2007",
+    "place": "Dubai",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2007/11/19/sally-salvador-camatoy_dubai-philippines_26b99157"
+   },
+   {
+    "date": "14 Nov 2010",
+    "place": "Baugio",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/11/14/name-unknown_baugio-philippines_8dc4755c"
+   },
+   {
+    "date": "31 Dec 2010",
+    "place": "Aklan",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/12/31/jelwin-tolentino_aklan-philippines_855aa485"
+   },
+   {
+    "date": "8 Jan 2011",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/08/name-unknown_philippines_ba9d656a"
+   },
+   {
+    "date": "28 Feb 2011",
+    "place": "Baguio, Benguet",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/28/name-unknown_baguio-benguet-philippines_4c4f2855"
+   },
+   {
+    "date": "28 Feb 2011",
+    "place": "Malasiqui, Pangasinan",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/28/name-unknown_malasiqui-pangasinan-philippines_6928ef2f"
+   },
+   {
+    "date": "28 Feb 2011",
+    "place": "Santa Barbara, Pangasinan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/28/name-unknown_santa-barbara-pangasinan-philippines_cf0b990d"
+   },
+   {
+    "date": "9 Dec 2011",
+    "place": "Cebu City",
+    "how": "beaten and tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2011/12/09/luningning-felix-alsade_cebu-city-philippines_fa63c87d"
+   },
+   {
+    "date": "5 Jan 2012",
+    "place": "Davao",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/01/05/herminia-lidoma_davao-philippines_f8cb6805"
+   },
+   {
+    "date": "25 Jan 2012",
+    "place": "Manila, Metro Manila",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/01/25/mateo-vicente_manila-metro-manila-philippines_d580c279"
+   },
+   {
+    "date": "29 Jan 2012",
+    "place": "North Cotabato",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/01/29/samuel-bernal_north-cotabato-philippines_eb4f5a24"
+   },
+   {
+    "date": "11 Jan 2013",
+    "place": "Quezon City, Metro Manilla",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/01/11/nathalia-anne-gonzales_quezon-city-metro-manilla-philippines_4583e9a5"
+   },
+   {
+    "date": "29 Mar 2014",
+    "place": "Makati City",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/03/29/name-unknown_makati-city-philippines_7ad3ab9b"
+   },
+   {
+    "date": "5 May 2014",
+    "place": "Cauayan City, Isabela",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/05/05/j-ganito_cauayan-city-isabela-philippines_30d118ed"
+   },
+   {
+    "date": "20 Sep 2014",
+    "place": "Caloocan, Metro Manila",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/09/20/cielo-mercado_caloocan-metro-manila-philippines_b68def9d"
+   },
+   {
+    "date": "11 Oct 2014",
+    "place": "Olongapo City",
+    "how": "asphixiated",
+    "url": "https://tdor.translivesmatter.info/reports/2014/10/11/jennifer-laude_olongapo-city-philippines_0f5a1d0d"
+   },
+   {
+    "date": "21 Oct 2014",
+    "place": "Tayabas, Quezon",
+    "how": "stabbed and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2014/10/21/mary-joy-anonuevo_tayabas-quezon-philippines_8afa0eec"
+   },
+   {
+    "date": "22 Oct 2014",
+    "place": "Quezon Province",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/10/22/glydel-libranda_quezon-province-philippines_108f0b45"
+   },
+   {
+    "date": "17 Jan 2015",
+    "place": "Pampanga, Central Luzon",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/01/17/jaja-canlas_pampanga-central-luzon-philippines_e6bafe13"
+   },
+   {
+    "date": "5 Apr 2015",
+    "place": "Quezon City, Metro Manila",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/04/05/simeona-eva_quezon-city-metro-manila-philippines_0ce85cbd"
+   },
+   {
+    "date": "3 Jun 2016",
+    "place": "Bacoor, Cavite",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/06/03/barbie-ashley-ann-reilly_bacoor-cavite-philippines_220988bc"
+   },
+   {
+    "date": "2 Oct 2016",
+    "place": "Davao City",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/02/kitkat-mae-fermin_davao-city-philippines_38ecf490"
+   },
+   {
+    "date": "10 Oct 2016",
+    "place": "Caloocan, Metro Manila",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/10/ahya-sapphire_caloocan-metro-manila-philippines_5f928005"
+   },
+   {
+    "date": "11 Oct 2016",
+    "place": "Tagum, Davao del Norte",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/11/name-unknown_tagum-davao-del-norte-philippines_5b861a4c"
+   },
+   {
+    "date": "11 Oct 2016",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/11/name-unknown_philippines_2a11cb2a"
+   },
+   {
+    "date": "1 Nov 2016",
+    "place": "Isabela",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/11/01/mayla-gonzales_isabela-philippines_0925139e"
+   },
+   {
+    "date": "10 Jan 2017",
+    "place": "Metro Manilla, Cavite",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/01/10/heart-de-chavez_metro-manilla-cavite-philippines_2b472f1d"
+   },
+   {
+    "date": "13 Feb 2017",
+    "place": "place not known",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/13/j-m-sepriano_philippines_b1ed1364"
+   },
+   {
+    "date": "22 Feb 2017",
+    "place": "Davao City",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/22/charlotte-oquias-lapasaran-logronio_davao-city-philippines_f8537550"
+   },
+   {
+    "date": "10 Apr 2017",
+    "place": "Metro Manilla, Cavite",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/04/10/jheayn_metro-manilla-cavite-philippines_29d13d14"
+   },
+   {
+    "date": "27 Apr 2017",
+    "place": "Makati, Cavite",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2017/04/27/mia-montealegre_makati-cavite-philippines_8c93504a"
+   },
+   {
+    "date": "2 Jun 2017",
+    "place": "Bulacan",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2017/06/02/j-r-p-mangalili_bulacan-philippines_21ebccb4"
+   },
+   {
+    "date": "16 Nov 2017",
+    "place": "Misamis Occidental",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/16/shanaia_misamis-occidental-philippines_d6cb9024"
+   },
+   {
+    "date": "23 Jan 2018",
+    "place": "Pasay City, National Capital Region",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2018/01/23/name-unknown_pasay-city-national-capital-region-philippines_47e167f0"
+   },
+   {
+    "date": "6 May 2019",
+    "place": "Malabon, Metro Manila",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/05/06/heart-pontanes_malabon-metro-manila-philippines_23d317df"
+   },
+   {
+    "date": "17 Sep 2019",
+    "place": "Bolinao, Pangasinan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/09/17/jessa-remiendo_bolinao-pangasinan-philippines_6f866077"
+   },
+   {
+    "date": "8 Sep 2020",
+    "place": "Bacolod, Negros Occidental",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/09/08/kathlyn-aviles_bacolod-negros-occidental-philippines_9f711875"
+   },
+   {
+    "date": "28 Sep 2020",
+    "place": "Caloocan, Metro Manila",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2020/09/28/donna-nierra_caloocan-metro-manila-philippines_c43d9282"
+   },
+   {
+    "date": "22 Oct 2020",
+    "place": "Malabon City, Luzon",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/22/emy-yruma_malabon-city-luzon-philippines_8d1c6a54"
+   },
+   {
+    "date": "13 Jan 2021",
+    "place": "Tagaytay City, Luzon",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/01/13/erika-endrina_tagaytay-city-luzon-philippines_2a86df35"
+   },
+   {
+    "date": "13 Jan 2021",
+    "place": "Tagaytay City, Luzon",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/01/13/nicole-quilaneta_tagaytay-city-luzon-philippines_bb0cc105"
+   },
+   {
+    "date": "13 Jan 2021",
+    "place": "Tagaytay City, Luzon",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/01/13/rr-bondoc_tagaytay-city-luzon-philippines_62925c92"
+   },
+   {
+    "date": "26 Jan 2021",
+    "place": "Dumaguete City, Visayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/01/26/f-escalante_dumaguete-city-visayas-philippines_a9c750d3"
+   },
+   {
+    "date": "14 Feb 2021",
+    "place": "Manila, Luzon",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/02/14/l-e-parama_manila-luzon-philippines_808f25d2"
+   },
+   {
+    "date": "28 Feb 2021",
+    "place": "Tapaz, Capiz, Visayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/02/28/julie-catamin_tapaz-capiz-visayas-philippines_6cacc4fa"
+   },
+   {
+    "date": "12 Apr 2021",
+    "place": "Iloilo City, Visayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/04/12/pet-galea_iloilo-city-visayas-philippines_ae010516"
+   },
+   {
+    "date": "14 Apr 2021",
+    "place": "Koronadal City, Mindanao",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/04/14/arvenly-madrijanon_koronadal-city-mindanao-philippines_2935e004"
+   },
+   {
+    "date": "15 May 2021",
+    "place": "Leyte",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/05/15/jhie-bangkiao_leyte-philippines_47c39999"
+   },
+   {
+    "date": "20 May 2021",
+    "place": "Quezon City, Metro Manila",
+    "how": "raped and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2021/05/20/ebeng-mayor_quezon-city-metro-manila-philippines_d8f28dd3"
+   },
+   {
+    "date": "1 Jun 2021",
+    "place": "General Santos City, Mindanao",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/01/s-militante_general-santos-city-mindanao-philippines_41ce9523"
+   },
+   {
+    "date": "21 Jul 2021",
+    "place": "Koronadal City, Mindanao",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/07/21/bryan-gallan_koronadal-city-mindanao-philippines_a1b2f1a7"
+   },
+   {
+    "date": "4 Aug 2021",
+    "place": "Guiginto, Bulacan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/04/cindy-jones-torres_guiginto-bulacan-philippines_bceb33d7"
+   },
+   {
+    "date": "19 Sep 2021",
+    "place": "Pasay City, Luzon",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/19/name-unknown_pasay-city-luzon-philippines_d5747309"
+   },
+   {
+    "date": "21 Sep 2021",
+    "place": "Maguindanao, Mindanao",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/21/muslimah-hasim_maguindanao-mindanao-philippines_b95385b3"
+   },
+   {
+    "date": "28 Sep 2021",
+    "place": "Nabas, Aklan, Visayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/28/r-tamboong_nabas-aklan-visayas-philippines_4ea4ca3b"
+   },
+   {
+    "date": "17 May 2022",
+    "place": "Tawi-Tawi, Bangsamoro",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/05/17/khay-abdulgajir_tawi-tawi-bangsamoro-philippines_ba987b03"
+   },
+   {
+    "date": "10 Jun 2022",
+    "place": "Ilagan, Isabela",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2022/06/10/vergel-catalonia-tumicad_ilagan-isabela-philippines_30dbd658"
+   },
+   {
+    "date": "28 Sep 2022",
+    "place": "Bangued, Abra",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/09/28/estee-saway_bangued-abra-philippines_dc253040"
+   },
+   {
+    "date": "13 Nov 2022",
+    "place": "Bogo City, Cebu",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/13/j-royos_bogo-city-cebu-philippines_2f064047"
+   },
+   {
+    "date": "31 Dec 2022",
+    "place": "Cebu City",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/12/31/elaine-englis_cebu-city-philippines_591dc086"
+   },
+   {
+    "date": "8 Jan 2023",
+    "place": "Ballesteros, Cagayan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/08/k-b-misador_ballesteros-cagayan-philippines_2f542aab"
+   },
+   {
+    "date": "7 Aug 2023",
+    "place": "San Pascual, Batangas",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/07/j-pamudulan_san-pascual-batangas-philippines_0ecbc049"
+   },
+   {
+    "date": "17 Aug 2023",
+    "place": "Butuan, Agusan Del Norte",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/17/j-amihan_butuan-agusan-del-norte-philippines_a86eec98"
+   },
+   {
+    "date": "4 Sep 2023",
+    "place": "Bacolod, Negros Occidental",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/04/juriana-sison-orario_bacolod-negros-occidental-philippines_6a7b9f21"
+   },
+   {
+    "date": "4 Sep 2023",
+    "place": "Cauayan City, Isabela",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/04/m-rosa-mamauag_cauayan-city-isabela-philippines_a9166481"
+   },
+   {
+    "date": "14 Oct 2023",
+    "place": "Ternate, Cavite",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/10/14/choi-pabillo_ternate-cavite-philippines_55fed2f2"
+   },
+   {
+    "date": "29 Nov 2023",
+    "place": "Lipa City, Batangas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/29/j-sabido_lipa-city-batangas-philippines_31b0b2bf"
+   },
+   {
+    "date": "30 Dec 2023",
+    "place": "Naga City, Cebu",
+    "how": "strangled and drowned",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/30/jay-unchuan-coach-jay_naga-city-cebu-philippines_91fa495c"
+   },
+   {
+    "date": "23 Feb 2024",
+    "place": "San Juan, Batangas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/23/arcel-regio_san-juan-batangas-philippines_19a5002a"
+   },
+   {
+    "date": "1 Mar 2024",
+    "place": "Pasig City, Metro Maniila",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/01/shaina-bayabay_pasig-city-metro-maniila-philippines_2b574f1e"
+   },
+   {
+    "date": "14 Jul 2024",
+    "place": "Davao City",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/14/k-lubaton_davao-city-philippines_76cb2710"
+   },
+   {
+    "date": "23 Jul 2024",
+    "place": "Cebu City",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/23/jano_cebu-city-philippines_ffa30afd"
+   },
+   {
+    "date": "31 Jul 2024",
+    "place": "Ilagan City, Isabela",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/31/g-cabansag_ilagan-city-isabela-philippines_e03b76f6"
+   },
+   {
+    "date": "25 Sep 2024",
+    "place": "Carcar City, Cebu",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/09/25/r-hong_carcar-city-cebu-philippines_9968145e"
+   },
+   {
+    "date": "7 Nov 2024",
+    "place": "Cebu City",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/11/07/wendolyn-peligrino-abellana_cebu-city-philippines_430d8518"
+   },
+   {
+    "date": "15 Jan 2025",
+    "place": "General Santos, South Cotabato",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/15/ren-tampus_general-santos-south-cotabato-philippines_d7533094"
+   },
+   {
+    "date": "21 Feb 2025",
+    "place": "Caloocan, Metro Manilla",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/21/shalani-dolina_caloocan-metro-manilla-philippines_5a978d0f"
+   },
+   {
+    "date": "27 Apr 2025",
+    "place": "Kabankalan City, Negros Occidental",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/27/dahlia-supelanas-ka-dahlia_kabankalan-city-negros-occidental-philippines_af0fad84"
+   },
+   {
+    "date": "23 Jun 2025",
+    "place": "General Santos, South Cotabato",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/23/ali-jejhon-macalintal_general-santos-south-cotabato-philippines_4d4729dc"
+   },
+   {
+    "date": "23 Jun 2025",
+    "place": "Cagayan",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/23/kierra-apostol_cagayan-philippines_0809de75"
+   },
+   {
+    "date": "8 Jul 2025",
+    "place": "Antipolo City, Rizal",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/08/name-unknown_antipolo-city-rizal-philippines_f7e2bcf0"
+   },
+   {
+    "date": "14 Aug 2025",
+    "place": "Lipa, Batangas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/14/jericho-elliorate_lipa-batangas-philippines_2a6be6a4"
+   },
+   {
+    "date": "22 Sep 2025",
+    "place": "Valenzuela City, Metro Manila",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/22/christine_valenzuela-city-metro-manila-philippines_0b8a5c49"
+   },
+   {
+    "date": "20 Apr 2026",
+    "place": "Toboso, Negros Occidental",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/20/kai-dana-sorem_toboso-negros-occidental-philippines_6361eaa2"
+   },
+   {
+    "date": "19 Jun 2026",
+    "place": "Zaragoza, Nueva Ecija",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/19/bella-lutap_zaragoza-nueva-ecija-philippines_5b496dea"
+   },
+   {
+    "date": "15 Jul 2026",
+    "place": "Veruela, Agusan del Sur",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/15/teddy-s-federico_veruela-agusan-del-sur-philippines_560a9ab1"
+   },
+   {
+    "date": "27 Jul 2026",
+    "place": "Malaybalay City, Bukidnon",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/27/betty-benito_malaybalay-city-bukidnon-philippines_8e084f95"
+   },
+   {
+    "date": "10 Aug 2026",
+    "place": "Cebu City",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/10/jang-caes-macawili_cebu-city-philippines_d15d9d48"
+   },
+   {
+    "date": "6 Sep 2026",
+    "place": "Consolacion, Cebu",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/06/marijune-bug-ot_consolacion-cebu-philippines_b68ccd8e"
+   },
+   {
+    "date": "22 Sep 2026",
+    "place": "Dasmariñas City, Cavite",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/22/cristin-bueno_dasmarinas-city-cavite-philippines_237f31aa"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Varies by Region",
+  "Hate crime law covers": "Varies by Region",
+  "Conversion practices": "Varies by Region",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "54/100 overall, 49 legal, 59 public opinion",
+  "Freedom in the World 2026": "58/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "6.06 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://theworld.org/stories/2018-08-24/you-don-t-know-when-they-will-c-us-omemarawis-lbgtq-community-says-no-safety",
+   "title": "'You don't know when they will come for us': Marawi's LBGTQ community says no safety in conservative city",
+   "publisher": "The World from PRX",
+   "date": "August 24, 2018",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://aseansogiecaucus.org/images/resources/upr-reports/Philippines/Philippines-UPR-JointReport-3rdCycle.pdf",
+   "title": "Joint Submission of Civil Society Organisations (CSOs) on the Situation of LGBTIQ Persons in the Philippines",
+   "publisher": "aseansogiecaucus.org",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://www.abs-cbnnews.com/views-and-analysis/06/02/09/sex-change-and-sex-reassignment-katrina-legarda",
+   "title": "Sex change and sex reassignment katrina legarda",
+   "publisher": "abs-cbnnews.com",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/philippines",
+   "title": "Equaldex: Philippines",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://globalvoices.org/2014/10/17/outrage-over-transgender-womans-suspected-murder-by-us-marine-in-the-philippines/",
+   "title": "Outrage Over Transgender Woman's Suspected Murder by US Marine in the Philippines",
+   "publisher": "Global Voices",
+   "date": "2014-10-17",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Philippines",
+   "title": "LGBTQ rights in the Philippines",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "http://www.cnn.com/2016/05/10/asia/philippines-transgender-geraldine-roman/",
+   "title": "Philippines elects first transgender woman",
+   "publisher": "cnn.com",
+   "date": "May 10, 2016",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/report/2017/06/22/just-let-us-be/discrimination-against-lgbt-students-philippines",
+   "title": "“Just Let Us Be”",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/philippines__trashed/",
+   "title": "2017 Country Report on Human Rights Practices: Philippines",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/philippines__trashed/",
+   "title": "2018 Country Report on Human Rights Practices: Philippines",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/philippines/",
+   "title": "2019 Country Report on Human Rights Practices: Philippines",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2019/08/14/transgender-woman-barred-using-womens-toilets-mall-philippines/",
+   "title": "Transgender woman in handcuffs after trying to use women’s toilets",
+   "publisher": "PinkNews",
+   "date": "2019-08-14",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://coconuts.co/manila/news/suspects-behind-gruesome-killing-of-transgender-woman-surrender-in-pangasinan/",
+   "title": "Suspects behind gruesome killing of transgender woman surrender in Pangasinan",
+   "publisher": "Coconuts",
+   "date": "2019-09-25",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.bomboradyo.com/barangay-sa-north-cotabato-pinagtibay-ang-kontrobersiyal-na-resolusyon-na-bawal-ang-bakla-at-tomboy",
+   "title": "Barangay sa North Cotabato pinagtibay kontrobersiyal na resolusyon na bawal ang bakla at tomboy",
+   "publisher": "Bombo Radyo News",
+   "date": "2019-11-10",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://coconuts.co/manila/news/ready-for-takeoff-philippines-first-transgender-flight-attendants-inspire-netizens/",
+   "title": "Ready for Takeoff: Philippines’ first transgender flight attendants inspire netizens",
+   "publisher": "Coconuts",
+   "date": "2019-11-21",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.bulatlat.com/2020/02/18/groups-condemn-makati-polices-discrimination-against-transgender-push-for-passage-of-sogie-bill/",
+   "title": "Groups condemn discrimination vs. transgender, push for passage of SOGIE bill",
+   "publisher": "Bulatlat",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.bulatlat.com/2020/09/12/in-photos-lgbtqia-group-denounces-pardon-of-convicted-us-soldier/",
+   "title": "IN PHOTOS: LGBTQIA+ group denounces pardon of convicted US soldier",
+   "publisher": "Bulatlat",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/philippines/",
+   "title": "2021 Country Report on Human Rights Practices: Philippines",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.bulatlat.com/2021/05/25/lgbtqia-community-demands-justice-for-junjie-bangkiao-and-ebeng-mayor/",
+   "title": "LGBTQIA+ community demands justice for Junjie Bangkiao and Ebeng Mayor",
+   "publisher": "Bulatlat",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/philippines/",
+   "title": "2022 Country Report on Human Rights Practices: Philippines",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.rappler.com/philippines/metro-manila/haircut-video-transgender-student-earist-triggers-lgbtq-community/",
+   "title": "Haircut video of transgender student of EARIST Manila triggers LGBTQ community",
+   "publisher": "Rappler",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.rappler.com/philippines/metro-manila/video-quezon-city-launches-transgender-health-program/",
+   "title": "WATCH: Quezon City launches transgender health program",
+   "publisher": "Rappler",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://outragemag.com/civil-service-commission-releases-pro-lgbtqia-policy/",
+   "title": "Civil Service Commission releases pro-LGBTQIA policy",
+   "publisher": "Outrage Magazine",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://outragemag.com/trans-woman-brutally-killed-in-caloocan-highlights-need-to-pass-anti-discrimination-law/",
+   "title": "Trans woman brutally killed in Caloocan; highlights need to pass anti-discrimination law",
+   "publisher": "Outrage Magazine",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.hrw.org/news/2025/06/26/philippines-trans-rights-activist-murdered",
+   "title": "Philippines: Trans Rights Activist Murdered",
+   "publisher": "Human Rights Watch",
+   "date": "2025-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.rappler.com/moveph/transgender-filipinos-demand-legal-gender-recognition/",
+   "title": "Call us by our names: Trans Filipinos demand legal gender recognition",
+   "publisher": "Rappler",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.rappler.com/philippines/metro-manila/quezon-city-gender-inclusive-health-ordinance/",
+   "title": "Quezon City makes essential health services gender-inclusive",
+   "publisher": "Rappler",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.washingtonblade.com/2026/04/29/filipino-hiv-aids-group-questions-us-philippines-health-agreement/",
+   "title": "Filipino HIV/AIDS group questions US, Philippines health agreement",
+   "publisher": "Washington Blade",
+   "date": "2026-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.bulatlat.com/2026/06/07/limited-trans-healthcare-compromises-safe-hormonal-therapy-medical-expert/",
+   "title": "Limited trans healthcare compromises safe hormonal therapy — medical expert",
+   "publisher": "Bulatlat",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.bulatlat.com/2026/06/25/justice-sought-for-trans-woman-killed-in-nueva-ecija/",
+   "title": "Justice sought for trans woman killed in Nueva Ecija",
+   "publisher": "Bulatlat",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.bulatlat.com/2026/08/14/trans-killings-prompt-call-for-investigation-policy-review/",
+   "title": "Trans killings prompt call for investigation, policy review",
+   "publisher": "Bulatlat",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.rappler.com/philippines/ched-open-discuss-policy-lived-names-transgender-students/",
+   "title": "For advocates, CHED’s openness to lived names policy brings hope",
+   "publisher": "Rappler",
+   "date": "2026-10-04",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.philstar.com/nation/2026/11/16/2570338/sogie-equality-bill-advances-house-plenary",
+   "title": "SOGIE Equality Bill advances to House plenary",
+   "publisher": "Philippine Star",
+   "date": "2026-11-15",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://tribune.net.ph/2026/11/24/house-bill-seeks-simplified-process-for-recognition-of-gender-identity",
+   "title": "House bill seeks 'simplified' process for recognition of gender identity",
+   "publisher": "Tribune (Philippines)",
+   "date": "2026-11-24",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://database.ilga.org/philippines-lgbti",
+   "title": "ILGA World Database: Philippines",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 36,
+   "url": "https://freedomhouse.org/country/philippines/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 37,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/philippines",
+   "title": "World Report 2026: Philippines",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 15,
+   "to": 14,
+   "text": "police stopped trans women for \"profiling\" in Makati."
+  },
+  {
+   "part": 7,
+   "from": 14,
+   "to": 10,
+   "text": "at least four trans women were killed between June and August 2026."
+  }
+ ],
+ "line": 50
+}

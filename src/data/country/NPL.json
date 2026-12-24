@@ -1,0 +1,444 @@
+{
+ "entries": 18,
+ "years": "2005 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Nepal's Supreme Court ordered recognition by self-identification in 2007, and the constitution protects gender minorities. In practice, officials demand surgery for \"M\" or \"F\" and in 2026 they stopped processing applications. The first trans MP took her seat in March 2026.",
+ "life": "Pride is public and surveys show fairly high acceptance, but police have beaten and arrested trans sex workers. Family pressure to marry, school bullying and poverty push many abroad.",
+ "events": [
+  {
+   "id": "NPL-001",
+   "date": "13 Apr 2005",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police attack 18 trans women on their way to a festival in Kathmandu. Nine are badly beaten.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NPL-002",
+   "date": "21 Dec 2007",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Sunil Babu Pant v. Nepal: the Supreme Court orders equal rights and documents by self-identified gender.",
+   "who": "Court",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "NPL-003",
+   "date": "Feb 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest four trans women under a vague public order law.",
+   "who": "Police or state forces",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "NPL-004",
+   "date": "2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new constitution names gender and sexual minorities and protects citizenship by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NPL-005",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police hold trans sex workers for up to 25 days without charge.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NPL-006",
+   "date": "18 Jan 2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Model Anjali Lama appears at Lakme Fashion Week.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NPL-007",
+   "date": "Feb 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police officers assault two trans women without cause.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "NPL-008",
+   "date": "17 Jan 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of young men strangles trans woman Ajita Bhujel, 29, in Hetauda. Police arrest five people.",
+   "who": "Group or mob",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NPL-009",
+   "date": "21 Jan 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police assault and arrest 16 \"third gender\" sex workers at a bus park in Kathmandu.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "NPL-010",
+   "date": "14 Mar 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Activist Bhumika Shrestha receives an International Women of Courage award.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "NPL-011",
+   "date": "Apr 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A high court orders the police to register a rape case for a trans woman, a first in Nepal.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NPL-012",
+   "date": "Nov 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A trans woman and a cis man register the first such marriage under an interim court order.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NPL-013",
+   "date": "31 Jul 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court orders full recognition of Rukshana Kapali as a woman without a medical test.",
+   "who": "Court",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "NPL-014",
+   "date": "29 Nov 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The first out trans candidates run for local office.",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "NPL-015",
+   "date": "Jun 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The first gender-affirming surgery in Nepal is reported.",
+   "weak": "reference",
+   "sources": [
+    3,
+    14
+   ]
+  },
+  {
+   "id": "NPL-016",
+   "date": "29 Sep 2025",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "LGBTQ activists join the youth protests that bring down the government.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "NPL-017",
+   "date": "Mar 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Bhumika Shrestha becomes Nepal's first trans member of parliament.",
+   "sources": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "NPL-018",
+   "date": "30 Apr 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Human Rights Watch reports that officials have stopped processing gender marker changes.",
+   "sources": [
+    20
+   ]
+  }
+ ],
+ "killings": {
+  "total": 3,
+  "other": 1,
+  "records": [
+   {
+    "date": "30 Mar 2006",
+    "place": "Mahottari District, Province No. 2",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2006/03/30/rupesh-mandal_mahottari-district-province-no--nepal_b78b8ea0"
+   },
+   {
+    "date": "10 Jan 2016",
+    "place": "place not known",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/01/10/name-unknown_nepal_4cb99685"
+   },
+   {
+    "date": "17 Jan 2020",
+    "place": "Hetauda, Makawanpur",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/17/ajita-bhujel_hetauda-makawanpur-nepal_cc91497b"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2007. Self-declaration: yes (for nb marker only). Surgery: not required. Minors: unclear",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "71/100 overall, 74 legal, 68 public opinion",
+  "Freedom in the World 2026": "59/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "7.84 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.hrw.org/news/2005/04/19/nepal-police-attack-transgender-people",
+   "title": "Nepal: Police Attack Transgender People",
+   "publisher": "Human Rights Watch",
+   "date": "2005-04-19",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/nepal-lgbti",
+   "title": "ILGA World Database: Nepal",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Nepal",
+   "title": "LGBTQ rights in Nepal",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2013/04/01/nepal-climate-fear-imperils-lgbt-people",
+   "title": "Nepal: Climate of Fear Imperils LGBT People",
+   "publisher": "Human Rights Watch",
+   "date": "2013-04-01",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/world-report/2014/country-chapters/nepal",
+   "title": "World Report 2014: Nepal",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2014",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/nepal/",
+   "title": "2016 Country Report on Human Rights Practices: Nepal",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://globalvoices.org/2017/01/18/a-nepali-transgender-model-is-set-to-break-boundaries-on-the-catwalk-at-lakme-fashion-week/",
+   "title": "A Nepali Transgender Model Is Set to Break Boundaries on the Catwalk at Lakme Fashion Week",
+   "publisher": "Global Voices",
+   "date": "2017-01-18",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/nepal/",
+   "title": "2018 Country Report on Human Rights Practices: Nepal",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://tdor.translivesmatter.info/reports/2020/01/17/ajita-bhujel_hetauda-makawanpur-nepal_cc91497b",
+   "title": "Memorial record: Hetauda, Makawanpur, 2020-01-17",
+   "publisher": "Remembering Our Dead",
+   "date": "2020-01-17",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/nepal/",
+   "title": "2021 Country Report on Human Rights Practices: Nepal",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://globalvoices.org/2022/03/14/nepals-transgender-activist-bhumika-shrestha-receives-international-recognition/",
+   "title": "Nepal's transgender activist Bhumika Shrestha receives international recognition",
+   "publisher": "Global Voices",
+   "date": "2022-03-14",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/nepal/",
+   "title": "2023 Country Report on Human Rights Practices: Nepal",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2024/08/01/nepal-rukshana-kapali-supreme-court-trans/",
+   "title": "Nepal’s Supreme Court rules trans woman is a woman in landmark case",
+   "publisher": "PinkNews",
+   "date": "2024-08-01",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.equaldex.com/region/nepal",
+   "title": "Equaldex: Nepal",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2024/11/29/trans-candidates-office-nepal/",
+   "title": "Two out trans candidates are running for office in Nepal for the first time",
+   "publisher": "PinkNews",
+   "date": "2024-11-29",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.washingtonblade.com/2024/12/18/two-transgender-women-make-history-in-nepal/",
+   "title": "Two transgender women make history in Nepal",
+   "publisher": "Washington Blade",
+   "date": "2024-12-18",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2025/09/29/lgbtq-activists-join-gen-z-led-protests-in-nepal/",
+   "title": "LGBTQ activists join Gen Z-led protests in Nepal",
+   "publisher": "Washington Blade",
+   "date": "2025-09-29",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.thepinknews.com/2026/03/17/nepals-lgbtq-community-celebrates-as-country-gets-first-trans-lawmaker/",
+   "title": "Nepal’s LGBTQ+ community celebrates as country gets first trans lawmaker",
+   "publisher": "PinkNews",
+   "date": "2026-03-17",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.metroweekly.com/2026/03/nepal-transgender-woman-lawmaker-bhumika-shrestha/",
+   "title": "Nepal Elects First Transgender Woman Lawmaker",
+   "publisher": "Metro Weekly",
+   "date": "2026-03-24",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.bignewsnetwork.com/news/279020521/nepal-transgender-rights-progress-stalls",
+   "title": "Nepal: Transgender Rights Progress Stalls",
+   "publisher": "Big News Network",
+   "date": "2026-04-30",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://freedomhouse.org/country/nepal/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/nepal",
+   "title": "World Report 2026: Nepal",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 16,
+   "to": 12,
+   "text": "police attacks on trans sex workers, and a stop of gender recognition in 2026."
+  },
+  {
+   "part": 7,
+   "from": 18,
+   "to": 15,
+   "text": "a gang murder in 2020 and beatings by police."
+  },
+  {
+   "hand": [
+    [
+     "A",
+     12
+    ]
+   ],
+   "text": "Self-identification exists in court rulings but officials stopped processing changes."
+  }
+ ]
+}

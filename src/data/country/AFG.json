@@ -1,0 +1,510 @@
+{
+ "entries": 28,
+ "years": "2018 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (15), family (1).",
+ "note": "",
+ "few": "",
+ "law": "The Taliban persecute people for not fitting strict gender rules. The International Criminal Court has issued warrants for Taliban leaders for crimes that include persecution of people who do not conform to its policy on gender. Death sentences, flogging and disappearances are reported.",
+ "life": "Families and neighbours often hand people over. Survival depends on hiding or escape, and neighbouring countries deport refugees.",
+ "events": [
+  {
+   "id": "AFG-001",
+   "date": "Feb 2018",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A penal code confirms prison for same-sex relations.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "AFG-002",
+   "date": "Dec 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist and artist Saboor Husaini is murdered in Herat.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AFG-003",
+   "date": "15 Aug 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Taliban take power and community groups collapse.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "AFG-004",
+   "date": "Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Taliban fighters at Kabul airport whip trans woman Yas, who had asked a foreign soldier for help. \"Are you a woman?\" they ask.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "AFG-005",
+   "date": "Dec 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Taliban soldiers break into the home of trans woman Ariana, 25, and beat her and her partner. Later she is raped repeatedly in Pol-e-Charkhi prison.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AFG-006",
+   "date": "Jan 2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "LGBT Afghans tell researchers that Taliban members attacked, raped or threatened them because of their gender identity or sexual orientation.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "AFG-007",
+   "date": "24 Aug 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Taliban ban gender-affirming surgery.",
+   "sources": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "AFG-008",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Public floggings for homosexuality are reported.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "AFG-009",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman says that men raped her for three days because of her make-up and clothes, before the Taliban took power.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "AFG-010",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Taliban threaten a doctor, perhaps the only one in the country who offered transition surgery, and force them to stop.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "AFG-011",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least 20 people are flogged for \"sodomy\" during the year. In 2024 the number rises to 55.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "AFG-012",
+   "date": "20 Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman describes how her family threw her out and employers in Kabul insulted her. She fled to Iran and works on a building site.",
+   "who": "Family",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "AFG-013",
+   "date": "4 Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans dancer in Kabul says that the Taliban arrested and tortured her twice, the first time after neighbours reported her. Guests at parties gang-raped her.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "AFG-014",
+   "date": "23 Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Taliban members kidnap trans woman Sofia, lock her up for two days and gang-rape her. She shows a news site photos of her injuries.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "AFG-015",
+   "date": "20 Oct 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBT Afghans write to the UN that about ten of their members are in Taliban prisons. Two trans teenagers in Herat were tortured and raped in a private prison.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "AFG-016",
+   "date": "9 Nov 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An activist reports that trans people in Herat disappeared after their arrest. The Taliban tortured a trans couple for two weeks after Iran deported them.",
+   "who": "Police or state forces",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "AFG-017",
+   "date": "29 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Zan Times reports that the Taliban search social media to find and arrest LGBT people. An Afghan trans refugee is killed in Peshawar.",
+   "who": "Police or state forces",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "AFG-018",
+   "date": "Aug 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A \"vice and virtue\" law punishes same-sex relations and controls dress and voice.",
+   "who": "Government or parliament",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "AFG-019",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The exile group ALO counts more than 50 public floggings over homosexuality from January to September.",
+   "who": "Police or state forces",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "AFG-020",
+   "date": "Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A UN expert reports that the Taliban detained and beat relatives of a trans woman after she had fled the country.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "AFG-021",
+   "date": "Mar 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Taliban members stop a trans woman and a lesbian woman who want to fly to Iran and lock them up.",
+   "who": "Police or state forces",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "AFG-022",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rainbow Afghanistan and ILGA report that trans women are held as \"sexual slaves\". Jannat Gul was locked up in Herat for eight months, beaten and gang-raped.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AFG-023",
+   "date": "11 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A UN expert says trans women in Afghanistan are especially at risk of rape during arrest and detention, and that reporting it is unthinkable.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AFG-024",
+   "date": "18 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Zan Times collects more than a dozen accounts of rape by the Taliban. Remo, a trans woman of 24, was held for 28 days.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AFG-025",
+   "date": "8 Jul 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The International Criminal Court issues warrants for the Taliban leader and chief justice.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "AFG-026",
+   "date": "6 Apr 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rukhshana Media tells the story of Karima, an 18-year-old trans woman from the north. A Taliban member beat her for wearing a scarf and nail polish, and her family rejected her.",
+   "who": "Police or state forces",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "AFG-027",
+   "date": "5 Oct 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The International Criminal Court unseals four warrants and explains that gender persecution covers people who break gender norms.",
+   "who": "Court",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "AFG-028",
+   "date": "24 Oct 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "UN experts warn that deporting Afghans from Europe risks serious abuse.",
+   "sources": [
+    22
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (death penalty as punishment)",
+  "Equality Index": "1/100 overall, 0 legal, 2 public opinion",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "8/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.32 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Afghanistan",
+   "title": "LGBTQ rights in Afghanistan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/report/2022/01/26/even-if-you-go-skies-well-find-you/lgbt-people-afghanistan-after-taliban-takeover",
+   "title": "Lgbt people afghanistan after taliban takeover",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/afghanistan",
+   "title": "Equaldex: Afghanistan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://zantimes.com/fa/2022/08/11/%d8%a7%d8%b2-%d9%84%d8%a7%d8%a8%d9%84%d8%a7%db%8c-%d8%a8%db%8c%d9%85-%d9%88-%d8%a7%d9%85%db%8c%d8%af-%d8%b1%d9%88%d9%86%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%d8%b2-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d9%86/",
+   "title": "از لابلای بیم و امید: رونوشتی از وضعیت ناگوار دگرباشان افغانستان",
+   "publisher": "Zan Times",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://zantimes.com/2025/06/18/under-taliban-rule-lgbtq-afghans-say-sexual-violence-and-rape-is-routine-and-deliberate/",
+   "title": "Under Taliban rule, LGBTQ+ Afghans say sexual violence and rape is routine",
+   "publisher": "Zan Times",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/afghanistan/",
+   "title": "2022 Country Report on Human Rights Practices: Afghanistan",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://nimrokhmedia.com/en/2022/08/24/taliban-banned-sex-reassignment-surgery/",
+   "title": "Taliban Banned Sex Reassignment Surgery - Nimrokh",
+   "publisher": "nimrokhmedia.com",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2023/01/05/2022-in-worldwide-lgbt-rights-progress-part-4-asia/",
+   "title": "2022 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.euaa.europa.eu/sites/default/files/publications/2024-11/2024_11_EUAA_COI_Report_Afghanistan_Country_Focus_0.pdf",
+   "title": "Country Focus: Afghanistan",
+   "publisher": "EUAA",
+   "date": "2024-11",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://zantimes.com/2023/06/20/seeking-acceptance-and-freedom-as-a-transgender-person-in-afghanistan/",
+   "title": "Seeking acceptance and freedom as a transgender person in Afghanistan",
+   "publisher": "Zan Times",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://zantimes.com/2023/07/04/a-hungry-and-oppressed-queer-survives-in-the-shadows-of-kabul/",
+   "title": "A hungry and oppressed queer survives in the shadows of Kabul",
+   "publisher": "Zan Times",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://rukhshana.com/life-in-hell-lgbt-description-of-life-under-taliban-rule/",
+   "title": "زندگی در جهنم؛ توصیف دگرباشان جنسی از زندگی در حاکمیت طالبان - رسانه رخشانه",
+   "publisher": "Rukhshana Media",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://rukhshana.com/lgbt-people-in-afghanistan-about-10-of-our-members-are-in-taliban-prison/",
+   "title": "دگرباشان جنسی در افغانستان؛‌ حدود ۱۰ نفر از اعضای ما در زندان طالبان به سر می‌برند - رسانه رخشانه",
+   "publisher": "Rukhshana Media",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://zantimes.com/2023/11/09/the-world-has-forgotten-afghanistans-lgbtq-community-ali-tawakuli/",
+   "title": "The world has forgotten Afghanistan's LGBTQ+ community: Ali Tawakuli",
+   "publisher": "Zan Times",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://zantimes.com/2024/01/29/waves-of-hatred-persecution-and-violence-against-the-lgbtqi-community-in-afghanistan/",
+   "title": "Waves of hatred, persecution, and violence against the LGBTQI+ community in Afghanistan",
+   "publisher": "Zan Times",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/afghanistan",
+   "title": "World Report 2026: Afghanistan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://assets.publishing.service.gov.uk/media/69a0669cc497bac082bc7743/AFG_CPIN_Fear_of_the_Taliban.pdf",
+   "title": "Country policy and information note: fear of the Taliban, Afghanistan",
+   "publisher": "UK Home Office",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.euaa.europa.eu/sites/default/files/publications/2026-01/2026_01_Afghanistan_COI_Report_Country_Focus.pdf",
+   "title": "Country Focus: Afghanistan",
+   "publisher": "EUAA",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2025/12/16/general-country-of-origin-information-report-afghanistan-december-2025/netherlands-coi-report-afghanistan-december-2025.pdf",
+   "title": "General Country of Origin Information Report: Afghanistan",
+   "publisher": "Dutch Ministry of Foreign Affairs",
+   "date": "2025-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://rukhshana.com/the-hardships-of-a-transgender-person-rejection-from-home-humiliation-and-harassment-by-the-taliban-and-people-in-the-streets/",
+   "title": "دشواری‌هایی یک «ترنس‌جندر»؛ طرد از خانه، تحقیر و آزار توسط طالبان و مردم در کوچه‌ها - رسانه رخشانه",
+   "publisher": "Rukhshana Media",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.washingtonblade.com/2026/10/09/icc-unseals-arrest-warrants-for-taliban-officials-accused-of-persecuting-lgbtq-people-women/",
+   "title": "ICC unseals arrest warrants for Taliban officials accused of persecuting LGBTQ people, women",
+   "publisher": "Washington Blade",
+   "date": "2026-10-09",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.devdiscourse.com/article/other/3996885-afghan-deportations-risk-serious-abuses-un-experts-challenge-eu-ties-with-taliban",
+   "title": "Afghan deportations risk serious abuses: UN experts challenge EU ties with Taliban",
+   "publisher": "Devdiscourse",
+   "date": "2026-10-24",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://database.ilga.org/afghanistan-lgbti",
+   "title": "ILGA World Database: Afghanistan",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 24,
+   "url": "https://freedomhouse.org/country/afghanistan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

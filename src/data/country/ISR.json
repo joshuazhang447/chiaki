@@ -1,0 +1,283 @@
+{
+ "entries": 14,
+ "years": "1998 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1), partner or former partner (1).",
+ "note": "",
+ "few": "",
+ "law": "Documents can be changed after a committee decision without surgery, public insurance covers care, and trans people serve in the army. The outgoing government cut LGBTQ service budgets by 37% and coalition members proposed blocking changes of registered sex. An election was held in October 2026.",
+ "life": "Tel Aviv has one of the region's few open trans communities. Trans Palestinians and trans people from religious families face far greater danger, and war affects everyone's safety.",
+ "events": [
+  {
+   "id": "ISR-001",
+   "date": "May 1998",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Dana International wins the Eurovision Song Contest, a turning point for trans visibility.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ISR-002",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court case brought by Ronit Liran-Shaked leads to a committee route without surgery.",
+   "who": "Court",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ISR-003",
+   "date": "Jan 2015",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The health ministry ends the requirement of surgery for new documents.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": "ISR-004",
+   "date": "Jul 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Shira Banki, 16, is murdered at Jerusalem's Pride march.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ISR-005",
+   "date": "5 Mar 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "After a lawsuit by a trans woman, the prison service bans holding trans prisoners in solitary confinement beyond the first days after arrest.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ISR-006",
+   "date": "6 Sep 2018",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A police officer is sentenced to community service for sharing a video of a half-naked trans woman at a police station.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ISR-007",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A 15-year-old trans student in Ashkelon stays away from school for six months after regular attacks and threats by classmates.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ISR-008",
+   "date": "27 Feb 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two minors attack a trans activist with pepper spray.",
+   "who": "One or two people",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ISR-009",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The health ministry bans conversion therapy by medical professionals.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ISR-010",
+   "date": "Apr 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman who reports an attack by her partner is arrested and held alone for four days.",
+   "who": "Partner or former partner",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ISR-011",
+   "date": "27 Feb 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A district court stops the transfer of a trans boy from his school, which other parents had demanded.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ISR-012",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new coalition takes office. Its members propose laws that could prevent changes to registered sex and limit LGBTQ topics in schools.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ISR-013",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Knesset passes a law letting trans people remove a former name from ID records.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ISR-014",
+   "date": "Oct 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "An Aguda report before the 27 October election documents a 37% cut to LGBTQ services and warns that stalled bills could return.",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 2,
+  "records": [
+   {
+    "date": "15 Feb 2006",
+    "place": "Tel Aviv",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2006/02/15/yardena-marsh_tel-aviv-israel_1ff41342"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1965. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "62/100 overall, 74 legal, 51 public opinion",
+  "Freedom in the World 2026": "73/100, Free",
+  "Global Acceptance Index 2017–2020": "5.69 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://archive.org/details/betweensodomeden00walz",
+   "title": "Between Sodom and Eden: A Gay Journey Through Today's Changing Israel",
+   "publisher": "Columbia University Press",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/israel",
+   "title": "Equaldex: Israel",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.haaretz.com/2015-01-18/ty-article/.premium/israel-recognizes-sex-changes-without-op/0000017f-e583-dc7e-adff-f5af42240000",
+   "title": "Israel recognizes sex changes without operation",
+   "publisher": "haaretz.com",
+   "date": "2015-01-18",
+   "archive": "https://web.archive.org/web/20150423203150/http://www.haaretz.com/news/national/.premium-1.637786",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Israel",
+   "title": "LGBTQ rights in Israel",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/israel-golan-heights-west-bank-and-gaza/",
+   "title": "2018 Country Report on Human Rights Practices: Palestine",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/israel/",
+   "title": "2019 Country Report on Human Rights Practices: Israel",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/israel-west-bank-and-gaza/",
+   "title": "2022 Country Report on Human Rights Practices: Palestine",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/israel-west-bank-and-gaza/",
+   "title": "2023 Country Report on Human Rights Practices: Palestine",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ynetnews.com/article/hjjfrqp2mx",
+   "title": "‘Most dangerous thing’: Netanyahu government's LGBTQ record, from Hamas comparisons to 37% cuts",
+   "publisher": "ynetnews.com",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/israel-lgbti",
+   "title": "ILGA World Database: Israel",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 11,
+   "url": "https://freedomhouse.org/country/israel/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/israel-and-palestine",
+   "title": "World Report 2026: Israel",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

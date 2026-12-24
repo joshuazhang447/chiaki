@@ -1,0 +1,511 @@
+{
+ "entries": 24,
+ "years": "1990 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2017 law requires no medical evidence but still needs a court hearing, and under-17s face extra checks. Marriage equality in 2024 ended forced divorce. Trans people are excluded from military service.",
+ "life": "Mob attacks have shocked the country, and courts have begun to respond with convictions. Acceptance is moderate and uneven.",
+ "events": [
+  {
+   "id": "GRC-001",
+   "date": "1990",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Paola Revenioti is the first Greek trans woman to stand for political office.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GRC-002",
+   "date": "Apr 2013",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court acquits the last of 25 trans women whom police arrested in Athens in August 2012 and forced to take HIV tests.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GRC-003",
+   "date": "Jun 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Thessaloniki stop trans women all month and hold them for hours without charge, a trans rights group reports.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GRC-004",
+   "date": "Sep 2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament raises the penalties for incitement to hatred and includes gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "GRC-005",
+   "date": "21 May 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is insulted and shot several times in Athens.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GRC-006",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A national network counts 60 victims of attacks because of gender identity.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "GRC-007",
+   "date": "20 Jul 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An Athens court rules that surgery is not needed for a change of documents.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GRC-008",
+   "date": "10 Oct 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes the Legal Gender Recognition Law.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "GRC-009",
+   "date": "6 Jun 2018",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans group says that the police academy excludes trans people as mentally ill.",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "GRC-010",
+   "date": "Jun 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court gives refugees and migrants the same right to recognition.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GRC-011",
+   "date": "19 Feb 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court on Lesvos lets a trans refugee from Bangladesh correct all her documents.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "GRC-012",
+   "date": "7 Jan 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Transgender Support Association reports that a police officer harassed and insulted a trans woman during a check at a bar.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "GRC-013",
+   "date": "14 Oct 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court accepts that a trans woman from Morocco would be in danger if Greece deported her.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "GRC-014",
+   "date": "Oct 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Chalkida applies the hate-crime law for gender identity for the first time.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "GRC-015",
+   "date": "4 Dec 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Trans women prisoners can ask to be held in women's facilities.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "GRC-016",
+   "date": "18 Apr 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Activists say a priest in Kallithea refused food to a trans woman at a soup kitchen and called her \"a devil's thing\".",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "GRC-017",
+   "date": "2 Sep 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Council of Europe's anti-torture committee reports that male officers strip-search trans women in custody.",
+   "who": "Police or state forces",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "GRC-018",
+   "date": "Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman from Cuba is killed in her flat in Athens.",
+   "who": "Not stated",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "GRC-019",
+   "date": "15 Feb 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Marriage equality passes. Married trans people no longer have to divorce.",
+   "who": "Government or parliament",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "GRC-020",
+   "date": "9 Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd attacks two trans people in Aristotelous Square in Thessaloniki.",
+   "who": "Group or mob",
+   "sources": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "GRC-021",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A university refuses to reissue a degree in a graduate's legal name.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "GRC-022",
+   "date": "Jul 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Electra Rome Dochtsi leads Volt Greece, the first trans head of a Greek party.",
+   "sources": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": "GRC-023",
+   "date": "7 Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Thessaloniki convicts all nine defendants over the attack in Aristotelous Square. They receive suspended sentences of 9 to 24 months for insults and attempted harm with a racist motive.",
+   "who": "Court",
+   "sources": [
+    18,
+    22
+   ]
+  },
+  {
+   "id": "GRC-024",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Anna Kouroupou, president of Transgender Greece, speaks in an interview about violence and social exclusion of trans women.",
+   "sources": [
+    23
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "9 Apr 2021",
+    "place": "Athens, Attica",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2021/04/09/dimitra-kalogiannis_athens-attica-greece_bf37bf57"
+   },
+   {
+    "date": "10 Jul 2023",
+    "place": "Athens, Attica",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/07/10/anna-ivankova_athens-attica-greece_d56666df"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2017. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "66/100 overall, 91 legal, 40 public opinion",
+  "Freedom in the World 2026": "85/100, Free",
+  "Global Acceptance Index 2017–2020": "5.44 out of 10",
+  "Trans Rights Index 2026": "21 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Greece",
+   "title": "LGBTQ rights in Greece",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=82",
+   "title": "Annual Review 2014: Greece, p. 82 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=84",
+   "title": "Annual Review 2015: Greece, p. 84 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=80",
+   "title": "Annual Review 2016: Greece, p. 80 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/greece/",
+   "title": "2016 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.economist.com/blogs/erasmus/2017/10/gender-and-greek-orthodoxy",
+   "title": "A row over transgender rights erupts between Greece's politicians and its clerics",
+   "publisher": "The Economist",
+   "date": "13 October 2017",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/greece-lgbti",
+   "title": "ILGA World Database: Greece",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/greece/",
+   "title": "2018 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/greece/",
+   "title": "2021 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/greece/",
+   "title": "2019 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/greece/",
+   "title": "2020 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=55",
+   "title": "Annual Review 2021: Greece, p. 55 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.lifo.gr/now/greece/fylakes-korydalloy-trans-kratoymenes-tha-metahthoyn-gia-proti-fora-sti-gynaikeia-pteryga",
+   "title": "Korydallos Prison: Trans detainees to be transferred to women's ward for first time (original: Φυλακές Κορυδαλλού: Τρανς κρατούμενες θα μεταχθούν για πρώτη φορά στη γυναι",
+   "publisher": "Lifo",
+   "date": "4 December 2021",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/greece/",
+   "title": "2022 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/greece/",
+   "title": "2023 Country Report on Human Rights Practices: Greece",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.thepinknews.com/2024/02/16/greece-legalises-same-sex-marriage-and-adoption-in-historic-moment-of-joy/",
+   "title": "Greece legalises same-sex marriage and adoption in ‘historic moment of joy’",
+   "publisher": "PinkNews",
+   "date": "2024-02-16",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.amnesty.org/en/latest/news/2017/10/greece-vote-on-legal-gender-recognition-is-an-historic-step-forward-for-transgender-rights/",
+   "title": "Greece: Vote on legal gender recognition is an historic step forward for transgender rights",
+   "publisher": "Amnesty International",
+   "date": "10 October 2017",
+   "test": "blocked"
+  },
+  {
+   "n": 18,
+   "url": "https://www.koutipandoras.gr/article/thessaloniki-katadikastikan-kai-oi-ennea-gia-tin-transfoviki-epithesi-stin-plateia-aristotelous/",
+   "title": "Thessaloniki: All nine convicted for the transphobic attack in Aristotelous Square",
+   "publisher": "Το Κουτί της Πανδώρας",
+   "date": "2026-12-07",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.in.gr/2026/12/03/greece/ayrio-i-diki-gia-to-transfoviko-lyntsarisma-tou-2024-stin-plateia-aristotelous/",
+   "title": "Tomorrow the trial for the transphobic lynching of 2024 in Aristotelous Square",
+   "publisher": "in.gr",
+   "date": "2026-12-04",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Greece.pdf",
+   "title": "Annual Review 2026: Greece",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.thetoc.gr/politiki/article/ilektra-romi-doxtsi-i-proti-trans-gunaika-proedros-ellinikou-kommatos-diekdikei-thesi-sti-bouli---tha-exoume-psifodeltia-bolt-kai-stin-ellada/",
+   "title": "Ηλέκτρα-Ρώμη Δόχτση: Η πρώτη τρανς γυναίκα πρόεδρος ελληνικού κόμματος διεκδικεί θέση στη βουλή - 'Θα έχουμε ψηφοδέλτια Βολτ και στην Ελλάδα'",
+   "publisher": "The TOC",
+   "date": "2025-05-04",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.rthess.gr/ellada/den-borousa-na-kykloforiso-katadikastikan-9-gia-tin-transfoviki-epithesi-sti-thessaloniki/",
+   "title": "\"I couldn't move around\" 9 sentenced for transphobic attack in Thessaloniki",
+   "publisher": "R-Thess",
+   "date": "2026-12-07",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.news247.gr/videos/afou-mia-trans-einai-pio-dinati-apo-mia-ginaika-tote-giati-trome-xilo-apo-olous/",
+   "title": "\"If a trans woman is stronger than a woman, then why do we get beaten up by everyone?\"",
+   "publisher": "News 24-7 (Greece)",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.equaldex.com/region/greece",
+   "title": "Equaldex: Greece",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 25,
+   "url": "https://freedomhouse.org/country/greece/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 26,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/greece",
+   "title": "World Report 2026: Greece",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

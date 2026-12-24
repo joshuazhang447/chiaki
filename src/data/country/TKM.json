@@ -1,0 +1,202 @@
+{
+ "entries": 9,
+ "years": "1991 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), government or officials (2).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Turkmenistan punishes sex between men with prison, has no term for gender identity in law and allows no independent organisations. There is no route to recognition or care.",
+ "life": "People are hidden, and reported cases involve detention, forced treatment and disappearance. Trans-specific information is close to unavailable.",
+ "events": [
+  {
+   "id": "TKM-001",
+   "date": "27 Sep 1991",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The civil code allows a new name but gives no way to change the sex entry.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TKM-002",
+   "date": "27 Oct 1991",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The state takes full control of media at independence. No LGBT content is allowed.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TKM-003",
+   "date": "May 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Ashgabat film the interrogation of a trans person, and the video is leaked.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TKM-004",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A gay doctor who came out in an interview disappears after a police summons.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TKM-005",
+   "date": "28 May 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A well-known actor is jailed for two years for being gay.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TKM-006",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A revised criminal code keeps the penalty for sex between men and adds harsher terms.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TKM-007",
+   "date": "20 Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "TGEU reports that about 30 men were held in a Turkmenabat police centre in 2021 on suspicion of gay sex.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TKM-008",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Officials question neighbours about the visitors of young people who live together, a report on LGBT life finds.",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "TKM-009",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "ILGA-Europe finds no change in law or practice.",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "11/100 overall, 11 legal, no data public opinion",
+  "Freedom in the World 2026": "1/100, Not Free",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Global Acceptance Index 2017–2020": "Not covered",
+  "Trans Rights Index 2026": "0 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/turkmenistan",
+   "title": "Equaldex: Turkmenistan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/turkmenistan/",
+   "title": "2017 Country Report on Human Rights Practices: Turkmenistan",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Turkmenistan",
+   "title": "LGBTQ rights in Turkmenistan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2020/05/28/turkmenistan-actor-gay-jail-prison/",
+   "title": "One of Turkmenistan’s top actors has cruelly been jailed for two years for the simple crime of being gay",
+   "publisher": "PinkNews",
+   "date": "2020-05-28",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://tgeu.org/the-lives-of-lgbt-people-in-turkmenistan-the-most-closed-off-country-in-eastern-europe-and-central-asia/",
+   "title": "The lives of LGBT people in Turkmenistan, the most closed-off country in Eastern Europe and Central Asia",
+   "publisher": "TGEU",
+   "date": "2024-03-20",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=150",
+   "title": "Annual Review 2025: Turkmenistan, p. 150 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Turkmenistan.pdf",
+   "title": "Annual Review 2026: Turkmenistan",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/turkmenistan-lgbti",
+   "title": "ILGA World Database: Turkmenistan",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/turkmenistan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/turkmenistan",
+   "title": "World Report 2026: Turkmenistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

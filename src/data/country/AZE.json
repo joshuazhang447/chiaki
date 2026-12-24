@@ -1,0 +1,591 @@
+{
+ "entries": 25,
+ "years": "1991 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (8), group or mob (1), family (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "There is no legal recognition, no protection and no space for open activism. Police use vague public-order offences for mass arrests of trans women and gay men, as in 2017, 2019 and at the end of 2025.",
+ "life": "Acceptance is the lowest recorded in the global index. Family violence and killings of trans women are often left unsolved.",
+ "events": [
+  {
+   "id": "AZE-001",
+   "date": "1991",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Soviet-era route to recognition ends in practice.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AZE-002",
+   "date": "Mar 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 28-year-old trans person is found strangled and stabbed in a Baku flat. Another trans woman is murdered in June.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "AZE-003",
+   "date": "Nov 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans person is stabbed in the throat near a Baku metro station. Police raid houses where trans sex workers meet.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "AZE-004",
+   "date": "27 Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police raid central Baku and detain about 30 gay men, trans people and sex workers.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "AZE-005",
+   "date": "Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A local group reports that two trans people were killed in the first eight months of the year.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "AZE-006",
+   "date": "Sep 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police detain at least 83 people in a mass round-up. Trans women report beatings and forced medical tests.",
+   "who": "Police or state forces",
+   "sources": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "AZE-007",
+   "date": "Sep 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Detainees from the mass arrests report electric shocks and beatings. Some are raped with truncheons.",
+   "who": "Police or state forces",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "AZE-008",
+   "date": "21 Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Neyla Aliyeva says police attacked the flats of trans people in Baku, including hers.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "AZE-009",
+   "date": "1 Apr 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police detain at least 14 trans sex workers in Baku and force them through medical examinations.",
+   "who": "Police or state forces",
+   "sources": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "AZE-010",
+   "date": "Apr 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A new wave of arrests is reported. Detainees are forced to take HIV tests.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "AZE-011",
+   "date": "28 Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fifteen people attack five trans women on a beach in Mardakan.",
+   "who": "Group or mob",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "AZE-012",
+   "date": "Jun 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans sex worker is stabbed to death. Her family refuses to collect the body.",
+   "who": "Not stated",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "AZE-013",
+   "date": "30 Jul 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A hospital does not properly treat a trans woman with several stab wounds. She leaves while she is still bleeding.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "AZE-014",
+   "date": "Oct 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A 21-year-old trans person dies because of poor treatment for tuberculosis and hepatitis C.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "AZE-015",
+   "date": "9 Jun 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Police evict three trans women from their homes.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "AZE-016",
+   "date": "Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is found bound, stabbed and partly burned near Baku.",
+   "who": "Not stated",
+   "sources": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "AZE-017",
+   "date": "Feb 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Journalist and activist Avaz Hafizli is murdered by a relative.",
+   "who": "Family",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "AZE-018",
+   "date": "23 May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police detain two activists who protest against the arrest of trans sex workers.",
+   "who": "Police or state forces",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "AZE-019",
+   "date": "Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is tortured and murdered in Baku.",
+   "who": "Not stated",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "AZE-020",
+   "date": "30 Oct 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A 19-year-old trans woman describes how a man sexually assaulted her on the Baku metro. Other trans women report threats on public transport.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "AZE-021",
+   "date": "Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered in Baku. Activists criticise the police for a poor investigation.",
+   "who": "Not stated",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "AZE-022",
+   "date": "17 Nov 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Former detainees describe torture and sexual abuse in prison, with trans women singled out.",
+   "who": "In state custody",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "AZE-023",
+   "date": "8 Mar 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans activist Rauf Heydarov is jailed for 30 days after a Women's Day protest.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "AZE-024",
+   "date": "27 Dec 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "More than 100 people are detained and humiliated in a raid on a Baku nightclub.",
+   "who": "Police or state forces",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "AZE-025",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans singer Samira faces a media campaign after performing at an event with schoolchildren.",
+   "sources": [
+    27
+   ]
+  }
+ ],
+ "killings": {
+  "total": 6,
+  "records": [
+   {
+    "date": "18 Jun 2020",
+    "place": "Baku",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/06/18/aysu-mammadli_baku-azerbaijan_f90f1c8e"
+   },
+   {
+    "date": "18 Aug 2021",
+    "place": "Puta, Baku",
+    "how": "stabbed and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/18/nuray-nuriyev_puta-baku-azerbaijan_30aa6865"
+   },
+   {
+    "date": "3 Jul 2023",
+    "place": "Khojahasan, Baku",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2023/07/03/hulya-sadighova_khojahasan-baku-azerbaijan_8a1ff70e"
+   },
+   {
+    "date": "23 Sep 2023",
+    "place": "Baku",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/23/aysel_baku-azerbaijan_6921ff75"
+   },
+   {
+    "date": "12 Mar 2024",
+    "place": "Khojasan, Baku",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/12/aytan_khojasan-baku-azerbaijan_79c64a4d"
+   },
+   {
+    "date": "19 Feb 2026",
+    "place": "Baku",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/19/aydan_baku-azerbaijan_3f18df3c"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "19/100 overall, 34 legal, 5 public opinion",
+  "Freedom in the World 2026": "6/100, Not Free",
+  "Global Acceptance Index 2017–2020": "1.42 out of 10",
+  "Trans Rights Index 2026": "0 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/azerbaijan",
+   "title": "Equaldex: Azerbaijan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=40",
+   "title": "Annual Review 2016: Azerbaijan, p. 40 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=51",
+   "title": "Annual Review 2017: Azerbaijan, p. 51 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/azerbaijan/",
+   "title": "2016 Country Report on Human Rights Practices: Azerbaijan",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2017/10/03/state-department-expresses-concern-egypt-azerbaijan-anti-lgbt-crackdowns/",
+   "title": "State Department expresses concern over Egypt, Azerbaijan crackdowns",
+   "publisher": "Washington Blade",
+   "date": "2017-10-03",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2017/10/24/7-anti-lgbt-purges-we-can-stop-them/",
+   "title": "7 anti-LGBT purges: We can stop them?",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-10-24",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/azerbaijan/",
+   "title": "2018 Country Report on Human Rights Practices: Azerbaijan",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/azerbaijan/",
+   "title": "2017 Country Report on Human Rights Practices: Azerbaijan",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/news/2017/10/03/azerbaijan-anti-gay-crackdown",
+   "title": "Azerbaijan: Anti-Gay Crackdown",
+   "publisher": "Human Rights Watch",
+   "date": "2017-10-03",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=25",
+   "title": "Annual Review 2019: Azerbaijan, p. 25 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/azerbaijan/",
+   "title": "2019 Country Report on Human Rights Practices: Azerbaijan",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=28",
+   "title": "Annual Review 2020: Azerbaijan, p. 28 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.washingtonblade.com/2019/04/04/us-deeply-concerned-over-arrests-of-lgbti-people-in-azerbaijan/",
+   "title": "US ‘deeply concerned’ over arrests of LGBTI people in Azerbaijan",
+   "publisher": "Washington Blade",
+   "date": "2019-04-04",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2020/06/26/trans-sex-worker-stabbed-killed-transgender-baku-azerbaijan-aysu-mammadli/",
+   "title": "A sex worker was stabbed 11 times and killed by a client. Her family wouldn’t collect her body from the morgue because she’s trans",
+   "publisher": "PinkNews",
+   "date": "2020-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=29",
+   "title": "Annual Review 2021: Azerbaijan, p. 29 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=35",
+   "title": "Annual Review 2022: Azerbaijan, p. 35 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/azerbaijan/",
+   "title": "2021 Country Report on Human Rights Practices: Azerbaijan",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=34",
+   "title": "Annual Review 2022: Azerbaijan, p. 34 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.washingtonblade.com/2022/03/01/lgbtq-rights-activist-journalist-murdered-in-azerbaijan/",
+   "title": "LGBTQ activist, journalist murdered in Azerbaijan",
+   "publisher": "Washington Blade",
+   "date": "2022-03-01",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/azerbaijan/",
+   "title": "2023 Country Report on Human Rights Practices: Azerbaijan",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=36",
+   "title": "Annual Review 2024: Azerbaijan, p. 36 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://globalvoices.org/2023/10/30/in-azerbaijan-public-transportation-does-not-welcome-trans-passengers/",
+   "title": "In Azerbaijan, public transportation does not welcome trans passengers",
+   "publisher": "Global Voices",
+   "date": "2023-10-30",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=37",
+   "title": "Annual Review 2025: Azerbaijan, p. 37 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://globalvoices.org/2024/11/17/torture-abuse-and-degredation-are-rampant-in-azerbaijani-prisons/",
+   "title": "Torture, abuse, and degredation are rampant in Azerbaijani prisons",
+   "publisher": "Global Voices",
+   "date": "2024-11-17",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/azerbaijan",
+   "title": "World Report 2026: Azerbaijan",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://76crimes.com/2026/01/11/azerbaijan-queer-nightclub-raid/",
+   "title": "Azerbaijan police detain over 100 in queer nightclub raid",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Azerbaijan.pdf",
+   "title": "Annual Review 2026: Azerbaijan",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://database.ilga.org/azerbaijan-lgbti",
+   "title": "ILGA World Database: Azerbaijan",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 29,
+   "url": "https://freedomhouse.org/country/azerbaijan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 30,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Azerbaijan",
+   "title": "LGBTQ rights in Azerbaijan",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 4,
+   "to": 3,
+   "text": "mass arrests with torture in 2016, 2017, 2019 and later."
+  },
+  {
+   "part": 7,
+   "from": 6,
+   "to": 4,
+   "text": "at least five murders and several knife attacks since 2015."
+  }
+ ]
+}

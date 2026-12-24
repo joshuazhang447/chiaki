@@ -1,0 +1,150 @@
+{
+ "entries": 6,
+ "years": "2011 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: family (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "There is no law against LGBT people and leaders have joined Pride marches since 2017. A gender-based violence rule from recent years recognises LGBTI victims. Document changes are not possible.",
+ "life": "Family violence is common. A 2017 study found that 86% of young lesbian and bisexual women and trans men had experienced it.",
+ "events": [
+  {
+   "id": "TLS-001",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The country signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TLS-002",
+   "date": "Jun 2017",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The first Pride march is held and the prime minister speaks out against abuse.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TLS-003",
+   "date": "Nov 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A study by Rede Feto and activist Bella Galhos documents rape and beatings of trans men, lesbians and bisexual women by their own relatives.",
+   "who": "Family",
+   "sources": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "TLS-004",
+   "date": "6 Jul 2022",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "A trans woman teacher writes about finding work and acceptance.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TLS-005",
+   "date": "29 Oct 2022",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Reporting says that legal safeguards exist but gender-based violence is deeply rooted.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TLS-006",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal way to change gender is recorded.",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Ambiguous",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "55/100 overall, 50 legal, 60 public opinion",
+  "Freedom in the World 2026": "73/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://geneva.usmission.gov/2011/03/22/lgbtrights/",
+   "title": "Over 80 Nations Support Statement at Human Rights Council on LGBT Rights » US Mission Geneva",
+   "publisher": "geneva.usmission.gov",
+   "date": "22 March 2011",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Timor-Leste",
+   "title": "LGBTQ rights in Timor-Leste",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/timor-leste/",
+   "title": "2017 Country Report on Human Rights Practices: East Timor",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.apcom.org/my-life-as-a-transwoman-from-timor-leste/?utm_source=rss&utm_medium=rss&utm_campaign=my-life-as-a-transwoman-from-timor-leste",
+   "title": "My life as a transwoman from Timor-Leste",
+   "publisher": "APCOM",
+   "date": "2022-07-06",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thenewslens.com/article/175465",
+   "title": "What is the situation of LGBT in East Timor? Gender identity guaranteed by law, but culture of gender-based violence remains entrenched",
+   "publisher": "The News Lens (Taiwan)",
+   "date": "2022-10-29",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/east-timor",
+   "title": "Equaldex: East Timor",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/east-timor-lgbti",
+   "title": "ILGA World Database: East Timor",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/timor-leste/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

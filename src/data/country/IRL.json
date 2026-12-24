@@ -1,0 +1,344 @@
+{
+ "entries": 13,
+ "years": "1997 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Ireland has used self-declaration for adults since 2015 and added gender identity to its hate-crime law in 2024. The gaps are non-binary recognition, minors, and a public health service that is among the slowest in Europe.",
+ "life": "Public support is solid and trans people win discrimination claims. Imported anti-trans campaigning has grown online and in schools.",
+ "events": [
+  {
+   "id": "IRL-001",
+   "date": "1997",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Lydia Foy begins a legal fight to have her birth certificate corrected. She wins a landmark ruling ten years later.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "IRL-002",
+   "date": "15 Jul 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Recognition Act brings in self-declaration for everyone over 18.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "IRL-003",
+   "date": "22 Jun 2018",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The National Women's Council votes for the inclusion of trans women.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IRL-004",
+   "date": "28 Jul 2018",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "About 1,000 people join Dublin's first Trans Pride and demand better healthcare.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IRL-005",
+   "date": "30 Nov 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Students start a campaign because trans people wait years for healthcare.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "IRL-006",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Irish Rugby Football Union bans trans women from women's contact rugby.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "IRL-007",
+   "date": "Nov 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A TGEU study finds waits for a first clinic appointment of between two and a half and ten years.",
+   "weak": "reference",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "IRL-008",
+   "date": "Dec 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Criminal Justice (Hate Offences) Act covers gender identity by name.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "IRL-009",
+   "date": "May 2025",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Trans and Intersex Pride Dublin bars Sinn Féin over the party's position on puberty blockers.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "IRL-010",
+   "date": "Sep 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A trans man is awarded 5,000 euro after a youth organisation discriminated against him.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "IRL-011",
+   "date": "22 Jan 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A schools body rejects guidance asking teachers to make an effort to use pupils' pronouns.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "IRL-012",
+   "date": "21 Oct 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government opposes a bill to recognise non-binary and intersex people.",
+   "who": "Government or parliament",
+   "sources": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "IRL-013",
+   "date": "10 Dec 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Trans Equality Network Ireland presses the minister to carry out reforms recommended in 2018, including for under-18s.",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "4 Aug 2018",
+    "place": "Galway, Connacht",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/04/sylva_galway-connacht-ireland_8a7783f3"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2015. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "70/100 overall, 81 legal, 60 public opinion",
+  "Freedom in the World 2026": "98/100, Free",
+  "Global Acceptance Index 2017–2020": "8.41 out of 10",
+  "Trans Rights Index 2026": "17 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     35
+    ],
+    [
+     "support",
+     52
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     39
+    ],
+    [
+     "support",
+     46
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     37
+    ],
+    [
+     "support",
+     50
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/ireland",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Republic_of_Ireland",
+   "title": "LGBTQ rights in the Republic of Ireland",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://www.irishexaminer.com/ireland/230-gender-recognition-certificates-issued-since-2015-450656.html",
+   "title": "230 'gender recognition certificates' issued since 2015",
+   "publisher": "Irish Examiner",
+   "date": "22 May 2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/ireland/",
+   "title": "Ireland - United States Department of State",
+   "publisher": "state.gov",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thejournal.ie/trans-rights-ireland-gender-recognition-self-declaration-2141181-Jun2015/?fb_ref=Default",
+   "title": "The Irish state will now accept trans people's own declaration of their gender",
+   "publisher": "thejournal.ie",
+   "date": "3 June 2015",
+   "archive": "https://web.archive.org/web/20190327111922/https://www.thejournal.ie/trans-rights-ireland-gender-recognition-self-declaration-2141181-Jun2015/?fb_ref=Default",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=53",
+   "title": "Annual Review 2019: Ireland, p. 53 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=61",
+   "title": "Annual Review 2021: Ireland, p. 61 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_the_Republic_of_Ireland",
+   "title": "Transgender rights in the Republic of Ireland",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.oireachtas.ie/en/bills/bill/2022/105/?tab=amendments",
+   "title": "Criminal Justice (Hate Offences) Act 2024 – No. 41 of 2024 – Houses of the Oireachtas",
+   "publisher": "oireachtas.ie",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Ireland.pdf",
+   "title": "Annual Review 2026: Ireland",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2026/01/22/ireland-education-schools-trans-pronouns/",
+   "title": "Education body rejects guidance that schools should make ‘effort’ to use trans pupils’ pronouns",
+   "publisher": "PinkNews",
+   "date": "2026-01-22",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.rte.ie/news/2026/1021/1596268-government-opposes-non-binary-bill/",
+   "title": "Government opposes bill on non-binary recognition",
+   "publisher": "rte.ie",
+   "date": "2026-10-21",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.independent.ie/irish-news/politics/non-binary-people-could-use-x-to-mark-gender-instead-of-male-or-female-under-new-bill/a/162047349.html",
+   "title": "Non-binary people could use 'X' to mark gender instead of 'male' or 'female' under new bill",
+   "publisher": "Irish Independent",
+   "date": "2026-09-25",
+   "test": "blocked"
+  },
+  {
+   "n": 13,
+   "url": "https://gcn.ie/minister-urged-to-deliver-changes-legal-gender-recognition/",
+   "title": "Minister urged to deliver overdue changes to legal gender recognition in Ireland",
+   "publisher": "gcn.ie",
+   "date": "2026-12-10",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/ireland-lgbti",
+   "title": "ILGA World Database: Ireland",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/ireland",
+   "title": "Equaldex: Ireland",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/ireland/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

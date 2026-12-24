@@ -1,0 +1,190 @@
+{
+ "entries": 9,
+ "years": "2008 to 2025",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The constitution and equality law protect gender identity, and courts granted recognition to activist Blert Morina in 2019. There is still no general procedure, so each case depends on a judge.",
+ "life": "Pride has run peacefully since 2017 with support from senior politicians. Family pressure keeps most trans people private.",
+ "events": [
+  {
+   "id": "XKX-001",
+   "date": "17 Feb 2008",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The constitution of the new state bans discrimination by sexual orientation. Later law adds gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "XKX-002",
+   "date": "26 May 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The anti-discrimination law adds gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "XKX-003",
+   "date": "10 Oct 2017",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Kosovo holds its first official Pride and the president takes part.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "XKX-004",
+   "date": "2 Aug 2019",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "New rules allow recognition in theory. Surgery and sterilisation are required.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "XKX-005",
+   "date": "Dec 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Pristina court orders the registry to recognise Blert Morina's name and gender.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "XKX-006",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new criminal code covers hate crimes by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": "XKX-007",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A Roma woman who may be trans is attacked several times after a false rumour that she kidnaps children.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "XKX-008",
+   "date": "Mar 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament rejects a civil code that would have opened the way to same-sex unions.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "XKX-009",
+   "date": "2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "ILGA-Europe records that asylum can be granted for persecution based on gender identity.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible (exceptions documented)",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "48/100 overall, 67 legal, 30 public opinion",
+  "Freedom in the World 2026": "61/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.52 out of 10",
+  "Conversion practices": "Not banned",
+  "Trans Rights Index 2026": "12 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Kosovo",
+   "title": "LGBTQ rights in Kosovo",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.thepinknews.com/2017/10/11/kosovo-just-held-its-first-official-lgbt-pride-event-and-even-the-president-turned-up/",
+   "title": "Kosovo just held its first official LGBT pride event and even the president turned up",
+   "publisher": "PinkNews",
+   "date": "2017-10-11",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/kosovo",
+   "title": "Equaldex: Kosovo",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.lgbti-era.org/news/new-criminal-code-kosovo-strengthens-protections-lgbti-persons",
+   "title": "New Criminal Code in Kosovo strengthens protections for LGBTI persons",
+   "publisher": "lgbti-era.org",
+   "archive": "https://web.archive.org/web/20230508050013/https://www.lgbti-era.org/news/new-criminal-code-kosovo-strengthens-protections-lgbti-persons",
+   "test": "gone"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/kosovo/",
+   "title": "2019 Country Report on Human Rights Practices: Kosovo",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Kosovo.pdf",
+   "title": "Annual Review 2026: Kosovo",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/kosovo-lgbti",
+   "title": "ILGA World Database: Kosovo",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/kosovo/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 50
+}

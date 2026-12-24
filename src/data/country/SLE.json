@@ -1,0 +1,163 @@
+{
+ "entries": 7,
+ "years": "1861 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "A colonial law allows life in prison for sex between men. It was hardly used until police raided a hotel party in August 2026. The 2023 Employment Act bans discrimination by sexual orientation only.",
+ "life": "Surveys show some of the lowest acceptance in Africa. Trans people are excluded from jobs and school, and activists have fled.",
+ "events": [
+  {
+   "id": "SLE-001",
+   "date": "1861",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "British law makes sex between men a crime.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SLE-002",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Sierra Leone signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SLE-003",
+   "date": "25 May 2012",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A US report names the country among those with severe harassment.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SLE-004",
+   "date": "2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Employment Act bans discrimination by sexual orientation.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SLE-005",
+   "date": "6 May 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The head of an HIV group explains how the colonial law, with a maximum of life in prison, pushes LGBT+ people out of jobs.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SLE-006",
+   "date": "30 Aug 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid a private party in Freetown and issue arrest warrants for activists.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SLE-007",
+   "date": "19 Sep 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Two leaders of the group Pride Equality flee to Spain after a newspaper publishes warrants for their arrest.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "16/100 overall, 25 legal, 6 public opinion",
+  "Freedom in the World 2026": "61/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.97 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/sierra-leone",
+   "title": "Equaldex: Sierra Leone",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Sierra_Leone",
+   "title": "LGBTQ rights in Sierra Leone",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2012/05/25/u-s-spotlights-5-cruel-countries-for-lgbts-in-west-africa/",
+   "title": "U.S. spotlights 5 cruel countries for LGBTs in West Africa",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2012-05-25",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2026/05/06/sierra-leone-queer-margins-of-economy/",
+   "title": "Sierra Leone queer people forced to margins of economy",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2026/09/06/sierra-leone-police-hunt-for-2-activists-after-anti-gay-police-raid/",
+   "title": "Sierra Leone activists flee for their lives",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-09-06",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2026/10/22/spain-two-lgbt-activists-who-fled-sierra-leone-share-their-stories/",
+   "title": "Spain: Two LGBT+ activists who fled Sierra Leone share their stories",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-22",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/sierra-leone-lgbti",
+   "title": "ILGA World Database: Sierra Leone",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/sierra-leone/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

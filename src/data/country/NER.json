@@ -1,0 +1,177 @@
+{
+ "entries": 6,
+ "years": "2022 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "A penal code from February 2026, in force since June, bans same-sex relations with 5 to 10 years in prison and names transgender people in the text. Joining an LGBTQ group can bring 20 years. It also bans \"trying to change birth sex\".",
+ "life": "A wave of arrests began in mid-2026. HIV groups have stopped working and lost contact with the people they serve.",
+ "events": [
+  {
+   "id": "NER-001",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A member of parliament proposes a ban on homosexuality.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NER-002",
+   "date": "23 Jan 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The elected president announces a plan to ban gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "NER-003",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A national conference called by the military government opposes any same-sex marriage.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NER-004",
+   "date": "11 Jun 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code takes effect. LGBTQIA+ acts now bring five to ten years in prison, and joining a group up to 20 years.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5,
+    1,
+    6
+   ]
+  },
+  {
+   "id": "NER-005",
+   "date": "2 Jul 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Up to 40 people are arrested in a \"witch-hunt\" that includes soldiers.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NER-006",
+   "date": "26 Sep 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Niger rejects key advice on LGBT rights at the UN.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "10/100 overall, 9 legal, 12 public opinion",
+  "Freedom in the World 2026": "27/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.97 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/niger-lgbti",
+   "title": "ILGA World Database: Niger",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2023/01/23/niger-leader-plans-to-outlaw-gay-sex-execute-married-same-sex-couples/",
+   "title": "Niger leader plans to outlaw gay sex, execute married same-sex couples",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-23",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2026/06/12/niger-adopts-anti-lgbtq-law-threatens-up-to-20-years-in-prison/",
+   "title": "Niger adopts anti-LGBTQ law, threatens up to 20 years in prison",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-12",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2026/06/15/niger-recriminalizes-homosexuality/",
+   "title": "Niger recriminalizes homosexuality",
+   "publisher": "Washington Blade",
+   "date": "2026-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/niger",
+   "title": "Equaldex: Niger",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2026/07/02/witch-hunt-in-niger-as-military-regime-rounds-up-lgbt-people/",
+   "title": "‘Witch-hunt’ in Niger as military regime rounds up LGBT people",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-07-02",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://drimble.nl/dossiers/lhbit/108105696/niger-rejects-key-rights-recommendations-at-un-review.html",
+   "title": "Niger Rejects Key Rights Recommendations at UN Review",
+   "publisher": "Drimble",
+   "date": "2026-09-26",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/niger/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/niger",
+   "title": "World Report 2026: Niger",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 11,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Niger",
+   "title": "LGBTQ rights in Niger",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

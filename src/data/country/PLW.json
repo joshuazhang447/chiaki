@@ -1,0 +1,112 @@
+{
+ "entries": 5,
+ "years": "2011 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex relations have been legal since 2014. There is no recognition or protection by gender identity.",
+ "life": "Attitudes in surveys are cautious, and the community is small and private.",
+ "events": [
+  {
+   "id": "PLW-001",
+   "date": "Oct 2011",
+   "kind": "Mixed",
+   "topic": "Wider LGBTI law",
+   "text": "After advice from other UN states, the government promises to make same-sex relations legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PLW-002",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Palau signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PLW-003",
+   "date": "Jul 2014",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code makes same-sex relations legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PLW-004",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No law exists for changing legal gender.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "PLW-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Healthcare",
+   "text": "No formal transition care exists.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "29/100 overall, 41 legal, 16 public opinion",
+  "Freedom in the World 2026": "92/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Palau",
+   "title": "LGBTQ rights in Palau",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/palau",
+   "title": "Equaldex: Palau",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/palau-lgbti",
+   "title": "ILGA World Database: Palau",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 4,
+   "url": "https://freedomhouse.org/country/palau/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

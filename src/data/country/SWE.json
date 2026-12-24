@@ -1,0 +1,382 @@
+{
+ "entries": 14,
+ "years": "1972 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Sweden passed the world's first recognition law in 1972 and compensated people it had sterilised. A new law from July 2025 allows a change from age 16 with a short medical statement. Youth care has been tightly limited since 2022.",
+ "life": "Attitudes are positive, though trans people have higher unemployment (14% in one study) and say the debate about young people has made life harder.",
+ "events": [
+  {
+   "id": "SWE-001",
+   "date": "1972",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Sweden becomes the first country to let trans people change legal gender, on condition of sterilisation.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SWE-002",
+   "date": "Jan 2013",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An appeal court rules that forced sterilisation is unconstitutional.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "SWE-003",
+   "date": "Mar 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government agrees to compensate about 800 people, a world first.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SWE-004",
+   "date": "2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Gender identity is added to hate-crime law.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SWE-005",
+   "date": "Mar 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Karolinska hospital stops giving puberty blockers and hormones to minors outside research.",
+   "weak": "reference",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SWE-006",
+   "date": "30 Nov 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Lina Axelsson Kihlblom becomes education minister and Sweden's first trans minister.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SWE-007",
+   "date": "Feb 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "National guidelines restrict youth care to exceptional cases.",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SWE-008",
+   "date": "Feb 2023",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The first national helpline for trans young people opens.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SWE-009",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A summer camp for trans children is cancelled because of threats.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SWE-010",
+   "date": "17 Apr 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes a new gender recognition law and lowers the age to 16.",
+   "who": "Government or parliament",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "SWE-011",
+   "date": "1 Jul 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new recognition law takes effect. Adults no longer need a diagnosis to change legal gender.",
+   "who": "Government or parliament",
+   "sources": [
+    12,
+    6
+   ]
+  },
+  {
+   "id": "SWE-012",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A Nordic study finds that 14% of trans people are unemployed and more than half report reduced capacity to work.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "SWE-013",
+   "date": "Feb 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Freestyle skier Elis Lundholm competes at the Winter Olympics as an openly trans athlete.",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "SWE-014",
+   "date": "20 Nov 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Eleven organisations demand equal care in all regions. The Sahlgrenska clinic accepted fewer than one in four referrals in 2025.",
+   "sources": [
+    16
+   ]
+  }
+ ],
+ "killings": {
+  "total": 3,
+  "other": 3,
+  "records": [
+   {
+    "date": "24 Nov 2016",
+    "place": "Långshyttan, Hedemora, Dalarna",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/11/24/madeleine-delbom_langshyttan-hedemora-dalarna-sweden_f20c81b8"
+   },
+   {
+    "date": "3 Dec 2019",
+    "place": "Tollarp, Kristianstad",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/12/03/emilia-lundberg_tollarp-kristianstad-sweden_0ac2bcc4"
+   },
+   {
+    "date": "24 Feb 2022",
+    "place": "Billesholm, Skåne",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2022/02/24/samuel-hoffmann_billesholm-skane-sweden_41a7ba31"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1972. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "76/100 overall, 89 legal, 64 public opinion",
+  "Freedom in the World 2026": "99/100, Free",
+  "Global Acceptance Index 2017–2020": "9.18 out of 10",
+  "Trans Rights Index 2026": "23.5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     42
+    ],
+    [
+     "support",
+     40
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     30
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     41
+    ],
+    [
+     "support",
+     42
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/sweden",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.theguardian.com/society/shortcuts/2014/sep/01/europe-terrible-trans-rights-record-denmark-new-law",
+   "title": "Europe's terrible trans rights record: will Denmark's new law spark change?",
+   "publisher": "The Guardian",
+   "date": "2014-09-01",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/sweden-lgbti",
+   "title": "ILGA World Database: Sweden",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.icj.org/wp-content/uploads/2012/12/Kammarrttens_dom_-_121219.pdf",
+   "title": "Dom i mål nr 1968-12",
+   "publisher": "International Commission of Jurists",
+   "date": "2012-12-19",
+   "archive": "https://web.archive.org/web/20230624030502/https://www.icj.org/wp-content/uploads/2012/12/Kammarrttens_dom_-_121219.pdf",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.loc.gov/item/global-legal-monitor/2013-01-11/sweden-amended-transgender-law-now-in-force/#:~:text=Among%20other%20changes%2C%20a%20compulsory%20sterilization%20requirement%20%28previously,foreign%20country%20or%20a%20resident%20there%20%28new%C2%A7%203a%29.",
+   "title": "Sweden amended transgender law now in force",
+   "publisher": "loc.gov",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://www.reuters.com/article/us-sweden-transgender-sterilisation-idUSKBN16Y1XA",
+   "title": "Us sweden transgender sterilisation idUSKBN16Y1XA",
+   "publisher": "Reuters",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/sweden",
+   "title": "Equaldex: Sweden",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Sweden",
+   "title": "LGBTQ rights in Sweden",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=136",
+   "title": "Annual Review 2022: Sweden, p. 136 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=146",
+   "title": "Annual Review 2024: Sweden, p. 146 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2024/04/22/out-in-the-world-lgbtq-news-from-europe-and-asia-21/",
+   "title": "Out in the World: LGBTQ news from Europe and Asia",
+   "publisher": "Washington Blade",
+   "date": "2024-04-22",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://tgeu.org/historic-first-step-swedish-parliament-simplifies-gender-recognition-process-but-doesnt-go-far-enough/",
+   "title": "Historic first step: Swedish Parliament simplifies gender recognition process but doesn’t go far enough",
+   "publisher": "TGEU",
+   "date": "2024-04-17",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://tgeu.org/swedish-gender-recognition-law-takes-effect-but-medical-barriers-remain/",
+   "title": "Swedish gender recognition law takes effect, but medical barriers remain",
+   "publisher": "TGEU",
+   "date": "2025-07-16",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Sweden.pdf",
+   "title": "Annual Review 2026: Sweden",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2026/02/11/nbc-repeatedly-misgenders-trans-winter-olympic-skier-elis-lundholm/",
+   "title": "NBC repeatedly misgenders trans Winter Olympic skier Elis Lundholm",
+   "publisher": "PinkNews",
+   "date": "2026-02-11",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2026/02/12/winter-olympics-elis-lundholm-trans-nbc/",
+   "title": "NBC deletes Winter Olympics footage after misgendering trans skier",
+   "publisher": "PinkNews",
+   "date": "2026-02-12",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.qx.se/samhalle/15426756/elva-organisationer-kraver-jamlik-konsbekraftande-vard-i-hela-sverige/",
+   "title": "Eleven organizations demand equal gender-affirming care throughout Sweden",
+   "publisher": "qx.se",
+   "date": "2026-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/sweden/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

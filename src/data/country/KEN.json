@@ -1,0 +1,365 @@
+{
+ "entries": 15,
+ "years": "2008 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Kenya's High Court has become the most active defender of trans rights in East Africa. In August 2025 it told the state to draft a trans rights law, and in May 2026 it ruled that requests to change gender markers must be considered. Sex between men is still punished with up to 14 years in prison, and some lawmakers want stricter use of the law.",
+ "life": "Nairobi has strong trans organisations and visible leaders. Evictions, extortion and mob attacks continue, and refugees in Kakuma camp are in special danger.",
+ "events": [
+  {
+   "id": "KEN-001",
+   "date": "Dec 2008",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Transgender Education and Advocacy is founded.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "KEN-002",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Three court judgments recognise rights of trans and intersex people.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KEN-003",
+   "date": "6 Oct 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch documents at least six mob attacks on LGBT people and health workers on the Kenyan coast since 2008.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "KEN-004",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Court of Appeal lets a trans woman remove the gender mark from her school certificate.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "KEN-005",
+   "date": "14 Oct 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court tells prosecutors to use a trans woman's chosen name.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "KEN-006",
+   "date": "30 Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Erica Chandra is found murdered beside a road in Nairobi.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KEN-007",
+   "date": "Apr 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Non-binary lesbian Sheila Lumumba is murdered. Protests follow in Kenya and abroad.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "KEN-008",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Two trans women are put on trial for \"indecent practice between males\".",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "KEN-009",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Member of parliament Peter Kaluma presents a \"family protection\" bill with long prison terms for LGBTQ people.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "KEN-010",
+   "date": "20 Aug 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Eldoret High Court finds that Shieys Chepkosgei was mistreated in custody and orders a trans rights law.",
+   "who": "Court",
+   "sources": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "KEN-011",
+   "date": "19 Jan 2026",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Queer refugees see new hope in a change of refugee policy.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "KEN-012",
+   "date": "20 May 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court rules for Audrey Mbugua and others: the state may not refuse gender marker requests automatically.",
+   "who": "Court",
+   "sources": [
+    13,
+    14,
+    1
+   ]
+  },
+  {
+   "id": "KEN-013",
+   "date": "26 Jun 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A Kenyan trans advocate is named Defender of the Month.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "KEN-014",
+   "date": "21 Oct 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A House committee pushes for stricter use of the ban on gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "KEN-015",
+   "date": "9 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBT refugees from Ethiopia report violence in Kenyan camps.",
+   "who": "Not stated",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "30 Aug 2021",
+    "place": "Nairobi",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/30/erica-kitula-chandra_nairobi-kenya_e055fd26"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Intersex only",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "28/100 overall, 38 legal, 19 public opinion",
+  "Freedom in the World 2026": "49/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.62 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Kenya",
+   "title": "LGBTQ rights in Kenya",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/world-report/2016/country-chapters/kenya",
+   "title": "World Report 2016: Kenya",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2016",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.mambaonline.com/2015/10/06/kenya-mob-attacks-lgbt-people-highlighted/",
+   "title": "Kenya mob attacks on LGBT people highlighted",
+   "publisher": "MambaOnline",
+   "date": "2015-10-06",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/kenya-lgbti",
+   "title": "ILGA World Database: Kenya",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2020/10/14/kenya-prosecutor-must-use-trans-womans-chosen-name/",
+   "title": "Kenya: Prosecutor must use trans woman’s chosen name",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-10-14",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://tdor.translivesmatter.info/reports/2021/08/30/erica-kitula-chandra_nairobi-kenya_e055fd26",
+   "title": "Memorial record: Nairobi, 2021-08-30",
+   "publisher": "Remembering Our Dead",
+   "date": "2021-08-30",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2022/05/10/kenyans-demand-justice-for-murders-of-lgbtq-community-members/",
+   "title": "Kenyans demand justice for murders of LGBTQ+ community members",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-05-10",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.gov.uk/government/publications/kenya-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-and-expression-kenya-february-2025-accessible",
+   "title": "Country note on gender identity: Kenya, paragraph 11.2.3",
+   "publisher": "UK Home Office",
+   "date": "February 2025",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.mambaonline.com/2025/08/21/kenya-court-orders-transgender-rights-bill-after-historic-ruling/",
+   "title": "Kenya: Court Orders Transgender Rights Bill After Historic Ruling",
+   "publisher": "MambaOnline",
+   "date": "2025-08-21",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2025/08/26/kenyan-court-orders-trans-rights-bill-in-landmark-legal-ruling/",
+   "title": "Kenyan court orders trans rights bill in landmark legal ruling",
+   "publisher": "PinkNews",
+   "date": "2025-08-26",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/kenya",
+   "title": "World Report 2026: Kenya",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2026/01/19/kenya-refugees/",
+   "title": "‘I’ve been waiting 10 years’: Queer refugees’ new hope for dignity in Kenya",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-19",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.mambaonline.com/2026/05/20/landmark-ruling-boosts-transgender-rights-in-kenya/",
+   "title": "Landmark Ruling Boosts Transgender Rights in Kenya",
+   "publisher": "MambaOnline",
+   "date": "2026-05-20",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.washingtonblade.com/2026/05/26/kenyan-high-court-issues-landmark-transgender-rights-ruling/",
+   "title": "Kenyan High Court issues landmark transgender rights ruling",
+   "publisher": "Washington Blade",
+   "date": "2026-05-26",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2026/06/26/kenya-defender-of-the-month/",
+   "title": "Kenyan trans advocate named ‘Defender of the Month’ by Fatteh magazine",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.standardmedia.co.ke/national/article/2001560559/house-committee-reignites-gay-rights-storm-push-for-strict-enforcement-of-penal-code",
+   "title": "House committee reignites gay rights storm, push for strict enforcement of Penal Code",
+   "publisher": "Standard Digital",
+   "date": "2026-10-21",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2026/11/09/fleeing-conflict-in-ethiopia-lgbt-refugees-find-violence-in-kenya-and-s-sudan/",
+   "title": "Fleeing conflict in Ethiopia, LGBT refugees find violence in Kenya and S. Sudan",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-09",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.equaldex.com/region/kenya",
+   "title": "Equaldex: Kenya",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/kenya/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "A",
+     9
+    ],
+    [
+     "C",
+     5
+    ]
+   ],
+   "text": "May 2026 ruling opens case-by-case marker changes; constitutional protection confirmed in two High Court rulings."
+  }
+ ]
+}

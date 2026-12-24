@@ -1,0 +1,285 @@
+{
+ "entries": 12,
+ "years": "2009 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2015 Civil Code recognises a right to change gender after surgery, but the law needed to make it work has been drafted since 2017 and is still not passed. The health ministry said in 2022 that being trans is not an illness and cannot be \"treated\".",
+ "life": "Attitudes have improved fast in the cities. School bullying and unsafe self-medication remain serious.",
+ "events": [
+  {
+   "id": "VNM-001",
+   "date": "2009",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Pham Le Quynh Tram becomes the first trans woman to be recognised. Officials later cancel the decision.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "VNM-002",
+   "date": "24 Nov 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The National Assembly passes a Civil Code that recognises a right to legal gender change.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "VNM-003",
+   "date": "1 Jan 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Civil Code takes effect, pending a detailed law.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "VNM-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study finds high levels of violence, forced sex and suicide attempts among trans people.",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "VNM-005",
+   "date": "1 Jan 2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new law lets trans prisoners be held apart from other prisoners.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "VNM-006",
+   "date": "12 Feb 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Human Rights Watch reports that LGBT pupils face false information and bullying at school.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "VNM-007",
+   "date": "3 Aug 2022",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The health ministry tells hospitals that being gay or trans is not a disease and bans attempts to change it.",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "VNM-008",
+   "date": "10 Apr 2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A Gender Affirmation Law is proposed in the National Assembly. It remains pending.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    9
+   ]
+  },
+  {
+   "id": "VNM-009",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Some trans women are refused promotion, paid less or made to wear men's uniforms at work.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "VNM-010",
+   "date": "1 Jul 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new ID law lets people who have transitioned update their card.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "VNM-011",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Officials stop several LGBT events after a change of party leaders.",
+   "who": "Government or officials",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "VNM-012",
+   "date": "20 Apr 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Aid cuts reduce HIV services used by trans women.",
+   "weak": "headline",
+   "sources": [
+    12
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "other": 1,
+  "records": [
+   {
+    "date": "15 Jul 2002",
+    "place": "Vinh, Nghệ An",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2002/07/15/phuong-anh-nguyen-bui-linh_vinh-ngh-an-vietnam_d011af17"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "52/100 overall, 51 legal, 53 public opinion",
+  "Freedom in the World 2026": "20/100, Not Free",
+  "Global Acceptance Index 2017–2020": "4.99 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.advocate.com/politics/transgender/2012/09/09/first-transgender-legally-recognized-vietnam",
+   "title": "First Transgender Legally Recognized in Vietnam",
+   "publisher": "The Advocate",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://english.vietnamnet.vn/fms/special-reports/43702/the-first-trans-gender-legally-recognized-in-vietnam.html",
+   "title": "\"The first trans-gender legally recognized in Vietnam\", VietNamNet, 3 September 2012",
+   "publisher": "english.vietnamnet.vn",
+   "archive": "https://web.archive.org/web/20190610143216/https://english.vietnamnet.vn/fms/special-reports/43702/the-first-trans-gender-legally-recognized-in-vietnam.html",
+   "test": "gone"
+  },
+  {
+   "n": 3,
+   "url": "https://www.reuters.com/article/vietnam-policy-transgender-idUSL3N13J2YW20151124",
+   "title": "Vietnam recognises transgender people, allows sex change on legal documents",
+   "publisher": "Reuters",
+   "date": "2015-11-24",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "http://laodong.com.vn/xa-hoi/viet-nam-chinh-thuc-cho-phep-chuyen-doi-gioi-tinh-399913.bld",
+   "title": "Viet nam chinh thuc cho phep chuyen doi gioi tinh 399913",
+   "publisher": "laodong.com.vn",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/vietnam",
+   "title": "Equaldex: Vietnam",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Vietnam",
+   "title": "LGBTQ rights in Vietnam",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/vietnam/",
+   "title": "2020 Country Report on Human Rights Practices: Vietnam",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/news/2020/02/12/vietnam-lgbt-youth-unprotected",
+   "title": "Vietnam: LGBT Youth Unprotected",
+   "publisher": "Human Rights Watch",
+   "date": "2020-02-12",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.undp.org/sites/g/files/zskgke326/files/2024-01/international-experiences-on-personal-and-property-rights-of-transgender-persons_2023.pdf",
+   "title": "International experiences on personal and property rights of transgender persons 2023",
+   "publisher": "undp.org",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/vietnam/",
+   "title": "2023 Country Report on Human Rights Practices: Vietnam",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2026/01/03/2025-lgbtq-rights-update-many-bright-spots-in-asia-amid-the-gloom/",
+   "title": "2025 LGBTQ rights update: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://vietnamnews.vn/society/1779770/the-hidden-cost-of-connection-for-hiv-vulnerable-communities.html",
+   "title": "The hidden cost of connection for HIV vulnerable communities",
+   "publisher": "Viet Nam News",
+   "date": "2026-04-20",
+   "test": "blocked"
+  },
+  {
+   "n": 13,
+   "url": "https://database.ilga.org/vietnam-lgbti",
+   "title": "ILGA World Database: Vietnam",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/vietnam/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 15,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/vietnam",
+   "title": "World Report 2026: Vietnam",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "line": 50
+}

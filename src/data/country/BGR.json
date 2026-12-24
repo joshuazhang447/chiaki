@@ -1,0 +1,409 @@
+{
+ "entries": 18,
+ "years": "2015 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (2), government or officials (1), one or two people (1).",
+ "note": "",
+ "few": "",
+ "law": "A 2023 ruling had ended legal recognition. In July 2026, following the EU's top court, the Supreme Court of Cassation reversed course and ordered recognition for four trans people. No procedure exists yet, and a 2024 law still bans \"LGBT propaganda\" in schools.",
+ "life": "Far-right attacks and hostile media are common. Activists see the ruling as their biggest win in decades.",
+ "events": [
+  {
+   "id": "BGR-001",
+   "date": "2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Discrimination law is extended to people who have changed sex.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BGR-002",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Sofia court refuses gender recognition to a trans person who has not had surgery. A higher court later reverses this.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BGR-003",
+   "date": "27 Jul 2018",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court rejects the Istanbul Convention and says sex is only biological.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BGR-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The US State Department records that trans people are often refused health services.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "BGR-005",
+   "date": "15 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hundreds of extremists throw eggs, stones and smoke bombs at the first Pride march in Burgas.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGR-006",
+   "date": "30 Oct 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Presidential candidate Boyan Rasate and ten others storm the LGBTI centre in Sofia. A staff member is hit in the face.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGR-007",
+   "date": "Oct 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that the word \"sex\" in the constitution means only biological sex.",
+   "who": "Court",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "BGR-008",
+   "date": "20 Feb 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court of Cassation bans changes of legal sex.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BGR-009",
+   "date": "13 Nov 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Trans woman Gabriela Bankova starts a hunger strike in front of the courts in Sofia after a judge refuses her gender recognition.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BGR-010",
+   "date": "Jul 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights says again, in the case Y.T., that Bulgaria must create a clear way to gender recognition.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BGR-011",
+   "date": "7 Aug 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Parliament bans \"propaganda\" of non-traditional orientation or gender identity in schools. The law takes effect on 15 August.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "BGR-012",
+   "date": "Nov 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A survey finds that two out of three LGBTI pupils were insulted at school in the past year.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BGR-013",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man with a machete attacks a trans woman in central Sofia.",
+   "who": "One or two people",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BGR-014",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "False claims about quotas for trans farm workers spread online.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BGR-015",
+   "date": "22 May 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "European groups join a case about Bulgaria's ban on recognition.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "BGR-016",
+   "date": "9 Sep 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An EU court adviser backs trans people's right to recognition in the Shipova case.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "BGR-017",
+   "date": "12 Mar 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The EU's top court rules that states must let citizens have documents in their lived gender for free movement.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "BGR-018",
+   "date": "23 Jul 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court rules for four trans applicants and says the country must create a procedure.",
+   "who": "Court",
+   "sources": [
+    16,
+    17,
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "44/100 overall, 62 legal, 27 public opinion",
+  "Freedom in the World 2026": "74/100, Free",
+  "Global Acceptance Index 2017–2020": "4.19 out of 10",
+  "Trans Rights Index 2026": "6 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     23
+    ],
+    [
+     "rare",
+     40
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/bulgaria",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93361",
+   "title": "Закон за изменение и допълнение на Закона за защита от дискриминация – Указ №49",
+   "publisher": "State Gazette",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=56",
+   "title": "Annual Review 2015: Bulgaria, p. 56 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Bulgaria",
+   "title": "LGBTQ rights in Bulgaria",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/bulgaria/",
+   "title": "2018 Country Report on Human Rights Practices: Bulgaria",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=41",
+   "title": "Annual Review 2022: Bulgaria, p. 41 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=42",
+   "title": "Annual Review 2022: Bulgaria, p. 42 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/bulgaria/",
+   "title": "2022 Country Report on Human Rights Practices: Bulgaria",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/bulgaria/",
+   "title": "2023 Country Report on Human Rights Practices: Bulgaria",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=46",
+   "title": "Annual Review 2025: Bulgaria, p. 46 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.equaldex.com/region/bulgaria",
+   "title": "Equaldex: Bulgaria",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=45",
+   "title": "Annual Review 2025: Bulgaria, p. 45 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Bulgaria.pdf",
+   "title": "Annual Review 2026: Bulgaria",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://tgeu.org/joint-statement-legal-gender-recognition-bulgaria/",
+   "title": "Joint Statement: European Court of Justice to rule on landmark case regarding ban on legal gender recognition in Bulgaria",
+   "publisher": "TGEU",
+   "date": "2025-05-22",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://tgeu.org/landmark-opinion-top-eu-lawyer-backs-trans-peoples-right-to-legal-gender-recognition-across-the-eu/",
+   "title": "Landmark opinion: Top EU lawyer backs trans people’s right to legal gender recognition across the EU",
+   "publisher": "TGEU",
+   "date": "2025-09-09",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2026/03/13/eu-countries-trans-rights/",
+   "title": "EU court orders states to recognise trans citizens’ gender in landmark ruling",
+   "publisher": "PinkNews",
+   "date": "2026-03-13",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tgeu.org/joint-statement-bulgarias-supreme-court-opens-the-door-to-legal-gender-recognition/",
+   "title": "Joint statement: Bulgaria’s Supreme Court opens the door to legal gender recognition, ending years of judicial deadlock",
+   "publisher": "TGEU",
+   "date": "2026-08-31",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2026/09/02/top-bulgarian-court-rules-government-must-legally-recognize-trans-people/",
+   "title": "Top Bulgarian court rules government must legally recognize trans people",
+   "publisher": "Washington Blade",
+   "date": "2026-09-02",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/bulgaria-lgbti",
+   "title": "ILGA World Database: Bulgaria",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/bulgaria/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 14,
+   "to": 12,
+   "text": "attacks on Pride, on the LGBTI centre and with a machete on a trans woman."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     5
+    ]
+   ],
+   "text": "Anti-discrimination law covers \"change of sex\" only."
+  }
+ ]
+}

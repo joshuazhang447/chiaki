@@ -1,0 +1,92 @@
+---
+import { SCORES } from '../data/levels.ts';
+import { url } from '../data/url.ts';
+import Icon from './Icon.astro';
+---
+
+<div
+  id="map"
+  class="wait"
+  tabindex="0"
+  role="application"
+  aria-label="Map of the world. Drag or use the arrow keys to move, plus and minus to zoom, Enter to choose the country in the middle. You can also search for a country above."
+>
+  <div class="names" id="names3" aria-hidden="true"></div>
+  <div class="names" id="names2" aria-hidden="true"></div>
+  <div class="switches">
+    <div class="strip" id="kind" role="radiogroup" aria-label="Kind of map">
+      <label>
+        <input type="radio" name="kind" value="3d" />
+        3D map
+      </label>
+      <label>
+        <input type="radio" name="kind" value="flat" />
+        Flat map
+      </label>
+    </div>
+    <div class="strip" id="score" role="radiogroup" aria-label="Score on the flat map">
+      {Object.entries(SCORES).map(([value, { name }]) => (
+        <label>
+          <input type="radio" name="score" value={value} />
+          {name}
+        </label>
+      ))}
+    </div>
+  </div>
+  <div class="zoom">
+    <button type="button" id="in" aria-label="Zoom in">
+      <Icon name="plus" />
+    </button>
+    <button type="button" id="out" aria-label="Zoom out">
+      <Icon name="minus" />
+    </button>
+  </div>
+  <section id="place" aria-live="polite" hidden>
+    <div class="what">
+      <img class="flag" alt="" hidden />
+      <h2>
+        <span data-name></span>
+        <span data-zh lang="zh-Hant"></span>
+      </h2>
+      <button type="button" id="gone" aria-label="Close">
+        <Icon name="close" />
+      </button>
+    </div>
+    <div class="mark">
+      <p>
+        <span data-level></span>
+        <small data-note></small>
+      </p>
+      <b data-overall></b>
+    </div>
+    <dl class="parts">
+      <div data-part="law">
+        <dt>{SCORES.law.name}</dt>
+        <dd></dd>
+      </div>
+      <div data-part="life">
+        <dt>{SCORES.life.name}</dt>
+        <dd></dd>
+      </div>
+    </dl>
+    <a class="btn" id="open" href={url('/en/')} hidden>
+      <span>Open the page</span>
+      <span class="tip">
+        <Icon name="arrow" />
+      </span>
+    </a>
+    <p class="soon">This country’s page is not ready yet</p>
+  </section>
+</div>
+
+<noscript>
+  <style>
+    #map {
+      display: none !important;
+    }
+  </style>
+</noscript>
+
+<script>
+  import '../scripts/map/index.js';
+</script>

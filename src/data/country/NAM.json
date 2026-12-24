@@ -1,0 +1,359 @@
+{
+ "entries": 15,
+ "years": "1974 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), one or two people (1), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "The High Court ended the ban on gay sex in June 2024. People who have had surgery can change documents under an old South African law. Parliament reacted to court wins with a law against same-sex marriage and there is no discrimination cover.",
+ "life": "Trans leaders are visible but not safe. The killers of Sexy Fredricks were jailed in December 2026, and the judge spoke of hate.",
+ "events": [
+  {
+   "id": "NAM-001",
+   "date": "1974",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A law that still applies allows a new sex entry after surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "NAM-002",
+   "date": "30 Aug 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Reporting describes progress on documents for trans Namibians.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NAM-003",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Namibian police officers beat a trans woman. She later sues the Ministry of Safety and Security and wins damages.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "NAM-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Reports describe harassment and assaults of trans people.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "NAM-005",
+   "date": "12 Nov 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A trans woman wins a case against police who beat her.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NAM-006",
+   "date": "Dec 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A security guard attacks a trans comedian and demands that she present herself as a man.",
+   "who": "One or two people",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "NAM-007",
+   "date": "May 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court recognises foreign same-sex marriages for immigration.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NAM-008",
+   "date": "4 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Stay-C Lapworth is brutally attacked, and two men are charged.",
+   "who": "Group or mob",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "NAM-009",
+   "date": "29 Feb 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Queen Uwuseb, 35, is found dead in a Windhoek riverbed. Police arrest a man.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NAM-010",
+   "date": "21 Jun 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court ends the ban on gay sex.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    10,
+    2
+   ]
+  },
+  {
+   "id": "NAM-011",
+   "date": "20 Dec 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Performer Deyonce changes how people see trans women.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "NAM-012",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Parliament passes a law against recognition of same-sex marriage.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "NAM-013",
+   "date": "20 Mar 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Trans people say visibility brings attention without safety.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NAM-014",
+   "date": "17 Oct 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The community mourns trans leader Jholerina Timbo.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "NAM-015",
+   "date": "Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Two men go to prison for the murder of trans woman Sexy Fredricks.",
+   "who": "Court",
+   "sources": [
+    14,
+    15
+   ]
+  }
+ ],
+ "killings": {
+  "total": 4,
+  "records": [
+   {
+    "date": "18 Feb 2005",
+    "place": "Okahandja, Otjozondjupa",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2005/02/18/karlien-carstens-kallie_okahandja-otjozondjupa-namibia_3a6317a7"
+   },
+   {
+    "date": "6 May 2005",
+    "place": "Luederitz, ǁKaras Region",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2005/05/06/noleen-jansen_luederitz-karas-region-namibia_cca8fbec"
+   },
+   {
+    "date": "29 Feb 2024",
+    "place": "Windhoek, Khomas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/29/queen-uwuseb_windhoek-khomas-namibia_a7bd5202"
+   },
+   {
+    "date": "2 May 2024",
+    "place": "Windhoek, Khomas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/05/02/charmy-fredricks_windhoek-khomas-namibia_cb504df1"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1974. Self-declaration: no. Surgery: required. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "42/100 overall, 51 legal, 33 public opinion",
+  "Freedom in the World 2026": "73/100, Free",
+  "Global Acceptance Index 2017–2020": "4.93 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/namibia-lgbti",
+   "title": "ILGA World Database: Namibia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/namibia",
+   "title": "Equaldex: Namibia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2016/08/30/good-news-from-malaysia-namibia-ukraine/",
+   "title": "Good news from Malaysia, Namibia, Ukraine",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-08-30",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/namibia/",
+   "title": "2022 Country Report on Human Rights Practices: Namibia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/namibia/",
+   "title": "2018 Country Report on Human Rights Practices: Namibia",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.mambaonline.com/2021/11/12/namibia-transgender-woman-wins-police-abuse-case/",
+   "title": "Namibia | Transgender woman wins police abuse case",
+   "publisher": "MambaOnline",
+   "date": "2021-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.washingtonblade.com/2024/01/16/transgender-woman-brutally-attacked-in-namibia/",
+   "title": "Transgender woman brutally attacked in Namibia",
+   "publisher": "Washington Blade",
+   "date": "2024-01-16",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://tdor.translivesmatter.info/reports/2024/02/29/queen-uwuseb_windhoek-khomas-namibia_a7bd5202",
+   "title": "Memorial record: Windhoek, Khomas, 2024-02-29",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-02-29",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Namibia",
+   "title": "LGBTQ rights in Namibia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.mambaonline.com/2024/12/20/a-stage-for-change-drag-night-namibias-deyonce-is-redefining-trans-visibility/",
+   "title": "A Stage for Change: Drag Night Namibia’s Deyonce is Redefining Trans Visibility",
+   "publisher": "MambaOnline",
+   "date": "2024-12-20",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.mambaonline.com/2025/03/20/seen-but-not-safe-the-double-edged-sword-of-trans-visibility-in-namibia/",
+   "title": "Seen but Not Safe: The Double-Edged Sword of Trans Visibility in Namibia",
+   "publisher": "MambaOnline",
+   "date": "2025-03-20",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.mambaonline.com/2025/10/17/jholerina-brinnette-timbo-beloved-namibian-trans-leader-remembered/",
+   "title": "Jholerina Brinnette Timbo: Beloved Namibian Trans Leader Remembered",
+   "publisher": "MambaOnline",
+   "date": "2025-10-17",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.mambaonline.com/2026/12/12/namibia-two-men-jailed-for-brutal-murder-of-trans-woman-sexy-fredricks/",
+   "title": "Namibia: Two Men Jailed for Brutal Murder of Trans Woman Sexy Fredricks",
+   "publisher": "MambaOnline",
+   "date": "2026-12-12",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.namibian.com.na/killers-jailed-for-hate-crime-at-otjomuise/",
+   "title": "Killers jailed for 'hate crime' at Otjomuise",
+   "publisher": "The Namibian",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/namibia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 15,
+   "to": 14,
+   "text": "police beat a trans woman, a court found."
+  },
+  {
+   "part": 7,
+   "from": 11,
+   "to": 9,
+   "text": "2 recorded killings since 2016 in a population of about 2.9 million."
+  }
+ ]
+}

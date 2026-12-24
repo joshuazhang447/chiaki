@@ -1,0 +1,169 @@
+{
+ "entries": 5,
+ "years": "1873 to 2022",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Criminalisation ended with a court ruling in August 2022. There is no procedure for legal gender recognition and care is very restricted.",
+ "life": "Trans-specific information is very limited.",
+ "events": [
+  {
+   "id": "KNA-001",
+   "date": "10 Apr 1873",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A colonial law criminalises sex between men.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "KNA-002",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The country is included in a regional legal campaign.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KNA-003",
+   "date": "29 Aug 2022",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Eastern Caribbean Supreme Court rules that private same-sex intimacy is legal.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "KNA-004",
+   "date": "12 Dec 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A regional alliance says colonial laws undermined the dignity of trans people too.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "KNA-005",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "People on the islands report that police harass trans people. One officer is accused of assault.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "34/100 overall, 52 legal, 15 public opinion",
+  "Freedom in the World 2026": "89/100, Free",
+  "Global Acceptance Index 2017–2020": "3.71 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/saint-kitts-and-nevis",
+   "title": "Equaldex: Saint Kitts and Nevis",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2019/11/01/lawsuits-target-5-caribbean-nations-anti-gay-laws/",
+   "title": "Lawsuits target 5 Caribbean nations’ anti-gay laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-11-01",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.nationnews.com/2022/08/29/eastern-caribbean-court-strikes-anti-buggery-law/",
+   "title": "Eastern caribbean court strikes anti buggery law",
+   "publisher": "nationnews.com",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://mannschaft.com/st-kitts-und-nevis-gericht-kippt-verbot-von-schwulem-sex/",
+   "title": "Saint Kitts and Nevis: Court overturns gay sex ban",
+   "publisher": "Mannschaft Magazin",
+   "date": "2022-09-01",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.searchlight.vc/press-release/2022/12/12/regional-lgbtq-group-dignity-freedom-justice/",
+   "title": "REGIONAL: LGBTQ+ group calls dignity, freedom and justice for all",
+   "publisher": "Searchlight",
+   "date": "2022-12-12",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/saint-kitts-and-nevis/",
+   "title": "2022 Country Report on Human Rights Practices: Saint Kitts and Nevis",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/saint-kitts-and-nevis-lgbti",
+   "title": "ILGA World Database: Saint Kitts and Nevis",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/st-kitts-and-nevis/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Kitts_and_Nevis",
+   "title": "LGBTQ rights in Saint Kitts and Nevis",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 15,
+   "to": 13,
+   "text": "reports of police harassment of trans people in 2022."
+  },
+  {
+   "part": 7,
+   "from": 14,
+   "to": 12,
+   "text": "observers report physical and verbal abuse of trans people, and a police officer accused of assault."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     3
+    ]
+   ],
+   "text": "Cover comes from domestic-violence law only."
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "entries": 18,
+ "years": "1990 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "A law signed in April 2026 punishes \"propaganda\" of gender transition next to paedophilia. TGEU reports that legal recognition has stopped. Earlier rules had allowed changes, though 80% of requests were refused in 2023.",
+ "life": "Activists have been jailed or forced abroad. Security services use outing and humiliating \"confession\" videos.",
+ "events": [
+  {
+   "id": "BLR-001",
+   "date": "1990s",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "A state commission starts to handle requests for gender change.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BLR-002",
+   "date": "11 Dec 2010",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Resolution 163 sets out a medical route to new documents.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BLR-003",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Trans men receive military papers that say they have \"a severe mental illness\".",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BLR-004",
+   "date": "26 Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans man Yauheni Velko is detained at a protest in Minsk and suffers sexual and verbal abuse for two days.",
+   "who": "Police or state forces",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "BLR-005",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is assaulted in Minsk because of a rainbow flag and a Ukrainian flag on her backpack.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BLR-006",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A police officer threatens a trans applicant at a meeting of the state recognition commission.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BLR-007",
+   "date": "16 Oct 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A trans man is forced to give up the name and gender marker that he received a year before.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BLR-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The state commission rejects about 80% of applications.",
+   "weak": "reference",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BLR-009",
+   "date": "Apr 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The culture ministry classes trans identity and homosexuality with pornography.",
+   "who": "Government or officials",
+   "sources": [
+    9,
+    1
+   ]
+  },
+  {
+   "id": "BLR-010",
+   "date": "Apr 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police assault trans activist Yulia, who then flees the country.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BLR-011",
+   "date": "Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least eight trans people are detained in a new wave of arrests. Security forces beat trans woman Evgeniya in her flat.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BLR-012",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A pro-government party leader says transition can be discussed \"only at a garbage dump\".",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BLR-013",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The health ministry changes the rules and members of the Gender Transition Commission.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BLR-014",
+   "date": "Oct 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police put pressure on the parents of a trans man who fled to France.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BLR-015",
+   "date": "Dec 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The commission approves 16 of about 36 applications in one meeting.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BLR-016",
+   "date": "15 Apr 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Lukashenko signs a law against \"propaganda\" of homosexuality and gender transition.",
+   "who": "Government or parliament",
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "BLR-017",
+   "date": "12 May 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "TGEU says recognition has been halted and compulsory medical rules restored.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "BLR-018",
+   "date": "19 Jun 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The \"propaganda\" law takes effect with fines and detention.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2010. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Fine as punishment",
+  "Same-sex relations": "Legal",
+  "Equality Index": "26/100 overall, 36 legal, 16 public opinion",
+  "Freedom in the World 2026": "7/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.38 out of 10",
+  "Trans Rights Index 2026": "5 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Belarus",
+   "title": "LGBTQ rights in Belarus",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/belarus-lgbti",
+   "title": "ILGA World Database: Belarus",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/belarus/",
+   "title": "2019 Country Report on Human Rights Practices: Belarus",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=31",
+   "title": "Annual Review 2021: Belarus, p. 31 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/belarus/",
+   "title": "2020 Country Report on Human Rights Practices: Belarus",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=38",
+   "title": "Annual Review 2024: Belarus, p. 38 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=40",
+   "title": "Annual Review 2024: Belarus, p. 40 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.equaldex.com/region/belarus",
+   "title": "Equaldex: Belarus",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/belarus",
+   "title": "World Report 2026: Belarus",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=39",
+   "title": "Annual Review 2025: Belarus, p. 39 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Belarus.pdf",
+   "title": "Annual Review 2026: Belarus",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://tgeu.org/belarus-intensifies-criminalisation-of-lgbti-people-under-its-new-propaganda-law/",
+   "title": "Belarus intensifies criminalisation of LGBTI people under its new “propaganda” law",
+   "publisher": "TGEU",
+   "date": "2026-04-16",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2026/04/03/belarus-lgbtq-law-2026/",
+   "title": "Belarus parliament approves new law targeting ‘LGBTQ+ expression’",
+   "publisher": "PinkNews",
+   "date": "2026-04-03",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://tgeu.org/trans-rights-index-map-2026/",
+   "title": "Trans Rights Index & Map 2026: Movements and courts hold the line despite political threats and inaction",
+   "publisher": "TGEU",
+   "date": "2026-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/belarus/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 11,
+   "to": 8,
+   "text": "detained trans people report beatings and sexual abuse."
+  },
+  {
+   "hand": [
+    [
+     "A",
+     3
+    ]
+   ],
+   "text": "TGEU reports recognition halted and medical requirements restored."
+  }
+ ]
+}

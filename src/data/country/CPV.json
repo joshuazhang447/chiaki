@@ -1,0 +1,167 @@
+{
+ "entries": 7,
+ "years": "1998 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Cape Verde is one of the most open countries in Africa. Gay sex has been legal since 2004, hate crime law covers gender identity and work law covers sexual orientation. Legal gender change is still not possible.",
+ "life": "Trans women have been part of carnival and neighbourhood life in Mindelo since the 1990s. Job discrimination remains.",
+ "events": [
+  {
+   "id": "CPV-001",
+   "date": "1998",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Tchinda Andrade comes out in a local newspaper and becomes a symbol of the community.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CPV-002",
+   "date": "2004",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code makes same-sex relations legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CPV-003",
+   "date": "Jun 2013",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Mindelo holds the first Pride march.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CPV-004",
+   "date": "6 Jul 2015",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The film \"Tchindas\" shows the trans community of São Vicente to the world.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "CPV-005",
+   "date": "19 Apr 2023",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "LGBTI groups meet the minister for social inclusion.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CPV-006",
+   "date": "30 Jan 2025",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "A study tells the government to update laws on gender identity.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CPV-007",
+   "date": "17 Jul 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Reporting calls Cape Verde an exception in the region.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "68/100 overall, 56 legal, 80 public opinion",
+  "Freedom in the World 2026": "92/100, Free",
+  "Global Acceptance Index 2017–2020": "6.78 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Cape_Verde",
+   "title": "LGBTQ rights in Cape Verde",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2015/07/06/on-film-the-true-story-of-trans-africans-who-are-honored/",
+   "title": "On film, the true story of trans Africans who are honored",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-07-06",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/07/17/cameroonians-will-see-upbeat-african-trans-film/",
+   "title": "Cameroonians will see upbeat African trans film",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-07-17",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.rtc.cv/noticia/noticia-details/comunidade-lgbti-e-uma-das-organizacoes-a-estar-presente-no-encontro-hoje-com-o-ministro-da-familia-e-inclusao-social-7659#!",
+   "title": "LGBTI Community is one of the organizations to be present at the meeting, today, with the Minister of Family and Social Inclusion",
+   "publisher": "rtc.cv",
+   "date": "2023-04-19",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.balai.cv/noticias/estudo-recomenda-atualizacao-de-leis-sobre-genero-e-orientacao-sexual-em-cabo-verde/",
+   "title": "Study recommends updating laws on gender and sexual orientation in Cape Verde",
+   "publisher": "Balai Cabo Verde",
+   "date": "2025-01-30",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2026/07/17/cabo-verde-africa-lgbtq-tolerance/",
+   "title": "Cabo Verde, Africa’s outlier in LGBTQ freedom",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-07-17",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/cape-verde-lgbti",
+   "title": "ILGA World Database: Cape Verde",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://www.equaldex.com/region/cape-verde",
+   "title": "Equaldex: Cape Verde",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/cabo-verde/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

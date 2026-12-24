@@ -1,0 +1,197 @@
+{
+ "entries": 8,
+ "years": "1983 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The penal code allows death by stoning for sex between men, although no execution has taken place since 1987. \"Indecency\" laws are used against people for their dress. There is no recognition.",
+ "life": "People hide. Refugees from Senegal used to find some protection here and now face arrest.",
+ "events": [
+  {
+   "id": "MRT-001",
+   "date": "1983",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code sets the death penalty for sex between Muslim men.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "MRT-002",
+   "date": "Jan 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest ten people after a video of a birthday party is called a gay wedding. The police chief says that they were \"imitating women\". A court sends eight men to prison for two years.",
+   "who": "Police or state forces",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "MRT-003",
+   "date": "21 Oct 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A video shows road safety police stripping a trans woman and mocking her body. No investigation is known.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MRT-004",
+   "date": "2021",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The government confirms that executions are suspended.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "MRT-005",
+   "date": "Sep 2022",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The government lets foreign officials interview more than 100 mostly LGBTQI refugees from Senegal for resettlement.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MRT-006",
+   "date": "26 Sep 2023",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "A West African meeting plans work for LGBT French-speakers.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MRT-007",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two people who were arrested over a so-called \"gay wedding\" in 2020 report constant police violence.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MRT-008",
+   "date": "16 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A report says that almost all LGBT people hide.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "10/100 overall, 4 legal, 16 public opinion",
+  "Freedom in the World 2026": "38/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "1.77 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/mauritania-lgbti",
+   "title": "ILGA World Database: Mauritania",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/mauritania",
+   "title": "Equaldex: Mauritania",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Mauritania",
+   "title": "LGBTQ rights in Mauritania",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2020/02/07/mauritania-prison-terms-men-celebrating-birthday",
+   "title": "Mauritania prison terms men celebrating birthday",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/mauritania/",
+   "title": "2021 Country Report on Human Rights Practices: Mauritania",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2026/01/16/spotlight-on-mauritania-where-lgbt-people-hide-their-identities-for-fear-of-stigma/",
+   "title": "Spotlight on Mauritania, where LGBT people hide their identities for fear of stigma",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-16",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/mauritania/",
+   "title": "2022 Country Report on Human Rights Practices: Mauritania",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2023/09/26/pan-africanism-west-african-gathering-will-push-for-rights-of-lgbt-french-speakers/",
+   "title": "Pan-Africanism: West African gathering will push for rights of LGBT French-speakers",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-09-26",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/mauritania/",
+   "title": "2023 Country Report on Human Rights Practices: Mauritania",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/mauritania/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 7,
+   "to": 6,
+   "text": "violence by road police and neighbours."
+  }
+ ]
+}

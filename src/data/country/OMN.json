@@ -1,0 +1,190 @@
+{
+ "entries": 8,
+ "years": "2018 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (2), police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The 2018 penal code punishes men who dress in women's clothing with up to a year in prison and a 2019 law bans transition care. There is no route to recognition.",
+ "life": "People live privately and avoid attention. Independent reporting is very rare.",
+ "events": [
+  {
+   "id": "OMN-001",
+   "date": "Oct 2018",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court sentences two people to four years in prison for cross-dressing and posting the photos on Snapchat.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "OMN-002",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new penal code makes it an offence for a man to appear dressed as a woman.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "OMN-003",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Four people are arrested in Salalah for dressing in women's clothes.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "OMN-004",
+   "date": "6 Nov 2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Royal Decree 75/2019 bans doctors from performing \"sex change\" operations.",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "OMN-005",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "An ILGA report lists Oman among 13 UN member states that explicitly criminalise trans people.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "OMN-006",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Consumer authorities seize goods with rainbow colours.",
+   "who": "Government or officials",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "OMN-007",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Officials act against a shop for selling rainbow stationery.",
+   "who": "Government or officials",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "OMN-008",
+   "date": "2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Oman joins the main UN treaty on civil and political rights, in force from 2026. UN bodies say it bars laws against gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "4/100 overall, 4 legal, no data public opinion",
+  "Freedom in the World 2026": "24/100, Not Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/oman/",
+   "title": "2018 Country Report on Human Rights Practices: Oman",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/oman",
+   "title": "World Report 2021: Oman",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.humandignitytrust.org/country-profile/oman/#:~:text=Article%20266%20makes%20it%20an,year%20imprisonment%20and%20a%20fine.",
+   "title": "Oman | Human Dignity Trust",
+   "publisher": "humandignitytrust.org",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Oman",
+   "title": "LGBTQ rights in Oman",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://database.ilga.org/oman-lgbti",
+   "title": "ILGA World Database: Oman",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/oman",
+   "title": "Equaldex: Oman",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2020/09/30/united-nations-trans-criminalise-rights-ilga-world-oman-nigeria-lebanon/",
+   "title": "Trans people are still criminalised in 13 United Nation member states with rights in every corner of the world ‘regressing’",
+   "publisher": "PinkNews",
+   "date": "2020-09-30",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/03/2025-lgbtq-rights-update-many-bright-spots-in-asia-amid-the-gloom/",
+   "title": "2025 LGBTQ rights update: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/oman/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

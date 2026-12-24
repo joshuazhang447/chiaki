@@ -1,0 +1,911 @@
+{
+ "entries": 26,
+ "years": "1967 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), one or two people (1), family (1), group or mob (1), school or university (1).",
+ "note": "",
+ "few": "",
+ "law": "Recognition goes through the courts, which since 2015 no longer require surgery. Hormones are free, but the government has proposed stricter control and a national register for youth care. A bill against homophobic and transphobic hate crime failed in 2021 and none has replaced it.",
+ "life": "Trans people are visible in culture and in some universities and cities. Political language about \"gender ideology\" is constant, and housing and job discrimination are common.",
+ "events": [
+  {
+   "id": "ITA-001",
+   "date": "1967",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The first known Italian trans woman has surgery, in Switzerland.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ITA-002",
+   "date": "14 Apr 1982",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Law 164 makes Italy one of the first countries with a legal route to change sex.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ITA-003",
+   "date": "2006",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Vladimir Luxuria becomes the first trans member of a European national parliament.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ITA-004",
+   "date": "Feb 2013",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Bologna appeal court refuses gender recognition to a person who has not been sterilised.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ITA-005",
+   "date": "May 2013",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Rovereto rules that compulsory sterilisation violates the constitution.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ITA-006",
+   "date": "Feb 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered in northern Italy. A 30-year-old man is charged.",
+   "who": "One or two people",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ITA-007",
+   "date": "23 Jul 2015",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Italy's top courts rule that surgery is not required for a change of documents.",
+   "who": "Court",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ITA-008",
+   "date": "Mar 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Trento lets a trans woman correct her gender on her children's birth certificates.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ITA-009",
+   "date": "May 2019",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Gianmarco Negri becomes Italy's first trans mayor, in the town of Tromello.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ITA-010",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The girlfriend of a trans man is killed near Acerra when her brother rams their motorcycle.",
+   "who": "Family",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ITA-011",
+   "date": "Oct 2020",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Hormone therapy becomes free through the national health service.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ITA-012",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Several trans women are murdered, two in Rome and one in Milan. Another is badly assaulted in Naples in June.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ITA-013",
+   "date": "Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Catania beat sex workers, some of them trans women and migrants, after many raids.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ITA-014",
+   "date": "24 May 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Milan court sentences a former banker to 18 years for killing a trans woman from Brazil.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ITA-015",
+   "date": "27 Oct 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Senate stops the \"Zan bill\" on hate crimes, which covered gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ITA-016",
+   "date": "15 Jan 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Rome court rules that a school unlawfully dismissed a trans teacher.",
+   "who": "Court",
+   "sources": [
+    12,
+    1
+   ]
+  },
+  {
+   "id": "ITA-017",
+   "date": "24 May 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A video shows four Milan police officers beating a trans woman whom they have arrested.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ITA-018",
+   "date": "6 Jul 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Trapani recognises a trans woman without surgery or hormones.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ITA-019",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health minister orders an investigation of a Florence hospital because it gives puberty blockers.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "ITA-020",
+   "date": "Jul 2024",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Constitutional Court rejects a non-binary marker but ends the need for separate court permission for surgery.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "ITA-021",
+   "date": "Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "About ten young men attack two trans women in Castiglione in Teverina.",
+   "who": "Group or mob",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "ITA-022",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The government approves a bill that restricts puberty blockers and hormones for minors and creates a central register.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "ITA-023",
+   "date": "Dec 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Amnesty International describes a sharp regression in rights under the Meloni government.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "ITA-024",
+   "date": "11 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Michael Manili, a 15-year-old trans boy in Rome, dies after years of bullying at school that his parents describe on television.",
+   "who": "School or university",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "ITA-025",
+   "date": "8 Dec 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Student Viola Mercurio interrupts the prime minister at a party event to say that landlords refuse to rent to her because she is trans.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "ITA-026",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The prison monitor Antigone publishes a first report on LGBTQIA+ prisoners and describes segregation of trans women.",
+   "sources": [
+    21,
+    22
+   ]
+  }
+ ],
+ "killings": {
+  "total": 56,
+  "other": 29,
+  "records": [
+   {
+    "date": "28 Feb 2002",
+    "place": "Miramare, Friaul-Julisch Venetien",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2002/02/28/luciana-dos-santos-oliveira-mazza_miramare-friaul-julisch-venetien-italy_ca5cdc3a"
+   },
+   {
+    "date": "30 Aug 2003",
+    "place": "Napoli, Campania",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2003/08/30/enrico-taglialatela_napoli-campania-italy_4d099b56"
+   },
+   {
+    "date": "7 Oct 2003",
+    "place": "Brescia, Lombardy",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2003/10/07/adrian-torres-de-assuncao_brescia-lombardy-italy_a8a2c426"
+   },
+   {
+    "date": "10 Oct 2003",
+    "place": "Rome, Lazio",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2003/10/10/erika-johana_rome-lazio-italy_52d7fe70"
+   },
+   {
+    "date": "30 Oct 2003",
+    "place": "Milan, Lombardy",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2003/10/30/rider-orcero_milan-lombardy-italy_183583a9"
+   },
+   {
+    "date": "13 Jul 2004",
+    "place": "Caserta, Campania",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2004/07/13/gennaro-rizzo_caserta-campania-italy_bb8d7385"
+   },
+   {
+    "date": "20 Jul 2004",
+    "place": "Bergamo, Lombardy",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2004/07/20/leandro-bispo-estavao_bergamo-lombardy-italy_6f05d9a4"
+   },
+   {
+    "date": "3 Dec 2004",
+    "place": "Migliarino Pisano",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2004/12/03/luana-wagner-pereira-das-silvas_migliarino-pisano-italy_bb16eb70"
+   },
+   {
+    "date": "8 Dec 2005",
+    "place": "Milan, Lombardy",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2005/12/08/roberta-oliveira_milan-lombardy-italy_f0be9356"
+   },
+   {
+    "date": "29 Jul 2006",
+    "place": "Gardolo-Trento",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2006/07/29/lupita-juan-carlos-charria_gardolo-trento-italy_04f0253d"
+   },
+   {
+    "date": "19 Oct 2006",
+    "place": "Milan, Lombardy",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2006/10/19/edgar-cano-camacho_milan-lombardy-italy_755b058c"
+   },
+   {
+    "date": "26 Nov 2006",
+    "place": "Novara, Piedmont",
+    "how": "stabbed and throat slit",
+    "url": "https://tdor.translivesmatter.info/reports/2006/11/26/valentina-falco_novara-piedmont-italy_c81d3abf"
+   },
+   {
+    "date": "18 Feb 2007",
+    "place": "Trani, Apulia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2007/02/18/tatiana-gomes_trani-apulia-italy_8b49969a"
+   },
+   {
+    "date": "21 Apr 2007",
+    "place": "Pescara",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2007/04/21/manuela-di-cesare_pescara-italy_f75a45c4"
+   },
+   {
+    "date": "1 Aug 2007",
+    "place": "Rome, Lazio",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2007/08/01/stefania-coppi-goblets_rome-lazio-italy_f5a0d53f"
+   },
+   {
+    "date": "14 Jul 2008",
+    "place": "Lombardy",
+    "how": "beaten and run over",
+    "url": "https://tdor.translivesmatter.info/reports/2008/07/14/juan-carlos-aucalle-coronel_lombardy-italy_a8eed277"
+   },
+   {
+    "date": "29 Jul 2008",
+    "place": "Milan, Lombardy",
+    "how": "beaten, raped and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2008/07/29/samantha-rangel-brandau_milan-lombardy-italy_1923c4c3"
+   },
+   {
+    "date": "24 Nov 2008",
+    "place": "Rome, Lazio",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2008/11/24/roberta-gavou_rome-lazio-italy_2667a000"
+   },
+   {
+    "date": "24 Dec 2008",
+    "place": "Rosate, Milan, Lombardia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2008/12/24/name-unknown_rosate-milan-lombardia-italy_4e5f5c32"
+   },
+   {
+    "date": "3 Jan 2009",
+    "place": "Catelfranco Veneto, Treviso",
+    "how": "stabbed and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/01/03/mhtium-abululak_catelfranco-veneto-treviso-italy_d3cb54a8"
+   },
+   {
+    "date": "16 Jan 2009",
+    "place": "Castelfranco Veneto, Naples",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2009/01/16/aline-da-silva-ribeira_castelfranco-veneto-naples-italy_c6de784d"
+   },
+   {
+    "date": "20 Nov 2009",
+    "place": "Rome, Lazio",
+    "how": "smoke inhalation",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/20/brenda_rome-lazio-italy_fed38c92"
+   },
+   {
+    "date": "15 Dec 2009",
+    "place": "Rome, Lazio",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/12/15/giovanna-fernandes_rome-lazio-italy_e9210ccd"
+   },
+   {
+    "date": "25 Dec 2009",
+    "place": "place not known",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2009/12/25/d-a-santos-costa_italy_b1d1684e"
+   },
+   {
+    "date": "2 Jan 2010",
+    "place": "Naples, Campania",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/01/02/name-unknown_naples-campania-italy_091cf148"
+   },
+   {
+    "date": "25 Mar 2010",
+    "place": "Parma, Emilia-Romagna",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/25/curi-huansi_parma-emilia-romagna-italy_2182615f"
+   },
+   {
+    "date": "1 Nov 2011",
+    "place": "Ciserano, Lombardy",
+    "how": "head injury/strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2011/11/01/jessica-rollon_ciserano-lombardy-italy_e1deb913"
+   },
+   {
+    "date": "28 Feb 2012",
+    "place": "Novara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/02/28/name-unknown_novara-italy_7198da9a"
+   },
+   {
+    "date": "18 Nov 2012",
+    "place": "Rome, Lazio",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2012/11/18/name-unknown_rome-lazio-italy_d47e2746"
+   },
+   {
+    "date": "24 Nov 2012",
+    "place": "Rome, Lazio",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/11/24/roberta-goncalver-siqueira-herbert_rome-lazio-italy_705f59af"
+   },
+   {
+    "date": "31 Dec 2012",
+    "place": "Milan, Lombardy",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/12/31/luis-carlos-guerra-susaya_milan-lombardy-italy_171d190f"
+   },
+   {
+    "date": "26 Jun 2013",
+    "place": "Salerno, Campania",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2013/06/26/name-unknown_salerno-campania-italy_182cdc91"
+   },
+   {
+    "date": "29 Jul 2013",
+    "place": "Rome, Lazio",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/29/andrea-oliviero_rome-lazio-italy_ed1b5b02"
+   },
+   {
+    "date": "13 Mar 2016",
+    "place": "Fuorigrotta, Naples, Campania",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/13/ketty-piscopo-simonetta_fuorigrotta-naples-campania-italy_0cf3afb7"
+   },
+   {
+    "date": "11 May 2016",
+    "place": "Melito di Napoli",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/11/giovanna-arrivoli_melito-di-napoli-italy_9a79ed3a"
+   },
+   {
+    "date": "29 Jun 2016",
+    "place": "Florence, Tuscany",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/06/29/kimberly-da-silva-bebel_florence-tuscany-italy_e6a832b3"
+   },
+   {
+    "date": "29 Jul 2016",
+    "place": "Settecamini, Rome, Lazio",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/07/29/t-f-batista_settecamini-rome-lazio-italy_8394d6b8"
+   },
+   {
+    "date": "27 Dec 2016",
+    "place": "San Prospero, Modena",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/12/27/kelly-manici_san-prospero-modena-italy_041bdcee"
+   },
+   {
+    "date": "10 Nov 2017",
+    "place": "EUR, Rome, Lazio",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/10/laura-ursaru_eur-rome-lazio-italy_ece9e4c5"
+   },
+   {
+    "date": "4 Feb 2018",
+    "place": "Cinisello Balsamo, Milan, Lombardy",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/02/04/johanna-cardenas-gutierrez_cinisello-balsamo-milan-lombardy-italy_6a09c039"
+   },
+   {
+    "date": "10 Mar 2018",
+    "place": "Nemi, Lazio",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/10/ximena-garcia_nemi-lazio-italy_2f6351d4"
+   },
+   {
+    "date": "31 Jul 2018",
+    "place": "Udine, Friuli Venezia Giulia",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2018/07/31/dalila-de-oliveira_udine-friuli-venezia-giulia-italy_6751c5f5"
+   },
+   {
+    "date": "11 Sep 2018",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2018/09/11/rafaella-rotocalco_italy_1f621788"
+   },
+   {
+    "date": "23 Sep 2018",
+    "place": "San Giorgio, Bari",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/09/23/ambra-giovine_san-giorgio-bari-italy_a171f032"
+   },
+   {
+    "date": "5 Dec 2018",
+    "place": "Milan, Lombardy",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/12/05/nancy-de-monza_milan-lombardy-italy_67bbc00c"
+   },
+   {
+    "date": "15 Feb 2020",
+    "place": "Rome, Lazio",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2020/02/15/name-unknown_rome-lazio-italy_b2dd3dba"
+   },
+   {
+    "date": "20 Jul 2020",
+    "place": "Milan, Lombardy",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/07/20/manuela-de-cassia_milan-lombardy-italy_54513845"
+   },
+   {
+    "date": "17 Aug 2020",
+    "place": "Vallo della Lucania, Salerno",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/08/17/francesca-galatro_vallo-della-lucania-salerno-italy_17f3e18d"
+   },
+   {
+    "date": "22 Jun 2021",
+    "place": "Rome, Lazio",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/22/adrieli_rome-lazio-italy_542ec5de"
+   },
+   {
+    "date": "7 Jun 2022",
+    "place": "Liguria",
+    "how": "beaten and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/06/07/camilla-bertolotti_liguria-italy_50f11f2f"
+   },
+   {
+    "date": "5 Oct 2022",
+    "place": "Ardea, Lazio",
+    "how": "strangled and suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2022/10/05/naomi-cabral_ardea-lazio-italy_f51a0ea8"
+   },
+   {
+    "date": "17 Nov 2022",
+    "place": "Rome, Lazio",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/17/marta-castana-torres_rome-lazio-italy_6522a09a"
+   },
+   {
+    "date": "17 Jun 2023",
+    "place": "Rome, Lazio",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/17/name-unknown_rome-lazio-italy_a3d519dd"
+   },
+   {
+    "date": "29 Jun 2024",
+    "place": "Ostia, Lazio",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2024/06/29/lucero-rodriguez-valdivia_ostia-lazio-italy_6eeb3f76"
+   },
+   {
+    "date": "9 Oct 2025",
+    "place": "Alessandria",
+    "how": "robbed and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/09/name-unknown_alessandria-italy_ca123258"
+   },
+   {
+    "date": "24 Jun 2026",
+    "place": "Camaiore, Tuscany",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/24/michelangelo-andreoni_camaiore-tuscany-italy_be676d61"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1982. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Ambiguous",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "67/100 overall, 74 legal, 59 public opinion",
+  "Freedom in the World 2026": "87/100, Free",
+  "Global Acceptance Index 2017–2020": "6.94 out of 10",
+  "Trans Rights Index 2026": "7.5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     21
+    ],
+    [
+     "support",
+     67
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     23
+    ],
+    [
+     "support",
+     63
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     29
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/italy",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Italy",
+   "title": "LGBTQ rights in Italy",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/italy-lgbti",
+   "title": "ILGA World Database: Italy",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=95",
+   "title": "Annual Review 2014: Italy, p. 95 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=93",
+   "title": "Annual Review 2016: Italy, p. 93 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "http://www.gaystarnews.com/article/italy-becomes-fifth-country-in-the-world-to-allow-trans-people-to-change-gender-without-a-doctor/#gs.8VAl=DE",
+   "title": "Italy becomes fifth country in the world to allow trans people to change gender without a doctor",
+   "publisher": "gaystarnews.com",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "http://www.west-info.eu/it/si-della-cassazione-al-cambio-di-sesso-allanagrafe-anche-senza-operazione/corte-di-cassazione-sentenza-n-15138-2015-2/",
+   "title": "Corte di cassazione sentenza n 15138 2015 2",
+   "publisher": "west-info.eu",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=56",
+   "title": "Annual Review 2019: Italy, p. 56 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=63",
+   "title": "Annual Review 2020: Italy, p. 63 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=63",
+   "title": "Annual Review 2021: Italy, p. 63 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=79",
+   "title": "Annual Review 2022: Italy, p. 79 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/italy/",
+   "title": "2021 Country Report on Human Rights Practices: Italy",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.today.it/attualita/professoressa-licenziata-trans-scuola-risarcimento-vivinetto.html",
+   "title": "Professoressa licenziata perché trans, scuola condannata al risarcimento: \"È discriminazione\" Il tribunale ha riconoscendo la discriminazione di genere",
+   "publisher": "today.it",
+   "date": "15 January 2023",
+   "archive": "https://web.archive.org/web/20230130173947/https://www.today.it/attualita/professoressa-licenziata-trans-scuola-risarcimento-vivinetto.html",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/italy/",
+   "title": "2023 Country Report on Human Rights Practices: Italy",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=82",
+   "title": "Annual Review 2025: Italy, p. 82 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/italy",
+   "title": "Equaldex: Italy",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=80",
+   "title": "Annual Review 2025: Italy, p. 80 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://tgeu.org/italy-proposes-new-law-further-restricting-healthcare-access-and-privacy-for-trans-youth/",
+   "title": "Italy proposes new law further restricting healthcare access and privacy for trans youth",
+   "publisher": "TGEU",
+   "date": "2025-10-01",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Italy.pdf",
+   "title": "Annual Review 2026: Italy",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.gay.it/michael-manili-bullismo-transfobico-genitori-verissimo",
+   "title": "Michael Manili commits suicide at 15, his parents say, \"They told him 'You must die,' they threw cigarettes at him.\" Transphobic bullying at school",
+   "publisher": "gay.it",
+   "date": "2026-12-02",
+   "test": "blocked"
+  },
+  {
+   "n": 20,
+   "url": "https://www.lastampa.it/politica/2026/12/09/video/viola_mercurio_meloni_atreju_affitto_casa_transgender-15822256/",
+   "title": "Viola Mercurio to Meloni: \"They won't rent me a house because I'm transgender.\"",
+   "publisher": "La Stampa",
+   "date": "2026-12-09",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.repubblica.it/en/global-development/human-rights/2026/12/15/news/prisons_the_first_report_on_lgbtqia_prisoners_in_italy_between_protection_and_exclusion-425796986/",
+   "title": "Prisons: the first report on LGBTQIA+ prisoners in Italy, between protection and exclusion",
+   "publisher": "La Repubblica (Italy)",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.corriere.it/buone-notizie/26_dicembre_16/carcere-persone-lgbtqia-detenute-diritti-discriminazioni-63a1af8e-4f30-45e2-b1d1-9a781192bxlk.shtml",
+   "title": "What kind of prison is it: for LGBTQIA+ people in prison it's like being in prison twice over?",
+   "publisher": "Corriere della Sera",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://freedomhouse.org/country/italy/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 24,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/italy",
+   "title": "World Report 2026: Italy",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 15,
+   "to": 14,
+   "text": "videos and reports show police beating trans women in Milan and Catania."
+  },
+  {
+   "part": 7,
+   "from": 20,
+   "to": 18,
+   "text": "23 recorded killings since 2016 in a population of about 59 million."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     5
+    ]
+   ],
+   "text": "Employment cover comes from sex-discrimination case law; there is no national hate-crime or services law."
+  }
+ ]
+}

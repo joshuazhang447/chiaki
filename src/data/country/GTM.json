@@ -1,0 +1,850 @@
+{
+ "entries": 14,
+ "years": "1997 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "",
+ "law": "There is no way to change a gender marker, and no national law protects trans people from discrimination or hate crime. A name change through a court has been possible since 2016. In 2022 Congress passed a law that banned lessons about LGBT people. It was shelved only after the president threatened a veto.",
+ "life": "Violence is severe and police are often part of the problem. Rights groups recorded at least 16 violent killings of LGBT people in the first eight months of 2025.",
+ "events": [
+  {
+   "id": "GTM-001",
+   "date": "1997",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Luis Palencia, a trans AIDS activist, is shot dead in Guatemala City during a wave of killings of trans sex workers.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GTM-002",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Trans people can change their legal name with a judge's permission. The gender marker stays the same.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "GTM-003",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "LGBTI groups say that police regularly extort and harass trans people they take for sex workers.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GTM-004",
+   "date": "Dec 2017",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A gender identity bill is introduced in Congress. A committee rejects it the following year.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "GTM-005",
+   "date": "Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Local groups count 19 killings of LGBTI people since April, among them several trans people.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GTM-006",
+   "date": "Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 27-year-old trans woman who had fled gangs in El Salvador is murdered in Guatemala while seeking asylum.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "GTM-007",
+   "date": "Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three LGBT people are killed in one week. Two are trans women, among them Andrea González, leader of the group OTRANS, who is shot near her home.",
+   "who": "Not stated",
+   "sources": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "GTM-008",
+   "date": "24 Jan 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A committee of Congress has approved Bill 5940. It would ban information about trans people from school lessons and label media with trans content as not recommended for children.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "GTM-009",
+   "date": "8 Mar 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Congress passes the \"Life and Family\" law. It bans lessons about sexual diversity in schools and same-sex marriage. The president threatens a veto, and Congress shelves the law a week later.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "GTM-010",
+   "date": "2 Jul 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Nancy Suc, an Indigenous trans woman, is shot dead in Guatemala City.",
+   "who": "Not stated",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "GTM-011",
+   "date": "Jun 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court sentences a man to 16 years for the killing of trans leader Andrea González.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "GTM-012",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Civil society groups count at least 16 violent killings of LGBT people between January and August.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "GTM-013",
+   "date": "5 Aug 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Activists ask the courts to strike down the ban on same-sex marriage, which also blocks trans couples whose documents show the same sex.",
+   "who": "Court",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "GTM-014",
+   "date": "16 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Seven police officers face judgment for the torture and killing of two young LGBT people, Eldin Choc and Milton Santamaría. Advocates see it as a test of police impunity.",
+   "who": "Court",
+   "sources": [
+    19
+   ]
+  }
+ ],
+ "killings": {
+  "total": 82,
+  "other": 1,
+  "records": [
+   {
+    "date": "20 May 2000",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2000/05/20/astrid-la-fontaine_ciudad-de-guatemala-guatemala_6017665f"
+   },
+   {
+    "date": "5 Jul 2000",
+    "place": "Ciudad de Guatemala",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2000/07/05/beverly-lineth_ciudad-de-guatemala-guatemala_e8060cdb"
+   },
+   {
+    "date": "25 Mar 2003",
+    "place": "Ciudad de Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2003/03/25/jorge-rafael-cruz_ciudad-de-guatemala-guatemala_510b902e"
+   },
+   {
+    "date": "1 Jul 2003",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2003/07/01/dayana-valverde_ciudad-de-guatemala-guatemala_0c4152a2"
+   },
+   {
+    "date": "4 Jul 2003",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2003/07/04/rogelio-jimenez-cortez_ciudad-de-guatemala-guatemala_65b230d6"
+   },
+   {
+    "date": "3 Aug 2003",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2003/08/03/amirilis_ciudad-de-guatemala-guatemala_7f5a54e1"
+   },
+   {
+    "date": "18 Dec 2005",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2005/12/18/paulina-mendez-cartagena_ciudad-de-guatemala-guatemala_d13a3cf2"
+   },
+   {
+    "date": "10 Jun 2006",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2006/06/10/barbara-calderon_ciudad-de-guatemala-guatemala_ea31b4d8"
+   },
+   {
+    "date": "10 Feb 2009",
+    "place": "Ciudad de Guatemala",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/02/10/cristy_ciudad-de-guatemala-guatemala_210303db"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_3767bc59"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_1dfbc681"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_19b31e4e"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_a4f9224f"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_e831b4fa"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_aa8676a5"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_02a44a43"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_50666e4e"
+   },
+   {
+    "date": "15 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/15/name-unknown_guatemala_9d4cbae2"
+   },
+   {
+    "date": "26 Oct 2009",
+    "place": "Ciudad de Guatemala",
+    "how": "run over and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/26/kenia-mayli_ciudad-de-guatemala-guatemala_d3b2d4eb"
+   },
+   {
+    "date": "31 Oct 2009",
+    "place": "Puerto Barrios, Izabal",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/31/jessica-andreina_puerto-barrios-izabal-guatemala_402ea842"
+   },
+   {
+    "date": "2 Nov 2009",
+    "place": "Ciudad de Guatemala",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/02/sabrina-garcia-cajas_ciudad-de-guatemala-guatemala_dbf558ba"
+   },
+   {
+    "date": "17 Dec 2009",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/12/17/paulina-mendez-cartagena-juan-pablo_ciudad-de-guatemala-guatemala_d08b4ab1"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_066d4c0f"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_ea7ab5af"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_5577066b"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_ecc858b2"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_cacc0855"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_cbbef7f5"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_69d0508d"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_7383e575"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_28160a75"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_ba9e7fb1"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_ea71a376"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_101e5aff"
+   },
+   {
+    "date": "18 Mar 2010",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/18/name-unknown_guatemala_9f95d4bd"
+   },
+   {
+    "date": "25 Apr 2010",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/04/25/name-unknown_ciudad-de-guatemala-guatemala_f91b7571"
+   },
+   {
+    "date": "22 Feb 2011",
+    "place": "Quetzaltenango",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/22/victor-jose-cruz-escorcia_quetzaltenango-guatemala_7cbb422c"
+   },
+   {
+    "date": "24 May 2011",
+    "place": "Santa Rosa de Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/05/24/milda-rusel-aguilar-donis_santa-rosa-de-lima-guatemala_8860eec6"
+   },
+   {
+    "date": "18 Jul 2011",
+    "place": "Zona 5, Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/07/18/name-unknown_zona--ciudad-de-guatemala-guatemala_f5320225"
+   },
+   {
+    "date": "20 Aug 2011",
+    "place": "Tiquisate, Escuintla",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/08/20/name-unknown_tiquisate-escuintla-guatemala_cf3fa0e8"
+   },
+   {
+    "date": "10 May 2012",
+    "place": "San Benito, El Petén",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/05/10/name-unknown_san-benito-el-peten-guatemala_ce0d29ba"
+   },
+   {
+    "date": "17 Jun 2012",
+    "place": "Villa Nueva, Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/06/17/william-geovanni-aguilar-perez_villa-nueva-guatemala-guatemala_7f368bfb"
+   },
+   {
+    "date": "17 Jun 2012",
+    "place": "Villa Nueva, Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/06/17/alison_villa-nueva-guatemala-guatemala_fba73284"
+   },
+   {
+    "date": "28 Jun 2012",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/06/28/jeimy-tamara-perez_ciudad-de-guatemala-guatemala_84d9a44f"
+   },
+   {
+    "date": "5 Aug 2012",
+    "place": "Ciudad de Guatemala",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/08/05/nelson-daniel-cruz_ciudad-de-guatemala-guatemala_f24d226e"
+   },
+   {
+    "date": "18 Nov 2016",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2016/11/18/evelyn-zulma_guatemala_9c8de855"
+   },
+   {
+    "date": "27 Nov 2017",
+    "place": "Xela, Quetzaltenango",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/27/e-g-sarat_xela-quetzaltenango-guatemala_4eb1183d"
+   },
+   {
+    "date": "16 Jul 2018",
+    "place": "Salama, Baja Verapaz",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/07/16/a-sis_salama-baja-verapaz-guatemala_8a6177c3"
+   },
+   {
+    "date": "28 Aug 2018",
+    "place": "Jalapa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/28/jessica-areli-ruedas-gomez_jalapa-guatemala_05a2e055"
+   },
+   {
+    "date": "22 Sep 2018",
+    "place": "Chiquimula",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/09/22/devora-ramos-cordon_chiquimula-guatemala_156f3a42"
+   },
+   {
+    "date": "11 Nov 2018",
+    "place": "Siquinalá, Escuintla",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/11/11/o-o-fuentes-angel_siquinala-escuintla-guatemala_0f8a69c9"
+   },
+   {
+    "date": "7 Dec 2018",
+    "place": "Villa Nueva, Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2018/12/07/name-unknown_villa-nueva-guatemala-guatemala_7bfccc1e"
+   },
+   {
+    "date": "18 May 2019",
+    "place": "Guatemala City",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/05/18/angela-paola-fajardo_guatemala-city-guatemala_7f712c0e"
+   },
+   {
+    "date": "28 May 2019",
+    "place": "Usumatlán, Zacapa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/05/28/r-adelso-rodriguez-alonzo_usumatlan-zacapa-guatemala_f273c40a"
+   },
+   {
+    "date": "11 Oct 2019",
+    "place": "Mazatenango, Suchitepéquez",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/10/11/vidalia-molina-delgado_mazatenango-suchitepequez-guatemala_08a66866"
+   },
+   {
+    "date": "9 Nov 2019",
+    "place": "La Gomera, Escuintla",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/11/09/brighiit-miron_la-gomera-escuintla-guatemala_9c267cba"
+   },
+   {
+    "date": "1 Jan 2020",
+    "place": "Mazatenango, Suchitepéquez",
+    "how": "tortured and stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/01/jennifer-avila-sumpala-burbuja_mazatenango-suchitepequez-guatemala_57ce442b"
+   },
+   {
+    "date": "9 Jan 2020",
+    "place": "Zona 6, Guatemala City",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/09/hanss-acevedo_zona--guatemala-city-guatemala_8351eff0"
+   },
+   {
+    "date": "2 Mar 2020",
+    "place": "Puerto Barrios, Izabal",
+    "how": "tortured and mutilated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/03/02/luisa-sandoval-lemus-wicha_puerto-barrios-izabal-guatemala_2a0a848b"
+   },
+   {
+    "date": "15 Mar 2020",
+    "place": "Mixco, Guatemala",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/03/15/stephanie-cardona-matias_mixco-guatemala-guatemala_7ee97cba"
+   },
+   {
+    "date": "16 Apr 2020",
+    "place": "Amatitlán",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/04/16/mafer-marbella-santos_amatitlan-guatemala_175eb7ab"
+   },
+   {
+    "date": "1 Aug 2020",
+    "place": "Ciudad de Guatemala",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2020/08/01/josselin_ciudad-de-guatemala-guatemala_a3a73c3d"
+   },
+   {
+    "date": "9 Jun 2021",
+    "place": "Salamá, Baja Verapaz",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/09/cecy-caricia-ixpata_salama-baja-verapaz-guatemala_64a07fde"
+   },
+   {
+    "date": "11 Jun 2021",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/11/andrea-gonzalez_ciudad-de-guatemala-guatemala_0e3f09a8"
+   },
+   {
+    "date": "3 Oct 2021",
+    "place": "Ciudad de Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/10/03/name-unknown_ciudad-de-guatemala-guatemala_38d4b150"
+   },
+   {
+    "date": "30 Dec 2021",
+    "place": "El Jícaro, El Progreso",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2021/12/30/barbara-waimaran_el-jicaro-el-progreso-guatemala_a2bc0066"
+   },
+   {
+    "date": "2 Jan 2022",
+    "place": "Amatitlán, Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/02/joseline-calito_amatitlan-guatemala-guatemala_46cd619a"
+   },
+   {
+    "date": "2 Jul 2022",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/07/02/nancy-sacul-tut_ciudad-de-guatemala-guatemala_17cc7a38"
+   },
+   {
+    "date": "6 Sep 2022",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/09/06/renato-estrada_ciudad-de-guatemala-guatemala_be57ffcf"
+   },
+   {
+    "date": "8 Jan 2023",
+    "place": "Coatepeque, Quetzaltenango",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/08/samantha-fuentes_coatepeque-quetzaltenango-guatemala_de595187"
+   },
+   {
+    "date": "9 May 2023",
+    "place": "Ciudad de Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/09/maryori-sousa_ciudad-de-guatemala-guatemala_84c5e9e1"
+   },
+   {
+    "date": "9 May 2023",
+    "place": "Zacapa",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/09/teffy-balizari_zacapa-guatemala_244647d7"
+   },
+   {
+    "date": "26 Aug 2023",
+    "place": "Ciudad de Guatemala",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/26/valentina-de-paz_ciudad-de-guatemala-guatemala_effbcaec"
+   },
+   {
+    "date": "2 Sep 2023",
+    "place": "Ciudad de Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/02/cleo-quinteros-hernandez_ciudad-de-guatemala-guatemala_af0cd830"
+   },
+   {
+    "date": "9 Nov 2023",
+    "place": "Ciudad de Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/09/bianca-arreaga_ciudad-de-guatemala-guatemala_6333c330"
+   },
+   {
+    "date": "16 Feb 2024",
+    "place": "Samayac, Suchitepéquez",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/16/petra-cacoj_samayac-suchitepequez-guatemala_a15774bc"
+   },
+   {
+    "date": "26 Feb 2024",
+    "place": "Coatepeque, Quetzaltenango",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/26/sirena-miller_coatepeque-quetzaltenango-guatemala_6371d9cc"
+   },
+   {
+    "date": "18 Mar 2024",
+    "place": "Mazatenango, Suchitepéquez",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/18/anastacia-castillo_mazatenango-suchitepequez-guatemala_ca994c7a"
+   },
+   {
+    "date": "20 Jun 2024",
+    "place": "Río Hondo, Zacapa",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/06/20/sofia-leonor_rio-hondo-zacapa-guatemala_ad96e643"
+   },
+   {
+    "date": "21 Apr 2025",
+    "place": "Palencia, Guatemala",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/21/ivanna-perez_palencia-guatemala-guatemala_1c87c628"
+   },
+   {
+    "date": "18 Nov 2025",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/18/evelin-baten_guatemala_ad4462d6"
+   },
+   {
+    "date": "8 Jul 2026",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/08/heypril-daniela-peralta_guatemala_9f595f3a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "36/100 overall, 40 legal, 31 public opinion",
+  "Freedom in the World 2026": "48/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "4.71 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Guatemala",
+   "title": "LGBTQ rights in Guatemala",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.vallartadaily.com/socially-conservative-guatemala-sees-lgbt-gains/",
+   "title": "Socially conservative Guatemala sees LGBT gains",
+   "publisher": "Puerto Vallarta Daily News",
+   "date": "2016-08-01",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "https://www.eluniverso.com/noticias/2016/07/31/nota/5720298/comunidad-glbti-guatemala-gana-ciertas-batallas",
+   "title": "Comunidad GLBTI en Guatemala gana ciertas batallas",
+   "publisher": "El Universo",
+   "date": "2016-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/guatemala/",
+   "title": "2016 Country Report on Human Rights Practices: Guatemala",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "http://www.washingtonblade.com/2017/12/04/transgender-rights-bill-introduced-guatemala/",
+   "title": "Transgender rights bill introduced in Guatemala",
+   "publisher": "Washington Blade",
+   "date": "4 December 2017",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/guatemala-lgbti",
+   "title": "ILGA World Database: Guatemala",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/guatemala/",
+   "title": "2018 Country Report on Human Rights Practices: Guatemala",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2020/08/07/trantranssgender-guatemala-asylum-seeker-murder-el-salvador-gang-persecution-united-nations/",
+   "title": "Trans asylum seeker who fled violent gang persecution in El Salvador brutally murdered in Guatemala. She was 27",
+   "publisher": "PinkNews",
+   "date": "2020-08-07",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/guatemala",
+   "title": "World Report 2022: Guatemala",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/guatemala/",
+   "title": "2021 Country Report on Human Rights Practices: Guatemala",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2021/06/15/guatemala-trans-murder-andrea-gonzalez-cecy-ixpata-hate-crime-transphobia/",
+   "title": "Tireless fighter and beloved trans activist ‘assassinated’ just metres from her home in Guatemala",
+   "publisher": "PinkNews",
+   "date": "2021-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/news/2022/01/24/guatemala-anti-trans-bill-threatens-rights",
+   "title": "Guatemala: Anti-Trans Bill Threatens Rights",
+   "publisher": "Human Rights Watch",
+   "date": "2022-01-24",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/news/2022/03/15/life-and-family-bill-smokescreen-corruption-guatemala",
+   "title": "Life and family bill smokescreen corruption guatemala",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://agenciapresentes.org/en/2022/12/22/guatemala-2022-las-mejores-y-peores-noticias-del-ano-para-la-diversidad-sexual/",
+   "title": "Guatemala 2022 las mejores y peores noticias del ano para la diversidad sexual",
+   "publisher": "Agencia Presentes",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/guatemala/",
+   "title": "2022 Country Report on Human Rights Practices: Guatemala",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/guatemala",
+   "title": "World Report 2024: Guatemala",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/guatemala",
+   "title": "World Report 2026: Guatemala",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://agenciapresentes.org/2026/08/05/matrimonio-igualitario-en-guatemala-piden-declarar-inconstitucional-su-prohibicion/",
+   "title": "Matrimonio igualitario en Guatemala: piden declarar inconstitucional su prohibición",
+   "publisher": "Agencia Presentes",
+   "date": "2026-08-05",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://agenciapresentes.org/2026/10/16/por-que-el-juicio-por-el-crimen-de-eldin-y-milton-puede-ser-historico-para-la-comunidad-lgbt-de-guatemala/",
+   "title": "Por qué el juicio por el crimen de Eldin y Milton puede ser histórico para la comunidad LGBT de Guatemala",
+   "publisher": "Agencia Presentes",
+   "date": "2026-10-16",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.equaldex.com/region/guatemala",
+   "title": "Equaldex: Guatemala",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 21,
+   "url": "https://freedomhouse.org/country/guatemala/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 13,
+   "to": 10,
+   "text": "seven police officers face judgment for torture and killing."
+  }
+ ]
+}

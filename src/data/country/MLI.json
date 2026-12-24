@@ -1,0 +1,171 @@
+{
+ "entries": 7,
+ "years": "2021 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The military government made homosexuality and its \"promotion\" a crime for the first time in December 2024, with up to seven years in prison. The first sentences came in October 2026. There is no recognition of trans people.",
+ "life": "People have gone into hiding. Two men suspected of being gay were killed in Bamako within one week in October 2026.",
+ "events": [
+  {
+   "id": "MLI-001",
+   "date": "30 Sep 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Rumours claim that doctors \"inject homosexuality\".",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MLI-002",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "A new constitution bans same-sex marriage.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MLI-003",
+   "date": "31 Oct 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The transitional parliament passes a penal code that bans same-sex relations.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MLI-004",
+   "date": "13 Dec 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new penal code takes effect and also bans advocacy.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "MLI-005",
+   "date": "Jan 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Arrests rise after the new law against same-sex relations takes effect.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MLI-006",
+   "date": "18 Oct 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men suspected of being gay are killed in Bamako within four days.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MLI-007",
+   "date": "Oct 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Bamako court sends two men to prison for a year for \"unnatural acts\", the first sentences under the law of 2024.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "10/100 overall, 10 legal, 9 public opinion",
+  "Freedom in the World 2026": "21/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.74 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2021/09/30/in-mali-fears-that-doctors-inject-homosexuality-pt-3-of-a-series/",
+   "title": "In Mali, fears that doctors ‘inject homosexuality’ (Pt. 3 of a series)",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-09-30",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Mali",
+   "title": "LGBTQ rights in Mali",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/mali",
+   "title": "Equaldex: Mali",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.mambaonline.com/2025/01/18/malis-military-junta-has-made-homosexuality-a-crime-what-the-new-law-says/",
+   "title": "Mali’s Military Junta Has Made Homosexuality a Crime – What the New Law Says",
+   "publisher": "MambaOnline",
+   "date": "2025-01-18",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2026/11/17/first-prison-sentences-imposed-under-malis-new-anti-homosexuality-law/",
+   "title": "First prison sentences imposed under Mali’s new anti-gay law",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-17",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/mali-lgbti",
+   "title": "ILGA World Database: Mali",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/mali/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/mali",
+   "title": "World Report 2026: Mali",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

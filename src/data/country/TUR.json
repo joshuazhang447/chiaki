@@ -1,0 +1,2166 @@
+{
+ "entries": 95,
+ "years": "1988 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (29), group or mob (9), one or two people (7), government or officials (5), family (1), employer or business (1), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Turkey is in the middle of a nationwide crackdown. Since 12 September 2026 the \"My Family is Safe\" operation has raided homes, clubs and associations, and at least 27 of those held before trial are trans women. Prosecutors want to dissolve leading groups, hormones are barred for people under 21, and a judicial package before Parliament would tighten rules on transition.",
+ "life": "Trans women have a long history of community and sex-worker organising, but killings, evictions and police fines are frequent. State media now present LGBTI people as a threat to the family.",
+ "events": [
+  {
+   "id": "TUR-001",
+   "date": "4 May 1988",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Civil registry rules allow a change of legal sex after surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "TUR-002",
+   "date": "26 Oct 2011",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "An Ankara court sentences three trans activists to jail after police stopped their car. Seven international rights groups protest against a pattern of harassment.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TUR-003",
+   "date": "Jan 2012",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman in Izmir is stabbed 14 times.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TUR-004",
+   "date": "Feb 2012",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is killed by her brother in Kocaeli.",
+   "who": "Family",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TUR-005",
+   "date": "Mar 2012",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "One trans woman is shot dead in Izmir and another is stabbed to death at home in Antalya.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TUR-006",
+   "date": "Jun 2012",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Counter-demonstrators throw stones and bottles at the Istanbul trans march.",
+   "who": "Group or mob",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "TUR-007",
+   "date": "Oct 2012",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob of 50 people attacks trans women in Avcılar, Istanbul, and urges police to raid their homes.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TUR-008",
+   "date": "Mar 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Istanbul police break into the homes of trans women and take them to a police station over alleged sex work.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "TUR-009",
+   "date": "Dec 2013",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Three men accused of killing a trans woman in Izmir in 2011 are acquitted for lack of evidence.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "TUR-010",
+   "date": "2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four trans people are murdered during the year: two in Istanbul, one in Kuşadası and one in Düzce.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "TUR-011",
+   "date": "Aug 2014",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A gynaecologist at an Istanbul hospital refuses a trans woman medicine after surgery because she does not approve of it.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TUR-012",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court cuts the life sentence of a man who beat a trans woman to death to 18 years. It accepts \"unjust provocation\" because the victim was trans.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TUR-013",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are killed, in Gaziantep and Istanbul. One of them, Çağla Joker, is killed by two young clients.",
+   "who": "One or two people",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TUR-014",
+   "date": "Feb 2015",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An Istanbul court fines a bathhouse for refusing entry to a trans woman.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TUR-015",
+   "date": "10 Mar 2015",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "In Y.Y. v. Turkey, the European Court of Human Rights rules that the state cannot demand sterilisation before transition surgery.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "TUR-016",
+   "date": "3 May 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four trans sex workers are severely assaulted in separate attacks in three provinces.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TUR-017",
+   "date": "28 Jun 2015",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police break up Istanbul Pride. It has been banned every year since.",
+   "who": "Police or state forces",
+   "sources": [
+    2,
+    12
+   ]
+  },
+  {
+   "id": "TUR-018",
+   "date": "Jun 2015",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The first shelter for trans women opens in Istanbul, run by a trans solidarity group.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TUR-019",
+   "date": "Jun 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Plain-clothes police assault a trans journalist from T24 News while she covers a press briefing.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TUR-020",
+   "date": "5 Jul 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three men rape and rob trans activist Kemal Ördek in Ankara. Police then insult and threaten the victim. One attacker receives 20 years in prison in November 2016.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "TUR-021",
+   "date": "23 Nov 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is stabbed and strangled in Maltepe, Istanbul. Another is stabbed to death in the city on 2 December.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TUR-022",
+   "date": "8 Feb 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man stabs two trans women in Ankara and tells police he does it for pleasure and will stab more.",
+   "who": "One or two people",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "TUR-023",
+   "date": "19 Jun 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Istanbul's governor bans the trans march, and police use tear gas on the people who come.",
+   "who": "Police or state forces",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "TUR-024",
+   "date": "Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hande Kader, a trans activist and sex worker, is murdered and burned in Istanbul.",
+   "who": "Not stated",
+   "sources": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "TUR-025",
+   "date": "17 Dec 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans refugee from Syria is found murdered at her home in Istanbul.",
+   "who": "Not stated",
+   "sources": [
+    14,
+    19
+   ]
+  },
+  {
+   "id": "TUR-026",
+   "date": "Nov 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court removes the sterilisation condition for access to surgery.",
+   "who": "Court",
+   "sources": [
+    20,
+    2
+   ]
+  },
+  {
+   "id": "TUR-027",
+   "date": "Nov 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The governor of Ankara bans all public LGBTQ events. A court lifts the ban in April 2019.",
+   "who": "Government or officials",
+   "sources": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "TUR-028",
+   "date": "25 Jan 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans prisoner Diren Coşkun starts a hunger strike in Tekirdağ prison.",
+   "who": "Not stated",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "TUR-029",
+   "date": "20 Mar 2018",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new rule on gender recognition ends compulsory sterilisation but still demands proof of surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "TUR-030",
+   "date": "30 May 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men attacks a trans refugee woman in Yalova.",
+   "who": "Group or mob",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "TUR-031",
+   "date": "5 Jun 2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans prisoner Buse begins a hunger strike in a men's prison in Tekirdağ, because the state has refused her surgery. She has been in prison for 23 years.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "TUR-032",
+   "date": "13 Jul 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 24-year-old trans woman is shot dead in Samsun.",
+   "who": "Not stated",
+   "sources": [
+    24,
+    26
+   ]
+  },
+  {
+   "id": "TUR-033",
+   "date": "10 Sep 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Night guards in Ankara threaten trans women and forbid them to be on the street. They say that the governor sent them.",
+   "who": "Police or state forces",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "TUR-034",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least four trans women are killed during the year, and many more are attacked.",
+   "who": "Not stated",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "TUR-035",
+   "date": "9 Jan 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer shoots dead trans woman Hande Şeker in her home in Izmir and injures her friend.",
+   "who": "Police or state forces",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "TUR-036",
+   "date": "6 Mar 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Guards at a club in Eskişehir block and beat three trans people while a police officer watches.",
+   "who": "Employer or business",
+   "sources": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": "TUR-037",
+   "date": "May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is killed in Antalya.",
+   "who": "Not stated",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "TUR-038",
+   "date": "Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group attacks trans women in a park in Antep. Police then detain and insult the women.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "TUR-039",
+   "date": "Jul 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Council of State upholds a ruling that clinics cannot refuse gender-affirming surgery.",
+   "who": "Court",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "TUR-040",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Kayseri detain seven trans women for 48 hours without giving a reason.",
+   "who": "Police or state forces",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "TUR-041",
+   "date": "Jan 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Ajda Ender reports months of attacks by neighbours, including a threat to throw acid in her face. She is forced to leave her home.",
+   "who": "Group or mob",
+   "sources": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "TUR-042",
+   "date": "Jun 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The murderer of trans woman Gökçe Saygı is sentenced to life in prison.",
+   "who": "Court",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "TUR-043",
+   "date": "9 Nov 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Istanbul take 18 trans women from their homes at night and hold them until morning. Officers talk of coronavirus rules, but the police record does not mention them.",
+   "who": "Police or state forces",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "TUR-044",
+   "date": "6 Mar 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police break up a women's rally in Kadıköy after speakers introduce themselves as trans.",
+   "who": "Police or state forces",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "TUR-045",
+   "date": "Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans refugee from Syria loses an eye in an acid attack in Istanbul.",
+   "who": "Not stated",
+   "sources": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "TUR-046",
+   "date": "22 Apr 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that a trans person cannot be refused a name change for lack of surgery.",
+   "who": "Court",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "TUR-047",
+   "date": "22 Apr 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court orders a data company in Istanbul to pay compensation to a trans man whom it dismissed during his transition.",
+   "who": "Court",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "TUR-048",
+   "date": "May 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The broadcasting regulator fines the platform Exxen for an episode with trans woman Çağla Akalın.",
+   "who": "Government or officials",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "TUR-049",
+   "date": "Jul 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police evict trans women from their homes on Bayram Street in Istanbul.",
+   "who": "Police or state forces",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "TUR-050",
+   "date": "Sep 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Health Ministry dismisses trans doctor Larin Kayataş over social media posts \"against public morality\". A top court finds the dismissal unlawful in July 2023.",
+   "sources": [
+    38,
+    42
+   ]
+  },
+  {
+   "id": "TUR-051",
+   "date": "13 Dec 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Prosecutors charge trans women with \"indecent acts\" for standing in the street. The trial is set to begin on International Women's Day.",
+   "who": "Court",
+   "sources": [
+    43
+   ]
+  },
+  {
+   "id": "TUR-052",
+   "date": "25 Feb 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man beats trans woman Çiğdem almost to death and leaves her in a forest near Izmir. He receives 15 years in prison. Police seal her home while she is still in treatment.",
+   "who": "One or two people",
+   "sources": [
+    44
+   ]
+  },
+  {
+   "id": "TUR-053",
+   "date": "5 Apr 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Nazilli, Aydın, arrest trans sex workers in a raid and hold them for three days.",
+   "who": "Police or state forces",
+   "sources": [
+    45
+   ]
+  },
+  {
+   "id": "TUR-054",
+   "date": "3 May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Izmir spray pepper gas into the home of trans women over a noise complaint and stop an ambulance from reaching them.",
+   "who": "Police or state forces",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "TUR-055",
+   "date": "16 Jul 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman reports an assault inside an Istanbul police station.",
+   "who": "Police or state forces",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "id": "TUR-056",
+   "date": "4 Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police detain Mehsa Khaleghi, a trans refugee from Iran, after she tears up a Quran on a live stream. She is held in a deportation centre near Izmir and later released.",
+   "who": "Police or state forces",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "TUR-057",
+   "date": "5 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Ecem Seçkin is murdered in the Alsancak district of Izmir.",
+   "who": "Not stated",
+   "sources": [
+    42
+   ]
+  },
+  {
+   "id": "TUR-058",
+   "date": "18 Jan 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A receptionist at an Istanbul hospital refuses to look at a trans woman or answer her. Police do not come when she calls.",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "TUR-059",
+   "date": "11 Feb 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Deniz, a homeless trans woman aged 45, is found dead on the street in Istanbul. Women's shelters had refused her because of the gender on her ID.",
+   "sources": [
+    49
+   ]
+  },
+  {
+   "id": "TUR-060",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans people who survive the earthquake say that other survivors threaten them in the disaster area.",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "TUR-061",
+   "date": "12 Mar 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd in Konya surrounds trans businesswoman Selin Ciğerci to stop her from opening a beauty salon.",
+   "who": "Group or mob",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "TUR-062",
+   "date": "11 May 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Trans journalist Ajda Ender goes on trial for insulting the lawyer of the neighbours who have harassed her for years. The charges call her a \"son\".",
+   "who": "Court",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "TUR-063",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police block the Istanbul trans march, use force and detain ten people.",
+   "who": "Police or state forces",
+   "sources": [
+    51
+   ]
+  },
+  {
+   "id": "TUR-064",
+   "date": "6 Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is stabbed to death at her home in Ankara.",
+   "who": "Not stated",
+   "sources": [
+    42,
+    52
+   ]
+  },
+  {
+   "id": "TUR-065",
+   "date": "6 Oct 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Friends bury Dilan Değirmenci, a trans migrant from Azerbaijan. She had HIV, could not get her medicine in Turkey and faced deportation.",
+   "sources": [
+    53
+   ]
+  },
+  {
+   "id": "TUR-066",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The US State Department reports arbitrary detention of trans sex workers and impunity for people who attack them.",
+   "sources": [
+    54
+   ]
+  },
+  {
+   "id": "TUR-067",
+   "date": "Feb 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police use tear gas and rubber bullets on about 50 people who demonstrate for trans rights near Taksim Square.",
+   "who": "Police or state forces",
+   "sources": [
+    55
+   ]
+  },
+  {
+   "id": "TUR-068",
+   "date": "Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police seal the homes of trans women on Bayram Street in Istanbul on the order of the district governor.",
+   "who": "Police or state forces",
+   "sources": [
+    56
+   ]
+  },
+  {
+   "id": "TUR-069",
+   "date": "10 Apr 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men attacks trans women in Izmir who are helping a man with a seizure. They beat and rob one of them. Police arrest six suspects.",
+   "who": "Group or mob",
+   "sources": [
+    57
+   ]
+  },
+  {
+   "id": "TUR-070",
+   "date": "23 May 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men fire a shotgun at the homes of trans women in Izmir.",
+   "who": "One or two people",
+   "sources": [
+    58
+   ]
+  },
+  {
+   "id": "TUR-071",
+   "date": "13 Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man stabs a trans woman almost fifty times at her home in Izmir. She is in critical condition.",
+   "who": "One or two people",
+   "sources": [
+    57,
+    59
+   ]
+  },
+  {
+   "id": "TUR-072",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Beyoğlu district governor bans an exhibition on the history of Turkey's trans movement.",
+   "who": "Government or officials",
+   "sources": [
+    60
+   ]
+  },
+  {
+   "id": "TUR-073",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hospital data about a Syrian trans woman with HIV appear online. Authorities in Adana deport her without waiting for the legal deadline to appeal. She is reported killed in Syria.",
+   "who": "Government or officials",
+   "sources": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "TUR-074",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Neighbours in Izmir attack a trans woman and cut off her water and electricity. A court order does not protect her, and she has to move.",
+   "sources": [
+    57
+   ]
+  },
+  {
+   "id": "TUR-075",
+   "date": "15 Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men attack two trans women at home in Diyarbakır and kill one of them. Police arrest the suspects.",
+   "who": "One or two people",
+   "sources": [
+    63
+   ]
+  },
+  {
+   "id": "TUR-076",
+   "date": "9 Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd of men throws stones at Syrian trans women in Izmir in daylight. Bystanders laugh when the women ask for help.",
+   "who": "Group or mob",
+   "sources": [
+    64
+   ]
+  },
+  {
+   "id": "TUR-077",
+   "date": "20 Nov 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police stop a Trans Day of Remembrance gathering in Ankara.",
+   "who": "Police or state forces",
+   "sources": [
+    55
+   ]
+  },
+  {
+   "id": "TUR-078",
+   "date": "20 Nov 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The medicines agency makes electronic prescriptions compulsory for some of the hormones that trans people use.",
+   "sources": [
+    65
+   ]
+  },
+  {
+   "id": "TUR-079",
+   "date": "Jan 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The killer of trans woman Ecem Seçkin receives a life sentence.",
+   "who": "Court",
+   "sources": [
+    66
+   ]
+  },
+  {
+   "id": "TUR-080",
+   "date": "14 Feb 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest dozens of women at a protest in Istanbul that also speaks out against the murder of trans people.",
+   "who": "Police or state forces",
+   "sources": [
+    57
+   ]
+  },
+  {
+   "id": "TUR-081",
+   "date": "12 Mar 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Istanbul beat eight trans women, take photographs of them by force and fine them for \"noise\".",
+   "who": "Police or state forces",
+   "sources": [
+    67
+   ]
+  },
+  {
+   "id": "TUR-082",
+   "date": "29 May 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Trans activist Aram Kadiroğlu receives five months in prison for a protest in 2021 against the murder of four women.",
+   "who": "Court",
+   "sources": [
+    68
+   ]
+  },
+  {
+   "id": "TUR-083",
+   "date": "23 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Security guards beat a trans man in a public building in Ankara while he looks for his lost cat. Police then detain him.",
+   "who": "Government or officials, Police or state forces",
+   "sources": [
+    69
+   ]
+  },
+  {
+   "id": "TUR-084",
+   "date": "25 Jun 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Health Ministry bans hormones for the transition of people under 21. It says the \"Year of the Family\" is the reason.",
+   "sources": [
+    65,
+    2
+   ]
+  },
+  {
+   "id": "TUR-085",
+   "date": "31 Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Nida Nazlıer, 45, is murdered at home in Antalya. The killer later receives a life sentence with no reduction.",
+   "who": "One or two people",
+   "sources": [
+    70,
+    71
+   ]
+  },
+  {
+   "id": "TUR-086",
+   "date": "31 Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police pick up about 20 trans women in the streets, shops and cafes of Beyoğlu, Istanbul, for \"identity checks\" and hold them without grounds.",
+   "who": "Police or state forces",
+   "sources": [
+    72
+   ]
+  },
+  {
+   "id": "TUR-087",
+   "date": "28 Jun 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "At least 50 people are detained at Istanbul Pride.",
+   "who": "Police or state forces",
+   "sources": [
+    73
+   ]
+  },
+  {
+   "id": "TUR-088",
+   "date": "12 Sep 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid homes, clubs and associations across the country and detain at least 162 people in one weekend.",
+   "who": "Police or state forces",
+   "sources": [
+    74
+   ]
+  },
+  {
+   "id": "TUR-089",
+   "date": "7 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "TGEU counts at least 83 people in pre-trial detention, including 27 trans women charged with prostitution or obscenity.",
+   "sources": [
+    75
+   ]
+  },
+  {
+   "id": "TUR-090",
+   "date": "24 Oct 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Vice police detain 45 people in seven cities, most of them trans women. Prosecutors say their posts encourage \"gender-neutralisation\".",
+   "who": "Police or state forces",
+   "sources": [
+    76,
+    77
+   ]
+  },
+  {
+   "id": "TUR-091",
+   "date": "2 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Prosecutors ask a court to dissolve the association SPoD. Four members face prison.",
+   "who": "Court",
+   "sources": [
+    78
+   ]
+  },
+  {
+   "id": "TUR-092",
+   "date": "4 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Sex-worker and trans networks report degrading conditions for detained trans women.",
+   "who": "Police or state forces",
+   "sources": [
+    79
+   ]
+  },
+  {
+   "id": "TUR-093",
+   "date": "26 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Council of Europe says that more than 100 people, among them 44 activists, were detained in an operation against LGBTI groups. Most are held before trial.",
+   "who": "Police or state forces",
+   "sources": [
+    80,
+    81
+   ]
+  },
+  {
+   "id": "TUR-094",
+   "date": "13 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A draft law would bar people under 25 from legal transition, punish care outside its rules with three to seven years in prison, and punish \"praise\" of LGBTI+ people with up to three years.",
+   "who": "Government or parliament",
+   "sources": [
+    82,
+    83
+   ]
+  },
+  {
+   "id": "TUR-095",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Police detain 39 people, four of them specialist doctors, in 13 provinces. Istanbul prosecutors accuse them of \"illegal\" transition surgery.",
+   "sources": [
+    84
+   ]
+  }
+ ],
+ "killings": {
+  "total": 62,
+  "other": 22,
+  "records": [
+   {
+    "date": "11 Nov 2008",
+    "place": "Ankara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2008/11/11/dilek-ince_ankara-turkey_26cf507d"
+   },
+   {
+    "date": "18 Dec 2008",
+    "place": "Gebze, Kocaeli",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2008/12/18/name-unknown_gebze-kocaeli-turkey_dcd070c1"
+   },
+   {
+    "date": "10 Mar 2009",
+    "place": "Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/03/10/ebru-soykan-dilan-pirinc_istanbul-turkey_123b494b"
+   },
+   {
+    "date": "22 Mar 2009",
+    "place": "Bursa",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2009/03/22/eda-yildirm_bursa-turkey_b24e0668"
+   },
+   {
+    "date": "11 Apr 2009",
+    "place": "Ankara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/04/11/melek-d_ankara-turkey_9c6b11e4"
+   },
+   {
+    "date": "22 May 2009",
+    "place": "Ankara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/22/cala_ankara-turkey_d4aca5a5"
+   },
+   {
+    "date": "29 Jun 2009",
+    "place": "Istanbul, Instanbul",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/29/hadise_istanbul-instanbul-turkey_95df6796"
+   },
+   {
+    "date": "8 Feb 2010",
+    "place": "Antalya",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/02/08/derya_antalya-turkey_1470d0f7"
+   },
+   {
+    "date": "17 Feb 2010",
+    "place": "Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/02/17/aycan-yener_istanbul-turkey_cd7d9077"
+   },
+   {
+    "date": "27 Apr 2010",
+    "place": "İzmir",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/04/27/azra_zmir-turkey_dcfaf3d2"
+   },
+   {
+    "date": "29 May 2010",
+    "place": "Istanbul",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2010/05/29/batu_istanbul-turkey_c7b0019c"
+   },
+   {
+    "date": "20 Sep 2010",
+    "place": "Bursa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/09/20/rem-okan_bursa-turkey_c690b40e"
+   },
+   {
+    "date": "12 Nov 2010",
+    "place": "İzmir",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2010/11/12/serap_zmir-turkey_79a0c6ba"
+   },
+   {
+    "date": "22 Mar 2011",
+    "place": "İzmir",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2011/03/22/s-p_zmir-turkey_7f2d9b9c"
+   },
+   {
+    "date": "19 Apr 2011",
+    "place": "İzmir",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/04/19/narin-b_zmir-turkey_5de603c8"
+   },
+   {
+    "date": "31 Jul 2011",
+    "place": "Istanbul",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2011/07/31/didem-soral_istanbul-turkey_309f0c38"
+   },
+   {
+    "date": "25 Sep 2011",
+    "place": "Basaksehir, Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/09/25/name-unknown_basaksehir-istanbul-turkey_a82a435b"
+   },
+   {
+    "date": "6 Oct 2011",
+    "place": "Ganziantep, Gaziantep",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/10/06/ramazan-cetin_ganziantep-gaziantep-turkey_11a096fe"
+   },
+   {
+    "date": "13 Feb 2012",
+    "place": "İzmit, Kocaeli",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/02/13/melda-yuksel_zmit-kocaeli-turkey_80423dba"
+   },
+   {
+    "date": "30 Mar 2012",
+    "place": "İzmir",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/30/tugce-hasan-sahingoz_zmir-turkey_487c7a47"
+   },
+   {
+    "date": "5 Apr 2012",
+    "place": "Aydın",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/04/05/nuket-kzlkaya_aydn-turkey_e5adbcc9"
+   },
+   {
+    "date": "10 Jul 2012",
+    "place": "Antalya",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/07/10/nee-dileker-secil-anne_antalya-turkey_47f715e2"
+   },
+   {
+    "date": "24 Oct 2012",
+    "place": "Antalya",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/10/24/serap-mustafa-serkan-g_antalya-turkey_cd874d24"
+   },
+   {
+    "date": "15 Dec 2012",
+    "place": "Istanbul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/12/15/gunce-hatun_istanbul-turkey_b228f7f5"
+   },
+   {
+    "date": "10 Mar 2013",
+    "place": "Istanbul",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/03/10/seda_istanbul-turkey_83562f64"
+   },
+   {
+    "date": "31 Mar 2013",
+    "place": "Gebze",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2013/03/31/name-unknown_gebze-turkey_5faf8441"
+   },
+   {
+    "date": "9 Jul 2013",
+    "place": "Kusadasi, Aydın",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/09/dora-ozer_kusadasi-aydn-turkey_f72697ad"
+   },
+   {
+    "date": "25 Jul 2013",
+    "place": "Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/25/gaye_istanbul-turkey_e8a98c4b"
+   },
+   {
+    "date": "17 Feb 2014",
+    "place": "Gaziantep",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2014/02/17/sevda_gaziantep-turkey_45ac749b"
+   },
+   {
+    "date": "21 Apr 2014",
+    "place": "Istanbul",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2014/04/21/cala-joker_istanbul-turkey_160dbfa6"
+   },
+   {
+    "date": "26 Jan 2015",
+    "place": "Istanbul",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2015/01/26/be_istanbul-turkey_809422bd"
+   },
+   {
+    "date": "31 Aug 2015",
+    "place": "Ortahisar, Nevşehir",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/08/31/tutku-linda_ortahisar-nevehir-turkey_c21eedec"
+   },
+   {
+    "date": "23 Nov 2015",
+    "place": "Maltepe, Istanbul",
+    "how": "stabbed, drowned and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2015/11/23/nilay-ozden_maltepe-istanbul-turkey_fa743c20"
+   },
+   {
+    "date": "2 Dec 2015",
+    "place": "Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/12/02/alev_istanbul-turkey_90931ea7"
+   },
+   {
+    "date": "4 Mar 2016",
+    "place": "Bakırköy, Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/04/buse-donmez-cok-eker-buse_bakrkoy-istanbul-turkey_e10972fa"
+   },
+   {
+    "date": "20 Mar 2016",
+    "place": "Çorlu, Tekirdağ",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/20/aleda_corlu-tekirda-turkey_6c9dda7d"
+   },
+   {
+    "date": "12 Aug 2016",
+    "place": "Istanbul",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2016/08/12/hande-kader_istanbul-turkey_bc820430"
+   },
+   {
+    "date": "17 Dec 2016",
+    "place": "Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/12/17/sendi_istanbul-turkey_4f099bbf"
+   },
+   {
+    "date": "13 Dec 2017",
+    "place": "Ayvalik Sarimsakli, Balıkesir",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/12/13/kader-ataman_ayvalik-sarimsakli-balkesir-turkey_119e0c75"
+   },
+   {
+    "date": "6 Jan 2018",
+    "place": "Gökçebey, Zonguldak",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/01/06/i-y_gokcebey-zonguldak-turkey_f75e0ee1"
+   },
+   {
+    "date": "8 Mar 2018",
+    "place": "Beyoğlu, Istanbul",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/08/kristina_beyolu-istanbul-turkey_60633dda"
+   },
+   {
+    "date": "10 Mar 2018",
+    "place": "Ankara",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/10/nefes_ankara-turkey_4c2efbb3"
+   },
+   {
+    "date": "13 Jul 2018",
+    "place": "Samsun",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/07/13/simge-avc_samsun-turkey_7dae2dc9"
+   },
+   {
+    "date": "19 Aug 2018",
+    "place": "Bursa, Anatolia",
+    "how": "tortured, stabbed and burnt",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/19/begum_bursa-anatolia-turkey_8d967dfa"
+   },
+   {
+    "date": "25 Aug 2018",
+    "place": "Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/25/esra-ate_istanbul-turkey_74103f67"
+   },
+   {
+    "date": "9 Jan 2019",
+    "place": "İzmir, Anatolia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/01/09/hande-buse-eker_zmir-anatolia-turkey_c2b36059"
+   },
+   {
+    "date": "13 May 2019",
+    "place": "Antalya",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/05/13/gokce-naz-saygi_antalya-turkey_b7ec8f0d"
+   },
+   {
+    "date": "16 Jun 2019",
+    "place": "Afyonkarahisar",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/06/16/defne-yilmaz_afyonkarahisar-turkey_c99011bd"
+   },
+   {
+    "date": "10 Oct 2020",
+    "place": "Antalya",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/10/selin-aynaci_antalya-turkey_4da555a0"
+   },
+   {
+    "date": "11 Mar 2021",
+    "place": "İzmir",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2021/03/11/mira-gune_zmir-turkey_2645bb34"
+   },
+   {
+    "date": "1 Jun 2021",
+    "place": "place not known",
+    "how": "beheaded",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/01/pamela-pam_turkey_32379472"
+   },
+   {
+    "date": "5 Sep 2021",
+    "place": "Fatih, Istanbul",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/05/kadir-murat-sozubir_fatih-istanbul-turkey_ebfe03e2"
+   },
+   {
+    "date": "26 Nov 2021",
+    "place": "İzmir",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/11/26/berrak_zmir-turkey_3af68c1b"
+   },
+   {
+    "date": "16 Jan 2022",
+    "place": "İzmir",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/16/gunay-ozyldz_zmir-turkey_d2eaf70b"
+   },
+   {
+    "date": "4 Jan 2023",
+    "place": "İzmir",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/04/ecem-seckin_zmir-turkey_02f11fdb"
+   },
+   {
+    "date": "6 Aug 2023",
+    "place": "Ankara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/06/derin-s_ankara-turkey_d1b28f7a"
+   },
+   {
+    "date": "30 Sep 2023",
+    "place": "Konya-Afyon",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/30/armin_konya-afyon-turkey_fa996533"
+   },
+   {
+    "date": "13 Jun 2024",
+    "place": "Istanbul",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/06/13/gece-yaniker_istanbul-turkey_c7034be9"
+   },
+   {
+    "date": "15 Sep 2024",
+    "place": "Kayapinar, Diyarbaki",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/09/15/sudenaz-uran_kayapinar-diyarbaki-turkey_3aff8365"
+   },
+   {
+    "date": "31 Jul 2025",
+    "place": "Antalya",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/31/nida-nazler_antalya-turkey_dbbd50f1"
+   },
+   {
+    "date": "1 Dec 2025",
+    "place": "Sincan, Ankara",
+    "how": "suspicious death",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/01/poyraz_sincan-ankara-turkey_95b256ea"
+   },
+   {
+    "date": "9 Jul 2026",
+    "place": "Istanbul",
+    "how": "hit and run",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/09/merve-ylmazeli_istanbul-turkey_6ec3db4f"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2001. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but banned for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Equality Index": "33/100 overall, 34 legal, 33 public opinion",
+  "Freedom in the World 2026": "32/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.94 out of 10",
+  "Trans Rights Index 2026": "3 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     34
+    ],
+    [
+     "support",
+     49
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     40
+    ],
+    [
+     "support",
+     41
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     42
+    ],
+    [
+     "support",
+     43
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/turkey",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.anayasa.gov.tr/en/news/constitutionality-review/press-release-concerning-the-decisions-on-the-rules-regarding-gender-reassignment",
+   "title": "Press Release Concerning the Decisions on the Rules Regarding Gender Reassignment",
+   "publisher": "anayasa.gov.tr",
+   "archive": "https://web.archive.org/web/20260121163503/https://www.anayasa.gov.tr/en/news/constitutionality-review/press-release-concerning-the-decisions-on-the-rules-regarding-gender-reassignment",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/turkey",
+   "title": "Equaldex: Turkey",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.mambaonline.com/2011/11/01/trans-activists-under-fire-in-turkey/",
+   "title": "TRANS ACTIVISTS UNDER FIRE IN TURKEY",
+   "publisher": "MambaOnline",
+   "date": "2011-11-01",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2013.pdf#page=219",
+   "title": "Annual Review 2013: Turkey, p. 219 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2013",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2013.pdf#page=220",
+   "title": "Annual Review 2013: Turkey, p. 220 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2013",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2013.pdf#page=222",
+   "title": "Annual Review 2013: Turkey, p. 222 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2013",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=167",
+   "title": "Annual Review 2014: Turkey, p. 167 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=165",
+   "title": "Annual Review 2014: Turkey, p. 165 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=164",
+   "title": "Annual Review 2015: Turkey, p. 164 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=164",
+   "title": "Annual Review 2016: Turkey, p. 164 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=165",
+   "title": "Annual Review 2016: Turkey, p. 165 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/news/2015/06/30/dispatches-violent-crackdown-istanbuls-pride-parade",
+   "title": "Dispatches violent crackdown istanbuls pride parade",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=232",
+   "title": "Annual Review 2017: Turkey, p. 232 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=233",
+   "title": "Annual Review 2017: Turkey, p. 233 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/turkey/",
+   "title": "2016 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=234",
+   "title": "Annual Review 2017: Turkey, p. 234 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Turkey",
+   "title": "LGBTQ rights in Turkey",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.washingtonblade.com/2016/08/21/prominent-turkish-transgender-activist-murdered/",
+   "title": "Prominent turkish transgender activist murdered",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://tdor.translivesmatter.info/reports/2016/12/17/sendi_istanbul-turkey_4f099bbf",
+   "title": "Memorial record: Istanbul, 2016-12-17",
+   "publisher": "Remembering Our Dead",
+   "date": "2016-12-17",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://database.ilga.org/turkiye-lgbti",
+   "title": "ILGA World Database: Turkiye",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/world-report/2019/country-chapters/turkey",
+   "title": "World Report 2019: Turkey",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2019",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/turkey",
+   "title": "World Report 2020: Turkey",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=100",
+   "title": "Annual Review 2019: Turkey, p. 100 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/turkey/",
+   "title": "2018 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://kaosgl.org/haber/trans-kadin-mahpus-buse-saglik-hakkina-erisim-icin-olum-orucunda",
+   "title": "Trans kadin mahpus buse saglik hakkina erisim icin olum orucunda",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://tdor.translivesmatter.info/reports/2018/07/13/simge-avc_samsun-turkey_7dae2dc9",
+   "title": "Memorial record: Samsun, 2018-07-13",
+   "publisher": "Remembering Our Dead",
+   "date": "2018-07-13",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://kaosgl.org/haber/ankarada-bekcilerden-trans-kadinlara-sokaga-cikma-yasagi",
+   "title": "Ankara’da bekçilerden trans kadınlara “sokağa çıkma yasağı!”",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=99",
+   "title": "Annual Review 2019: Turkey, p. 99 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://kaosgl.org/haber/izmirde-polis-trans-kadini-oldurdu",
+   "title": "İzmir’de polis, trans kadını öldürdü",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/turkey/",
+   "title": "2019 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=109",
+   "title": "Annual Review 2020: Turkey, p. 109 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=111",
+   "title": "Annual Review 2020: Turkey, p. 111 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=113",
+   "title": "Annual Review 2021: Turkey, p. 113 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/turkey/",
+   "title": "2020 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=114",
+   "title": "Annual Review 2021: Turkey, p. 114 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://kaosgl.org/haber/polis-korona-tedbirleri-diyerek-18-trans-kadini-gozaltina-aldi",
+   "title": "Polis, “korona tedbirleri” diyerek 18 trans kadını gözaltına aldı!",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=143",
+   "title": "Annual Review 2022: Turkey, p. 143 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/turkey/",
+   "title": "2021 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=142",
+   "title": "Annual Review 2022: Turkey, p. 142 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=144",
+   "title": "Annual Review 2022: Turkey, p. 144 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://kaosgl.org/haber/cinsiyet-uyum-surecinde-isten-cikarilan-trans-erkek-k-davayi-kazandi",
+   "title": "Cinsiyet uyum sürecinde işten çıkarılan trans erkek K. davayı kazandı!",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=154",
+   "title": "Annual Review 2024: Turkey, p. 154 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://kaosgl.org/haber/sokakta-duran-trans-kadinlara-dava-acildi-ilk-durusma-8-mart-kadinlar-gunu-nde",
+   "title": "Sokakta duran trans kadinlara dava acildi ilk durusma 8 mart kadinlar gunu nde",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://kaosgl.org/haber/nefret-saldirisinda-yaralanan-trans-kadinin-evi-de-muhurlendi",
+   "title": "Nefret saldırısında yaralanan trans kadının evi de mühürlendi!",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://kaosgl.org/haber/aydin-lgbti-dayanismasi-ndan-aciklama-seks-iscisi-trans-kadinlar-3-gun-boyunca-gozaltinda-tutuldu-1-i-tutuklandi",
+   "title": "Aydın LGBTİ+ Dayanışması’ndan açıklama: Seks işçisi trans kadınlar 3 gün boyunca gözaltında tutuldu, 1’i tutuklandı",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://kaosgl.org/haber/izmir-de-polis-yuksek-ses-bahanesiyle-trans-kadinlarin-evine-biber-gazi-sikti",
+   "title": "İzmir'de polis, yüksek ses bahanesiyle trans kadınların evine biber gazı sıktı!",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/turkey/",
+   "title": "2022 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2023/08/31/general-country-of-origin-information-report-on-turkiye-august-2023/General+COI+report+Turkiye+(August+2023).pdf",
+   "title": "General Country of Origin Information Report: Turkey",
+   "publisher": "Dutch Ministry of Foreign Affairs",
+   "date": "2023-08-31",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://kaosgl.org/haber/istanbul-da-evsiz-trans-kadin-olu-bulundu-bu-manzara-bu-sistemin-eseri",
+   "title": "İstanbul’da evsiz trans kadın ölü bulundu: Bu manzara, bu sistemin eseri!",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://kaosgl.org/haber/marasli-trans-kadin-depremzede-ece-sana-gucleri-yetiyor",
+   "title": "Maraşlı trans kadın depremzede Ece: Sana güçleri yetiyor",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=155",
+   "title": "Annual Review 2024: Turkey, p. 155 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://tdor.translivesmatter.info/reports/2023/08/06/derin-s_ankara-turkey_d1b28f7a",
+   "title": "Memorial record: Ankara, 2023-08-06",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-08-06",
+   "test": "ok"
+  },
+  {
+   "n": 53,
+   "url": "https://kaosgl.org/haber/dilan-bu-devletin-transfobik-ihmalleri-yuzunden-oldu-olduruldu",
+   "title": "“Dilan, bu devletin transfobik ihmalleri yüzünden öldü; öldürüldü”",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/turkey/",
+   "title": "2023 Country Report on Human Rights Practices: Turkey",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 55,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=147",
+   "title": "Annual Review 2025: Turkey, p. 147 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 56,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=148",
+   "title": "Annual Review 2025: Turkey, p. 148 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 57,
+   "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2025/02/24/general-country-of-origin-information-report-on-turkiye-february-2025/General+Country+of+Origin+Information+Report+on+Turkiye.pdf",
+   "title": "General Country of Origin Information Report: Turkey",
+   "publisher": "Dutch Ministry of Foreign Affairs",
+   "date": "2025-02-24",
+   "test": "ok"
+  },
+  {
+   "n": 58,
+   "url": "https://kaosgl.org/haber/bornova-sokak-ve-cevresinde-trans-kadinlarin-evlerine-pompali-tufekli-saldiri",
+   "title": "Bornova Sokak ve çevresinde trans kadınların evlerine pompalı tüfekli saldırı!",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 59,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=146",
+   "title": "Annual Review 2025: Turkey, p. 146 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 60,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=149",
+   "title": "Annual Review 2025: Turkey, p. 149 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 61,
+   "url": "https://kaosgl.org/haber/sinir-disi-edilen-multeci-trans-kadin-olduruldu",
+   "title": "Sınır dışı edilen mülteci trans kadın öldürüldü",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 62,
+   "url": "https://kaosgl.org/haber/hiv-statusu-ifsa-edilen-suriyeli-trans-kadina-gonullu-geri-donus-formu-bir-saatte-imzalatildi-itiraz-suresi-beklenmeden-gonderildi",
+   "title": "HIV statüsü ifşa edilen Suriyeli trans kadına “gönüllü geri dönüş formu” bir saatte imzalatıldı, itiraz süresi beklenmeden gönderildi",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 63,
+   "url": "https://kaosgl.org/haber/diyarbakir-da-trans-kadin-cinayeti-iki-supheli-tutuklandi",
+   "title": "Diyarbakır’da trans kadın cinayeti: İki şüpheli tutuklandı",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 64,
+   "url": "https://kaosgl.org/haber/izmir-de-suriyeli-trans-kadinlara-linc-girisimi",
+   "title": "İzmir’de Suriyeli trans kadınlara linç girişimi",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 65,
+   "url": "https://kaosgl.org/haber/saglik-bakanligi-translarin-hormon-ilaclarina-21-yas-siniri-getirdi",
+   "title": "Sağlık Bakanlığı, transların hormon ilaçlarına 21 yaş sınırı getirdi",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 66,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Turkey.pdf",
+   "title": "Annual Review 2026: Turkey",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 67,
+   "url": "https://kaosgl.org/haber/istanbul-tarlabasi-nda-translara-yonelik-polis-siddeti",
+   "title": "İstanbul Tarlabaşı’nda translara yönelik polis şiddeti",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 68,
+   "url": "https://kaosgl.org/haber/trans-aktivist-aram-kadiroglu-na-bes-ay-hapis-cezasi",
+   "title": "Trans aktivist Aram Kadiroğlu’na beş ay hapis cezası",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 69,
+   "url": "https://kaosgl.org/haber/ankara-da-trans-bir-erkege-darp-ve-gozalti",
+   "title": "Ankara’da trans bir erkeğe darp ve gözaltı",
+   "publisher": "Kaos GL",
+   "test": "ok"
+  },
+  {
+   "n": 70,
+   "url": "https://bianet.org/haber/man-given-life-sentence-for-trans-woman-nida-nazlier-s-murder-321589",
+   "title": "Man given life sentence for trans woman Nida Nazlıer's murder",
+   "publisher": "bianet.org",
+   "test": "ok"
+  },
+  {
+   "n": 71,
+   "url": "https://tdor.translivesmatter.info/reports/2025/07/31/nida-nazler_antalya-turkey_dbbd50f1",
+   "title": "Memorial record: Antalya, 2025-07-31",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 72,
+   "url": "https://bianet.org/haber/beyoglunda-trans-kadinlara-gbt-gerekcesiyle-gozalti-310058",
+   "title": "Beyoğlu’nda trans kadınlara GBT gerekçesiyle gözaltı",
+   "publisher": "bianet.org",
+   "test": "ok"
+  },
+  {
+   "n": 73,
+   "url": "https://www.thepinknews.com/2026/06/29/turkey-istanbul-pride-police-2026/",
+   "title": "At least 50 people detained by police at Istanbul Pride event",
+   "publisher": "PinkNews",
+   "date": "2026-06-29",
+   "test": "ok"
+  },
+  {
+   "n": 74,
+   "url": "https://tgeu.org/turkiye-must-end-the-coordinated-crackdown-on-lgbti-civil-society/",
+   "title": "Türkiye must end the coordinated crackdown on LGBTI+ civil society",
+   "publisher": "TGEU",
+   "date": "2026-09-14",
+   "test": "ok"
+  },
+  {
+   "n": 75,
+   "url": "https://tgeu.org/turkiyes-crackdown-the-impact-on-trans-people-in-prison/",
+   "title": "Türkiye’s crackdown on LGBTI rights – the impact on trans people in prison",
+   "publisher": "TGEU",
+   "date": "2026-10-07",
+   "test": "ok"
+  },
+  {
+   "n": 76,
+   "url": "https://bianet.org/haber/dozens-of-trans-women-detained-in-raids-across-seven-cities-324784",
+   "title": "Dozens of trans women detained in raids across seven cities",
+   "publisher": "bianet.org",
+   "test": "ok"
+  },
+  {
+   "n": 77,
+   "url": "https://enternasyonaldayanisma.org/2026/10/25/trans-kadinlara-saldiri-7-ayri-sehirde-operasyonlar/",
+   "title": "Trans kadınlara saldırı: 7 ayrı şehirde operasyonlar – ENTERNASYONAL DAYANIŞMA",
+   "publisher": "enternasyonaldayanisma.org",
+   "test": "ok"
+  },
+  {
+   "n": 78,
+   "url": "https://www.thepinknews.com/2026/11/12/spod-dissolution-turkey-2026/",
+   "title": "Turkish prosecutors seek to dissolve İstanbul LGBTQ+ with group members facing prison",
+   "publisher": "PinkNews",
+   "date": "2026-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 79,
+   "url": "https://tgeu.org/joint-statement-we-call-on-turkiye-to-end-the-targeting-of-trans-people-and-sex-workers/",
+   "title": "Joint statement: We call on Türkiye to end the targeting of trans people and sex workers",
+   "publisher": "TGEU",
+   "date": "2026-11-04",
+   "test": "ok"
+  },
+  {
+   "n": 80,
+   "url": "https://www.thepinknews.com/2026/11/27/turkish-government-denies-targeting-lgbtq-people-with-my-family-is-safe-operation/",
+   "title": "Turkish government denies targeting LGBTQ+ people with ‘My Family is Safe’ operation",
+   "publisher": "PinkNews",
+   "date": "2026-11-27",
+   "test": "ok"
+  },
+  {
+   "n": 81,
+   "url": "https://tgeu.org/joint-lgbti-ngo-letter-to-the-turkish-embassy-in-berlin-germany/",
+   "title": "Joint LGBTI+ NGO letter to the Turkish Embassy in Berlin, Germany",
+   "publisher": "TGEU",
+   "date": "2026-11-26",
+   "test": "ok"
+  },
+  {
+   "n": 82,
+   "url": "https://www.birgun.net/haber/the-government-has-set-its-sights-on-our-very-existence-751949",
+   "title": "The government has set its sights on our very existence 751949",
+   "publisher": "birgun.net",
+   "test": "ok"
+  },
+  {
+   "n": 83,
+   "url": "https://www.24saatgazetesi.com/yeni-yargi-paketinde-lgbtilara-hapis-cezasi-ongoruluyor",
+   "title": "Yeni yargi paketinde lgbtilara hapis cezasi ongoruluyor",
+   "publisher": "24saatgazetesi.com",
+   "test": "blocked"
+  },
+  {
+   "n": 84,
+   "url": "https://www.evrensel.net/haber/6014049/13-ilde-cinsiyet-uyum-ameliyatlari-sorusturmasi-39-kisi-gozaltina-alindi",
+   "title": "Investigation into gender reassignment surgeries in 13 provinces: 39 people detained.",
+   "publisher": "Evernsel",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 85,
+   "url": "https://freedomhouse.org/country/turkey/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 86,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/turkiye",
+   "title": "World Report 2026: Turkey",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 9,
+   "to": 7,
+   "text": "28 recorded killings since 2016 in a population of about 85 million."
+  }
+ ]
+}

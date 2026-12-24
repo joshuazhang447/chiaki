@@ -1,0 +1,1280 @@
+{
+ "entries": 45,
+ "years": "2011 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (8), group or mob (2), one or two people (2), armed group (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Constitutional Court rulings give Colombia one of the region's most open systems: marker changes by notary since 2015 and a non-binary option on ID. Hate-crime law names only sexual orientation, and the Senate has begun to debate a ban on youth transition care.",
+ "life": "Rights on paper coexist with extreme violence. Caribe Afirmativo counted 164 LGBT people killed in 2024 and 270 in 2025. Police violence against trans women is recorded in several cities.",
+ "events": [
+  {
+   "id": "COL-001",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court protects a trans prisoner's right to express her gender.",
+   "who": "Court",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COL-002",
+   "date": "2012",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court lets people correct their registry sex without going to a family court.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "COL-003",
+   "date": "4 Jun 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Decree 1227 ends medical and psychiatric examinations. Adults can change their marker at a notary.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "COL-004",
+   "date": "15 Jul 2015",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A policeman accused of killing trans leader Angelina in Cartagena in 2014 leaves custody, because the prosecutor misses a legal deadline.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "COL-005",
+   "date": "Aug 2015",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court orders the education ministry to change its school materials so that they deal with discrimination by gender identity.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "COL-006",
+   "date": "Jun 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans activist is killed in Riohacha.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "COL-007",
+   "date": "1 Aug 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court orders a state training centre to let a trans student wear the men's uniform. A lower court had made him attend therapy.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "COL-008",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Colombia Diversa reports ten cases of police abuse with 15 victims. Most of the complaints come from trans people.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "COL-009",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Groups report that trans men are often sexually assaulted in \"corrective\" rapes. They repeat the warning in 2022.",
+   "who": "Not stated",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "COL-010",
+   "date": "15 Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Armed men shoot dead Lili, a trans woman from Venezuela, in the street in Valledupar. A leaflet with threats had gone round before.",
+   "who": "Armed group",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "COL-011",
+   "date": "23 Oct 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Trans teachers change schools in Colombia and Brazil.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "COL-012",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Colombia Diversa counts 36 trans women among 109 LGBT people killed in the year.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "COL-013",
+   "date": "3 May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men with machetes attack more than 20 trans women in Valledupar. When police arrive, they shoot, and two trans women are injured.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "COL-014",
+   "date": "31 Mar 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rights group finds that trans women make 70% of the harassment complaints that it recorded against the police between 2012 and 2017.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "COL-015",
+   "date": "19 Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Patricia Dumon from Venezuela is found shot dead in Santa Marta. She is the fifth trans woman killed in the Caribbean region this year.",
+   "who": "Not stated",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "COL-016",
+   "date": "Aug 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court rules that health insurance must pay for gender-affirming surgery.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "COL-017",
+   "date": "Apr 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The peace court recognises five LGBT people as victims of the armed conflict because of their gender identity or orientation.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "COL-018",
+   "date": "6 Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Santa Marta beat two trans women who ask to be searched by a female officer, and drag them through the streets by their hair.",
+   "who": "Police or state forces",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "COL-019",
+   "date": "Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Luciana Moscoso Moreno is killed in her flat after threats and hate messages.",
+   "who": "Not stated",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "COL-020",
+   "date": "10 Oct 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Barranquilla beat a group of trans women who are sitting together in a public place.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "COL-021",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court orders the state to offer a non-binary marker to everyone.",
+   "who": "Court",
+   "sources": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "COL-022",
+   "date": "11 Jul 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman in Cartagena asks for protection at a police post at night. An officer throws her out and asks what rights she has.",
+   "who": "Police or state forces",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "COL-023",
+   "date": "8 Sep 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court extends maternity leave to trans men and non-binary people who give birth.",
+   "who": "Court",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "COL-024",
+   "date": "21 Apr 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Cartagena beat trans sex worker Kata, strip her and use an electric weapon on her.",
+   "who": "Police or state forces",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "COL-025",
+   "date": "24 Apr 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Sharon Muñoz Zúñiga is found dead in Yumbo. She is the second trans woman murdered in Valle del Cauca in less than four days.",
+   "who": "Not stated",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "COL-026",
+   "date": "12 Jun 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans girl Daniela Perea, 16, is found beaten to death in Tadó, Chocó, with signs of sexual violence.",
+   "who": "Not stated",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "COL-027",
+   "date": "Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Dylan, a trans man who had been missing for days, is found stabbed to death in a river in Pereira.",
+   "who": "Not stated",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "COL-028",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "164 LGBT people are killed during the year.",
+   "who": "Not stated",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "COL-029",
+   "date": "13 Jan 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans man Diany Ruiz, a member of an LGBT foundation, is shot dead in Barrancabermeja.",
+   "who": "Not stated",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "COL-030",
+   "date": "4 Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Sara Millerey González is tortured and thrown into a stream in Bello while people film. She dies the next day and the case causes national outrage.",
+   "who": "Not stated",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "COL-031",
+   "date": "22 May 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans leader Nawar Jiménez is murdered in El Carmen de Bolívar. She was part of a group that receives state reparations as victims of the armed conflict.",
+   "who": "Not stated",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "COL-032",
+   "date": "25 Jun 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A comprehensive trans law advances in Congress.",
+   "who": "Government or parliament",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "COL-033",
+   "date": "25 Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fernanda Domicó, an Indigenous trans woman and the fire chief of Dabeiba, is found dead. The cause is not clear yet. A rights group counts her as the 50th LGBT person killed this year.",
+   "who": "Not stated",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "COL-034",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Ten people on motorbikes surround and beat trans woman Gia Sofía in Cartagena.",
+   "who": "Group or mob",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "COL-035",
+   "date": "22 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police shoot dead trans woman Karen during an operation in Popayán. She was not part of the fight.",
+   "who": "Police or state forces",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "COL-036",
+   "date": "25 Nov 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two armed men kill trans woman Maritza Garnica Sepúlveda in Samaniego, Nariño. Hours before, chat messages had called her a thief.",
+   "who": "One or two people",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "COL-037",
+   "date": "2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The registry announces that ID cards will show non-binary and trans options from 2026.",
+   "who": "Government or parliament",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "COL-038",
+   "date": "25 Feb 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gunman shoots trans woman Daniela in a hotel in Manizales. She dies on 5 March. Police arrest a former mayor.",
+   "who": "One or two people",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "COL-039",
+   "date": "26 Mar 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court orders the state to give priority help to a trans migrant with HIV who may be a victim of human trafficking.",
+   "who": "Court",
+   "sources": [
+    38
+   ]
+  },
+  {
+   "id": "COL-040",
+   "date": "14 May 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Caribe Afirmativo reports 270 killings of LGBT people in 2025, one every 32 hours.",
+   "who": "Not stated",
+   "sources": [
+    39
+   ]
+  },
+  {
+   "id": "COL-041",
+   "date": "24 Aug 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The new president orders operations to deport all migrants without papers. Many trans people from Venezuela had trusted a special protection scheme for them.",
+   "who": "Government or officials",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "COL-042",
+   "date": "7 Sep 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman known as Mariposa is stabbed to death in the centre of Cali.",
+   "who": "Not stated",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "COL-043",
+   "date": "20 Nov 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A Senate committee approves the first debate of a bill to restrict gender-related treatment for minors.",
+   "who": "Government or parliament",
+   "sources": [
+    42
+   ]
+  },
+  {
+   "id": "COL-044",
+   "date": "21 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The ombudsman asks the government to keep its high-level trans policy table running.",
+   "sources": [
+    43
+   ]
+  },
+  {
+   "id": "COL-045",
+   "date": "15 Dec 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Lieutenant María José Vargas, the first trans woman to become a police officer of rank in Colombia, speaks publicly about her career.",
+   "sources": [
+    44
+   ]
+  }
+ ],
+ "killings": {
+  "total": 280,
+  "since": "January 2025",
+  "byYear": [
+   [
+    2003,
+    1
+   ],
+   [
+    2009,
+    5
+   ],
+   [
+    2010,
+    6
+   ],
+   [
+    2011,
+    13
+   ],
+   [
+    2012,
+    10
+   ],
+   [
+    2013,
+    7
+   ],
+   [
+    2014,
+    5
+   ],
+   [
+    2015,
+    14
+   ],
+   [
+    2016,
+    10
+   ],
+   [
+    2017,
+    18
+   ],
+   [
+    2018,
+    14
+   ],
+   [
+    2019,
+    15
+   ],
+   [
+    2020,
+    19
+   ],
+   [
+    2021,
+    28
+   ],
+   [
+    2022,
+    22
+   ],
+   [
+    2023,
+    25
+   ],
+   [
+    2024,
+    23
+   ],
+   [
+    2025,
+    24
+   ],
+   [
+    2026,
+    21
+   ]
+  ],
+  "other": 40,
+  "records": [
+   {
+    "date": "9 Jan 2025",
+    "place": "Cajicá, Cundinamarca",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/09/natalia-santodomingo_cajica-cundinamarca-colombia_f81bc1db"
+   },
+   {
+    "date": "11 Jan 2025",
+    "place": "Cúcuta, Santander",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/11/betsy-mariel_cucuta-santander-colombia_deb8c48c"
+   },
+   {
+    "date": "13 Jan 2025",
+    "place": "Barrancabermeja, Santander",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/13/diany-ruiz_barrancabermeja-santander-colombia_1ba06035"
+   },
+   {
+    "date": "23 Jan 2025",
+    "place": "Hispania, Antioquia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/23/carolina_hispania-antioquia-colombia_41df9c10"
+   },
+   {
+    "date": "4 Feb 2025",
+    "place": "Riohacha, La Guajira",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/04/daniela-muttis_riohacha-la-guajira-colombia_c1c9261c"
+   },
+   {
+    "date": "1 Mar 2025",
+    "place": "Caucasia, Antioquia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/01/sheik-oliveros-quintana_caucasia-antioquia-colombia_e9abcfd3"
+   },
+   {
+    "date": "4 Mar 2025",
+    "place": "Medellín, Antioquia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/04/tailyn-valencia_medellin-antioquia-colombia_5ec88c3b"
+   },
+   {
+    "date": "24 Mar 2025",
+    "place": "Andes, Antioquia",
+    "how": "stabbed and decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/24/name-unknown_andes-antioquia-colombia_82e324d5"
+   },
+   {
+    "date": "31 Mar 2025",
+    "place": "Armenia, Quindio",
+    "how": "asphyxiated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/31/maria-paula-pelaez_armenia-quindio-colombia_fcf3c969"
+   },
+   {
+    "date": "5 Apr 2025",
+    "place": "Bello, Antioquia",
+    "how": "beaten and thrown into a ravine",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/05/sara-millerey_bello-antioquia-colombia_ec7ac079"
+   },
+   {
+    "date": "21 Apr 2025",
+    "place": "Medellín, Antioquia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/21/francisco-cadavid_medellin-antioquia-colombia_07f36e04"
+   },
+   {
+    "date": "19 May 2025",
+    "place": "La Unión, Valle del Cauca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/19/bayron-jhoel-rodriguez-tejada_la-union-valle-del-cauca-colombia_da9ff62b"
+   },
+   {
+    "date": "22 May 2025",
+    "place": "San Jacinto, Bolivar",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/22/nawar-jimenez_san-jacinto-bolivar-colombia_33ae433a"
+   },
+   {
+    "date": "17 Jun 2025",
+    "place": "Riohacha, La Guajira",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/17/enileidis-quintero-brito_riohacha-la-guajira-colombia_a0ef078e"
+   },
+   {
+    "date": "24 Jun 2025",
+    "place": "Buenaventura, Valle del Cauca",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/24/jessy-beltran_buenaventura-valle-del-cauca-colombia_3dd8d858"
+   },
+   {
+    "date": "25 Jul 2025",
+    "place": "Dabeiba, Antioquia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/25/fernanda-domico_dabeiba-antioquia-colombia_b3349587"
+   },
+   {
+    "date": "29 Jul 2025",
+    "place": "Medellín, Antioquia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/29/angelo-posso-vera_medellin-antioquia-colombia_42950c1f"
+   },
+   {
+    "date": "4 Aug 2025",
+    "place": "Cali, Valle del Cauca",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/04/daira-martinez_cali-valle-del-cauca-colombia_d7443727"
+   },
+   {
+    "date": "19 Sep 2025",
+    "place": "Palmira, Valle del Cauca",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/19/nacho_palmira-valle-del-cauca-colombia_cb183302"
+   },
+   {
+    "date": "22 Sep 2025",
+    "place": "Popayán, Cauca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/22/karen-mariana_popayan-cauca-colombia_fd8bd91f"
+   },
+   {
+    "date": "26 Sep 2025",
+    "place": "Cali, Valle del Cauca",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/26/samantha_cali-valle-del-cauca-colombia_ed85d77b"
+   },
+   {
+    "date": "28 Sep 2025",
+    "place": "Tuluá, Valle del Cauca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/28/shaira-patino_tulua-valle-del-cauca-colombia_6ea528bb"
+   },
+   {
+    "date": "7 Dec 2025",
+    "place": "Bogóta, Distrito Capital",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/07/sharol-victoria_bogota-distrito-capital-colombia_ce7dbc4c"
+   },
+   {
+    "date": "30 Dec 2025",
+    "place": "La Ceja, Antioquia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/30/yuliza-orozco_la-ceja-antioquia-colombia_37bf151a"
+   },
+   {
+    "date": "3 Jan 2026",
+    "place": "Bogotá, Distrito Capital",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/03/catia_bogota-distrito-capital-colombia_a844a10e"
+   },
+   {
+    "date": "9 Jan 2026",
+    "place": "Cali, Valle del Cauca",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/09/heilly-marcela_cali-valle-del-cauca-colombia_b080cab8"
+   },
+   {
+    "date": "15 Jan 2026",
+    "place": "Valledupar, Cesar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/15/la-peli_valledupar-cesar-colombia_d745ba72"
+   },
+   {
+    "date": "22 Jan 2026",
+    "place": "Santander de Quilichao, Cauca",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/22/yeye_santander-de-quilichao-cauca-colombia_3fa82e44"
+   },
+   {
+    "date": "18 Feb 2026",
+    "place": "Bogotá, Distrito Capital",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/18/constanza-sanchez-tolosa-madre-constanza_bogota-distrito-capital-colombia_5f773a03"
+   },
+   {
+    "date": "18 Feb 2026",
+    "place": "Cúcuta, Norte de Santander",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/18/vannesa-luciana-la-luki_cucuta-norte-de-santander-colombia_b61c86be"
+   },
+   {
+    "date": "26 Feb 2026",
+    "place": "Lérida, Tolima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/26/melany-hernandez_lerida-tolima-colombia_e4cbf62a"
+   },
+   {
+    "date": "5 Mar 2026",
+    "place": "Manizales, Caldas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/05/daniela_manizales-caldas-colombia_fcd52d60"
+   },
+   {
+    "date": "19 Mar 2026",
+    "place": "Santander de Quilichao, Cauca",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/19/vaiolet-trochez_santander-de-quilichao-cauca-colombia_0f56803a"
+   },
+   {
+    "date": "7 May 2026",
+    "place": "Bello, Antioquia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/07/mariana-ballesteros-restrepo_bello-antioquia-colombia_21223ea1"
+   },
+   {
+    "date": "7 May 2026",
+    "place": "Angelópolis, Antioquia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/07/daniela-rave-rico_angelopolis-antioquia-colombia_00c7cef0"
+   },
+   {
+    "date": "13 May 2026",
+    "place": "Bogotá, Distrito Capital",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/13/yulixa-consuelo-toloza_bogota-distrito-capital-colombia_019dddd7"
+   },
+   {
+    "date": "7 Jun 2026",
+    "place": "Dosquebradas, Risaralda",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/07/adhara-andrea-benavides-alvarez-abi-bexo_dosquebradas-risaralda-colombia_a1fc79ce"
+   },
+   {
+    "date": "25 Jun 2026",
+    "place": "Zarzal, Valle del Cauca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/25/caro_zarzal-valle-del-cauca-colombia_a08899da"
+   },
+   {
+    "date": "26 Jun 2026",
+    "place": "Ciénaga, Magdalena",
+    "how": "tortured, murdered and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/26/steisy-malibu_cienaga-magdalena-colombia_04b57d50"
+   },
+   {
+    "date": "28 Jun 2026",
+    "place": "Villavicencio, Meta",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/28/nicoll-torres_villavicencio-meta-colombia_751308f0"
+   },
+   {
+    "date": "8 Jul 2026",
+    "place": "Medellín, Antioquia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/08/name-unknown_medellin-antioquia-colombia_bdef9404"
+   },
+   {
+    "date": "29 Aug 2026",
+    "place": "Medellín, Antioquia",
+    "how": "tortured and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/29/aleja-cuesta_medellin-antioquia-colombia_7aa095cb"
+   },
+   {
+    "date": "7 Sep 2026",
+    "place": "Cali, Valle del Cauca",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/07/mariposa_cali-valle-del-cauca-colombia_2b14d83f"
+   },
+   {
+    "date": "17 Sep 2026",
+    "place": "Popayán, Cauca",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/17/roxxy-vanessa-astaiza_popayan-cauca-colombia_a4ecb06e"
+   },
+   {
+    "date": "30 Sep 2026",
+    "place": "Buenavista, Sucre",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/30/edgar-nicolle_buenavista-sucre-colombia_b92ee676"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2015. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "70/100 overall, 92 legal, 49 public opinion",
+  "Freedom in the World 2026": "69/100, Free",
+  "Global Acceptance Index 2017–2020": "6.10 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     33
+    ],
+    [
+     "support",
+     56
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     39
+    ],
+    [
+     "support",
+     50
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     39
+    ],
+    [
+     "support",
+     50
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/colombia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2011/t-062-11.htm",
+   "title": "Constitutional Court of Colombia, Sentencia T-062/11",
+   "publisher": "corteconstitucional.gov.co",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2012/t-918-12.htm",
+   "title": "Constitutional Court of Colombia, Sentencia T-918/12",
+   "publisher": "corteconstitucional.gov.co",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.buzzfeed.com/lesterfeder/these-ten-trans-people-just-became-the-first-to-celebrate-co",
+   "title": "These Ten Trans People Just Got Their First IDs Under Colombia's New Gender Rules",
+   "publisher": "BuzzFeed",
+   "date": "10 June 2015",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "http://www.ibtimes.com/colombia-allows-transgender-community-change-sex-ids-without-physical-exams-1957412",
+   "title": "Colombia Lets Transgender People Change Sex On IDs Without Exams",
+   "publisher": "International Business Times",
+   "date": "8 June 2015",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.caribeafirmativo.lgbt/policia-que-disparo-terminando-con-la-vida-de-angelina-lideresa-trans-de-cartagena-fue-dejado-en-libertad/",
+   "title": "Policía que disparo terminando con la vida de Angelina, lideresa trans de Cartagena, fue dejado en Libertad",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/colombia/",
+   "title": "2016 Country Report on Human Rights Practices: Colombia",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.caribeafirmativo.lgbt/corte-constitucional-ordena-al-sena-respetar-identidad-genero-hombre-trans/",
+   "title": "Corte Constitucional ordena al Sena respetar identidad de género de un hombre trans",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/colombia/",
+   "title": "2017 Country Report on Human Rights Practices: Colombia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/colombia/",
+   "title": "2022 Country Report on Human Rights Practices: Colombia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.caribeafirmativo.lgbt/asesinan-una-mujer-trans-venezolana-trabajadora-sexual-valledupar/",
+   "title": "Asesinan a una mujer trans venezolana trabajadora sexual en Valledupar",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://globalvoices.org/2018/10/23/education-in-transition-how-transgender-teachers-are-transforming-schools-in-parts-of-south-america/",
+   "title": "Education in transition: how transgender teachers are transforming schools in Brazil and Colombia",
+   "publisher": "Global Voices",
+   "date": "2018-10-23",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458111",
+   "title": "Response to information request COL200263.E: Colombia: Situation and treatment of sexual and gender minorities, including treatment by authorities and society; state prot",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2020-05-26",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.caribeafirmativo.lgbt/hieren-tres-mujeres-trans-venezolanas-zona-trabajo-sexual-valledupar-presuntamente-policias-implicados/",
+   "title": "Hieren a tres mujeres trans venezolanas en zona de trabajo sexual en Valledupar. Presuntamente hay policías implicados",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.caribeafirmativo.lgbt/asesinan-a-mujer-trans-venezolana-en-santa-marta-magdalena/",
+   "title": "Asesinan a mujer trans venezolana en Santa Marta, Magdalena",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/colombia/",
+   "title": "2021 Country Report on Human Rights Practices: Colombia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/colombia",
+   "title": "World Report 2022: Colombia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.caribeafirmativo.lgbt/mujeres-trans-fueron-victimas-de-abuso-policial-en-el-distrito-de-santa-marta/",
+   "title": "Mujeres trans fueron víctimas de abuso policial en el Distrito de Santa Marta",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.caribeafirmativo.lgbt/grupo-de-mujeres-trans-fueron-agredidas-por-oficiales-de-policia-en-barranquilla/",
+   "title": "Grupo de mujeres trans fueron agredidas por oficiales de policía en Barranquilla",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.corteconstitucional.gov.co/Relatoria/2022/T-033-22.htm",
+   "title": "Sentencia T-033/22",
+   "publisher": "corteconstitucional.gov.co",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/news/2022/03/08/colombias-constitutional-court-advances-gender-diversity",
+   "title": "Colombia's Constitutional Court Advances Gender Diversity",
+   "publisher": "Human Rights Watch",
+   "date": "8 March 2022",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.caribeafirmativo.lgbt/nuevo-caso-de-transfobia-y-violencia-policial-en-cartagena-una-mujer-trans-fue-expulsada-e-insultada-en-el-cai-los-ejecutivos-cuando-bus/",
+   "title": "Nuevo caso de transfobia y violencia policial en Cartagena: una mujer trans fue expulsada e insultada en el CAI Los Ejecutivos cuando buscaba ayuda de la Policía.￼",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.caribeafirmativo.lgbt/fallo-historico-hombres-trans-y-personas-no-binarias-con-capacidad-de-gestar-podran-acceder-a-licencia-de-maternidad/",
+   "title": "Fallo histórico: hombres trans y personas no binarias con capacidad de gestar podrán acceder a licencia de maternidad",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.caribeafirmativo.lgbt/agentes-de-la-policia-violentaron-y-sometieron-a-una-mujer-trans-trabajadora-sexual-en-cartagena/",
+   "title": "Agentes de la policía violentaron y sometieron a una mujer trans trabajadora sexual en Cartagena",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.caribeafirmativo.lgbt/es-asesinada-otra-mujer-trans-en-valle-del-cauca-en-menos-de-tres-dias/",
+   "title": "Es asesinada otra mujer trans en Valle del Cauca en menos de tres días",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.caribeafirmativo.lgbt/adolescente-trans-de-16-anos-es-asesinada-en-tado-choco/",
+   "title": "Adolescente trans de 16 años es asesinada en Tadó (Chocó)",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.caribeafirmativo.lgbt/asesinato-de-hombre-trans-en-pereira-re-enciende-las-alarmas-sobre-violencia-contra-la-poblacion-trans-en-colombia/",
+   "title": "Asesinato de hombre trans en Pereira re-enciende las alarmas sobre violencia contra la población trans en Colombia",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/colombia",
+   "title": "World Report 2026: Colombia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.caribeafirmativo.lgbt/en-barrancabermeja-asesinan-a-un-hombre-trans/",
+   "title": "En Barrancabermeja asesinan a un hombre trans",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.washingtonblade.com/2025/04/10/indignacion-el-transfeminicidio-de-sara-millerey-en-colombia-nos-cuestiona-como-sociedad/",
+   "title": "INDIGNACIÓN: ¡El transfeminicidio de Sara Millerey en Colombia nos cuestiona como sociedad!",
+   "publisher": "Washington Blade",
+   "date": "2025-04-10",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.caribeafirmativo.lgbt/con-profundo-dolor-hoy-le-informamos-al-pais-que-nawar-jimenez-lideresa-trans-de-el-carmen-de-bolivar-fue-asesinada/",
+   "title": "Con profundo dolor hoy le informamos al país que Nawar Jiménez, lideresa trans de El Carmen de Bolívar, fue asesinada",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.washingtonblade.com/2025/06/25/colombia-avanza-hacia-la-igualdad-para-personas-trans/",
+   "title": "Colombia avanza hacia la igualdad para personas trans",
+   "publisher": "Washington Blade",
+   "date": "2025-06-25",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.caribeafirmativo.lgbt/50-personas-lgbtiq-asesinadas-en-colombia-es-hallada-muerta-la-jefa-de-bombero-una-mujer-trans-de-dabeiba/",
+   "title": "50 personas LGBTIQ+ asesinadas en Colombia: Es hallada muerta la jefa de bombero, una mujer trans de Dabeiba",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.caribeafirmativo.lgbt/agreden-brutalmente-a-gia-sofia-una-mujer-trans-que-hace-parte-de-nuestros-procesos-en-cartagena/",
+   "title": "Agreden brutalmente a Gia Sofía, una mujer trans que hace parte de nuestros procesos en Cartagena",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.caribeafirmativo.lgbt/mujer-trans-asesinada-en-popayan-por-mal-accionar-policial-en-medio-de-operativo/",
+   "title": "Mujer trans asesinada en Popayán por mal accionar policial en medio de operativo",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.caribeafirmativo.lgbt/asesinato-de-mujer-trans-en-samaniego-puede-evidenciar-patrones-de-limpieza-social-y-persistencia-de-/",
+   "title": "Asesinato de mujer trans en Samaniego evidencia patrones de “limpieza social” en Nariño",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "http://www.senalcolombia.tv/general/colombia-no-binario-y-trans",
+   "title": "Colombia reconocerá las identidades No Binario y Transgénero en documentos oficiales desde 2026",
+   "publisher": "senalcolombia.tv",
+   "date": "February 12, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.caribeafirmativo.lgbt/muere-daniela-mujer-trans-baleada-en-manizales-crimen-involucra-a-exalcalde-de-filadelfia/",
+   "title": "Muere Daniela, mujer trans baleada en Manizales: crimen involucra a exalcalde de Filadelfia",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://www.caribeafirmativo.lgbt/corte-constitucional-se-pronuncio-sobre-el-caso-de-vulneracion-extrema-de-una-mujer-trans-migrante/",
+   "title": "Corte Constitucional se pronunció sobre el caso de vulneración extrema de una mujer trans migrante",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://agenciapresentes.org/2026/05/14/colombia-270-personas-lgbt-fueron-asesinadas-durante-2025/",
+   "title": "Colombia: Aumentó la violencia hacia la diversidad con 270 personas LGBT asesinadas en 2025",
+   "publisher": "Agencia Presentes",
+   "date": "2026-05-14",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.caribeafirmativo.lgbt/cuando-el-estado-promete-proteccion-y-despues-ordena-la-expulsion-la-crisis-de-las-personas-trans-venezolanas-en-colombia/",
+   "title": "Cuando el Estado promete protección y después ordena la expulsión: la crisis de las personas trans venezolanas en Colombia",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://www.caribeafirmativo.lgbt/rechazamos-el-asesinato-de-mariposa-mujer-trans-victima-de-violencia-en-cali/",
+   "title": "Rechazamos el asesinato de Mariposa, mujer trans víctima de violencia en Cali",
+   "publisher": "Caribe Afirmativo",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.vanguardia.com/colombia/2026/11/19/senado-aprobo-en-primer-debate-proyecto-que-busca-prohibir-tratamientos-de-genero-en-menores/",
+   "title": "Senate approved in first debate bill that seeks to prohibit gendered treatment of minors",
+   "publisher": "Vanguardia",
+   "date": "2026-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.defensoria.gov.co/web/guest/w/en-el-dia-de-la-memoria-trans-la-defensoria-del-pueblo-pidio-garantizar-la-continuidad-de-la-mesa-trans-de-alto-nivel?redirect=%2F",
+   "title": "On Transgender Day of Remembrance, the Ombudsman's Office called for guaranteeing the continuity of the High-Level Trans Roundtable",
+   "publisher": "Office of the Ombudsperson (Colombia)",
+   "date": "2026-11-21",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://www.eltiempo.com/cultura/gente/maria-jose-vargas-primera-oficial-trans-de-la-policia-nacional-recordo-en-una-entrevista-como-fueron-sus-inicios-en-la-institucion-3609344",
+   "title": "María José Vargas, the first trans officer in the National Police, recalled in an interview how she got her start in the institution.",
+   "publisher": "El Tiempo (Colombia)",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://database.ilga.org/colombia-lgbti",
+   "title": "ILGA World Database: Colombia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 46,
+   "url": "https://www.equaldex.com/region/colombia",
+   "title": "Equaldex: Colombia",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 47,
+   "url": "https://freedomhouse.org/country/colombia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 48,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Colombia",
+   "title": "LGBTQ rights in Colombia",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 15,
+   "to": 11,
+   "text": "police beat trans women in several cities and shot one dead in September 2025."
+  }
+ ]
+}

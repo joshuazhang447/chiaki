@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Western & Northern Europe",
+    "law": 76,
+    "life": 74
+  },
+  {
+    "name": "Southern Europe",
+    "law": 66,
+    "life": 64
+  },
+  {
+    "name": "North America",
+    "law": 62,
+    "life": 64
+  },
+  {
+    "name": "South America",
+    "law": 58,
+    "life": 48
+  },
+  {
+    "name": "Central & Eastern Europe",
+    "law": 53,
+    "life": 46
+  },
+  {
+    "name": "East Asia",
+    "law": 44,
+    "life": 50
+  },
+  {
+    "name": "Oceania",
+    "law": 43,
+    "life": 48
+  },
+  {
+    "name": "Central America",
+    "law": 43,
+    "life": 41
+  },
+  {
+    "name": "Caribbean",
+    "law": 41,
+    "life": 37
+  },
+  {
+    "name": "Southeast Asia",
+    "law": 32,
+    "life": 46
+  },
+  {
+    "name": "Southern Africa",
+    "law": 38,
+    "life": 37
+  },
+  {
+    "name": "South Asia",
+    "law": 35,
+    "life": 37
+  },
+  {
+    "name": "East Africa",
+    "law": 21,
+    "life": 27
+  },
+  {
+    "name": "Central Africa",
+    "law": 23,
+    "life": 23
+  },
+  {
+    "name": "West Africa",
+    "law": 21,
+    "life": 25
+  },
+  {
+    "name": "Caucasus & Central Asia",
+    "law": 18,
+    "life": 20
+  },
+  {
+    "name": "Middle East & North Africa",
+    "law": 14,
+    "life": 22
+  }
+]

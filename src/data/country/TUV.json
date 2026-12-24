@@ -1,0 +1,111 @@
+{
+ "entries": 5,
+ "years": "2011 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Sex between men is illegal and has no known recent cases. The constitution was changed in 2023 without protection for gender identity. There is no recognition.",
+ "life": "The small community of pinapinaaine has a traditional place. Almost nothing is reported about violence or work.",
+ "events": [
+  {
+   "id": "TUV-001",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Tuvalu signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TUV-002",
+   "date": "2017",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "UNAIDS estimates about 40 trans people in the country.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TUV-003",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "A new constitution bars same-sex marriage.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TUV-004",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal gender recognition is recorded.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TUV-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Freedom House scores the country 93 out of 100 for civil liberties and political rights.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "23/100 overall, 23 legal, no data public opinion",
+  "Freedom in the World 2026": "93/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tuvalu",
+   "title": "LGBTQ rights in Tuvalu",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/tuvalu",
+   "title": "Equaldex: Tuvalu",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://freedomhouse.org/country/tuvalu/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/tuvalu-lgbti",
+   "title": "ILGA World Database: Tuvalu",
+   "publisher": "ILGA World Database"
+  }
+ ]
+}

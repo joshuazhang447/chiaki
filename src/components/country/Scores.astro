@@ -1,0 +1,107 @@
+---
+import { LAW_PARTS, PARTS, type Place } from '../../data/atlas.ts';
+import type { Country } from '../../data/country.ts';
+import { inText, typeset } from '../../data/country.ts';
+import { LEVELS } from '../../data/levels.ts';
+import { url } from '../../data/url.ts';
+import Measures from './Measures.astro';
+import Opinions from './Opinions.astro';
+import Slats from './Slats.astro';
+
+interface Props {
+  place: Place;
+  country: Country;
+}
+
+const { place, country } = Astro.props;
+const parts = place.parts.map((part, i) => ({ ...part, ...PARTS[i] }));
+const sides = [
+  { name: 'The law', total: place.law, parts: parts.slice(0, LAW_PARTS) },
+  { name: 'Daily life', total: place.life, parts: parts.slice(LAW_PARTS) },
+];
+
+const upper = (text: string) => typeset(text[0].toUpperCase() + text.slice(1));
+const nameOf = (letter: string) => PARTS.find((part) => part.letter === letter)?.name;
+const above = LEVELS.findIndex(({ from }) => from === country.line);
+const notes = [
+  ...(country.line
+    ? [
+        {
+          title: 'Close to another level',
+          value: place.overall.toFixed(1),
+          text: `The line between “${LEVELS[above].name}” and “${LEVELS[above + 1].name}” is at ${country.line}. A small change in one judgement would move ${inText(place)} to the other level.`,
+        },
+      ]
+    : []),
+  ...(country.decided ? [{ title: 'Level', value: '', text: typeset(country.decided) }] : []),
+  ...(country.notes ?? []).map(({ part, from, to, hand, text }) => {
+    if (part !== undefined)
+      return { title: PARTS[part].name, value: `${from} to ${to}`, text: upper(text) };
+    if (hand)
+      return {
+        title: hand.map(([letter]) => nameOf(letter)).join(', '),
+        value: hand.map(([, value]) => value).join(', '),
+        text: upper(text),
+        byHand: true,
+      };
+    return { title: 'Note', value: '', text: upper(text) };
+  }),
+];
+---
+
+<section class="band" id="scores">
+  <div class="t">
+    <h2>Scores</h2>
+    <p>
+      One slat is one point. Coloured slats are points {inText(place)} has, and pale ones are
+      missing.{' '}
+      <a class="lnk" href={url('/en/how-we-score/')}>
+        How we score
+      </a>
+    </p>
+  </div>
+  <div class="scores">
+    {sides.map(({ name, total, parts }) => (
+      <section>
+        <header>
+          <h3>{name}</h3>
+          <b>
+            {total} <small>of 100</small>
+          </b>
+        </header>
+        <ul>
+          {parts.map(({ name, value, max, level }) => (
+            <li data-l={level}>
+              <span class="pts">
+                <b>{value}</b> <small>of {max}</small>
+              </span>
+              <span>{name}</span>
+              <Slats value={value} max={max} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+  {notes.length > 0 && (
+    <>
+      <h3 class="sub">Notes on these scores</h3>
+      <dl class="why">
+        {notes.map(({ title, value, text, byHand }) => (
+          <div>
+            <dt>
+              {title}
+              {value && <b>{value}</b>}
+            </dt>
+            <dd>
+              {byHand && 'Set by us, not by the index. '}
+              {text}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </>
+  )}
+  {country.polls && <Opinions polls={country.polls} source={country.pollSource!} />}
+  <Measures place={place} country={country} />
+</section>

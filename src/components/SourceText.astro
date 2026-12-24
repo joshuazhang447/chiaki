@@ -1,0 +1,59 @@
+---
+import { languageOf } from '../data/languages.ts';
+import Icon from './Icon.astro';
+
+interface Props {
+  url: string;
+  title: string;
+  publisher: string;
+  date?: string;
+  archive?: string;
+}
+
+const { url, title, publisher, date, archive } = Astro.props;
+const MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+
+function readable(text: string) {
+  const [, year, month, day] = text.match(/^(\d{4})-(\d\d)(?:-(\d\d))?$/) ?? [];
+  if (!year) return text;
+  return [day && Number(day), MONTHS[Number(month) - 1], year].filter(Boolean).join(' ');
+}
+
+function addressOf(text: string) {
+  try {
+    return decodeURI(text).replace(/\s/g, (space) => encodeURIComponent(space));
+  } catch {
+    return text;
+  }
+}
+
+function splitEnd(text: string) {
+  const words = text.split(' ');
+  const last = words.pop() ?? '';
+  const long = last.length > 14 || /[\u3040-\u30ff\u4e00-\u9fff]/.test(last);
+  const cut = long ? Math.max(0, last.length - 2) : 0;
+  const start = [...words, last.slice(0, cut)].join(' ');
+  return [start, last.slice(cut)];
+}
+
+const [start, end] = splitEnd(title);
+const address = addressOf(url);
+---
+
+<a class="lnk ttl" href={url} target="_blank" rel="noopener noreferrer">
+  <bdi lang={languageOf(title)}>
+    {[start, <span class="nb">{[end, <Icon name="out" />]}</span>]}
+  </bdi>
+</a>
+<span class="pub">
+  <bdi>{publisher}</bdi>
+  {date && `, ${readable(date)}`}
+</span>
+<bdi class="url" dir="ltr" lang={languageOf(address)}>
+  {address}
+</bdi>
+{archive && (
+  <a class="lnk arch" href={archive} target="_blank" rel="noopener noreferrer">
+    Archived copy
+  </a>
+)}

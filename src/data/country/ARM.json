@@ -1,0 +1,465 @@
+{
+ "entries": 23,
+ "years": "2006 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (4), police or state forces (3), one or two people (2), government or officials (2).",
+ "note": "",
+ "few": "",
+ "law": "There is no clear recognition procedure and no protection by gender identity in law, though the European human rights court and the Council of Europe are pressing for both. Civil society can still work, and trans refugees from Russia have settled in Yerevan.",
+ "life": "Social rejection is among the strongest measured. A trans speaker in Parliament received death threats in 2019 and trans woman Adriana was murdered in 2023.",
+ "events": [
+  {
+   "id": "ARM-001",
+   "date": "23 May 2006",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The civil status law allows a change with a medical document, in practice after surgery done abroad.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ARM-002",
+   "date": "2010",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Yerevan's mayor orders police to use force against gay and trans people in a city park.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ARM-003",
+   "date": "Sep 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers beat a trans woman in central Yerevan.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ARM-004",
+   "date": "23 Aug 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five men attack two trans sex workers in a Yerevan park and cause brain injuries.",
+   "who": "Group or mob",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ARM-005",
+   "date": "23 Aug 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "More than 30 men attack trans sex workers in a park. A city employee is said to lead them.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ARM-006",
+   "date": "27 Feb 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An attacker beats a trans woman in her Yerevan flat, locks her in and sets the flat on fire.",
+   "who": "One or two people",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ARM-007",
+   "date": "14 Aug 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans women call the police after an attack in a park in Yerevan. Officers arrest two of them, and a torture case is later opened against the police.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ARM-008",
+   "date": "2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A trans person changes their name for the first time without a psychiatric report.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ARM-009",
+   "date": "11 Feb 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men beat Vrezh Varzhapetyan, a non-binary activist of the group Right Side.",
+   "who": "Group or mob",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ARM-010",
+   "date": "5 Apr 2019",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Lilit Martirosyan becomes the first trans person to speak in the National Assembly. Death threats follow.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ARM-011",
+   "date": "Nov 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A state-funded film about trans weightlifting champion Mel Daluzyan sets off a wave of media attacks on him and the government.",
+   "who": "Government or officials",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ARM-012",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police hold three trans asylum seekers from Latin America for four hours and sexually harass them.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ARM-013",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The first survey on hate crimes against trans people counts 100 attacks in 12 months. The group Right Side carried it out.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ARM-014",
+   "date": "3 Feb 2021",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A court in Yerevan sentences a man to three and a half years for attacking a trans sex worker and burning her flat in 2018. She says a faster procedure made the sentence too short.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "ARM-015",
+   "date": "18 Mar 2022",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A court in Yerevan fines a man 70,000 drams, about 175 US dollars, for attacking a trans woman in the street.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "ARM-016",
+   "date": "31 Jul 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man broadcasts live as he chases a trans woman in Yerevan, pushes her to the ground and beats her. More attacks on trans women follow.",
+   "who": "One or two people",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "ARM-017",
+   "date": "11 Jul 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Observers in Armavir prison hear officials insult a trans woman.",
+   "who": "Government or officials",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ARM-018",
+   "date": "20 Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Adriana, a 28-year-old trans woman, is murdered in Yerevan. More than 100 people at her vigil are attacked with eggs and insults.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ARM-019",
+   "date": "7 Jan 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights finds that Armenia failed to protect LGBTI people from abuse.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "ARM-020",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Local groups record 12 cases of physical violence in the first half of the year.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "ARM-021",
+   "date": "14 Oct 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A TGEU report describes hidden and low-paid lives for most trans Armenians.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "ARM-022",
+   "date": "Feb 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The Council of Europe's commissioner recommends an anti-discrimination law that covers gender identity.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "ARM-023",
+   "date": "31 Jul 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A shelter in Armenia run by Russia's Centre T stays open for people fleeing Russia.",
+   "sources": [
+    20
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "20 Aug 2023",
+    "place": "Yerevan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/20/adriana_yerevan-armenia_56bdd89f"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Ambiguous",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "26/100 overall, 46 legal, 5 public opinion",
+  "Freedom in the World 2026": "54/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.17 out of 10",
+  "Trans Rights Index 2026": "1 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/armenia/",
+   "title": "Armenia - United States Department of State",
+   "publisher": "state.gov",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/armenia-lgbti",
+   "title": "ILGA World Database: Armenia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Armenia",
+   "title": "LGBTQ rights in Armenia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=40",
+   "title": "Annual Review 2015: Armenia, p. 40 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=34",
+   "title": "Annual Review 2016: Armenia, p. 34 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/world-report/2016/country-chapters/armenia",
+   "title": "World Report 2016: Armenia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/armenia/",
+   "title": "2017 Country Report on Human Rights Practices: Armenia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=22",
+   "title": "Annual Review 2019: Armenia, p. 22 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/armenia/",
+   "title": "2018 Country Report on Human Rights Practices: Armenia",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=26",
+   "title": "Annual Review 2020: Armenia, p. 26 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2019/04/12/armenian-transgender-lilit-martirosyan-eu-un/",
+   "title": "Armenian trans activist receives death threats after parliamentary speech",
+   "publisher": "PinkNews",
+   "date": "2019-04-12",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/armenia/",
+   "title": "2019 Country Report on Human Rights Practices: Armenia",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=25",
+   "title": "Annual Review 2020: Armenia, p. 25 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/armenia/",
+   "title": "2021 Country Report on Human Rights Practices: Armenia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/armenia/",
+   "title": "2022 Country Report on Human Rights Practices: Armenia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tgeu.org/joint-statement-on-todays-long-awaited-judgment-from-the-european-court-of-human-rights-on-violations-of-lgbti-human-rights-in-armenia/",
+   "title": "Joint statement on today’s long-awaited judgment from the European Court of Human Rights on violations of LGBTI human rights in Armenia",
+   "publisher": "TGEU",
+   "date": "2025-01-07",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/armenia",
+   "title": "World Report 2026: Armenia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://tgeu.org/tgeu-publishes-report-on-trans-rights-in-eastern-europe-and-the-caucasus-armenia-montenegro-ukraine/",
+   "title": "TGEU publishes report on trans rights in Eastern Europe and the Caucasus: Armenia, Montenegro, Ukraine",
+   "publisher": "TGEU",
+   "date": "2025-10-14",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://ilga-europe.org/sites/default/files/Attachments/forcedoutarmenia.pdf",
+   "title": "Forced Out: LGBT People in Armenia",
+   "publisher": "ILGA-Europe",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://76crimes.com/2026/07/31/centre-t-russia-june-2026/",
+   "title": "Under attack in Russia, trans support group still racks up successes",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.equaldex.com/region/armenia",
+   "title": "Equaldex: Armenia",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 22,
+   "url": "https://freedomhouse.org/country/armenia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 10,
+   "to": 8,
+   "text": "repeated group attacks on trans women in Yerevan since 2014."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "entries": 15,
+ "years": "2013 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (3), police or state forces (2), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "In the government-controlled area adults can update their gender through the civil registry, though no full recognition law has been passed since a 2019 bill stalled. The north has no such procedure and little protection.",
+ "life": "A conservative society that is slowly opening. Hostility in schools and to migrants is reported.",
+ "events": [
+  {
+   "id": "CYP-001",
+   "date": "2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Civil Registry Law is amended to mention a change of gender.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CYP-002",
+   "date": "20 Nov 2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police close a photo exhibition for Trans Day of Remembrance.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "CYP-003",
+   "date": "May 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The penal code bans incitement to hatred based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CYP-004",
+   "date": "Jun 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers throw stones at the home of a trans woman in Paphos on the day of Pride.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CYP-005",
+   "date": "10 Jun 2019",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A gender recognition bill is criticised after months of delay. It has still not passed.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CYP-006",
+   "date": "7 Mar 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Seven hooded people attack two young trans people as they leave a party in Nicosia.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CYP-007",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Cyprus deports a Brazilian trans woman although she is married to a Cypriot citizen.",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "CYP-008",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Police apologise in person to a trans person whom officers had harassed.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "CYP-009",
+   "date": "23 Nov 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Adults can apply to change their registered gender without medical papers.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CYP-010",
+   "date": "Dec 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in northern Nicosia rules that police may not put trans detainees in solitary confinement to protect them.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CYP-011",
+   "date": "May 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A ban on conversion practices passes.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CYP-012",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is held in solitary confinement at the Kyrenia police station, although a court forbade this in 2022.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CYP-013",
+   "date": "Nov 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A draft amendment defines \"woman\" in a way that could remove trans women from domestic-violence law.",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "CYP-014",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "About 20 pupils verbally attack a trans woman and a gay man during a school event.",
+   "who": "Group or mob",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "CYP-015",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "European groups protest against censorship of LGBTI organisations across the line in Türkiye.",
+   "sources": [
+    11
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Varies by Region",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Varies by Region",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Varies by Region",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "52/100 overall, 67 legal, 36 public opinion",
+  "Freedom in the World 2026": "90/100, Free",
+  "Global Acceptance Index 2017–2020": "5.16 out of 10",
+  "Trans Rights Index 2026": "7 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     54
+    ],
+    [
+     "rare",
+     32
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/cyprus",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/cyprus-lgbti",
+   "title": "ILGA World Database: Cyprus",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=62",
+   "title": "Annual Review 2015: Cyprus, p. 62 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Cyprus",
+   "title": "LGBTQ rights in Cyprus",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/cyprus/",
+   "title": "2018 Country Report on Human Rights Practices: Cyprus",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/cyprus/",
+   "title": "2020 Country Report on Human Rights Practices: Cyprus",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=39",
+   "title": "Annual Review 2021: Cyprus, p. 39 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=47",
+   "title": "Annual Review 2022: Cyprus, p. 47 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.equaldex.com/region/cyprus",
+   "title": "Equaldex: Cyprus",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=54",
+   "title": "Annual Review 2024: Cyprus, p. 54 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Cyprus.pdf",
+   "title": "Annual Review 2026: Cyprus",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://tgeu.org/joint-statement-european-lgbti-organisations-targeted-in-turkiyes-censorship-of-human-rights/",
+   "title": "Joint statement: European LGBTI organisations targeted in Türkiye’s censorship of human rights",
+   "publisher": "TGEU",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/cyprus/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

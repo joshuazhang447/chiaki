@@ -1,0 +1,133 @@
+{
+ "entries": 5,
+ "years": "2020 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Laos has no recognition, no protection and no free civil society. In 2022 officials barred trans women from beauty contests and from pageants abroad.",
+ "life": "Trans women are visible in some trades, but no group can campaign openly.",
+ "events": [
+  {
+   "id": "LAO-001",
+   "date": "21 Jan 2020",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "UN states ask Laos to pass protection by gender identity.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LAO-002",
+   "date": "Sep 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Miss Fabulous contest is cancelled and trans women are banned from pageants.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "LAO-003",
+   "date": "9 Nov 2022",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The group Laos Queers & Cheers joins activists from across the region in a protest against a police raid in Malaysia.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "LAO-004",
+   "date": "Mar 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A lawmaker suggests adding gender diversity to the constitution's equality article.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LAO-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal way to change gender is recorded.",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "46/100 overall, 43 legal, 50 public opinion",
+  "Freedom in the World 2026": "13/100, Not Free",
+  "Global Acceptance Index 2017–2020": "4.89 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Laos",
+   "title": "LGBTQ rights in Laos",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2022/09/17/laos-top-beauty-pageant-cancelled-for-allowing-transgender-participants",
+   "title": "Laos top beauty pageant cancelled for allowing transgender participants",
+   "publisher": "The Star (Malaysia)",
+   "date": "2022-09-18",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://baomoi.com/lao-cam-nguoi-chuyen-gioi-thi-hoa-hau/c/43751174.epi",
+   "title": "Laos bans transgender people from competing in Miss Universe",
+   "publisher": "Bao Moi",
+   "date": "2022-09-18",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2022/11/09/45790/",
+   "title": "Dozens of Asian LGBTQ activists protest Malaysian police raid",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-11-09",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/laos",
+   "title": "Equaldex: Laos",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/laos-lgbti",
+   "title": "ILGA World Database: Laos",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 7,
+   "url": "https://freedomhouse.org/country/laos/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

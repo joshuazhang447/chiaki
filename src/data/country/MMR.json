@@ -1,0 +1,344 @@
+{
+ "entries": 15,
+ "years": "1945 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (4), government or officials (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "Military rule and civil war have ended any prospect of reform. A colonial police law allows arrests of anyone \"disguised\" after dark, and it is used against trans women. Sex between men can bring ten years in prison.",
+ "life": "Trans women appear in spirit festivals and beauty culture, but soldiers and police have raped and tortured detainees. Many have fled or joined the resistance.",
+ "events": [
+  {
+   "id": "MMR-001",
+   "date": "1945",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Police Act lets officers arrest people who hide their face or appear in disguise at night.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MMR-002",
+   "date": "1963",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A law against sterilisation is still used to limit surgery.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MMR-003",
+   "date": "Jul 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Mandalay arrest and abuse a group of trans women.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MMR-004",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A security minister in Mandalay calls on police to arrest and \"educate\" trans people.",
+   "who": "Government or officials",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MMR-005",
+   "date": "12 Feb 2016",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "An LGBT film festival raises visibility.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MMR-006",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans women are the LGBTI people most often charged under the \"shadow and disguise\" rules, and they report more police abuse than others.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MMR-007",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "UN investigators ask the army to stop rape and gang rape of women, children and trans people from ethnic minorities.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MMR-008",
+   "date": "14 Nov 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A report documents beatings, rape and extortion by police.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MMR-009",
+   "date": "Jan 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "People paint a finger pink in the election-year campaign against the gay sex ban.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MMR-010",
+   "date": "5 Jun 2020",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "LGBT people use a coded language for safety.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MMR-011",
+   "date": "Feb 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "LGBTQ people join mass protests against the military coup.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MMR-012",
+   "date": "Sep 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans writer Han Nwe Oo says soldiers sexually assaulted and mocked her during two days of interrogation in Mandalay Palace.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MMR-013",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Detained trans protesters report sexual torture by the junta's forces.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MMR-014",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An LGBTQ union reports the sexual assault of a trans prisoner in Monywa prison.",
+   "who": "In state custody",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MMR-015",
+   "date": "27 Sep 2024",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Outright International documents abuses by the junta against LGBTQ people.",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "killings": {
+  "total": 5,
+  "other": 3,
+  "records": [
+   {
+    "date": "4 Jun 2021",
+    "place": "Mandalay",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/04/thaw-thaw_mandalay-myanmar_0f2ac93b"
+   },
+   {
+    "date": "20 Jun 2021",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/20/name-unknown_myanmar_ecb63931"
+   },
+   {
+    "date": "20 Jun 2021",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/20/name-unknown_myanmar_99bdea6a"
+   },
+   {
+    "date": "20 Jun 2021",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/20/name-unknown_myanmar_37aba28c"
+   },
+   {
+    "date": "20 Jun 2021",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/20/name-unknown_myanmar_109fa309"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "26/100 overall, 15 legal, 38 public opinion",
+  "Freedom in the World 2026": "4/100, Not Free",
+  "Global Acceptance Index 2017–2020": "4.11 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/myanmar",
+   "title": "Equaldex: Myanmar",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Myanmar",
+   "title": "LGBTQ rights in Myanmar",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/world-report/2016/country-chapters/burma",
+   "title": "World Report 2016: Rights Trends in Burma",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.washingtonblade.com/2016/02/12/myanmar-lgbt-film-festival-raises-visibility-breaks-barriers/",
+   "title": "Myanmar LGBT film festival raises visibility, challenges taboos",
+   "publisher": "Washington Blade",
+   "date": "2016-02-12",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/burma/",
+   "title": "2016 Country Report on Human Rights Practices: Myanmar",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/myanmar",
+   "title": "World Report 2020: Myanmar",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "archive": "https://web.archive.org/web/20261216205814/https://www.hrw.org/world-report/2020/country-chapters/myanmar",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2019/11/14/report-violence-persecution-lgbt-myanmar/",
+   "title": "Damning report reveals extent of brutality, violence and persecution LGBT+ people face in Myanmar, where gay sex is illegal",
+   "publisher": "PinkNews",
+   "date": "2019-11-14",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2020/01/24/myanmar-pink-pinky-camapign-gay-sex-ban-swe-zin-htet-miss-universe/",
+   "title": "People are painting their little finger pink to protest Myanmar’s archaic gay sex ban",
+   "publisher": "PinkNews",
+   "date": "2020-01-24",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2020/06/05/for-privacy-lgbt-burmese-use-a-secret-language-of-their-own/",
+   "title": "For privacy, LGBT Burmese use a secret language of their own",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-06-05",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2021/02/13/lgbtq-activists-in-myanmar-join-protests-against-military-coup/",
+   "title": "LGBTQ activists in Myanmar join protests against military coup",
+   "publisher": "Washington Blade",
+   "date": "2021-02-13",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/burma/",
+   "title": "2021 Country Report on Human Rights Practices: Myanmar",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/burma-draft/",
+   "title": "Burma - United States Department of State",
+   "publisher": "state.gov",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.washingtonblade.com/2024/09/27/outright-international-report-documents-myanmar-juntas-anti-lgbtq-rights-abuses/",
+   "title": "Outright International report documents Myanmar junta’s anti-LGBTQ rights abuses",
+   "publisher": "Washington Blade",
+   "date": "2024-09-27",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/myanmar-lgbti",
+   "title": "ILGA World Database: Myanmar",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/myanmar/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/myanmar",
+   "title": "World Report 2026: Myanmar",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

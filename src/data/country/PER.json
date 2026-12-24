@@ -1,0 +1,776 @@
+{
+ "entries": 17,
+ "years": "2014 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), in state custody (1), armed group (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "A 2016 court ruling allows people to sue for a new name and marker, but the registry appeals almost every case. In 2025 Peru banned people from using public bathrooms that do not match their birth sex, and schools must avoid inclusive language. President Keiko Fujimori has ruled out \"gender ideology\" in the curriculum.",
+ "life": "Trans women face violence, police abuse and exclusion from work. A 2024 decree that listed trans identities as mental disorders drew protests at home and abroad.",
+ "events": [
+  {
+   "id": "PER-001",
+   "date": "May 2014",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court refuses to let a trans woman change the sex on her ID.",
+   "who": "Court",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PER-002",
+   "date": "3 May 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 14-year-old trans girl is shot dead at a party after insults about her gender.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "PER-003",
+   "date": "21 Oct 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court reverses its earlier view and lets civil judges decide recognition cases.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "PER-004",
+   "date": "7 Jan 2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A decree adds gender identity to hate-crime and discrimination rules.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "PER-005",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women report extortion, violence and degrading treatment by city police in Lima.",
+   "who": "Police or state forces",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "PER-006",
+   "date": "Mar 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Inter-American Court holds Peru responsible for the arrest and rape of a trans woman by police.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "PER-007",
+   "date": "Sep 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Dania Calderón becomes the first trans woman in Peru with a corrected gender entry.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "PER-008",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rodrigo Ventocilla, a Peruvian trans man and Harvard student, dies in police custody in Bali.",
+   "who": "In state custody",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PER-009",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Harassment and abuse of trans people by police and other officials is a serious problem, the US State Department reports.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "PER-010",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Venezuelan criminal gangs threaten trans sex workers, many of them survivors of trafficking.",
+   "who": "Armed group",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "PER-011",
+   "date": "19 Apr 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Law 32003 bans gender-inclusive language in schools and public documents.",
+   "who": "Government or officials",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "PER-012",
+   "date": "10 May 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A health decree lists trans identities as mental disorders so that insurance covers treatment. After protests the ministry says they are not illnesses.",
+   "sources": [
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "PER-013",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A broadcasting body fines a famous television programme 25,750 soles for mockery of trans women.",
+   "who": "Court",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "PER-014",
+   "date": "12 May 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Law 32331 bars trans people from public bathrooms that match their gender.",
+   "who": "Government or parliament",
+   "sources": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": "PER-015",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A bill to ban all transition care for minors is filed in Congress.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "PER-016",
+   "date": "17 Sep 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Fujimori says the new school curriculum will not include \"gender ideology\".",
+   "who": "Government or parliament",
+   "weak": "headline",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "PER-017",
+   "date": "2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch notes that Peru still has no legal gender recognition law.",
+   "sources": [
+    21
+   ]
+  }
+ ],
+ "killings": {
+  "total": 52,
+  "other": 10,
+  "records": [
+   {
+    "date": "26 Nov 2004",
+    "place": "Santiago de Surco, Lima",
+    "how": "burnt",
+    "url": "https://tdor.translivesmatter.info/reports/2004/11/26/name-unknown_santiago-de-surco-lima-peru_a57d34ca"
+   },
+   {
+    "date": "22 Jan 2009",
+    "place": "Tarapoto, San Martín",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/01/22/dayana-nicole-castillo-garcia_tarapoto-san-martin-peru_644e6612"
+   },
+   {
+    "date": "1 Jun 2009",
+    "place": "La Victoria",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/01/papucha_la-victoria-peru_9563fe57"
+   },
+   {
+    "date": "24 Jun 2009",
+    "place": "Lima",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/24/enrique-jhosvani-guevara_lima-peru_cc3e96ef"
+   },
+   {
+    "date": "21 Sep 2009",
+    "place": "Chimbote, Santa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/09/21/rusbel-antonio-torres-jesus_chimbote-santa-peru_26c78672"
+   },
+   {
+    "date": "23 Jan 2010",
+    "place": "Lima",
+    "how": "defenestrated",
+    "url": "https://tdor.translivesmatter.info/reports/2010/01/23/ingrid-huayaba-gonzales_lima-peru_eb5680fd"
+   },
+   {
+    "date": "26 Jan 2010",
+    "place": "Lima",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2010/01/26/fernando-vasquez-roque_lima-peru_f8ab6f4f"
+   },
+   {
+    "date": "3 Oct 2011",
+    "place": "San Juan de Miraflores, Lima",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2011/10/03/paloma-perez_san-juan-de-miraflores-lima-peru_f7b05b11"
+   },
+   {
+    "date": "30 Sep 2012",
+    "place": "Pucallpa, Madre de Dios",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/09/30/francesca-francisco-chique-torres_pucallpa-madre-de-dios-peru_bfa0c1cb"
+   },
+   {
+    "date": "6 Dec 2012",
+    "place": "Callao, Lima",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2012/12/06/maura-ribeira_callao-lima-peru_baa0c7a0"
+   },
+   {
+    "date": "23 Apr 2013",
+    "place": "Santa Anita, Lima",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2013/04/23/dulce-taipe_santa-anita-lima-peru_18024e6e"
+   },
+   {
+    "date": "12 Jul 2013",
+    "place": "Puerto de Paita, Piura",
+    "how": "beheaded",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/12/martina-martin-flores-garcia_puerto-de-paita-piura-peru_ce40d340"
+   },
+   {
+    "date": "29 Jul 2013",
+    "place": "Tumbes",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/29/rubi_tumbes-peru_95873993"
+   },
+   {
+    "date": "10 Jul 2014",
+    "place": "Lima",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2014/07/10/cristal-celeste-julio-cesar-cotrina-fasabi_lima-peru_2e963045"
+   },
+   {
+    "date": "21 Feb 2015",
+    "place": "Surco, Lima",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/02/21/evelyn-carolina-mora-rivera_surco-lima-peru_c5baaea0"
+   },
+   {
+    "date": "30 Aug 2015",
+    "place": "Ate Vitarte, Lima",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2015/08/30/cesar-gonzales-pichihua_ate-vitarte-lima-peru_7f5ca1a6"
+   },
+   {
+    "date": "31 May 2016",
+    "place": "Trujillo, La Libertad",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/31/zuleimy-aylen-sanchez-cardenas_trujillo-la-libertad-peru_cb1bf468"
+   },
+   {
+    "date": "21 Sep 2016",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2016/09/21/heydi-garcia_peru_ae34d193"
+   },
+   {
+    "date": "12 Feb 2018",
+    "place": "Ate, Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/02/12/misheel-ruidias-fernandez_ate-lima-peru_bdb6c1f8"
+   },
+   {
+    "date": "14 Mar 2018",
+    "place": "Iquitos, Maynas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/14/yamilet_iquitos-maynas-peru_e404c9e2"
+   },
+   {
+    "date": "4 Nov 2018",
+    "place": "La Esperanza District, Trujillo, La Libertad",
+    "how": "suffocated and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/11/04/brenda-zarik-sifuentes-andrade_la-esperanza-district-trujillo-la-libertad-peru_92a650b3"
+   },
+   {
+    "date": "15 Nov 2018",
+    "place": "La Esperanza District, Trujillo, La Libertad",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2018/11/15/karla-lopez-laureano_la-esperanza-district-trujillo-la-libertad-peru_185b40d3"
+   },
+   {
+    "date": "30 Mar 2019",
+    "place": "Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/03/30/claudia-vera_lima-peru_1e74c7df"
+   },
+   {
+    "date": "9 Feb 2020",
+    "place": "Villa El Salvador, Lima",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/02/09/angie-mimbela-del-aguila_villa-el-salvador-lima-peru_10752089"
+   },
+   {
+    "date": "26 Feb 2020",
+    "place": "Arequipa",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2020/02/26/ali-mamani-huamani_arequipa-peru_e9b9641d"
+   },
+   {
+    "date": "12 Jul 2020",
+    "place": "El Porvenir, Trujillo, La Libertad",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2020/07/12/cristal-romero-matos_el-porvenir-trujillo-la-libertad-peru_a08d1e9b"
+   },
+   {
+    "date": "4 Aug 2020",
+    "place": "San Juan de Lurigancho, Lima",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2020/08/04/brenda-venegas-ayquipa-brenda-levi_san-juan-de-lurigancho-lima-peru_d69cde93"
+   },
+   {
+    "date": "4 Sep 2020",
+    "place": "San Miguel, Lima",
+    "how": "asphixiated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/09/04/gabriela-cruz-pimentel_san-miguel-lima-peru_5f63009b"
+   },
+   {
+    "date": "12 Nov 2020",
+    "place": "El Tambo, Huancayo, Junin",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/11/12/soledad-rojas-paucar-shisha_el-tambo-huancayo-junin-peru_1f5d32b0"
+   },
+   {
+    "date": "10 May 2021",
+    "place": "Nauta, Loreto",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/05/10/reyna-fernandez-villanueva-reira-saga_nauta-loreto-peru_7b03401e"
+   },
+   {
+    "date": "21 Sep 2021",
+    "place": "Callao",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/09/21/gina-rodriguez-sinuiri_callao-peru_36d77b7c"
+   },
+   {
+    "date": "31 Oct 2021",
+    "place": "La Victoria, Peru",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2021/10/31/huapaya-morales_la-victoria-peru-peru_96090352"
+   },
+   {
+    "date": "15 Mar 2022",
+    "place": "Lurín, Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/03/15/patricia-mazzini-manco_lurin-lima-peru_d8851c4c"
+   },
+   {
+    "date": "15 Aug 2022",
+    "place": "Arequipa",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2022/08/15/pamela_arequipa-peru_5ce38e17"
+   },
+   {
+    "date": "21 Jan 2023",
+    "place": "Trujillo, La Libertad",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/21/erika-quintana-avalos_trujillo-la-libertad-peru_b90b2952"
+   },
+   {
+    "date": "24 Jan 2023",
+    "place": "Camaná, Arequipa",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/24/ale-castillo-limache_camana-arequipa-peru_32ea436f"
+   },
+   {
+    "date": "8 Feb 2023",
+    "place": "Chiclayo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/08/name-unknown_chiclayo-peru_fbb97e15"
+   },
+   {
+    "date": "11 Feb 2023",
+    "place": "Chorrillos/San Juan de Miraflores, Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/11/priscila-aguado-hutaco_chorrillos-san-juan-de-miraflores-lima-peru_33dc2714"
+   },
+   {
+    "date": "14 Feb 2023",
+    "place": "Carabayllo, Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/14/ruby-ferrer_carabayllo-lima-peru_8afeda0d"
+   },
+   {
+    "date": "16 Feb 2023",
+    "place": "Chiclayo, Lambayeque",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/16/camila-sanchez_chiclayo-lambayeque-peru_3e114246"
+   },
+   {
+    "date": "16 Feb 2023",
+    "place": "Lambayeque",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/16/name-unknown_lambayeque-peru_a718ad9e"
+   },
+   {
+    "date": "17 Feb 2023",
+    "place": "Amazonas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/17/cataleya_amazonas-peru_023bda03"
+   },
+   {
+    "date": "5 Apr 2023",
+    "place": "Trujillo, La Libertad",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/05/tania-viviana-sandoval-ramirez_trujillo-la-libertad-peru_7bcac358"
+   },
+   {
+    "date": "22 May 2023",
+    "place": "Lambayeque",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/22/stephany-jama-cotto_lambayeque-peru_bd22d4e3"
+   },
+   {
+    "date": "20 Jun 2023",
+    "place": "Aguas Verdes, Zarumilla",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/20/juiliana-chavez-flores_aguas-verdes-zarumilla-peru_ff43411f"
+   },
+   {
+    "date": "15 Feb 2024",
+    "place": "Independencia, Lima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/15/jazmin-zambrano-horna_independencia-lima-peru_e167b1e1"
+   },
+   {
+    "date": "18 Feb 2024",
+    "place": "Grocio Prado, Chincha",
+    "how": "beaten and shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/18/abigail-salvatierra_grocio-prado-chincha-peru_18566ce1"
+   },
+   {
+    "date": "11 Oct 2024",
+    "place": "Ate, Lima",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/11/cris-chirinos-alvarez_ate-lima-peru_c08d6675"
+   },
+   {
+    "date": "18 May 2025",
+    "place": "Tacna",
+    "how": "asphyxiated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/18/marcial-eustaquio-paucara-cora_tacna-peru_75685bd5"
+   },
+   {
+    "date": "19 Jan 2026",
+    "place": "Cercado de Lima",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/19/julissa_cercado-de-lima-peru_b4738c06"
+   },
+   {
+    "date": "22 Jan 2026",
+    "place": "La Esperanza, Trujillo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/22/vicky_la-esperanza-trujillo-peru_44cfd6db"
+   },
+   {
+    "date": "25 Jul 2026",
+    "place": "Ica",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/25/ale-rous-montero-la-escubidu_ica-peru_00704f37"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible (exceptions documented)",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "53/100 overall, 62 legal, 43 public opinion",
+  "Freedom in the World 2026": "66/100, Partly Free",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Global Acceptance Index 2017–2020": "5.15 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     39
+    ],
+    [
+     "support",
+     51
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     47
+    ],
+    [
+     "support",
+     45
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     45
+    ],
+    [
+     "support",
+     45
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/peru",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.peruthisweek.com/news-peru-rejects-change-of-gender-for-transgender-individuals-on-national-identity-document-102891",
+   "title": "Peru rejects change of gender for transgender individuals on national identity document",
+   "publisher": "peruthisweek.com",
+   "archive": "https://web.archive.org/web/20161221205200/http://www.peruthisweek.com/news-peru-rejects-change-of-gender-for-transgender-individuals-on-national-identity-document-102891",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/peru__trashed/",
+   "title": "2016 Country Report on Human Rights Practices: Peru",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.tc.gob.pe/jurisprudencia/2016/06040-2015-AA.pdf",
+   "title": "tc.gob.pe document",
+   "publisher": "tc.gob.pe",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/peru-lgbti",
+   "title": "ILGA World Database: Peru",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "http://spij.minjus.gob.pe/CLP/contenidos.dll/CLPlegcargen/coleccion00000.htm/tomo00438.htm/a%C3%B1o488843.htm/mes488844.htm/dia489113.htm/sector489114.htm/sumilla489116.htm?f=templates$fn=document-frame.htm$3.0#JD_13231",
+   "title": "Decreto Legislativo Nº 1323",
+   "publisher": "spij.minjus.gob.pe",
+   "archive": "https://web.archive.org/web/20180924105813/http://spij.minjus.gob.pe/CLP/contenidos.dll/CLPlegcargen/coleccion00000.htm/tomo00438.htm/a%C3%B1o488843.htm/mes488844.htm/dia489113.htm/sector489114.htm/sumilla489116.htm?f=templates$fn=document-frame.htm$3.0#JD_13231",
+   "test": "blocked"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/peru__trashed/",
+   "title": "2017 Country Report on Human Rights Practices: Peru",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/peru__trashed/",
+   "title": "2018 Country Report on Human Rights Practices: Peru",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/peru",
+   "title": "World Report 2021: Peru",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/peru/",
+   "title": "2021 Country Report on Human Rights Practices: Peru",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://globalvoices.org/2022/08/26/activist-lgbtq-peru-indonesia-death-police/",
+   "title": "Peruvian trans activist and Harvard student dies in police custody in Indonesia",
+   "publisher": "Global Voices",
+   "date": "2022-08-26",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/peru/",
+   "title": "2022 Country Report on Human Rights Practices: Peru",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/peru/",
+   "title": "2023 Country Report on Human Rights Practices: Peru",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://img.lpderecho.pe/wp-content/uploads/2024/04/Ley-32003-LPDerecho.pdf",
+   "title": "img.lpderecho.pe document",
+   "publisher": "img.lpderecho.pe",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.expreso.com.pe/judicial/presidentes-de-cortes-vulneran-ley-por-janet-tello-se-trata-de-la-32003-contra-ideologia-de-genero-poder-judicial-keiko-fujimori-noticia/1318269/",
+   "title": "Presidents of courts violate law for Janet Tello: it is law 32003, against gender ideology",
+   "publisher": "Expreso (Peru)",
+   "date": "2026-09-28",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.washingtonblade.com/2024/05/16/peruvian-government-classifies-transgender-people-as-mentally-ill/",
+   "title": "Peruvian government classifies transgender people as mentally ill",
+   "publisher": "Washington Blade",
+   "date": "2024-05-16",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.thepinknews.com/2024/05/20/peru-protests-trans-mental-illness/",
+   "title": "Protests in Peru after trans people deemed ‘mentally ill’",
+   "publisher": "PinkNews",
+   "date": "2024-05-20",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://globalvoices.org/2024/06/03/peru-trans-people-officially-categorized-as-mentally-ill/",
+   "title": "Peru: Trans people officially categorized as ‘mentally ill’",
+   "publisher": "Global Voices",
+   "date": "2024-06-03",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.infobae.com/america/agencias/2024/05/12/ministerio-peruano-aclara-que-diversidad-de-genero-y-sexual-no-es-considerada-enfermedad/",
+   "title": "Ministerio peruano aclara que diversidad de género y sexual no es considerada enfermedad",
+   "publisher": "Infobae",
+   "date": "2024-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://agenciapresentes.org/2024/12/17/peru-2024-el-ano-en-que-el-ministerio-de-salud-patologizo-a-personas-trans-y-hubo-pocas-buenas-noticias-para-lgbt/",
+   "title": "Perú 2024: El año en que el ministerio de Salud patologizó a personas trans y hubo pocas buenas noticias para LGBT",
+   "publisher": "Agencia Presentes",
+   "date": "2024-12-17",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://elcomercio.pe/lima/ley-obliga-a-usar-banos-publicos-segun-sexo-biologico-posturas-enfrentadas-y-que-sucedera-ahora-con-los-banos-inclusivos-existentes-noticia/",
+   "title": "Perú promulga ley que prohíbe baños inclusivos: ¿cómo afectará a las personas trans y a los espacios públicos?",
+   "publisher": "El Comercio (Peru)",
+   "date": "19 May 2025",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/peru",
+   "title": "World Report 2026: Peru",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.equaldex.com/region/peru",
+   "title": "Equaldex: Peru",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://peru21.pe/politica/curricula-escolar-no-incluira-la-ideologia-de-genero-anuncia-keiko-fujimori/",
+   "title": "School curriculum will not include gender ideology, announces Keiko Fujimori",
+   "publisher": "Perú 21",
+   "date": "2026-09-17",
+   "test": "blocked"
+  },
+  {
+   "n": 24,
+   "url": "https://freedomhouse.org/country/peru/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 25,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Peru",
+   "title": "LGBTQ rights in Peru",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

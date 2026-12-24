@@ -1,0 +1,127 @@
+{
+ "entries": 5,
+ "years": "2006 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The labour law and sentencing law protect gender identity, but \"sodomy\" is still a crime. There is no way to change legal gender. The old ban on \"impersonating a female\" was removed in 2013.",
+ "life": "Fa'afafine have an accepted role in family, church and public life. Acceptance is often tied to tradition and service, and Western terms or marriage claims are resisted.",
+ "events": [
+  {
+   "id": "WSM-001",
+   "date": "2006",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The Samoa Fa'afafine Association is founded.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "WSM-002",
+   "date": "2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new Crimes Act drops the offence of men dressing as women.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "WSM-003",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Sentencing Act treats hate by gender identity as an aggravating factor.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "WSM-004",
+   "date": "Jun 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government bans the film Rocketman for its gay scenes.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "WSM-005",
+   "date": "16 Feb 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The story of fa'afafine footballer Jaiyah Saelua, from neighbouring American Samoa, reaches cinemas.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Sexual orientation only",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "31/100 overall, 31 legal, no data public opinion",
+  "Freedom in the World 2026": "84/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+   "title": "LGBTQ rights in Samoa",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.rnz.co.nz/news/pacific/211832/samoa-gets-new-crimes-act",
+   "title": "Samoa gets new Crimes Act",
+   "publisher": "RNZ",
+   "date": "2013-04-29",
+   "archive": "https://web.archive.org/web/20171204061145/http://www.radionz.co.nz/international/pacific-news/211832/samoa-gets-new-crimes-act",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.thepinknews.com/2024/02/16/american-samoa-next-goal-wins-transgender/",
+   "title": "The fascinating true story behind Taika Waititi’s ‘transgender’ soccer movie Next Goal Wins",
+   "publisher": "PinkNews",
+   "date": "2024-02-16",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/samoa-lgbti",
+   "title": "ILGA World Database: Samoa",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/samoa",
+   "title": "Equaldex: Samoa",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/samoa/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "line": 50
+}

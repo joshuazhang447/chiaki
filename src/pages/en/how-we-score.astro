@@ -1,0 +1,232 @@
+---
+import Evidence from '../../components/Evidence.astro';
+import Example from '../../components/method/Example.astro';
+import Parts from '../../components/method/Parts.astro';
+import Shape from '../../components/Shape.astro';
+import Sources from '../../components/Sources.astro';
+import { atlas } from '../../data/atlas.ts';
+import datasets from '../../data/datasets.json';
+import findings from '../../data/findings.json';
+import { LEVELS } from '../../data/levels.ts';
+import { BY_HAND, LINKS, LOWERED, MEMBERS, OTHERS, WEAK } from '../../data/method.ts';
+import { nav } from '../../data/nav.ts';
+import { TOTALS } from '../../data/site.ts';
+import { url } from '../../data/url.ts';
+import Base from '../../layouts/Base.astro';
+import '../../styles/method.css';
+
+const number = (value: number) => value.toLocaleString('en-US');
+const scale = LEVELS.map((level, i) => ({
+  ...level,
+  level: i,
+  width: (LEVELS[i - 1]?.from ?? 100) - level.from,
+})).toReversed();
+const others = OTHERS.map((code) => atlas.find((place) => place.code === code)!);
+const murder = findings.find(({ id }) => id === 'murder')!;
+const sources = datasets.map(({ name, holds, url }) => ({
+  url,
+  title: name,
+  publisher: holds,
+  date: '',
+  archive: '',
+}));
+const links = [
+  { count: LINKS.opened, says: 'opened correctly' },
+  {
+    count: LINKS.silent,
+    says: 'could not be tested, because the site blocks automated visits or did not respond in time',
+  },
+  { count: LINKS.gone, says: 'are no longer online' },
+];
+---
+
+<Base
+  title="How we score, Chiaki by One Among Us"
+  description="How the scores of 199 countries and territories are made, what they cannot show, and which datasets are behind them."
+  nav={nav}
+  current="/en/how-we-score/"
+>
+  <section class="open">
+    <div class="t">
+      <h1>How we score</h1>
+      <p>
+        Each country or territory receives two scores from 0 to 100: one for the law and one for
+        daily life. Together they form the overall score, which determines the level.
+      </p>
+    </div>
+    <Example />
+  </section>
+
+  <section id="levels">
+    <div class="t">
+      <h2>Four levels</h2>
+      <p>The overall score, from 0 to 100, determines the level.</p>
+    </div>
+    <ol class="ladder">
+      {scale.map(({ name, range, says, level, width }) => (
+        <li data-l={level} style={`--n: ${width}`}>
+          <b>{range}</b>
+          <h3>{name}</h3>
+          <p>{says}</p>
+        </li>
+      ))}
+    </ol>
+    <div class="rule">
+      <h3>Danger rule</h3>
+      <p>
+        A place is always rated “Leave as soon as possible” if it scores 3 or lower for freedom from
+        targeting, or below 20 for the law. At present, every place that meets this rule also has an
+        overall score below 28, so the rule does not change any level.
+      </p>
+    </div>
+  </section>
+
+  <section class="band" id="parts">
+    <div class="t">
+      <h2>The ten parts</h2>
+      <p>
+        Computed parts are calculated from public databases. Assessed parts are rated against the
+        evidence we have documented.
+      </p>
+    </div>
+    <Parts />
+  </section>
+
+  <section id="average">
+    <article class="average">
+      <div>
+        <h2>A national average does not show individual risk</h2>
+        <p>
+          A score describes a country’s laws, institutions, public opinion and typical conditions.
+          Risk is not evenly distributed. Sex workers, migrants, prisoners, and people whose
+          documents do not match their appearance face more violence and more police attention than
+          the average suggests.
+        </p>
+        <Evidence sources={murder.sources} copy={false} />
+      </div>
+      <div class="figures">
+        <p>
+          <b>273</b>
+          murders recorded by TGEU in the year to September 2026
+        </p>
+        <p>
+          <b>95%</b>
+          of the victims were trans women or transfeminine people
+        </p>
+        <p>
+          <b>75%</b>
+          of the victims were Black or Brown
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section id="checks">
+    <div class="t">
+      <h2>Review and corrections</h2>
+    </div>
+    <div class="checks">
+      <article class="down">
+        <b>{LOWERED}</b>
+        <h3>values lowered after review</h3>
+        <p>
+          We compared the values for freedom from targeting and physical safety with new events and
+          recorded killings. In these cases, the evidence showed more danger than the first edition
+          reflected.
+        </p>
+      </article>
+      <article class="hand">
+        <b>{BY_HAND}</b>
+        <h3>values set manually</h3>
+        <p>
+          Where an index was out of date, or did not cover a place, we set the value ourselves.
+          These values have a dotted underline in the{' '}
+          <a class="lnk" href={url('/en/countries/#all')}>
+            full list
+          </a>
+          .
+        </p>
+      </article>
+      <article class="cover">
+        <div>
+          <b>{atlas.length}</b>
+          <h3>countries and territories</h3>
+          <p>
+            We cover all {MEMBERS} member states of the United Nations and the six places shown
+            here. For some of them, such as North Korea, very little information is available.
+          </p>
+        </div>
+        <ul>
+          {others.map(({ code, name, level, href }) => (
+            <li>
+              <a href={href}>
+                <span data-l={level}>
+                  <Shape code={code} />
+                </span>
+                {name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="limits">
+    <div class="t">
+      <h2>Limitations</h2>
+    </div>
+    <div class="limits">
+      <article class="few">
+        <h3>Few entries do not mean few incidents</h3>
+        <p>A short list usually means that incidents could not be reported.</p>
+      </article>
+      <article class="weak">
+        <b>{WEAK.reference + WEAK.headline}</b>
+        <h3>of {number(TOTALS.events)} events still need a stronger source</h3>
+        <p>
+          {WEAK.reference} rely only on a reference work, such as Wikipedia or Equaldex. For{' '}
+          {WEAK.headline}, only the headline of the article could be read.
+        </p>
+      </article>
+      <article>
+        <h3>Some survey data is dated</h3>
+        <p>
+          The Global Acceptance Index covers 2017 to 2020. Where newer polls exist, they are listed
+          with the country.
+        </p>
+      </article>
+      <article>
+        <h3>Equaldex and Wikipedia are edited by volunteers</h3>
+        <p>We use them as an index to laws and sources. Visitor votes on Equaldex are not used.</p>
+      </article>
+      <article class="opened">
+        <h3>All {number(TOTALS.sources)} source links were tested</h3>
+        <div class="line" aria-hidden="true">
+          {links.map(({ count }) => (
+            <span style={`--n: ${count}`}></span>
+          ))}
+        </div>
+        <ul>
+          {links.map(({ count, says }) => (
+            <li>
+              <b>{number(count)}</b> {says}
+            </li>
+          ))}
+        </ul>
+        <p>{LINKS.archived} links have an archived copy so far.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="datasets">
+    <div class="t">
+      <h2>Main datasets</h2>
+      <p>
+        The scores and the evidence draw on these {datasets.length} databases, reports and news
+        sites.
+      </p>
+    </div>
+    <Sources sources={sources} />
+  </section>
+</Base>

@@ -1,0 +1,1038 @@
+{
+ "entries": 14,
+ "years": "2016 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Ecuador allows self-declared recognition for adults and its Constitutional Court has defended trans pupils. In August 2026 the National Assembly passed an adoption law that can remove parental rights from parents who support a trans child's transition. That is a new kind of threat to families.",
+ "life": "Trans organisations are active, but violence and abusive \"treatment\" clinics persist. TMM recorded 16 killings in 2026.",
+ "events": [
+  {
+   "id": "ECU-001",
+   "date": "4 Feb 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new civil identity law lets trans people replace \"sex\" with \"gender\" on ID cards.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ECU-002",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Diane Rodríguez becomes the first trans person elected to the National Assembly, as an alternate member.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ECU-003",
+   "date": "Oct 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A family judge in Quito lets a trans girl change her name and gender on her identity card.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ECU-004",
+   "date": "30 Jul 2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A local group reports that 15 schools refused to enrol a trans child under her name and gender in 2017.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ECU-005",
+   "date": "Dec 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The first National Trans March is held.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ECU-006",
+   "date": "28 Jun 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The human rights ministry creates an office for diversity that must prevent violence against LGBT people.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ECU-007",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A survey finds that 19 percent of young LGBTQI people were forced into \"treatment\" to change them.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ECU-008",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Adults can change name and marker once at the registry by self-declaration. Two witnesses are no longer needed.",
+   "who": "Government or parliament",
+   "sources": [
+    9,
+    2
+   ]
+  },
+  {
+   "id": "ECU-009",
+   "date": "Jan 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court sides with a trans girl whose school ignored her name, uniform and bathroom needs, and orders a national protocol.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ECU-010",
+   "date": "13 Mar 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Trans teenagers gain the right to change ID details, with conditions.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ECU-011",
+   "date": "14 Aug 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Assembly passes an adoption law that bars LGBTQ applicants and threatens the parental rights of families who affirm trans children.",
+   "who": "Government or parliament",
+   "sources": [
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "ECU-012",
+   "date": "14 Sep 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Six people are sentenced to two or four years for hate acts against Karlina, a trans woman. She was locked in a secret \"conversion\" centre in Chone for three months in 2021.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "ECU-013",
+   "date": "23 Sep 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Karlina case produces a landmark judgment against conversion practices.",
+   "who": "Court",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "ECU-014",
+   "date": "11 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "TMM records 16 killings in Ecuador, the second-highest total since monitoring began.",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 105,
+  "other": 14,
+  "records": [
+   {
+    "date": "22 Jan 2009",
+    "place": "Guayaquil, Guayas",
+    "how": "head injury",
+    "url": "https://tdor.translivesmatter.info/reports/2009/01/22/name-unknown_guayaquil-guayas-ecuador_c3093b4b"
+   },
+   {
+    "date": "22 Oct 2010",
+    "place": "Machala, El Oro",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/10/22/johana-pinzon_machala-el-oro-ecuador_eb3c24e8"
+   },
+   {
+    "date": "22 Oct 2010",
+    "place": "Machala, El Oro",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/10/22/debora-duran-correa_machala-el-oro-ecuador_6b86396c"
+   },
+   {
+    "date": "27 Nov 2010",
+    "place": "Quito",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2010/11/27/adriana_quito-ecuador_ea2d04e3"
+   },
+   {
+    "date": "30 Nov 2010",
+    "place": "Salitre, Guayas",
+    "how": "hanged",
+    "url": "https://tdor.translivesmatter.info/reports/2010/11/30/alison_salitre-guayas-ecuador_74f7c058"
+   },
+   {
+    "date": "13 Feb 2011",
+    "place": "Quito",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/13/luis-fernando-ormeno_quito-ecuador_acbc8b59"
+   },
+   {
+    "date": "8 May 2012",
+    "place": "place not known",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2012/05/08/jose-ibanez-quirola_ecuador_5a40d23f"
+   },
+   {
+    "date": "30 Sep 2012",
+    "place": "Anconcito, Santa Elena",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2012/09/30/sammy-miguel-angel-choez-cedeno_anconcito-santa-elena-ecuador_bc672871"
+   },
+   {
+    "date": "16 May 2013",
+    "place": "Guayaquil, Guayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/05/16/name-unknown_guayaquil-guayas-ecuador_f9c1b7d3"
+   },
+   {
+    "date": "14 Feb 2014",
+    "place": "Ceresita",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2014/02/14/denise-cobos-reyes_ceresita-ecuador_409405ff"
+   },
+   {
+    "date": "17 Feb 2014",
+    "place": "Guayaquil",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2014/02/17/jose-andres-cuenca-adrian_guayaquil-ecuador_1d43226e"
+   },
+   {
+    "date": "28 Feb 2014",
+    "place": "Guayaquil",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2014/02/28/name-unknown_guayaquil-ecuador_b5239624"
+   },
+   {
+    "date": "9 Apr 2014",
+    "place": "Sante Elena, Ecuador",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/04/09/giovanna-giovanny-vidal-reyes-almeida_sante-elena-ecuador-ecuador_3540c1ef"
+   },
+   {
+    "date": "21 Apr 2014",
+    "place": "Guayaquil, Guayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/04/21/joahana-jimenez-mateus_guayaquil-guayas-ecuador_b9433cbe"
+   },
+   {
+    "date": "20 Apr 2015",
+    "place": "Guayaquil",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2015/04/20/taty-john-jairo-barcia-camejo_guayaquil-ecuador_ff1030f6"
+   },
+   {
+    "date": "30 Apr 2015",
+    "place": "place not known",
+    "how": "poisoned",
+    "url": "https://tdor.translivesmatter.info/reports/2015/04/30/katty-byron-flores-correa_ecuador_204faa3a"
+   },
+   {
+    "date": "27 Oct 2015",
+    "place": "Loja",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/10/27/maritza-dm_loja-ecuador_9b222426"
+   },
+   {
+    "date": "4 Dec 2015",
+    "place": "Cuenca, Azuay",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2015/12/04/vanessa-huaspa_cuenca-azuay-ecuador_278b66c5"
+   },
+   {
+    "date": "20 Dec 2016",
+    "place": "Sancán, Manabi",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2016/12/20/w-fabricio-ponce_sancan-manabi-ecuador_89502b4b"
+   },
+   {
+    "date": "13 May 2018",
+    "place": "Venus del Río Quevedo, Los Rios",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/05/13/isabel-borja-suarez_venus-del-rio-quevedo-los-rios-ecuador_c0936f6a"
+   },
+   {
+    "date": "22 Feb 2019",
+    "place": "Quito",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/02/22/vicente-vera-parraga-la-verito_quito-ecuador_22449f16"
+   },
+   {
+    "date": "25 Apr 2019",
+    "place": "Durán, Guayas",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2019/04/25/catalina-casquete-holguin-cata_duran-guayas-ecuador_da468ab7"
+   },
+   {
+    "date": "2 Jun 2019",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/06/02/mayte-castro-anay-pamela_guayaquil-guayas-ecuador_d8d7820d"
+   },
+   {
+    "date": "2 Jun 2019",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/06/02/miranda-pilar-ruiz-chiqui_guayaquil-guayas-ecuador_bd5eb759"
+   },
+   {
+    "date": "5 Aug 2019",
+    "place": "La Maná, Cotopaxi",
+    "how": "poisoned",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/05/karla-fernanda-silva_la-mana-cotopaxi-ecuador_46f5da8b"
+   },
+   {
+    "date": "7 Aug 2019",
+    "place": "Santo Domingo de los Tsachilas",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/07/angi-garcia-la-gata_santo-domingo-de-los-tsachilas-ecuador_4acee1b7"
+   },
+   {
+    "date": "17 Aug 2019",
+    "place": "Quito",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/17/nathacha-ruby-flores-samantha_quito-ecuador_6bb925f7"
+   },
+   {
+    "date": "29 Nov 2019",
+    "place": "Quito",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/11/29/mufa-alava_quito-ecuador_cb86b323"
+   },
+   {
+    "date": "26 Jul 2020",
+    "place": "Buena Fe, Los Ríos",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/07/26/exon-velez_buena-fe-los-rios-ecuador_4dad252a"
+   },
+   {
+    "date": "4 Oct 2020",
+    "place": "Guayaquil, Guayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/04/antonella-garcia-ramirez_guayaquil-guayas-ecuador_48ae26ae"
+   },
+   {
+    "date": "31 Oct 2020",
+    "place": "Quito",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/31/cristina-rodriguez_quito-ecuador_2471fd2a"
+   },
+   {
+    "date": "14 Nov 2020",
+    "place": "La Roldós, Quito",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/11/14/juana-criollo-cabascango_la-roldos-quito-ecuador_61b885c3"
+   },
+   {
+    "date": "15 Nov 2020",
+    "place": "Guayaquil, Guayas",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/11/15/daniela-ramos_guayaquil-guayas-ecuador_1acba289"
+   },
+   {
+    "date": "28 Dec 2020",
+    "place": "Guayaquil, Guayas",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/12/28/h-j-ramirez-la-tigra_guayaquil-guayas-ecuador_e38e02ef"
+   },
+   {
+    "date": "11 Jun 2021",
+    "place": "Guayaquil, Guayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/11/danny-benavides_guayaquil-guayas-ecuador_10a3f0db"
+   },
+   {
+    "date": "22 Jun 2021",
+    "place": "Naranjal, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/22/carla-guaraca-dominguez-la-guaraca_naranjal-guayas-ecuador_03d9d226"
+   },
+   {
+    "date": "7 Aug 2021",
+    "place": "Guayaquil, Guayas",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/07/johanna-borbor-la-diabla_guayaquil-guayas-ecuador_0bce0f7a"
+   },
+   {
+    "date": "1 Oct 2021",
+    "place": "Guayaquil, Guayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/10/01/la-pocha_guayaquil-guayas-ecuador_a91b8f6c"
+   },
+   {
+    "date": "12 Nov 2021",
+    "place": "Guayaquil, Guayas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/11/12/helen-brigette-maldonado-maldonado_guayaquil-guayas-ecuador_48bd6ae0"
+   },
+   {
+    "date": "4 Jan 2022",
+    "place": "Guayaquil, Guayas",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/04/karla-valentina-espinoza-loor_guayaquil-guayas-ecuador_c840df35"
+   },
+   {
+    "date": "5 Jan 2022",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/05/cristian-nicola_guayaquil-guayas-ecuador_170c925a"
+   },
+   {
+    "date": "20 Jan 2022",
+    "place": "La Maná, Cotopaxi",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/20/wendy-espinosa_la-mana-cotopaxi-ecuador_e6e20ee5"
+   },
+   {
+    "date": "29 Jan 2022",
+    "place": "Tilalles, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/29/leon-pindo-cuenca_tilalles-el-oro-ecuador_3a52940a"
+   },
+   {
+    "date": "22 Mar 2022",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/03/22/estrellita-saltos-robalino_guayaquil-guayas-ecuador_6aee4be6"
+   },
+   {
+    "date": "22 Apr 2022",
+    "place": "La Libertad",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/04/22/roxy-tumbaco-orrala_la-libertad-ecuador_92b52382"
+   },
+   {
+    "date": "3 Sep 2022",
+    "place": "Ambato, Tungurahua",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/09/03/jessica-martinez_ambato-tungurahua-ecuador_378163c8"
+   },
+   {
+    "date": "12 Sep 2022",
+    "place": "Esmeraldas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/09/12/carolina-de-leon-montano_esmeraldas-ecuador_0f519e6d"
+   },
+   {
+    "date": "10 Nov 2022",
+    "place": "Chone, Manabí",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/10/chepina-arteaga-morante_chone-manabi-ecuador_930812b2"
+   },
+   {
+    "date": "4 Dec 2022",
+    "place": "Arenillas, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/12/04/jossi-cordova-macas_arenillas-el-oro-ecuador_edb8e815"
+   },
+   {
+    "date": "10 Feb 2023",
+    "place": "Babahoyo, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/10/aithana-camila-azul-vargas-caicedo_babahoyo-los-rios-ecuador_b9408f11"
+   },
+   {
+    "date": "3 Mar 2023",
+    "place": "Machala, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/03/paris-marchant-dioses_machala-el-oro-ecuador_4e3d4ecc"
+   },
+   {
+    "date": "16 Mar 2023",
+    "place": "Guayaquil, Guayas",
+    "how": "beaten and throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/16/keyly-daniela-macias-cortes_guayaquil-guayas-ecuador_ae1793e1"
+   },
+   {
+    "date": "21 Mar 2023",
+    "place": "Daule, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/21/mateo-briones-alvarado_daule-guayas-ecuador_ba94695e"
+   },
+   {
+    "date": "2 Apr 2023",
+    "place": "Guayaquil, Guayas",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/02/brigitte_guayaquil-guayas-ecuador_66637532"
+   },
+   {
+    "date": "7 Apr 2023",
+    "place": "Buena Fe, Los Rios",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/07/cecibel-ceci_buena-fe-los-rios-ecuador_ab38025b"
+   },
+   {
+    "date": "9 Apr 2023",
+    "place": "Esmeraldas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/09/jordana-cortez_esmeraldas-ecuador_64b2bfcc"
+   },
+   {
+    "date": "13 May 2023",
+    "place": "Esmeraldas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/13/sheyla-cabezas-reyes_esmeraldas-ecuador_9e909f8b"
+   },
+   {
+    "date": "31 May 2023",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/05/31/giyo-castillo_guayaquil-guayas-ecuador_a551d99a"
+   },
+   {
+    "date": "11 Jun 2023",
+    "place": "San Pablo de Manta, Manabi",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/11/luna-bravo_san-pablo-de-manta-manabi-ecuador_b0711192"
+   },
+   {
+    "date": "14 Jun 2023",
+    "place": "Quevedo, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/14/lilia-lila_quevedo-los-rios-ecuador_dcf86bba"
+   },
+   {
+    "date": "19 Jun 2023",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/19/valentina-moran-tina_guayaquil-guayas-ecuador_418983a6"
+   },
+   {
+    "date": "27 Jun 2023",
+    "place": "Manta, Manabi",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/27/patty_manta-manabi-ecuador_0f6f5e8f"
+   },
+   {
+    "date": "1 Jul 2023",
+    "place": "Santa Elena",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/07/01/joselyn-lino_santa-elena-ecuador_255dd397"
+   },
+   {
+    "date": "31 Jul 2023",
+    "place": "Babahoyo, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/07/31/guendi-wendy_babahoyo-los-rios-ecuador_81f8f7a0"
+   },
+   {
+    "date": "4 Aug 2023",
+    "place": "La Troncal, Cañar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/04/bella_la-troncal-canar-ecuador_30baf849"
+   },
+   {
+    "date": "13 Aug 2023",
+    "place": "Playas, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/08/13/jordana-borbor-cruz-itaty_playas-guayas-ecuador_2ea310a2"
+   },
+   {
+    "date": "15 Sep 2023",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/15/campanilla_guayaquil-guayas-ecuador_5e7071c7"
+   },
+   {
+    "date": "12 Nov 2023",
+    "place": "Huaquillas, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/12/maria-jose_huaquillas-el-oro-ecuador_2e709f1a"
+   },
+   {
+    "date": "1 Dec 2023",
+    "place": "Azuay",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/01/eva_azuay-ecuador_72e1e61b"
+   },
+   {
+    "date": "11 Dec 2023",
+    "place": "La Libertad, Santa Elena",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/12/11/rocio_la-libertad-santa-elena-ecuador_c5d4d832"
+   },
+   {
+    "date": "5 Jan 2024",
+    "place": "Quito",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/01/05/lola_quito-ecuador_16dab336"
+   },
+   {
+    "date": "8 Jan 2024",
+    "place": "Puebloviejo, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/01/08/katiuska-cedeno_puebloviejo-los-rios-ecuador_2200e018"
+   },
+   {
+    "date": "23 Feb 2024",
+    "place": "Portoviejo, Manabí",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/23/keylin-oana-soriano-esmeralda_portoviejo-manabi-ecuador_93d7c952"
+   },
+   {
+    "date": "1 Mar 2024",
+    "place": "Valencia, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/01/devora_valencia-los-rios-ecuador_b2e4b6e4"
+   },
+   {
+    "date": "10 Mar 2024",
+    "place": "Ibarra, Imbabura",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/10/martha-alexandra-coromoto_ibarra-imbabura-ecuador_d14cb24b"
+   },
+   {
+    "date": "6 Apr 2024",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/04/06/betsy-altamirado-orrala_guayaquil-guayas-ecuador_9d9bb8fd"
+   },
+   {
+    "date": "24 Apr 2024",
+    "place": "Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/04/24/kataleya_guayas-ecuador_9bbd9b5e"
+   },
+   {
+    "date": "13 Jul 2024",
+    "place": "Daule, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/13/camila-herrera_daule-guayas-ecuador_e418b6ab"
+   },
+   {
+    "date": "14 Jul 2024",
+    "place": "Santa Rosa, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/14/maria-china-mayerly_santa-rosa-el-oro-ecuador_43e870e2"
+   },
+   {
+    "date": "20 Jul 2024",
+    "place": "Alluriquín, Santo Domingo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/20/violeta_alluriquin-santo-domingo-ecuador_2498b885"
+   },
+   {
+    "date": "21 Jul 2024",
+    "place": "El Coca, Orellana",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2024/07/21/leticia_el-coca-orellana-ecuador_8fff0fa0"
+   },
+   {
+    "date": "6 Dec 2024",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/12/06/erika_guayaquil-guayas-ecuador_851ac147"
+   },
+   {
+    "date": "26 Jan 2025",
+    "place": "Daule, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/26/andrea_daule-guayas-ecuador_ab98c348"
+   },
+   {
+    "date": "27 Jan 2025",
+    "place": "El Guabo, El Oro",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/27/chila-cagua_el-guabo-el-oro-ecuador_faf18c23"
+   },
+   {
+    "date": "15 Apr 2025",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/15/valeria_guayaquil-guayas-ecuador_38bd9b08"
+   },
+   {
+    "date": "11 May 2025",
+    "place": "Esmeraldas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/11/angel-jacinto-reina-garcia-la-fideo_esmeraldas-ecuador_7f6d0c88"
+   },
+   {
+    "date": "21 May 2025",
+    "place": "Salinas, Santa Elena",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/21/lorena-irisbell-salazar-luisa_salinas-santa-elena-ecuador_40675ef6"
+   },
+   {
+    "date": "26 Jun 2025",
+    "place": "Ayangue, Santa Elena",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/26/rene_ayangue-santa-elena-ecuador_9ebb3fdc"
+   },
+   {
+    "date": "27 Jun 2025",
+    "place": "Pasaje, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/27/marion-lapo-morocho_pasaje-el-oro-ecuador_cc990770"
+   },
+   {
+    "date": "22 Sep 2025",
+    "place": "Guayaquil, Guayas",
+    "how": "murdered and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/22/kendra-cabeza_guayaquil-guayas-ecuador_ef94e883"
+   },
+   {
+    "date": "5 Oct 2025",
+    "place": "Machala, El Oro",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/05/carolina-chenoa-soto_machala-el-oro-ecuador_b307d29b"
+   },
+   {
+    "date": "10 Oct 2025",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/10/becky-g_guayaquil-guayas-ecuador_38e0b5b6"
+   },
+   {
+    "date": "12 Oct 2025",
+    "place": "Guayaquil, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/12/kika_guayaquil-guayas-ecuador_283fd189"
+   },
+   {
+    "date": "8 Nov 2025",
+    "place": "Ventanas, Los Ríos",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/08/sasha-co-chung-ordonez_ventanas-los-rios-ecuador_128fd87d"
+   },
+   {
+    "date": "9 Nov 2025",
+    "place": "Bolívar",
+    "how": "tortured and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/09/debora-la-pajarita_bolivar-ecuador_75c5dc27"
+   },
+   {
+    "date": "12 Jan 2026",
+    "place": "Daule, Guayas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/12/la-venezolana_daule-guayas-ecuador_a1813c23"
+   },
+   {
+    "date": "1 Feb 2026",
+    "place": "Jambelí, El Oro",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/01/dalezka-cedeno-ochoa_jambeli-el-oro-ecuador_cfa234c2"
+   },
+   {
+    "date": "5 Feb 2026",
+    "place": "Ibarra",
+    "how": "tortured, raped and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/05/deyran-palacios_ibarra-ecuador_7b76983e"
+   },
+   {
+    "date": "23 Feb 2026",
+    "place": "Pasaje, El Oro",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/23/gisella-estefania-granda-ochoa_pasaje-el-oro-ecuador_b794c072"
+   },
+   {
+    "date": "28 Feb 2026",
+    "place": "Cuenca, Azuay",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/28/name-unknown_cuenca-azuay-ecuador_fe7a2f62"
+   },
+   {
+    "date": "20 Mar 2026",
+    "place": "Naranjal, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/20/karla_naranjal-guayas-ecuador_a882d396"
+   },
+   {
+    "date": "15 Apr 2026",
+    "place": "Quevedo, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/15/la-china_quevedo-los-rios-ecuador_2313d9b9"
+   },
+   {
+    "date": "4 May 2026",
+    "place": "Posorja, Guayas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/04/sherazade_posorja-guayas-ecuador_8ac1333c"
+   },
+   {
+    "date": "17 Jun 2026",
+    "place": "Palenque, Los Ríos",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/17/sasha-dayanara-troya-ramos_palenque-los-rios-ecuador_53af3ea6"
+   },
+   {
+    "date": "14 Aug 2026",
+    "place": "Quevedo, Los Ríos",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/14/laura_quevedo-los-rios-ecuador_3a556950"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2016. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "64/100 overall, 86 legal, 42 public opinion",
+  "Freedom in the World 2026": "64/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "5.47 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Attitude toward transgender people",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     37
+    ],
+    [
+     "agree",
+     53
+    ]
+   ]
+  },
+  {
+   "asked": "Attitude toward gender reassignment surgery",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     30
+    ],
+    [
+     "agree",
+     61
+    ]
+   ]
+  },
+  {
+   "asked": "Allowing transgender people to adopt",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     46
+    ],
+    [
+     "agree",
+     48
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/ecuador",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.ecuadortimes.net/2016/01/29/change-of-gender-in-identity-card-will-require-two-witnesses/",
+   "title": "Change of 'gender' in identity card will require two witnesses",
+   "publisher": "ecuadortimes.net",
+   "date": "29 January 2016",
+   "archive": "https://web.archive.org/web/20161008032543/http://www.ecuadortimes.net/2016/01/29/change-of-gender-in-identity-card-will-require-two-witnesses/",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "http://www.asambleanacional.gob.ec/es/system/files/ro_ley_organica_de_gestion_de_la_identidad_y_datos_civiles_ro_684_2do_supl_04-02-2015.pdf",
+   "title": "LEY ORGÁNICA DE GESTIÓN DE LA IDENTIDAD Y DATOS CIVILES.",
+   "publisher": "asambleanacional.gob.ec",
+   "archive": "https://web.archive.org/web/20160223010134/http://www.asambleanacional.gob.ec/es/system/files/ro_ley_organica_de_gestion_de_la_identidad_y_datos_civiles_ro_684_2do_supl_04-02-2015.pdf",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://hiplatina.com/transgender-latinas-empowering-lgbtqia-community/",
+   "title": "11 Transgender Latinas Empowering the LGBTQIA Community",
+   "publisher": "Hiplatina",
+   "date": "April 2, 2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2019/country-chapters/ecuador",
+   "title": "World Report 2019: Ecuador",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/ecuador/",
+   "title": "2019 Country Report on Human Rights Practices: Ecuador",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://globalvoices.org/2020/12/19/ecuadors-transgender-communities-organize-first-ever-national-trans-march/",
+   "title": "Ecuador's transgender communities organize first-ever National Trans March",
+   "publisher": "Global Voices",
+   "date": "2020-12-19",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/ecuador",
+   "title": "World Report 2022: Ecuador",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/ecuador/",
+   "title": "2023 Country Report on Human Rights Practices: Ecuador",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/api/downloader/download/1/EC%20-%20LEG%20-%20Reforming%20Organic%20Law%20on%20Civil%20Identity%20and%20Data%20Management%20(2024)%20-%20OR-OFF(es).pdf",
+   "title": "EC   LEG   Reforming Organic Law on Civil Identity and Data Management (2024)   OR OFF(es)",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/ecuador",
+   "title": "World Report 2026: Ecuador",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.washingtonblade.com/2026/03/13/adolescentes-trans-en-ecuador-podran-cambiar-datos-en-su-cedula-pero-con-condicionamientos/",
+   "title": "Adolescentes trans en Ecuador podrán cambiar datos en su cédula, pero con condicionamientos",
+   "publisher": "Washington Blade",
+   "date": "2026-03-13",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://mor.bo/ecuador-veta-la-adopcion-a-familias-lgtbiqa-con-su-nueva-ley-de-adopciones/",
+   "title": "Ecuador bans adoption by LGBTQIA+ families with its new Adoption Law",
+   "publisher": "MOR.BO (Spain)",
+   "date": "2026-09-09",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.jurist.org/news/2026/08/human-rights-watch-condemns-ecuadors-adoption-law-as-discriminatory-against-lgbt-and-transgender-families/",
+   "title": "Human Rights Watch condemns Ecuador’s adoption law for discriminating against LGBT parents and transgender children",
+   "publisher": "Jurist",
+   "date": "2026-08-29",
+   "test": "blocked"
+  },
+  {
+   "n": 14,
+   "url": "https://www.expreso.ec/opinion/carta-de-lectores/ecuador-penaliza-ideologia-genero-infantil-dice-nueva-ley-293715.html",
+   "title": "Ecuador criminalizes gender ideology in children: what does the new law say?",
+   "publisher": "Expreso (Ecuador)",
+   "date": "2026-08-29",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.pagina12.com.ar/2026/09/15/ecuador-prohibe-la-adopcion-a-personas-gay-solteras-y-amenaza-a-familias-trans/",
+   "title": "Ecuador bans adoption by single gay people and threatens trans families",
+   "publisher": "Página 12",
+   "date": "2026-09-17",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ecuavisa.com/sociedad/chone-manabi-centro-conversion-sexual-msentenciados-fiscalia-justicia-mujer-trans-20260914-0059.html",
+   "title": "Six people sentenced for hate crimes against a trans woman in Chone",
+   "publisher": "Ecuavisa",
+   "date": "2026-09-16",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2026/09/23/caso-karlina-una-sentencia-historica-contra-las-terapias-de-conversion/",
+   "title": "Caso Karlina: Una sentencia histórica contra las terapias de «conversión»",
+   "publisher": "Washington Blade",
+   "date": "2026-09-23",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://tgeu.org/trans-murder-monitoring-2026-shows-that-every-32-hours-a-trans-person-was-murdered/",
+   "title": "Trans Murder Monitoring 2026",
+   "publisher": "TGEU",
+   "date": "2026-11-11",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://database.ilga.org/ecuador-lgbti",
+   "title": "ILGA World Database: Ecuador",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 20,
+   "url": "https://www.equaldex.com/region/ecuador",
+   "title": "Equaldex: Ecuador",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 21,
+   "url": "https://freedomhouse.org/country/ecuador/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 22,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Ecuador",
+   "title": "LGBTQ rights in Ecuador",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 9,
+   "to": 6,
+   "text": "87 recorded killings since 2016 in a population of about 18 million."
+  }
+ ],
+ "line": 50
+}

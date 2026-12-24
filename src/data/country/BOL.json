@@ -1,0 +1,459 @@
+{
+ "entries": 16,
+ "years": "2009 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2016 Gender Identity Law lets adults change their documents after a psychological test and without surgery, and discrimination is a crime. A 2017 ruling removed the right to marry or adopt in the new gender.",
+ "life": "Support for equal rights is higher than in many neighbours, but official data show repeated killings of trans women.",
+ "events": [
+  {
+   "id": "BOL-001",
+   "date": "Feb 2009",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The new constitution bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BOL-002",
+   "date": "Oct 2010",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The law against racism and discrimination defines and punishes transphobia.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "BOL-003",
+   "date": "25 Nov 2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government presents a recognition bill.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BOL-004",
+   "date": "Mar 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are killed in one month.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BOL-005",
+   "date": "21 May 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Identity Law is signed. It takes effect on 1 August.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "BOL-006",
+   "date": "1 Aug 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Pamela Valenzuela becomes the first person to change her documents under the Gender Identity Law.",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "BOL-007",
+   "date": "Jun 2017",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The electoral authority tells registry offices to accept trans people's marriages.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BOL-008",
+   "date": "9 Nov 2017",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Tribunal cancels the article of the Gender Identity Law that guaranteed full civil and political rights. A changed gender no longer counts for marriage.",
+   "who": "Court",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "BOL-009",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The ombudsman reports 64 killings of LGBTI people in ten years.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BOL-010",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rights group reports that police officers abuse sex workers, among them trans women, sexually and physically.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BOL-011",
+   "date": "6 Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Alessandra, a 19-year-old trans woman, is found strangled in a boarding house in Cochabamba.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BOL-012",
+   "date": "2 Dec 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The ombudsman's first online survey finds that a third of LGBTI people have no health cover and only a quarter have formal work.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BOL-013",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four trans women are murdered in one year. Prosecutors treat one of the killings as a femicide for the first time.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BOL-014",
+   "date": "19 Feb 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Casa Trans Pamela Valenzuela in La Paz offers shelter and services.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "BOL-015",
+   "date": "14 Jul 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Luna Humérez runs for the Senate as an openly trans candidate.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "BOL-016",
+   "date": "4 Dec 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The ombudsman launches an observatory. Its data include 24 violent deaths of trans women.",
+   "sources": [
+    15
+   ]
+  }
+ ],
+ "killings": {
+  "total": 19,
+  "other": 3,
+  "records": [
+   {
+    "date": "20 Jan 2011",
+    "place": "Santa Cruz",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/20/mini-britany-lener-dario-lopez-fernandez_santa-cruz-bolivia_07f864f3"
+   },
+   {
+    "date": "19 Mar 2012",
+    "place": "La Paz",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/19/demetrio-apaza-mayta_la-paz-bolivia_8365c808"
+   },
+   {
+    "date": "5 Oct 2012",
+    "place": "Santa Cruz",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/10/05/luisa-duran_santa-cruz-bolivia_df04ca77"
+   },
+   {
+    "date": "12 Jun 2013",
+    "place": "El Alto, La Paz",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/06/12/yanira_el-alto-la-paz-bolivia_a4c9e63e"
+   },
+   {
+    "date": "23 Jun 2013",
+    "place": "Puerto Cabello, Carabobo",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2013/06/23/heriberto-de-jesus-bolivar_puerto-cabello-carabobo-bolivia_1663977a"
+   },
+   {
+    "date": "25 Mar 2016",
+    "place": "Buena Vista, Santa Cruz",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/25/cristiana-m-m_buena-vista-santa-cruz-bolivia_f3a1378e"
+   },
+   {
+    "date": "2 Apr 2016",
+    "place": "Santa Cruz de la Sierra",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/04/02/dayana-zarate-bustamante-dayana-kenya_santa-cruz-de-la-sierra-bolivia_fefdf21d"
+   },
+   {
+    "date": "27 Nov 2017",
+    "place": "La Paz",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/27/veronica-carvajal_la-paz-bolivia_d17b1a30"
+   },
+   {
+    "date": "13 Jul 2018",
+    "place": "El Alto, Le Paz",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/07/13/adri-adely-jurado_el-alto-le-paz-bolivia_fd2d46ff"
+   },
+   {
+    "date": "17 Dec 2018",
+    "place": "El Alto, Le Paz",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/12/17/litzy-hurtado_el-alto-le-paz-bolivia_85e479fd"
+   },
+   {
+    "date": "18 Oct 2020",
+    "place": "El Alto, Le Paz",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/18/gabriela-ramirez_el-alto-le-paz-bolivia_8703879b"
+   },
+   {
+    "date": "6 Feb 2021",
+    "place": "Punata, Cochabamba",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2021/02/06/alessandra-ferrati_punata-cochabamba-bolivia_f69e61c6"
+   },
+   {
+    "date": "27 Feb 2022",
+    "place": "Puerto Quijarro, Santa Cruz",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2022/02/27/katherine-salazar_puerto-quijarro-santa-cruz-bolivia_4c5e664a"
+   },
+   {
+    "date": "26 Oct 2023",
+    "place": "Potosí, Sucre",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/10/26/erick-salinas_potosi-sucre-bolivia_9ea24b62"
+   },
+   {
+    "date": "10 Apr 2024",
+    "place": "Santa Cruz de la Sierra",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2024/04/10/yessica-fernandez-mariobo-la-crespa_santa-cruz-de-la-sierra-bolivia_0de1e14c"
+   },
+   {
+    "date": "2 May 2024",
+    "place": "Oruro",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/05/02/noelia-kaniri-encinas_oruro-bolivia_a3518ea3"
+   },
+   {
+    "date": "28 Oct 2024",
+    "place": "Cochabamba",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/28/yumiko_cochabamba-bolivia_4f1fddac"
+   },
+   {
+    "date": "13 May 2025",
+    "place": "La Paz",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/13/name-unknown_la-paz-bolivia_3919b261"
+   },
+   {
+    "date": "6 Sep 2026",
+    "place": "Santa Cruz",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/06/danitza-cortes-cruza_santa-cruz-bolivia_3942eb8a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2016. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "63/100 overall, 87 legal, 38 public opinion",
+  "Freedom in the World 2026": "69/100, Free",
+  "Global Acceptance Index 2017–2020": "5.24 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Bolivia",
+   "title": "LGBTQ rights in Bolivia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://www.lostiempos.com/media_pdf/2010/10/13/181602_pdf.pdf",
+   "title": "Ley Contra el Racismo y Toda Forma de Discriminación",
+   "publisher": "lostiempos.com",
+   "date": "2010",
+   "archive": "https://web.archive.org/web/20121004104309/http://www.lostiempos.com/media_pdf/2010/10/13/181602_pdf.pdf",
+   "test": "gone"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/bolivia/",
+   "title": "2016 Country Report on Human Rights Practices: Bolivia",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/bolivia",
+   "title": "Equaldex: Bolivia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://larazon.bo/lr-article/pamela-valenzuela-es-la-primera-persona-que-inicia-tramite-para-cambio-de-identidad-de-genero-en-bolivia/",
+   "title": "Pamela Valenzuela es la primera persona que inicia trámite para cambio de identidad de género en Bolivia",
+   "publisher": "La Razón (Bolivia)",
+   "date": "1 August 2016",
+   "archive": "https://web.archive.org/web/20210816224747/https://www.la-razon.com/lr-article/pamela-valenzuela-es-la-primera-persona-que-inicia-tramite-para-cambio-de-identidad-de-genero-en-bolivia/",
+   "test": "gone"
+  },
+  {
+   "n": 6,
+   "url": "https://www.paginasiete.bo/sociedad/2016/8/2/pamela-primera-cambiar-identidad-104765.html",
+   "title": "Pamela, la primera en cambiar su identidad",
+   "publisher": "Página Siete",
+   "date": "2 August 2016",
+   "archive": "https://web.archive.org/web/20170422103123/https://www.paginasiete.bo/sociedad/2016/8/2/pamela-primera-cambiar-identidad-104765.html",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/bolivia/",
+   "title": "2017 Country Report on Human Rights Practices: Bolivia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://sipse.com/mundo/bolivia-ilegal-bodas-gay-mismo-sexo-tribunal-275034.html",
+   "title": "En Bolivia es ilegal las bodas entre personas del mismo sexo",
+   "publisher": "sipse.com",
+   "date": "10 November 2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/bolivia/",
+   "title": "2019 Country Report on Human Rights Practices: Bolivia",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/bolivia/",
+   "title": "2021 Country Report on Human Rights Practices: Bolivia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://agenciapresentes.org/2024/12/02/bolivia-primera-encuesta-virtual-devela-gran-exclusion-de-personas-lgbti/",
+   "title": "Bolivia: Primera encuesta virtual devela gran exclusión de personas LGBTI+",
+   "publisher": "Agencia Presentes",
+   "date": "2024-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://agenciapresentes.org/2024/12/26/bolivia-2024-4-crimenes-de-odio-y-por-primera-vez-un-asesinato-contra-mujer-trans-se-juzgo-como-femicidio/",
+   "title": "Bolivia 2024: 4 crímenes de odio y por primera vez un asesinato contra mujer trans se juzgó como femicidio",
+   "publisher": "Agencia Presentes",
+   "date": "2024-12-26",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.washingtonblade.com/2025/02/19/casa-trans-pamela-valenzuela-is-beacon-of-hope-for-lgbtq-bolivians/",
+   "title": "Casa Trans Pamela Valenzuela is beacon of hope for LGBTQ Bolivians",
+   "publisher": "Washington Blade",
+   "date": "2025-02-19",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.washingtonblade.com/2025/07/14/trans-bolivian-senate-candidate-hopes-to-make-history/",
+   "title": "Trans Bolivian Senate candidate hopes to make history",
+   "publisher": "Washington Blade",
+   "date": "2025-07-14",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-crea-observatorio-que-fortalecera-el-acceso-a-la-justicia-de-poblaciones-en-situacion-de-vulnerabilidad",
+   "title": "The Ombudsman's Office creates an Observatory that will strengthen access to justice for vulnerable populations.",
+   "publisher": "Office of the Ombudsperson (Bolivia)",
+   "date": "2026-12-04",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://database.ilga.org/bolivia-lgbti",
+   "title": "ILGA World Database: Bolivia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/bolivia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

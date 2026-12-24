@@ -1,0 +1,873 @@
+{
+ "entries": 45,
+ "years": "1973 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (10), police or state forces (10), government or officials (2), in state custody (1), partner or former partner (1).",
+ "note": "",
+ "few": "",
+ "law": "Courts can recognise a gender change after surgery, and trans people were helped to obtain ID cards in 2021. The direction is now sharply negative: in October 2025 the president signed a decree that names \"LGBT culture\" as a threat to national security, a new criminal code took effect in January 2026, Aceh canes people under Islamic law, and the national clerical council finished a draft anti-LGBT law in December 2026.",
+ "life": "Waria communities have a recognised place in some cultures, but mobs, police and religious groups break up their events. Raids, evictions and humiliation by police or local groups are common elsewhere.",
+ "events": [
+  {
+   "id": "IDN-001",
+   "date": "Nov 1973",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Vivian Rubianti becomes the first person to have a gender change recognised by a court.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "IDN-002",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A pornography law classes \"deviant\" sexuality as obscene.",
+   "who": "Government or officials",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "IDN-003",
+   "date": "Nov 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers injure four people at a gathering for the Trans Day of Remembrance in Yogyakarta. Nobody is held responsible.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "IDN-004",
+   "date": "25 Nov 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Shella, 27, is stabbed to death on a bridge in Jakarta.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IDN-005",
+   "date": "Jan 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Twenty men threaten a trans health worker in South Sulawesi while she hands out condoms.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "IDN-006",
+   "date": "15 Feb 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men attack trans women at a meeting place in South Sulawesi with stones and batons and threaten them with swords.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "IDN-007",
+   "date": "24 Feb 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "An Islamic school for trans women in Yogyakarta is forced to close after threats. It later reopens.",
+   "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "IDN-008",
+   "date": "24 Feb 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Seven men attack a trans woman on her way home in Yogyakarta, a few hours after police break up a demonstration for LGBT people. She needs stitches for a head wound.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "IDN-009",
+   "date": "7 Mar 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Sharia council of Aceh advises hair salons not to employ trans people.",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "IDN-010",
+   "date": "Jan 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in South Sulawesi stop more than 600 trans and gender-diverse people from holding their yearly sports and culture event.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "IDN-011",
+   "date": "26 Jun 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Municipal police break up a yearly reunion of about 200 trans women in a park in South Kalimantan. They arrest four, make them do push-ups and publish photos of them.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "IDN-012",
+   "date": "17 Dec 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob in Banda Aceh leads Sharia police to a beauty salon. The police hold seven trans women for 24 hours and lecture them on \"bad morals\".",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "IDN-013",
+   "date": "27 Jan 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in North Aceh arrest 12 trans women, cut their hair and make them wear men's clothes.",
+   "who": "Police or state forces",
+   "sources": [
+    2,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "IDN-014",
+   "date": "9 Feb 2018",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The head of the district of Aceh Besar bans hair salons from employing trans women.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "IDN-015",
+   "date": "Feb 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police leaders question the North Aceh chief over the raids on trans beauticians. Hundreds protest against the inquiry.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "IDN-016",
+   "date": "12 Mar 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Residents of Banda Aceh raid a salon and hand a trans woman and a man over to the religious police.",
+   "who": "Group or mob",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "IDN-017",
+   "date": "18 Mar 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Soldiers in Tanjung Pinang stop trans women on the street, lecture them and make them sign a promise to change.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "IDN-018",
+   "date": "8 Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Lampung are filmed as they arrest three trans women and humiliate them with a fire hose.",
+   "who": "Police or state forces",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "IDN-019",
+   "date": "16 May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Members of the Islamic Defenders Front raid a boarding house in Pekanbaru and drive out about 15 trans women.",
+   "who": "Group or mob",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "IDN-020",
+   "date": "Mar 2020",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Hendrika Mayora Kelan becomes the first trans person in a public office, as head of a village council.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "IDN-021",
+   "date": "Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob in Jakarta burns trans woman Mira to death after accusing her of theft.",
+   "who": "Group or mob",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IDN-022",
+   "date": "3 Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is robbed and killed in her salon on Madura island. Police arrest three men.",
+   "who": "Group or mob",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "IDN-023",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Groups document officials who refuse to issue identity cards to trans women.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "IDN-024",
+   "date": "4 May 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The government promises to make it easier for trans people to get identity cards.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "IDN-025",
+   "date": "17 Jun 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans women who live from street music in Yogyakarta say that municipal police arrest them again and again.",
+   "who": "Police or state forces",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "IDN-026",
+   "date": "Sep 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Medan lets a trans man change his name.",
+   "who": "Court",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "IDN-027",
+   "date": "1 Aug 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Makassar force more than 30 trans women to cancel a meeting.",
+   "who": "Police or state forces",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "IDN-028",
+   "date": "26 Aug 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans men describe sexual violence, insults and refusal of jobs at work.",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "IDN-029",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Peruvian trans man Rodrigo Ventocilla dies in custody in Bali.",
+   "who": "In state custody",
+   "sources": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "IDN-030",
+   "date": "7 Sep 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Sambas, West Kalimantan, break up a trans fashion event.",
+   "who": "Police or state forces",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "IDN-031",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Activists report that trans people are sent to \"therapy\" such as exorcism and religious camps.",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "IDN-032",
+   "date": "Jul 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A regional meeting of LGBT activists in Jakarta is cancelled after death threats.",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "IDN-033",
+   "date": "8 Aug 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A health law limits surgery that changes identity or sex.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "IDN-034",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A judge refuses to recognise the gender of a person who had surgery and says that he holds conservative values.",
+   "who": "Court",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "IDN-035",
+   "date": "2024 to 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The group Arus Pelangi documents 94 cases of violence against LGBT people with 141 victims.",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "IDN-036",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A women's rights group counts seven killings of trans women in this year.",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "IDN-037",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man kills his partner, a 30-year-old trans woman, in Kuningan. He makes her death look like a suicide, but police find the truth.",
+   "who": "Partner or former partner",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "IDN-038",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Seven men in Morowali plan an attack on a trans woman and beat her to death. They say that they wanted to teach her a lesson.",
+   "who": "Group or mob",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "IDN-039",
+   "date": "24 Jul 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A report on violence against LGBTIQ people from 2021 to 2023 finds that trans women are the largest group of victims, with 293 people or 64 per cent.",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "IDN-040",
+   "date": "Oct 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Prabowo signs a defence decree that names \"the spread of LGBT culture\" as a threat to national security. It becomes public in July 2026.",
+   "who": "Government or parliament",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "IDN-041",
+   "date": "Jan 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new criminal code takes effect. Human Rights Watch warns that it harms LGBT people.",
+   "who": "Government or parliament",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "IDN-042",
+   "date": "7 Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch reports a rise in attacks on LGBT students during Pride month.",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "IDN-043",
+   "date": "15 Sep 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Ulema Council announces a bill against LGBTQ conduct and advocacy.",
+   "who": "Government or parliament",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "IDN-044",
+   "date": "11 Nov 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "US aid cuts leave trans Indonesians with HIV more exposed.",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "IDN-045",
+   "date": "3 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The council completes its draft, including \"prevention\" and \"rehabilitation\".",
+   "who": "Government or parliament",
+   "sources": [
+    36
+   ]
+  }
+ ],
+ "killings": {
+  "total": 11,
+  "other": 1,
+  "records": [
+   {
+    "date": "14 Feb 2000",
+    "place": "Lenteng Agung, Jagakarsa, Jakarta",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2000/02/14/ihok-hugo-yonathan_lenteng-agung-jagakarsa-jakarta-indonesia_9dee3f0f"
+   },
+   {
+    "date": "20 May 2002",
+    "place": "Kuala Lumpur",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2002/05/20/name-unknown_kuala-lumpur-indonesia_a28031fe"
+   },
+   {
+    "date": "17 Nov 2007",
+    "place": "Jakarta",
+    "how": "stoned and drowned",
+    "url": "https://tdor.translivesmatter.info/reports/2007/11/17/elly-sayep-susanna_jakarta-indonesia_393299b5"
+   },
+   {
+    "date": "31 Mar 2010",
+    "place": "Jakarta",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/31/name-unknown_jakarta-indonesia_4d6a1a25"
+   },
+   {
+    "date": "10 Mar 2011",
+    "place": "Taman Lawang, Jakarta",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/03/10/shakira-faizal-harahap_taman-lawang-jakarta-indonesia_d8e66d6c"
+   },
+   {
+    "date": "25 Nov 2015",
+    "place": "Jakarta",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/11/25/shella-aprilia_jakarta-indonesia_fbd80217"
+   },
+   {
+    "date": "5 Apr 2020",
+    "place": "Cilincing, Jakarta Utara",
+    "how": "burnt alive",
+    "url": "https://tdor.translivesmatter.info/reports/2020/04/05/mira_cilincing-jakarta-utara-indonesia_fc5ff0c1"
+   },
+   {
+    "date": "11 Aug 2022",
+    "place": "Denpasar, Bali",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2022/08/11/rodrigo-ventocilla-ventosilla_denpasar-bali-indonesia_4a0523e7"
+   },
+   {
+    "date": "3 Oct 2022",
+    "place": "Bekasi, Jawab Barat",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2022/10/03/tante-butet_bekasi-jawab-barat-indonesia_f950d73c"
+   },
+   {
+    "date": "16 Mar 2023",
+    "place": "Tapin, South Kalimantan",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/16/alya_tapin-south-kalimantan-indonesia_1b4e55f4"
+   },
+   {
+    "date": "20 Mar 2023",
+    "place": "Riau",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2023/03/20/mala_riau-indonesia_f9f4607f"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Same-sex relations": "Varies by Region",
+  "Equality Index": "13/100 overall, 14 legal, 11 public opinion",
+  "Freedom in the World 2026": "56/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.79 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/indonesia",
+   "title": "Equaldex: Indonesia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Indonesia",
+   "title": "LGBTQ rights in Indonesia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/indonesia-lgbti",
+   "title": "ILGA World Database: Indonesia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/report/2016/08/10/these-political-games-ruin-our-lives/indonesias-lgbt-community-under-threat",
+   "title": "“These Political Games Ruin Our Lives”",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://coconuts.co/jakarta/news/unknown-assailant-repeatedly-stabs-and-kills-transgender-woman-quiet-bridge/",
+   "title": "Unknown assailant repeatedly stabs and kills transgender woman on quiet bridge",
+   "publisher": "Coconuts",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/indonesia/",
+   "title": "2016 Country Report on Human Rights Practices: Indonesia",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/indonesia/",
+   "title": "2017 Country Report on Human Rights Practices: Indonesia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/report/2018/07/02/scared-public-and-now-no-privacy/human-rights-and-public-health-impacts-indonesias",
+   "title": "“Scared in Public and Now No Privacy”",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/news/2017/12/19/vigilantes-stalk-indonesian-transgender-women",
+   "title": "Vigilantes Stalk Indonesian Transgender Women",
+   "publisher": "Human Rights Watch",
+   "date": "2017-12-19",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://coconuts.co/jakarta/news/sharia-police-detain-12-transgender-women-aceh-salons-shave-heads-give-mens-clothing/",
+   "title": "Sharia police detain 12 transgender women aceh salons shave heads give mens clothing",
+   "publisher": "Coconuts",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://coconuts.co/jakarta/lifestyle/aceh-regent-issues-circular-banning-transgender-women-working-salons/",
+   "title": "Aceh regent issues circular banning transgender women from working in salons",
+   "publisher": "Coconuts",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://coconuts.co/jakarta/news/indonesian-police-investigating-authorities-aceh-publicly-shamed-transgender-women/",
+   "title": "Indonesian police investigating authorities in Aceh who publicly shamed transgender women",
+   "publisher": "Coconuts",
+   "date": "2018-02-05",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://coconuts.co/jakarta/news/moral-vigilantes-aceh-raid-salon-turn-man-transwoman-inside-religious-police/",
+   "title": "Moral vigilantes in Aceh raid salon, turn man and transwoman inside over to religious police",
+   "publisher": "Coconuts",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/news/2018/11/08/indonesian-police-harass-transgender-women",
+   "title": "Indonesian Police Harass Transgender Women",
+   "publisher": "Human Rights Watch",
+   "date": "2018-11-08",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://coconuts.co/jakarta/news/transgender-women-in-pekanbaru-intimidated-into-leaving-boarding-house-by-islamic-defenders-front-vigilantes/",
+   "title": "Transgender women in Pekanbaru intimidated into leaving boarding house by Islamic Defenders Front vigilantes",
+   "publisher": "Coconuts",
+   "date": "2019-05-16",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/indonesia/",
+   "title": "2021 Country Report on Human Rights Practices: Indonesia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.thepinknews.com/2020/04/07/indonesia-trans-woman-dead-burned-cilincing-north-jakarta/",
+   "title": "A mob accused a trans woman of stealing. After they couldn’t find anything on her, they burned her alive",
+   "publisher": "PinkNews",
+   "date": "2020-04-07",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/indonesia",
+   "title": "World Report 2021: Indonesia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/indonesia/",
+   "title": "2020 Country Report on Human Rights Practices: Indonesia",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.konde.co/2021/05/pemerintah-akan-permudah-transgender-dapatkan-ktp-dan-dokumen-kependudukan/",
+   "title": "Pemerintah Janji Transgender Akan Dipermudah Dapatkan KTP dan Dokumen Kependudukan",
+   "publisher": "Konde.co",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.konde.co/2021/06/jika-mengamen-saja-ditangkap-lalu-dimana-transpuan-harus-bekerja/",
+   "title": "Jika Mengamen Saja Ditangkap, Lalu Dimana Transpuan Harus Bekerja?",
+   "publisher": "Konde.co",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/indonesia",
+   "title": "World Report 2022: Indonesia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/indonesia",
+   "title": "World Report 2023: Indonesia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.konde.co/2022/08/dunia-kerja-belum-inklusif-bagi-trans-laki-laki/",
+   "title": "Misgendering, Dunia Kerja Tidak Inklusif bagi Trans Laki-Laki",
+   "publisher": "Konde.co",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://globalvoices.org/2022/08/26/activist-lgbtq-peru-indonesia-death-police/",
+   "title": "Peruvian trans activist and Harvard student dies in police custody in Indonesia",
+   "publisher": "Global Voices",
+   "date": "2022-08-26",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.thecrimson.com/article/2022/8/25/Rodrigo-Ventocilla-muere/",
+   "title": "Harvard graduate student Rodrigo Ventocilla dies after alleged police mistreatment in Indonesia",
+   "publisher": "The Harvard Crimson",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/indonesia/",
+   "title": "2022 Country Report on Human Rights Practices: Indonesia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.hrw.org/news/2023/07/19/harassment-threats-prompt-cancellation-lgbt-conference-indonesia",
+   "title": "Harassment, Threats Prompt Cancellation of LGBT Conference in Indonesia",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/indonesia/",
+   "title": "2023 Country Report on Human Rights Practices: Indonesia",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.hrw.org/news/2026/07/07/indonesia-surge-in-abuse-against-lgbt-students",
+   "title": "Indonesia: Surge in Abuse Against LGBT Students",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://jakartafeminist.com/wp-content/uploads/2025/08/Laporan-Femisida-2024.pdf",
+   "title": "jakartafeminist.com document",
+   "publisher": "Jakarta Feminist",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.konde.co/2025/07/transpuan-jadi-korban-terbanyak-catatan-kelam-kekerasan-terhadap-lgbt-2021-2023/",
+   "title": "Transpuan Jadi Korban Terbanyak: Catatan Kelam Kekerasan Terhadap LGBT 2021-2023",
+   "publisher": "Konde.co",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/indonesia",
+   "title": "World Report 2026: Indonesia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.washingtonblade.com/2026/09/15/indonesias-top-muslim-clerical-body-proposes-criminalizing-lgbtq-people-advocacy/",
+   "title": "Indonesia’s top Muslim clerical body proposes criminalizing LGBTQ people, advocacy",
+   "publisher": "Washington Blade",
+   "date": "2026-09-15",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.washingtonblade.com/2026/11/11/us-funding-cuts-leave-lgbtq-indonesians-with-hiv-more-vulnerable/",
+   "title": "US funding cuts leave LGBTQ Indonesians with HIV more vulnerable",
+   "publisher": "Washington Blade",
+   "date": "2026-11-11",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.inews.id/news/nasional/mui-rampungkan-naskah-ruu-anti-lgbt-ada-poin-pencegahan-hingga-rehabilitasi",
+   "title": "The Indonesian Ulema Council (MUI) has finalized the draft of the anti-LGBT bill, including points on prevention and rehabilitation.",
+   "publisher": "iNews",
+   "date": "2026-12-03",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://freedomhouse.org/country/indonesia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 11,
+   "to": 9,
+   "text": "mob killings, raids by vigilantes and at least two murders since 2020."
+  }
+ ]
+}

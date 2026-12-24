@@ -1,0 +1,1191 @@
+{
+ "entries": 24,
+ "years": "1977 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: in state custody (2), family (1).",
+ "note": "",
+ "few": "",
+ "law": "The civil registry law allows name changes on gender grounds, but registries refuse them and court cases have waited for years. Political repression limits independent groups, and a hate-speech law is used against critics.",
+ "life": "Economic collapse has made hormones hard to find and pushed many trans people to leave. Observers count close to 200 violent incidents against LGBTI people a year.",
+ "events": [
+  {
+   "id": "VEN-001",
+   "date": "1977",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Courts begin to recognise some gender changes. This stops under the 1999 constitution.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "VEN-002",
+   "date": "2009",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The registry law allows gender-based name changes on paper, but no procedure follows.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "VEN-003",
+   "date": "17 Dec 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered on a main avenue in Caracas in the early morning.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "VEN-004",
+   "date": "Dec 2015",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Tamara Adrián becomes the first trans person elected to the National Assembly.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "VEN-005",
+   "date": "12 May 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The opposition-led National Assembly declares 17 May a national day against homophobia, transphobia and biphobia.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "VEN-006",
+   "date": "3 May 2017",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A 28-year-old trans person dies after an injection of filler at an illegal centre in Los Teques. Another trans person had died in the same way in 2016.",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "VEN-007",
+   "date": "1 Jun 2017",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Supreme Tribunal accepts in principle that sex and identity can be changed after medical exams. The original claimants still wait.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "VEN-008",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Hormones are impossible to find in Venezuela because of the shortage of medicine.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "VEN-009",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "In a survey by Tamara Adrián, 38% of trans women have suffered physical violence because of who they are. Every trans woman in the survey faces discrimination in public.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "VEN-010",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "In the same survey, 20% of trans women and 43% of trans men do not receive government food boxes, because their ID does not match their gender.",
+   "sources": [
+    11,
+    10
+   ]
+  },
+  {
+   "id": "VEN-011",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "All trans women in the survey who now live abroad say that they were thrown out of their homes in Venezuela. No complaint to the police led to a punishment.",
+   "who": "Family",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "VEN-012",
+   "date": "27 Oct 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman says that she was beaten and that her hair was cut off when she arrived at a prison in Táchira. In Fénix prison, trans women may not receive visits from partners.",
+   "who": "In state custody",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "VEN-013",
+   "date": "22 Dec 2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "No public hospital offers hormone treatment. Trans men in Caracas buy testosterone themselves and inject it at home.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "VEN-014",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Rights groups report that the state refuses identity documents to trans people. They need these for work, school, housing and healthcare.",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "VEN-015",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Adrián says Venezuela has gone backwards on LGBTQ+ rights.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "VEN-016",
+   "date": "Aug 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "An EU report says that hospitals refuse trans people, send them from one place to the next and mistreat them during examinations.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "VEN-017",
+   "date": "20 Apr 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Trans people still cannot change their names, twelve years after a law allowed it. Activists say that officials hold them up when they want to vote.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "VEN-018",
+   "date": "10 May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The Venezuelan prison observatory reports that trans women are held with men and that no trans prisoner has ever received hormones.",
+   "who": "In state custody",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "VEN-019",
+   "date": "23 Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is beaten to death in the state of Zulia.",
+   "who": "Not stated",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "VEN-020",
+   "date": "8 Nov 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered in Caracas or Maracay, and a second one three days later. They are the third and fourth trans women killed this year.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "VEN-021",
+   "date": "19 Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The case of Shakira Galíndez draws attention to trans Venezuelan asylum seekers at risk in the United States.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "VEN-022",
+   "date": "16 Jul 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Inter-American Commission sends the case of Julián Alejandro Parra Patiño to the Inter-American Court. The state never investigated threats and attacks on the trans and intersex activist.",
+   "who": "Court",
+   "weak": "headline",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "VEN-023",
+   "date": "6 Nov 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Tamara Adrián, the country's first trans member of parliament, seeks a seat on the Supreme Court.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "VEN-024",
+   "date": "7 Nov 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "An observatory records 198 cases of violence against LGBTI people.",
+   "sources": [
+    23
+   ]
+  }
+ ],
+ "killings": {
+  "total": 118,
+  "other": 10,
+  "records": [
+   {
+    "date": "29 Jul 2000",
+    "place": "Valencia, Carabobo",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2000/07/29/dayana-nieves_valencia-carabobo-venezuela_aa8c788b"
+   },
+   {
+    "date": "11 Jan 2002",
+    "place": "Valencia, Carabobo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2002/01/11/michelle-paz_valencia-carabobo-venezuela_da76ab73"
+   },
+   {
+    "date": "8 Feb 2002",
+    "place": "Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2002/02/08/leonela-valero-parra_zulia-venezuela_7eee108c"
+   },
+   {
+    "date": "24 Mar 2009",
+    "place": "Caracas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/03/24/sasha-estefania_caracas-venezuela_82463e7f"
+   },
+   {
+    "date": "18 May 2009",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/18/xiomaran-duras_caracas-distrito-capital-venezuela_4d15fb61"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_29621265"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_53181e49"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_83d2285c"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_b39a4922"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_16ead0b1"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_b3ef06af"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_231675c1"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_83b21699"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_b5599287"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_8f30a111"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_7477068f"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_4a28e668"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_9aca87c6"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_1537423a"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_0093e2b2"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_e38203a1"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_2b3de610"
+   },
+   {
+    "date": "31 May 2009",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/31/name-unknown_venezuela_22dac480"
+   },
+   {
+    "date": "6 Jul 2009",
+    "place": "San Francisco district",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2009/07/06/violeta-vergara-conde_san-francisco-district-venezuela_b41fd22c"
+   },
+   {
+    "date": "13 Oct 2009",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/13/carolina-edwards-jose-gonzalez_maracaibo-zulia-venezuela_c4a41e19"
+   },
+   {
+    "date": "28 Jan 2010",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/01/28/brigitte_caracas-distrito-capital-venezuela_f52a63d6"
+   },
+   {
+    "date": "16 Feb 2010",
+    "place": "Barquisimeto, Lara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/02/16/felipe-torrealba-castillo_barquisimeto-lara-venezuela_2d8540df"
+   },
+   {
+    "date": "13 May 2010",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/05/13/michelle-luis-alejandro-silva_maracaibo-zulia-venezuela_0d96b3b7"
+   },
+   {
+    "date": "2 Jun 2010",
+    "place": "La Encrucijada, Aragua",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/06/02/yisel-luis-jesus-mejias-silva_la-encrucijada-aragua-venezuela_c5df6b4f"
+   },
+   {
+    "date": "25 Jul 2010",
+    "place": "San Francisco, Zulia",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2010/07/25/paola-gonzalez-mendez_san-francisco-zulia-venezuela_c838711c"
+   },
+   {
+    "date": "17 Jan 2011",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/17/angela-angel-segundo-pirela-garcia_maracaibo-zulia-venezuela_7f334e2c"
+   },
+   {
+    "date": "31 Jan 2011",
+    "place": "Barinas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/31/name-unknown_barinas-venezuela_4ca718bc"
+   },
+   {
+    "date": "31 Jan 2011",
+    "place": "Barinas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/31/name-unknown_barinas-venezuela_4f4854f7"
+   },
+   {
+    "date": "7 Feb 2011",
+    "place": "Charallave, Miranda",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/02/07/name-unknown_charallave-miranda-venezuela_aef35a92"
+   },
+   {
+    "date": "30 Apr 2011",
+    "place": "Caracas, Distrito Capital",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/04/30/kimberly-rubi-bianconi-lopez_caracas-distrito-capital-venezuela_75ac0839"
+   },
+   {
+    "date": "30 Apr 2011",
+    "place": "Caracas, Distrito Capital",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2011/04/30/la-domenicana_caracas-distrito-capital-venezuela_828da98f"
+   },
+   {
+    "date": "13 May 2011",
+    "place": "El Rosal, Caracas, Distrito Capital",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/05/13/luisa-nicol-luis-alberto-valera_el-rosal-caracas-distrito-capital-venezuela_82d4d4f0"
+   },
+   {
+    "date": "19 Jun 2011",
+    "place": "Sabaneta, Maracaibo, Zulia",
+    "how": "clubbed to death",
+    "url": "https://tdor.translivesmatter.info/reports/2011/06/19/name-unknown_sabaneta-maracaibo-zulia-venezuela_cb19fdd4"
+   },
+   {
+    "date": "22 Jul 2011",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/07/22/samantha-jesus-nazareth-rondon_caracas-distrito-capital-venezuela_9ef6ef54"
+   },
+   {
+    "date": "21 Aug 2011",
+    "place": "Libertador, Mérida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/08/21/la-frutera-ender-antonio-serrano-rodriguez_libertador-merida-venezuela_15ed7135"
+   },
+   {
+    "date": "17 Sep 2011",
+    "place": "San Cristobal, Chiapas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/09/17/jorge-alexis-ortiz-hernandez_san-cristobal-chiapas-venezuela_9da6a9b4"
+   },
+   {
+    "date": "3 Oct 2011",
+    "place": "Maracaibo, Zulia",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/10/03/name-unknown_maracaibo-zulia-venezuela_6ac6ad62"
+   },
+   {
+    "date": "23 Oct 2011",
+    "place": "San Cristóbal, Táchira",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/10/23/c-y-torres-escuraima_san-cristobal-tachira-venezuela_a4c8a9fd"
+   },
+   {
+    "date": "10 Nov 2011",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/11/10/y-m-a-zambrano_venezuela_50f3877a"
+   },
+   {
+    "date": "18 Nov 2011",
+    "place": "Prado de Maria, Caracas, Distrito Capital",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2011/11/18/name-unknown_prado-de-maria-caracas-distrito-capital-venezuela_ea345d41"
+   },
+   {
+    "date": "11 Dec 2011",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/12/11/la-loba-robert-alejandro-fonseca_maracaibo-zulia-venezuela_cca71166"
+   },
+   {
+    "date": "5 Jan 2012",
+    "place": "Machiques, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/01/05/jaime-antonio-lopez_machiques-zulia-venezuela_cafdbc76"
+   },
+   {
+    "date": "23 Jan 2012",
+    "place": "El Roble, San Félix, Ciudad Guayana, Bolivar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/01/23/brilli-ramon-antonio-olivero_el-roble-san-felix-ciudad-guayana-bolivar-venezuela_ed3de8c4"
+   },
+   {
+    "date": "25 Mar 2012",
+    "place": "Ocumare del Tuy, Miranda",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/25/daniela-david-oswaldo-pantoja-churion_ocumare-del-tuy-miranda-venezuela_ed35a631"
+   },
+   {
+    "date": "31 May 2012",
+    "place": "Machiques, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/05/31/jaime-antonio-lopez_machiques-zulia-venezuela_eee73405"
+   },
+   {
+    "date": "3 Jun 2012",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/06/03/lulu-luis-fernando-navarro-vargas_caracas-distrito-capital-venezuela_782e92c8"
+   },
+   {
+    "date": "8 Sep 2012",
+    "place": "Villa Tablita, Brisas del Sur, Bolivar",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2012/09/08/ivonne-antonio_villa-tablita-brisas-del-sur-bolivar-venezuela_de6bcb50"
+   },
+   {
+    "date": "26 Sep 2012",
+    "place": "Autopista Regional del Centro",
+    "how": "run-over",
+    "url": "https://tdor.translivesmatter.info/reports/2012/09/26/wilmer-amundaray_autopista-regional-del-centro-venezuela_4f0a248c"
+   },
+   {
+    "date": "19 Jan 2013",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/01/19/natalya-parra-valbuena_maracaibo-zulia-venezuela_67a9ec89"
+   },
+   {
+    "date": "19 Jan 2013",
+    "place": "Caracas, Distrito Capital",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2013/01/19/name-unknown_caracas-distrito-capital-venezuela_f4b210ae"
+   },
+   {
+    "date": "19 Jan 2013",
+    "place": "Maracaibo, Zulia",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2013/01/19/jeckson-jose-gonzalez-urdaneta_maracaibo-zulia-venezuela_b42ef33d"
+   },
+   {
+    "date": "1 Feb 2013",
+    "place": "Macuto, La Guaira",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/02/01/name-unknown_macuto-la-guaira-venezuela_86cfb763"
+   },
+   {
+    "date": "2 Feb 2013",
+    "place": "Tubores, Nueva Esparta",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2013/02/02/palmira-garcia_tubores-nueva-esparta-venezuela_597013c0"
+   },
+   {
+    "date": "6 Feb 2013",
+    "place": "Valencia, Carabobo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/02/06/name-unknown_valencia-carabobo-venezuela_bad751d1"
+   },
+   {
+    "date": "23 Feb 2013",
+    "place": "Zulia",
+    "how": "falling",
+    "url": "https://tdor.translivesmatter.info/reports/2013/02/23/gina_zulia-venezuela_1078df50"
+   },
+   {
+    "date": "14 Apr 2013",
+    "place": "Maracay, Aragua",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/04/14/name-unknown_maracay-aragua-venezuela_2179ef6e"
+   },
+   {
+    "date": "16 Apr 2013",
+    "place": "Lara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/04/16/name-unknown_lara-venezuela_73933204"
+   },
+   {
+    "date": "19 Jul 2013",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/19/daniel-enrique-lozano_caracas-distrito-capital-venezuela_3006985b"
+   },
+   {
+    "date": "15 Sep 2013",
+    "place": "Lagunillas, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/09/15/shery-hilton-luis-alberto-valbuena-isea_lagunillas-zulia-venezuela_1b81428c"
+   },
+   {
+    "date": "4 Oct 2013",
+    "place": "Zulia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2013/10/04/flaca-rios-gonzalez_zulia-venezuela_b21b63b5"
+   },
+   {
+    "date": "13 Oct 2013",
+    "place": "Barquisimeto, Lara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2013/10/13/la-caro-ramon-guiterrez_barquisimeto-lara-venezuela_7ac53aba"
+   },
+   {
+    "date": "22 Dec 2013",
+    "place": "Maracaibo, Zulia",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2013/12/22/alondra-hidalgo-cardenas_maracaibo-zulia-venezuela_cec55383"
+   },
+   {
+    "date": "16 Jan 2014",
+    "place": "Aragua",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2014/01/16/ronald-alonzo-sosa_aragua-venezuela_7a1a3acb"
+   },
+   {
+    "date": "25 Mar 2014",
+    "place": "Puerto La Cruz,Estado Anzoátegui",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2014/03/25/jade-esmeralda_puerto-la-cruzestado-anzoategui-venezuela_4c723150"
+   },
+   {
+    "date": "4 Jun 2014",
+    "place": "Maracaibo",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2014/06/04/johel-jose-soturno-soturno_maracaibo-venezuela_9b9b1eb1"
+   },
+   {
+    "date": "25 Sep 2014",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2014/09/25/name-unknown_maracaibo-zulia-venezuela_e35b12fe"
+   },
+   {
+    "date": "5 Dec 2014",
+    "place": "Maracaibo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2014/12/05/wilman-jose-buelman-cassiani_maracaibo-venezuela_0f4df115"
+   },
+   {
+    "date": "9 May 2015",
+    "place": "Maracaibo, Zulia",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2015/05/09/name-unknown_maracaibo-zulia-venezuela_31034b12"
+   },
+   {
+    "date": "2 Jul 2015",
+    "place": "Vargas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2015/07/02/barbie-pedro-johan-bolivar_vargas-venezuela_e4f62b42"
+   },
+   {
+    "date": "11 Dec 2015",
+    "place": "Puerto Ordaz, Bolivar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2015/12/11/j-g-lopez-antoima_puerto-ordaz-bolivar-venezuela_27c456e0"
+   },
+   {
+    "date": "6 Feb 2016",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/02/06/cristina-iniciarte-iniciarte_maracaibo-zulia-venezuela_96b5d50b"
+   },
+   {
+    "date": "28 Feb 2016",
+    "place": "Barquisimeto, Lara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/02/28/fabiola-pimentel-jimenez_barquisimeto-lara-venezuela_0bc8106c"
+   },
+   {
+    "date": "28 Feb 2016",
+    "place": "Barquisimeto, Lara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/02/28/karen-pena-aranguren_barquisimeto-lara-venezuela_1d4d31ba"
+   },
+   {
+    "date": "26 Mar 2016",
+    "place": "Los Puertos de Altagracia, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/26/johana-bravo_los-puertos-de-altagracia-zulia-venezuela_5583400d"
+   },
+   {
+    "date": "26 Mar 2016",
+    "place": "Barquisimeto, Lara",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/26/tatiana-guanipa-romero_barquisimeto-lara-venezuela_d9d19e6b"
+   },
+   {
+    "date": "11 Apr 2016",
+    "place": "Valle Inmaculado",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/04/11/i-r-gomez-medina_valle-inmaculado-venezuela_1f449343"
+   },
+   {
+    "date": "18 Apr 2016",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/04/18/la-gaviota-zambrano-godoy_maracaibo-zulia-venezuela_91d1d668"
+   },
+   {
+    "date": "30 Apr 2016",
+    "place": "Municipio Caroni, Bolívar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/04/30/wilmer-jose-bellorin-contreras_municipio-caroni-bolivar-venezuela_09c52abd"
+   },
+   {
+    "date": "17 May 2016",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/17/k-a-suarez_caracas-distrito-capital-venezuela_bc062774"
+   },
+   {
+    "date": "24 May 2016",
+    "place": "Maracaibo, Zulia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/24/karoline-valencia_maracaibo-zulia-venezuela_37520ea6"
+   },
+   {
+    "date": "10 Jun 2016",
+    "place": "Jose Felix Ribas, Guárico",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2016/06/10/name-unknown_jose-felix-ribas-guarico-venezuela_baf28e58"
+   },
+   {
+    "date": "19 Aug 2016",
+    "place": "Puerto Ordaz, Ciudad Guayana, Bolivar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/08/19/name-unknown_puerto-ordaz-ciudad-guayana-bolivar-venezuela_8587b094"
+   },
+   {
+    "date": "26 Oct 2016",
+    "place": "Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/26/emily-duque_caracas-distrito-capital-venezuela_dffd5cb3"
+   },
+   {
+    "date": "12 Feb 2017",
+    "place": "Chiquinquira, Boyacá",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/12/alexandra-pena-vizcaya_chiquinquira-boyaca-venezuela_8df0f56f"
+   },
+   {
+    "date": "28 Feb 2017",
+    "place": "Barquisimeto, Lara",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/28/name-unknown_barquisimeto-lara-venezuela_ebbb7d67"
+   },
+   {
+    "date": "25 May 2017",
+    "place": "Baruta, Miranda",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/05/25/alejandra-diaz_baruta-miranda-venezuela_938db204"
+   },
+   {
+    "date": "29 Jul 2017",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2017/07/29/name-unknown_venezuela_dcb357ac"
+   },
+   {
+    "date": "20 Aug 2017",
+    "place": "Chiquinquirá, Boyacá",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/08/20/j-lopez-anzola_chiquinquira-boyaca-venezuela_12c1e47a"
+   },
+   {
+    "date": "28 Jan 2018",
+    "place": "El Tocuyo, Lara",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/01/28/vicky-julieth-alvarado_el-tocuyo-lara-venezuela_c1d9c962"
+   },
+   {
+    "date": "24 Feb 2018",
+    "place": "Barquisimeto, Lara",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/02/24/kimberlys-ochoa_barquisimeto-lara-venezuela_572e3183"
+   },
+   {
+    "date": "3 Mar 2018",
+    "place": "Libertador Municipality of Caracas, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/03/malvina-paiva_libertador-municipality-of-caracas-distrito-capital-venezuela_7aac4f10"
+   },
+   {
+    "date": "24 Apr 2018",
+    "place": "Naguanagua, Carabobo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/04/24/china-colon-colon_naguanagua-carabobo-venezuela_5d8e57c4"
+   },
+   {
+    "date": "14 May 2018",
+    "place": "Valencia, Carabobo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/05/14/rosada-duran-romero_valencia-carabobo-venezuela_99d4b688"
+   },
+   {
+    "date": "23 Sep 2018",
+    "place": "Ciudad Bolívar, Bolivar",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/09/23/carol-perez-guerrero_ciudad-bolivar-bolivar-venezuela_64990380"
+   },
+   {
+    "date": "2 Feb 2019",
+    "place": "Maracaibo, Zulia",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2019/02/02/joha-gonzalez-leal_maracaibo-zulia-venezuela_8c6f26f5"
+   },
+   {
+    "date": "7 Aug 2019",
+    "place": "Maracay, Aragua",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/07/j-a-cermeno-medina_maracay-aragua-venezuela_a07c48e8"
+   },
+   {
+    "date": "31 Aug 2019",
+    "place": "Caracas, Distrito Capital",
+    "how": "beaten and suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/31/brigitte-escalona-escobar_caracas-distrito-capital-venezuela_fab28b87"
+   },
+   {
+    "date": "14 Jan 2020",
+    "place": "Maracaibo, Zulia",
+    "how": "decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/14/name-unknown_maracaibo-zulia-venezuela_b113bd67"
+   },
+   {
+    "date": "14 Jun 2021",
+    "place": "Baruta, Miranda",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/06/14/elizabeth-rondon_baruta-miranda-venezuela_bddae74b"
+   },
+   {
+    "date": "9 Aug 2021",
+    "place": "San Carlos, Cojedes",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/09/michell-gonzalez-cortes-pitufa_san-carlos-cojedes-venezuela_00c756f1"
+   },
+   {
+    "date": "10 Aug 2021",
+    "place": "San Cristóbal, Táchira",
+    "how": "beaten and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/10/valentina-gamez_san-cristobal-tachira-venezuela_86093326"
+   },
+   {
+    "date": "1 Nov 2021",
+    "place": "Carirubana, Falcón",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/11/01/karla-tovar_carirubana-falcon-venezuela_361d7d45"
+   },
+   {
+    "date": "8 Nov 2021",
+    "place": "Carirubana, Falcón",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/11/08/joyi-diaz-jimenez_carirubana-falcon-venezuela_2ab29f01"
+   },
+   {
+    "date": "23 Nov 2022",
+    "place": "Valencia, Carabobo",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/23/o-e-b-pineda_valencia-carabobo-venezuela_35e2c4c5"
+   },
+   {
+    "date": "2 Apr 2023",
+    "place": "Tucupita, Delta Amacuro",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/02/la-pemona_tucupita-delta-amacuro-venezuela_83df651f"
+   },
+   {
+    "date": "24 Apr 2023",
+    "place": "Maracaibo, Zulia",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/04/24/la-divina-la-johan_maracaibo-zulia-venezuela_6849a502"
+   },
+   {
+    "date": "7 Nov 2023",
+    "place": "Libertador, Distrito Capital",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/07/la-gocha_libertador-distrito-capital-venezuela_143a8817"
+   },
+   {
+    "date": "11 Nov 2023",
+    "place": "Maracay, Aragua",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/11/11/grance-hidalgo_maracay-aragua-venezuela_906ace6f"
+   },
+   {
+    "date": "26 Feb 2024",
+    "place": "El Valle, Distrito Capital",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2024/02/26/name-unknown_el-valle-distrito-capital-venezuela_e08eb843"
+   },
+   {
+    "date": "4 Mar 2024",
+    "place": "Zamora, Miranda",
+    "how": "beaten, stabbed and suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/04/monserrat-hernandez_zamora-miranda-venezuela_023d6ad4"
+   },
+   {
+    "date": "7 Sep 2025",
+    "place": "Cedeño, Monagas",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/07/churris-arasme_cedeno-monagas-venezuela_c6d9f048"
+   },
+   {
+    "date": "12 Nov 2025",
+    "place": "Caicara de Maturín, Monagas",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/12/francisco-herrera-la-tite_caicara-de-maturin-monagas-venezuela_fd5725b1"
+   },
+   {
+    "date": "23 Aug 2026",
+    "place": "San Antonio del Táchira",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/23/mackley-anaya-caceres-maldonado_san-antonio-del-tachira-venezuela_38f9a1c1"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Conversion practices": "Varies by Region",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Protected in some contexts",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "54/100 overall, 52 legal, 56 public opinion",
+  "Freedom in the World 2026": "13/100, Not Free",
+  "Global Acceptance Index 2017–2020": "5.51 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/venezuela",
+   "title": "Equaldex: Venezuela",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://cronica.uno/comunidad-transgenero-espera-con-optimismo-y-cautela-que-cne-les-permita-ejercer-su-derecho-a-la-identidad/",
+   "title": "Comunidad transgénero espera con optimismo y cautela que CNE les permita ejercer su derecho a la identidad",
+   "publisher": "Crónica Uno",
+   "date": "2022-04-20",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://elpitazo.net/regiones/gran-caracas/asesinaron-transgenero-plena-avenida-libertador-caracas/",
+   "title": "Asesinaron a transgénero en plena avenida Libertador de Caracas",
+   "publisher": "El Pitazo",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "http://www.out.com/news-opinion/2015/12/07/venezuela-elects-first-transgender-congresswoman-continent",
+   "title": "Venezuela Elects First Transgender Congresswoman in South America",
+   "publisher": "out.com",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://globalvoices.org/2015/12/04/a-transgender-candidate-defies-social-conventions-in-venezuela/",
+   "title": "Transgender Woman Elected to Venezuelan National Assembly",
+   "publisher": "Global Voices",
+   "date": "2015-12-04",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.elvenezolanohouston.com/detalle-php-i-ppiskg-parlamento-venezolano-declara-el-17-de-mayo-como-dia-contra-la-homofobia/",
+   "title": "Detalle php i ppiskg parlamento venezolano declara el 17 de mayo como dia contra la homofobia",
+   "publisher": "elvenezolanohouston.com",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://elpitazo.net/regiones/gran-caracas/muere-transgenero-al-inyectarse-biopolimero-en-un-centro-clandestino-en-los-teques/",
+   "title": "Muere transgénero al inyectarse biopolímero en un centro clandestino en Los Teques",
+   "publisher": "El Pitazo",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://elpitazo.net/sucesos/muere-transgenero-tras-inyectarse-biopolimeros-gluteos/",
+   "title": "Muere transgénero tras inyectarse biopolímeros en los glúteos",
+   "publisher": "El Pitazo",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/venezuela-lgbti",
+   "title": "ILGA World Database: Venezuela",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458300",
+   "title": "Response to information request VEN200427.E: Venezuela: Situation and treatment of persons with diverse sexual orientation and gender identity and expression (SOGIE) by s",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2021-02-09",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.euaa.europa.eu/sites/default/files/publications/2020_08_EASO_COI_Report_Venezuela.pdf",
+   "title": "Country Focus: Venezuela",
+   "publisher": "EUAA",
+   "date": "2020-08",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://efectococuyo.com/la-humanidad/en-la-carcel-perdieron-la-libertad-y-tambien-sus-derechos-sexuales-lgbtienprision/",
+   "title": "Checking your browser...",
+   "publisher": "Efecto Cocuyo",
+   "test": "blocked"
+  },
+  {
+   "n": 13,
+   "url": "https://efectococuyo.com/la-humanidad/trans-venezuela-atencion-medica/",
+   "title": "Checking your browser...",
+   "publisher": "Efecto Cocuyo",
+   "test": "blocked"
+  },
+  {
+   "n": 14,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/venezuela/",
+   "title": "2019 Country Report on Human Rights Practices: Venezuela",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/venezuela/",
+   "title": "2022 Country Report on Human Rights Practices: Venezuela",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://globalvoices.org/2020/07/08/venezuela-has-gone-backwards-on-lgbtiq-rights-says-congresswoman-tamara-adrian/",
+   "title": "‘Venezuela has gone backwards’ on LGBTQ+ rights, says congresswoman Tamara Adrián",
+   "publisher": "Global Voices",
+   "date": "2020-07-08",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://cronica.uno/el-estado-no-garantiza-tratamientos-hormonales-a-las-personas-transgenero-privadas-de-libertad/",
+   "title": "El Estado no garantiza tratamientos hormonales a las personas transgénero privadas de libertad",
+   "publisher": "Crónica Uno",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/venezuela/",
+   "title": "2023 Country Report on Human Rights Practices: Venezuela",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://efectococuyo.com/la-humanidad/en-lo-que-va-de-ano-han-asesinado-a-cuatro-mujeres-trans-en-el-pais-advierte-defensor-del-colectivo-lgbtiq/",
+   "title": "Checking your browser...",
+   "publisher": "Efecto Cocuyo",
+   "test": "blocked"
+  },
+  {
+   "n": 20,
+   "url": "https://globalvoices.org/2026/06/19/the-case-of-shakira-galindez-highlights-a-growing-crisis-for-trans-venezuelan-asylum-seekers-in-the-u-s/",
+   "title": "The case of Shakira Galíndez highlights a growing crisis for trans Venezuelan asylum seekers in the U.S.",
+   "publisher": "Global Voices",
+   "date": "2026-06-19",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "http://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/172.asp&utm_content=country-ven&utm_term=class-corteidh",
+   "title": "IACHR presents case to the Inter-American Court of Human Rights regarding lack of investigation into threats and attacks against trans and intersex human rights defenders",
+   "publisher": "oas.org",
+   "date": "2026-08-25",
+   "test": "blocked"
+  },
+  {
+   "n": 22,
+   "url": "https://unitel.bo/noticias/agencias/la-primera-diputada-trans-venezolana-se-postula-a-magistrada-del-supremo-de-su-pais-AE24640451",
+   "title": "The first transgender Venezuelan congresswoman is running for Supreme Court justice in her country",
+   "publisher": "Unitel (Bolivia)",
+   "date": "2026-11-08",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.elnacional.com/2026/11/venezuela-registro-198-casos-de-violencia-contra-personas-lgtbi-desde-enero-hasta-septiembre/",
+   "title": "Venezuela recorded 198 cases of violence against LGBTI people",
+   "publisher": "El Nacional (Venezuela)",
+   "date": "2026-11-07",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://freedomhouse.org/country/venezuela/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 25,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/venezuela",
+   "title": "World Report 2026: Venezuela",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 26,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Venezuela",
+   "title": "LGBTQ rights in Venezuela",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

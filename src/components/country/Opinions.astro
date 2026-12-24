@@ -1,0 +1,77 @@
+---
+import type { Country } from '../../data/country.ts';
+import Icon from '../Icon.astro';
+
+interface Props {
+  polls: NonNullable<Country['polls']>;
+  source: string;
+}
+
+const { polls, source } = Astro.props;
+
+const TITLES: Record<string, string> = {
+  "Support for teens' access to gender-affirming care": 'Teenagers getting gender-affirming care',
+  'Support for teens’ access to gender-affirming care': 'Teenagers getting gender-affirming care',
+  'Support for access to facilities matching gender identity':
+    'Using facilities that match your gender identity',
+  'Support for other-gender option on official documents':
+    'An option other than male and female on official documents',
+  'Attitude toward transgender people': 'Attitude toward transgender people',
+  'Attitude toward gender reassignment surgery': 'Attitude toward gender reassignment surgery',
+  'Allowing transgender people to adopt': 'Allowing transgender people to adopt',
+  'Support for transgender discrimination protection':
+    'Protecting transgender people from discrimination',
+  'Perceived prevalence of transgender discrimination':
+    'How much discrimination against transgender people there is',
+  'Perceived prevalence of discrimination against transgender people (European Union)':
+    'How common discrimination against transgender people is, asked in the European Union',
+};
+const GOOD = new Set(['support', 'agree', 'rare', 'not much/not at all']);
+const rows = polls.map(({ asked, year, answers }) => {
+  const [good, bad] = [...answers].sort(([a], [b]) => Number(GOOD.has(b)) - Number(GOOD.has(a)));
+  const others = 100 - good[1] - bad[1];
+  return { title: TITLES[asked], year, good, bad, others };
+});
+---
+
+<h3 class="sub">What people there think</h3>
+<p>
+  Opinion surveys, collected by{' '}
+  <a class="lnk" href={source} target="_blank" rel="noopener noreferrer">
+    <span class="nb">
+      Equaldex
+      <Icon name="out" />
+    </span>
+  </a>
+  . Each bar is everyone who was asked.
+</p>
+<div class="polls">
+  {rows.map(({ title, year, good, bad, others }) => (
+    <div>
+      <h4>
+        {title}, {year}
+      </h4>
+      <p class="legend">
+        <span data-a="2">{good[0]}</span>
+        <span data-a="0">{bad[0]}</span>
+        {others > 0 && <span>other or no answer</span>}
+      </p>
+      <div class="ask">
+        <span data-a="2" style={`flex: ${good[1]}`}>
+          <b>{good[1]}%</b>
+          <small>{good[0]}</small>
+        </span>
+        <span data-a="0" style={`flex: ${bad[1]}`}>
+          <b>{bad[1]}%</b>
+          <small>{bad[0]}</small>
+        </span>
+        {others > 0 && (
+          <span style={`flex: ${others}`}>
+            <b>{others}%</b>
+            <small>other or no answer</small>
+          </span>
+        )}
+      </div>
+    </div>
+  ))}
+</div>

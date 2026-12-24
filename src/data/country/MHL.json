@@ -1,0 +1,113 @@
+{
+ "entries": 5,
+ "years": "2005 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The Gender Equality Act 2019 bans discrimination by gender identity in all areas of life. Name changes are allowed, gender changes are not.",
+ "life": "A small, church-centred society with little hostility on record and little visibility.",
+ "events": [
+  {
+   "id": "MHL-001",
+   "date": "2005",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Same-sex relations become legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MHL-002",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The country signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MHL-003",
+   "date": "2016",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "UN states recommend a ban on discrimination.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MHL-004",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Equality Act bans direct and indirect discrimination.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MHL-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No law allows a change of legal gender.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "48/100 overall, 48 legal, no data public opinion",
+  "Freedom in the World 2026": "93/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Marshall_Islands",
+   "title": "LGBTQ rights in the Marshall Islands",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/marshall-islands",
+   "title": "Equaldex: Marshall Islands",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/marshall-islands-lgbti",
+   "title": "ILGA World Database: Marshall Islands",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://freedomhouse.org/country/marshall-islands/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

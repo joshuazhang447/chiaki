@@ -1,0 +1,168 @@
+{
+ "entries": 6,
+ "years": "2016 to 2024",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex intimacy has been legal since 2016, when the court also read \"sex\" in the constitution to include sexual orientation. There is no legal gender recognition. A 2024 law on sexual harassment names gender identity.",
+ "life": "Trans life is less visible than in larger countries and access to care is limited by cost. Little trans-specific reporting is available.",
+ "events": [
+  {
+   "id": "BLZ-001",
+   "date": "10 Aug 2016",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Supreme Court strikes down the colonial sodomy law as unconstitutional. It had also exposed trans women to prosecution.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BLZ-002",
+   "date": "22 Sep 2017",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Activists from Belize join a Caribbean leadership programme.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BLZ-003",
+   "date": "30 Dec 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Court of Appeal confirms that the constitutional ban on sex discrimination also covers sexual orientation.",
+   "who": "Court",
+   "sources": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": "BLZ-004",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A school survey that asked about gender identity causes a public backlash from parents.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BLZ-005",
+   "date": "2 Jun 2023",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Health workers are trained to treat vulnerable groups better, including trans patients.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BLZ-006",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Protection Against Sexual Harassment Act protects people regardless of gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "12 Jan 2014",
+    "place": "Belize City",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/01/12/j-sanchez_belize-city-belize_1cefcaaf"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "50/100 overall, 56 legal, 44 public opinion",
+  "Freedom in the World 2026": "87/100, Free",
+  "Global Acceptance Index 2017–2020": "4.14 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/belize",
+   "title": "Equaldex: Belize",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/belize-lgbti",
+   "title": "ILGA World Database: Belize",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/09/22/new-initiative-trains-caribbean-lgbti-leaders/",
+   "title": "New initiative trains Caribbean LGBTI leaders",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-09-22",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.humandignitytrust.org/resources/attorney-general-of-belize-v-caleb-orozco/",
+   "title": "Attorney general of belize v caleb orozco",
+   "publisher": "humandignitytrust.org",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.breakingbelizenews.com/2022/10/11/belizean-children-in-five-schools-received-offensive-survey-with-questions-about-sex-gender-confusion-and-drug-use-without-parental-consent/",
+   "title": "Belizean children in five schools received ‘offensive’ survey with questions about sex, gender confusion and drug use without parental consent",
+   "publisher": "Breaking Belize News",
+   "date": "2022-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.lovefm.com/hiv-training-equips-health-workers-to-better-serve-vulnerable-populations-in-belize/",
+   "title": "HIV Training Equips Health Workers to Better Serve Vulnerable Populations in Belize",
+   "publisher": "Love FM",
+   "date": "2023-06-02",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.nationalassembly.gov.bz/wp-content/uploads/2024/12/Act-No.-29-of-2024-Anti-Sexual-Harassment-Act-2024.pdf",
+   "title": "Anti-Sexual Harassment Act 2024",
+   "publisher": "nationalassembly.gov.bz",
+   "test": "blocked"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/belize/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Belize",
+   "title": "LGBTQ rights in Belize",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "line": 50
+}

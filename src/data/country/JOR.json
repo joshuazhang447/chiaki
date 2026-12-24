@@ -1,0 +1,320 @@
+{
+ "entries": 14,
+ "years": "1951 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (3), police or state forces (2).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex intimacy is not a crime, but a 2018 law bans \"sex change\" surgery with up to ten years in prison for doctors. Intelligence services have interrogated activists and closed LGBT groups since 2023.",
+ "life": "Family violence is the main threat. The online magazine My.Kali gives rare public visibility but works from outside the mainstream.",
+ "events": [
+  {
+   "id": "JOR-001",
+   "date": "1951",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code drops the crime of sodomy.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "JOR-002",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The top court recognises a trans woman who had surgery in Australia.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "JOR-003",
+   "date": "Jul 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "My.Kali launches its Arabic edition in spite of opposition.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "JOR-004",
+   "date": "Jul 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "High officials attack LGBT people in public during an inquiry into an online magazine.",
+   "who": "Government or officials",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "JOR-005",
+   "date": "31 Aug 2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Medical Liability Law bans sex-change surgery.",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "JOR-006",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans people are especially at risk of violence and sexual assault, the US State Department reports.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "JOR-007",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Security forces arrest and assault LGBTQI people and stop at least two of their events.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "JOR-008",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A review names Jordan as one of five states in the region where transition care is illegal.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "JOR-009",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least 15 LGBTQI people are arrested without good reason. Police return some to families that threaten to kill them.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "JOR-010",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch reports that officials out LGBT people to their families or threaten to do so.",
+   "who": "Government or officials",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "JOR-011",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A cybercrime law punishes the online spread of \"debauchery\".",
+   "who": "Government or officials",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "JOR-012",
+   "date": "Dec 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch reports intimidation and interrogation of activists. Groups close and some members flee.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "JOR-013",
+   "date": "7 Jul 2024",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "A website starts to track legal rights of trans people in the region.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "JOR-014",
+   "date": "19 Jun 2025",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "A regional group publishes an online safety guide.",
+   "sources": [
+    15
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Legal",
+  "Equality Index": "15/100 overall, 24 legal, 6 public opinion",
+  "Freedom in the World 2026": "34/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "1.87 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://globalvoices.org/2017/01/29/for-jordans-lgbt-community-the-law-books-and-reality-send-different-messages/",
+   "title": "For Jordan's LGBT Community, the Law Books and Reality Send Different Messages",
+   "publisher": "Global Voices",
+   "date": "2017-01-29",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jordan",
+   "title": "LGBTQ rights in Jordan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2016/07/21/lgbtq-magazine-publishes-in-arabic-not-without-opposition/",
+   "title": "LGBTQ magazine publishes in Arabic, not without opposition",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-07-21",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/jordan",
+   "title": "World Report 2018: Jordan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/jordan",
+   "title": "Equaldex: Jordan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/jordan-lgbti",
+   "title": "ILGA World Database: Jordan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/jordan/",
+   "title": "2018 Country Report on Human Rights Practices: Jordan",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/jordan/",
+   "title": "2021 Country Report on Human Rights Practices: Jordan",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2022/08/02/in-5-middle-east-nations-gender-affirming-health-care-is-illegal/",
+   "title": "In 5 Middle East nations, gender-affirming health care is illegal",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-08-02",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/jordan/",
+   "title": "2022 Country Report on Human Rights Practices: Jordan",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/jordan/",
+   "title": "2023 Country Report on Human Rights Practices: Jordan",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2023/12/07/human-rights-watch-jordan/",
+   "title": "Jordanian security forces target LGBT activists",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-12-07",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://76crimes.com/2024/07/07/website-tracks-legal-rights-for-trans-people-in-middle-east-and-north-africa/",
+   "title": "Website tracks legal rights for trans people in Middle East and North Africa",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-07-07",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2025/06/19/lgbtq-online-safety-guide-middle-east/",
+   "title": "LGBTQ advocacy group creates online safety guide for Middle East and North Africa",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-06-19",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/jordan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 17,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/jordan",
+   "title": "World Report 2026: Jordan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 8,
+   "to": 5,
+   "text": "arrests, interrogation of activists and outing by officials."
+  },
+  {
+   "part": 7,
+   "from": 9,
+   "to": 7,
+   "text": "families threaten people whom police return to them."
+  }
+ ]
+}

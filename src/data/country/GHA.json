@@ -1,0 +1,424 @@
+{
+ "entries": 23,
+ "years": "2019 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (5), police or state forces (5), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Parliament passed an anti-LGBTQ bill for the third time on 14 December 2026, and President Mahama has said he will sign it. It would punish identifying as LGBTQ, including as transgender, and \"promotion\", with exemptions for lawyers, journalists and doctors. It was not law at the time of writing.",
+ "life": "Hostility has risen with every debate. Attacks, extortion and evictions are reported in all main cities. Some families and public figures speak up for trans relatives.",
+ "events": [
+  {
+   "id": "GHA-001",
+   "date": "Feb 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Delali is lured to a building in Accra through a dating app. Men beat her for three hours, film her and rob her.",
+   "who": "Group or mob",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GHA-002",
+   "date": "24 Feb 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid and close an LGBTQ centre in Accra.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GHA-003",
+   "date": "20 May 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Twenty-one people are arrested at a training meeting in Ho.",
+   "who": "Police or state forces",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "GHA-004",
+   "date": "21 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans men are among the 21 people jailed after the meeting in Ho. One of them says later that he cannot go back to the city.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "GHA-005",
+   "date": "14 Aug 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans musician Angel Maxine says that she was dismissed from her job and evicted from her flat because of who she is.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "GHA-006",
+   "date": "8 Oct 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists say that trans people appear in videos of attacks that are shared online in Ghana.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GHA-007",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Six men in Accra who had harassed a trans woman again and again gang-rape her outside a bath house. In another case, four men rape a trans man in a market.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GHA-008",
+   "date": "26 Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers storm a birthday party in Accra. Police then arrest 30 LGBTQ guests instead of the attackers.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "GHA-009",
+   "date": "26 Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest a trans woman on her way to a party in Accra that others had attacked. Friends raise money for her release.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "GHA-010",
+   "date": "29 Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Outright International records how six men flog a trans woman with belts and wires, film her and demand money.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GHA-011",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "In a survey of 1,001 students, 81% support a law against LGBTI people.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GHA-012",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Students at the University of Ghana strip and whip a person dressed in women's clothes and parade them through the streets.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GHA-013",
+   "date": "28 Feb 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament passes the \"family values\" bill, which would punish LGBTQ people and their supporters with prison. The president does not sign it.",
+   "who": "Government or parliament",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "GHA-014",
+   "date": "8 Jul 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A UK government report says that Ghana does not recognise trans people in law, and that attacks on them are likely to be serious enough to count as persecution.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "GHA-015",
+   "date": "24 Jul 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court upholds the colonial-era law against \"unnatural\" sex.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "GHA-016",
+   "date": "2 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans and intersex woman is among people attacked in a wave of violence.",
+   "who": "Not stated",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "GHA-017",
+   "date": "21 Oct 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Trans musician Angel Maxine releases the protest song \"Coward\".",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "GHA-018",
+   "date": "29 Jan 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A report describes torture and extortion of people lured through dating apps.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GHA-019",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A minister tells a hearing in Parliament that trans women Angel Maxine and Headucator could be arrested under the new bill.",
+   "who": "Government or officials",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "GHA-020",
+   "date": "29 May 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament passes the anti-LGBTQ \"family values\" bill again.",
+   "who": "Government or parliament",
+   "sources": [
+    16,
+    11
+   ]
+  },
+  {
+   "id": "GHA-021",
+   "date": "24 Aug 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Broadcaster KKD speaks out in support of his trans son.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "GHA-022",
+   "date": "10 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Members of parliament cancel their vote on the family values bill to fix errors about penalties.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "GHA-023",
+   "date": "14 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament passes a corrected \"family values\" bill: up to three years in prison for LGBTQ people and up to five for \"promotion\". The president has not signed it.",
+   "who": "Government or parliament",
+   "sources": [
+    11,
+    18
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "15/100 overall, 13 legal, 18 public opinion",
+  "Freedom in the World 2026": "80/100, Free",
+  "Global Acceptance Index 2017–2020": "2.68 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2026/01/29/torture-blackmail-extortion-the-dangers-of-queer-online-dating-in-ghana/",
+   "title": "Torture, blackmail, extortion: the dangers of queer online dating in Ghana",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.thepinknews.com/2021/02/25/ghana-lgbt-rights-office-centre-shut-down-police-amnesty-international/",
+   "title": "Ghanaian LGBT+ rights group pleads for help after unlawful police raid",
+   "publisher": "PinkNews",
+   "date": "2021-02-25",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/ghana",
+   "title": "Equaldex: Ghana",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2022/06/22/lgbti-activists-ghana-sue-over-abusive-arrest-and-detention",
+   "title": "Lgbti activists ghana sue over abusive arrest and detention",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/news/2021/09/20/ghana-lgbt-activists-face-hardships-after-detention",
+   "title": "Ghana: LGBT Activists Face Hardships After Detention",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2021/08/14/ghanas-first-openly-trans-musician-fights-homophobia-with-song/",
+   "title": "Ghana's first openly trans musician fights homophobia with song",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://assets.publishing.service.gov.uk/media/668d1303541aeb9e928f46fb/GHA+CPIN+Sexual+orientation+and+gender+identity+or+expression.pdf",
+   "title": "Country policy and information note: sexual orientation, gender identity and expression, Ghana",
+   "publisher": "UK Home Office",
+   "date": "2024-07",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/ghana/",
+   "title": "2022 Country Report on Human Rights Practices: Ghana",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2022/06/29/ghana-police-arrest-lgbti-party-goers-not-the-robbers-who-attacked-them/",
+   "title": "Ghana police arrest LGBTI+ party-goers, not the robbers who attacked them",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Ghana",
+   "title": "LGBTQ rights in Ghana",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.washingtonblade.com/2026/12/14/ghanaian-lawmakers-once-again-approve-anti-lgbtq-bill/",
+   "title": "Ghanaian lawmakers once again approve anti-LGBTQ bill",
+   "publisher": "Washington Blade",
+   "date": "2026-12-14",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/news/2024/07/29/ghana-supreme-court-upholds-colonial-era-anti-lgbt-law",
+   "title": "Ghana: Supreme Court Upholds Colonial-Era Anti-LGBT Law",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.washingtonblade.com/2025/06/02/lgbtq-people-allies-targeted-in-ghanaian-cities/",
+   "title": "LGBTQ people, allies targeted in Ghanaian cities",
+   "publisher": "Washington Blade",
+   "date": "2025-06-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://76crimes.com/2025/10/21/trans-ghana-protest-song-coward/",
+   "title": "Trans Ghanaian artist releases protest song ‘Coward’",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-10-21",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2026/04/28/ghana-anti-lgbtq-lawmaker-wants-two-trans-women-arrested/",
+   "title": "Ghana: Anti-LGBTQ lawmaker wants two trans women arrested",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://database.ilga.org/ghana-lgbti",
+   "title": "ILGA World Database: Ghana",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2026/08/24/my-son-is-trans-so-what-says-ghana-commentator-kkd/",
+   "title": "‘My son is trans. So what?’ says Ghana commentator KKD",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-08-24",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://76crimes.com/2026/12/18/human-rights-advocates-in-ghana/",
+   "title": "Human rights advocates in Ghana attack newly passed anti-LGBTQ bill",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-12-18",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/ghana/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "text": "The highest danger level already applies, because people are being targeted now."
+  }
+ ],
+ "decided": "Ghana is rated on the current situation. Its new law was not yet signed on 22 December 2026."
+}

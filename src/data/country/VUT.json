@@ -1,0 +1,153 @@
+{
+ "entries": 6,
+ "years": "2011 to 2025",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Gay sex has always been legal and prosecutors must consider discrimination as a motive. The mood has turned: a constitutional change in 2025 recognises only people who are \"male or female at birth\", and leaders speak of banning LGBT advocacy.",
+ "life": "Church and custom shape daily life. People report abuse on the street and online.",
+ "events": [
+  {
+   "id": "VUT-001",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Vanuatu signs a UN statement against violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "VUT-002",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Prosecution guidelines tell lawyers to look at discrimination as a motive.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "VUT-003",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Parliament bans same-sex marriage and the government plans to ban LGBT expression.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "VUT-004",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government proposes recognising only two sexes fixed at birth.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "VUT-005",
+   "date": "23 Aug 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "LGBTQIA+ people say that a planned constitutional rule of \"two sexes\" will push them further to the edge of society.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "VUT-006",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament passes a constitutional reform that protects only people who are \"male or female at birth\". It is not clear if it is in force.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Protected in some contexts",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "39/100 overall, 45 legal, 34 public opinion",
+  "Freedom in the World 2026": "82/100, Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Vanuatu",
+   "title": "LGBTQ rights in Vanuatu",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2025/01/16/2024-lgbtq-rights-global-update-progress-and-reversals-in-oceania-and-australia/",
+   "title": "2024 LGBTQ rights global update: Progress and reversals in Oceania and Australia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-16",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/vanuatu-lgbti",
+   "title": "ILGA World Database: Vanuatu",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.abc.net.au/news/2025-08-24/vanuatu-gender-law-constitutional-amendment/105641178",
+   "title": "Vanuatu's 'two sexes law' raises fears for rights of LGBTQIA+ community",
+   "publisher": "ABC News (Australia)",
+   "date": "2025-08-23",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.rnz.co.nz/news/pacific/570975/vanuatu-s-two-sexes-law-raises-fears-for-rights-of-lgbtqia-community",
+   "title": "Vanuatu's 'two sexes law' raises fears for rights of LGBTQIA+ community",
+   "publisher": "RNZ",
+   "date": "2025-08-25",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2026/01/06/2025-lgbtq-rights-update-mixed-results-in-oceania/",
+   "title": "2025 LGBTQ rights update: Mixed results in Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-06",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.equaldex.com/region/vanuatu",
+   "title": "Equaldex: Vanuatu",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 8,
+   "url": "https://freedomhouse.org/country/vanuatu/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "entries": 10,
+ "years": "2013 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Gay sex has been legal since 2015, and the 2020 penal code treats hatred of gender identity as an aggravating factor. The state has refused to register the group Lambda for years. There is no recognition procedure and no transition care.",
+ "life": "There is less open violence than in many neighbouring states, but trans people leave school early and find little work.",
+ "events": [
+  {
+   "id": "MOZ-001",
+   "date": "17 May 2013",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Activists ask for LGBTI rights in the constitution.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MOZ-002",
+   "date": "5 Nov 2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government still refuses to register Lambda.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MOZ-003",
+   "date": "29 Jun 2015",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "A new penal code makes same-sex relations legal.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "MOZ-004",
+   "date": "30 Mar 2016",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Bias still weakens HIV programmes.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MOZ-005",
+   "date": "2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A new penal code punishes hate based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MOZ-006",
+   "date": "10 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The UN refugee agency lists risks for displaced people of diverse gender identity in Cabo Delgado.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MOZ-007",
+   "date": "13 Dec 2023",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Historians describe trans joy at carnival.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MOZ-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBTQI+ groups report \"corrective\" rape of lesbian, bisexual and trans women.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MOZ-009",
+   "date": "13 Aug 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A photo exhibition shows trans history.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MOZ-010",
+   "date": "1 Oct 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Trans people describe discrimination in schools, clinics, workplaces and churches, although no law punishes them.",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "48/100 overall, 50 legal, 47 public opinion",
+  "Freedom in the World 2026": "42/100, Partly Free",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Global Acceptance Index 2017–2020": "4.92 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.mambaonline.com/2013/05/17/push-for-lgbti-rights-in-mozambique-constitution/",
+   "title": "PUSH FOR LGBTI RIGHTS IN MOZAMBIQUE CONSTITUTION",
+   "publisher": "MambaOnline",
+   "date": "2013-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.mambaonline.com/2014/11/05/mozambique-gay-rights-group-fights-registered/",
+   "title": "MOZAMBIQUE GAY RIGHTS GROUP FIGHTS TO BE REGISTERED",
+   "publisher": "MambaOnline",
+   "date": "2014-11-05",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Mozambique",
+   "title": "LGBTQ rights in Mozambique",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/mozambique",
+   "title": "Equaldex: Mozambique",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2016/03/30/bias-still-complicates-mozambiques-battle-against-aids/",
+   "title": "Bias still complicates Mozambique’s battle against Aids",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-03-30",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://reliefweb.int/report/mozambique/unhcr-cabo-delgado-mozambique-participatory-assessment-report-november-2022",
+   "title": "UNHCR Cabo Delgado, Mozambique, Participatory Assessment Report, November 2022",
+   "publisher": "Relief Web",
+   "date": "2023-01-10",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.mambaonline.com/2023/12/13/queer-life-in-africa-is-also-full-of-joy-remembering-the-carnival-in-mozambique/",
+   "title": "Queer life in Africa is also full of joy – remembering the carnival in Mozambique",
+   "publisher": "MambaOnline",
+   "date": "2023-12-13",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/mozambique/",
+   "title": "2023 Country Report on Human Rights Practices: Mozambique",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.mambaonline.com/2024/08/13/mozambiques-transgender-history-on-display-in-a-powerful-photo-exhibition/",
+   "title": "Mozambique’s Transgender History on Display in a Powerful Photo Exhibition",
+   "publisher": "MambaOnline",
+   "date": "2024-08-13",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2026/10/01/lgbtq-in-mozambique/",
+   "title": "Caught between silence and visibility: LGBTQ+ life in Mozambique",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-01",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/mozambique-lgbti",
+   "title": "ILGA World Database: Mozambique",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/mozambique/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/mozambique",
+   "title": "World Report 2026: Mozambique",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

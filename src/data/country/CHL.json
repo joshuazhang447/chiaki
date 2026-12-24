@@ -1,0 +1,554 @@
+{
+ "entries": 14,
+ "years": "1974 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2019 gender identity law gives adults a simple registry process and lets people from 14 apply in court. Public programmes support trans young people. President Kast's government, in office since March 2026, is under pressure from its right flank to end youth hormone care, and the health ministry is reviewing the rules.",
+ "life": "Acceptance is fairly high and trans politicians, police officers and artists are visible. The national debate about young people has become hostile.",
+ "events": [
+  {
+   "id": "CHL-001",
+   "date": "1974",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Marcia Alejandra Torres becomes the first person in Chile to change legal sex, after surgery.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CHL-002",
+   "date": "2012",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The \"Zamudio Law\" bans discrimination by gender identity and adds hate-crime penalties.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "CHL-003",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The film \"A Fantastic Woman\" and years of campaigning push the gender identity bill forward.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CHL-004",
+   "date": "May 2018",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A school for trans children opens in Santiago to help pupils escape bullying.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CHL-005",
+   "date": "27 Dec 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Gender Identity Law 21.120 takes effect. No surgery or treatment is required.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "CHL-006",
+   "date": "Nov 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Emilia Schneider becomes the first trans woman elected to Congress.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "CHL-007",
+   "date": "2 Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest a man who admits that he murdered a trans man.",
+   "who": "One or two people",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CHL-008",
+   "date": "17 Apr 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Isabella Panes sues the national police, saying she was harassed after joining as a trans officer.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CHL-009",
+   "date": "May 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The lower house backs a report that calls for suspending the programme for trans children.",
+   "who": "Government or parliament",
+   "sources": [
+    10,
+    1
+   ]
+  },
+  {
+   "id": "CHL-010",
+   "date": "17 Nov 2025",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Activists warn that the presidential election will decide the future of LGBTQ policy.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "CHL-011",
+   "date": "27 Jun 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Santiago's Pride march turns into a protest against President Kast.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "CHL-012",
+   "date": "3 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The National Libertarian party sets a deadline for the health minister to end hormone therapy for minors.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "CHL-013",
+   "date": "4 Dec 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Under pressure from parties that support the government, the health ministry says it will review its rules on hormone care for minors. About 600 receive it.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "CHL-014",
+   "date": "11 Dec 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Staff at a public hospital in Concepción tell trans men that chest surgeries are on hold because of orders from the health ministry. Management denies a ban.",
+   "sources": [
+    16
+   ]
+  }
+ ],
+ "killings": {
+  "total": 30,
+  "other": 9,
+  "records": [
+   {
+    "date": "5 Apr 2002",
+    "place": "Rinconada, Los Andes, Valparaíso",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2002/04/05/pilar-vladimir-ibanez-carrasco_rinconada-los-andes-valparaiso-chile_46ec9f5f"
+   },
+   {
+    "date": "24 Nov 2002",
+    "place": "place not known",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2002/11/24/amanda-jofre-cerda_chile_3e0e0c20"
+   },
+   {
+    "date": "4 Dec 2002",
+    "place": "San Felipe, San Felipe de Aconcagua",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2002/12/04/fernanda-boris-javier-covarrubias_san-felipe-san-felipe-de-aconcagua-chile_94972f43"
+   },
+   {
+    "date": "12 Nov 2004",
+    "place": "Calama, El Loa",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2004/11/12/andrea-sanchez_calama-el-loa-chile_47e16892"
+   },
+   {
+    "date": "5 Mar 2007",
+    "place": "Viña del Mar, Valparaíso",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2007/03/05/moira-donaire-gonzalez_vina-del-mar-valparaiso-chile_c8112f94"
+   },
+   {
+    "date": "16 Mar 2007",
+    "place": "Santiago",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2007/03/16/michelle-carrasco-chela_santiago-chile_6b4fc013"
+   },
+   {
+    "date": "28 Dec 2007",
+    "place": "Santiago",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2007/12/28/gabriela-alejandra-albornoz_santiago-chile_5b21ce8a"
+   },
+   {
+    "date": "21 Oct 2009",
+    "place": "Santiago",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/21/kimberly-marco-andres-medina-andrade_santiago-chile_e18d80eb"
+   },
+   {
+    "date": "14 Jul 2011",
+    "place": "Calama, El Loa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/07/14/cinthia-roberto-marcelino-gonzalez-garrido-rodriguez_calama-el-loa-chile_6f7cfd57"
+   },
+   {
+    "date": "16 Mar 2012",
+    "place": "Maipú, Santiago Metro",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/16/name-unknown_maipu-santiago-metro-chile_49ac2ab7"
+   },
+   {
+    "date": "29 Dec 2014",
+    "place": "La Pintana, Santiago",
+    "how": "burnt and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2014/12/29/dilan-vera-parra_la-pintana-santiago-chile_f6284a8e"
+   },
+   {
+    "date": "2 Nov 2015",
+    "place": "Antofagasta",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2015/11/02/teresa-ruiz-nunez_antofagasta-chile_614b86e5"
+   },
+   {
+    "date": "20 May 2016",
+    "place": "Santiago",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/20/litzy-odalis-parrales_santiago-chile_838cb7a4"
+   },
+   {
+    "date": "28 Apr 2017",
+    "place": "Viña del Mar, Valparaiso",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/04/28/vanessa-valenzuela_vina-del-mar-valparaiso-chile_44179186"
+   },
+   {
+    "date": "30 Oct 2017",
+    "place": "Chillán, Ñuble",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2017/10/30/barbara_chillan-nuble-chile_f4f1f571"
+   },
+   {
+    "date": "14 Feb 2018",
+    "place": "Quinta Normal, Santiago",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/02/14/paloma_quinta-normal-santiago-chile_ae3cee52"
+   },
+   {
+    "date": "17 Jan 2019",
+    "place": "Copiapó",
+    "how": "hanged",
+    "url": "https://tdor.translivesmatter.info/reports/2019/01/17/sussy-montalvan_copiapo-chile_bf8b8efb"
+   },
+   {
+    "date": "7 Mar 2019",
+    "place": "Puerto Montt, Los Lago",
+    "how": "beaten and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2019/03/07/marisol-montenegro_puerto-montt-los-lago-chile_89de7423"
+   },
+   {
+    "date": "8 Apr 2019",
+    "place": "Valparaíso",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/04/08/brenda-plaza-vallejos_valparaiso-chile_df630931"
+   },
+   {
+    "date": "31 Aug 2019",
+    "place": "Santiago",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/31/name-unknown_santiago-chile_26fc4992"
+   },
+   {
+    "date": "19 Sep 2019",
+    "place": "Coyhaique",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/09/19/leandro-parra-hermosilla_coyhaique-chile_c9fad65a"
+   },
+   {
+    "date": "31 Oct 2020",
+    "place": "Valdivia, Los Rios",
+    "how": "raped and suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/31/vicente-gonzalez-lora_valdivia-los-rios-chile_dd637ec7"
+   },
+   {
+    "date": "16 Feb 2021",
+    "place": "Panguipulli, Los Rios",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/02/16/emilia-herrera-obrecht-bau_panguipulli-los-rios-chile_f5ce9437"
+   },
+   {
+    "date": "2 Jun 2022",
+    "place": "Iquique, Tarapacá",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2022/06/02/yuridia-pizarro_iquique-tarapaca-chile_a755effb"
+   },
+   {
+    "date": "3 Aug 2022",
+    "place": "Valparaíso",
+    "how": "stabbed and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2022/08/03/camila-ignacia-palma-nacha_valparaiso-chile_fad6e5bb"
+   },
+   {
+    "date": "8 Nov 2022",
+    "place": "Santiago",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/08/keyti-sayuri-rodriguez-vasquez_santiago-chile_0f47847a"
+   },
+   {
+    "date": "11 Dec 2022",
+    "place": "Cartagena, San Antonio",
+    "how": "suffocated",
+    "url": "https://tdor.translivesmatter.info/reports/2022/12/11/claudia-diaz-perez_cartagena-san-antonio-chile_6529a7a7"
+   },
+   {
+    "date": "2 Sep 2023",
+    "place": "Los Ángeles, Bío Bío",
+    "how": "killed and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/02/eber-albarran-ever_los-angeles-bio-bio-chile_27e616f0"
+   },
+   {
+    "date": "16 Oct 2023",
+    "place": "Santiago",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2023/10/16/keny_santiago-chile_2c4a9faf"
+   },
+   {
+    "date": "10 Oct 2024",
+    "place": "Chillán, Diguillan",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/10/lionel-gerardo-monteverde-mercano_chillan-diguillan-chile_43676f97"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2018. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "79/100 overall, 100 legal, 58 public opinion",
+  "Freedom in the World 2026": "95/100, Free",
+  "Global Acceptance Index 2017–2020": "6.83 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     27
+    ],
+    [
+     "support",
+     67
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     35
+    ],
+    [
+     "support",
+     57
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     32
+    ],
+    [
+     "support",
+     59
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/chile",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/chile",
+   "title": "Equaldex: Chile",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Chile",
+   "title": "LGBTQ rights in Chile",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://globalvoices.org/2017/05/25/the-long-and-winding-road-of-chiles-gender-identity-law/",
+   "title": "The Long and Winding Road of Chile's Gender Identity Law",
+   "publisher": "Global Voices",
+   "date": "2017-05-25",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2019/05/15/chilean-school-for-transgender-children-helps-kids-escape-bullying/",
+   "title": "Chilean school for transgender children helps kids escape bullying",
+   "publisher": "PinkNews",
+   "date": "2019-05-15",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.bcn.cl/leyfacil/recurso/ley-de-identidad-de-genero",
+   "title": "Ley de identidad de genero",
+   "publisher": "bcn.cl",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrc.org/news/gender-identity-law-takes-effect-in-chile",
+   "title": "HRC | Gender Identity Law Takes Effect in Chile",
+   "publisher": "hrc.org",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2021/11/29/chile-first-transgender-lawmaker/",
+   "title": "Chile elects first trans woman to congress as presidential election puts LGBT+ rights ‘at stake’",
+   "publisher": "PinkNews",
+   "date": "2021-11-29",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+   "title": "2023 Country Report on Human Rights Practices: Chile",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.washingtonblade.com/2025/04/17/transgender-woman-sues-chilean-national-police/",
+   "title": "Transgender woman sues Chilean national police",
+   "publisher": "Washington Blade",
+   "date": "2025-04-17",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2025/05/20/chilean-lawmakers-back-report-that-calls-for-suspension-of-program-for-trans-children/",
+   "title": "Chilean lawmakers back report that calls for suspension of program for trans children",
+   "publisher": "Washington Blade",
+   "date": "2025-05-20",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.washingtonblade.com/2025/11/17/chilean-presidential-election-outcome-to-determine-future-of-lgbtq-rights-in-country/",
+   "title": "Chilean presidential election outcome to determine future of LGBTQ rights in country",
+   "publisher": "Washington Blade",
+   "date": "2025-11-17",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.washingtonblade.com/2026/06/30/santiago-pride-march-doubles-as-protest-against-new-chilean-president/",
+   "title": "Santiago Pride march doubles as protest against new Chilean president",
+   "publisher": "Washington Blade",
+   "date": "2026-06-30",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.theclinic.cl/2026/12/03/pese-a-reunion-del-minsal-con-partidos-pnl-le-pone-plazo-fatal-a-chomali-para-acabar-con-hormonizacion-en-menores-en-programa-paig/",
+   "title": "Despite the Ministry of Health meeting with political parties: The PNL (National Legislative Assembly) sets a \"fatal deadline\" for Chomali to end hormone therapy for mino",
+   "publisher": "The Clinic",
+   "date": "2026-12-03",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/05/chomali-busca-zanjar-disputa-por-hormonizacion-antes-de-fin-de-ano-este-tema-no-se-puede-dilatar.shtml",
+   "title": "Chomalí seeks to settle dispute over hormone therapy before the end of the year: \"This issue cannot be delayed\"",
+   "publisher": "BioBioChile",
+   "date": "2026-12-05",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.cooperativa.cl/noticias/pais/salud/ante-presiones-oficialistas-minsal-revisara-normas-sobre-tratamientos/2026-12-03/100605.html",
+   "title": "Faced with pressure from the government, the Ministry of Health will review regulations on hormonal treatments for transgender minors.",
+   "publisher": "Radio Cooperativa",
+   "date": "2026-12-04",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.movilh.cl/por-orden-y-compromisos-con-el-minsal-paralizan-mastectomias-a-hombres-trans-al-menos-en-concepcion/",
+   "title": "Due to “orders and commitments with the Ministry of Health,” mastectomies for trans men are being halted, at least in Concepción.",
+   "publisher": "MOVILH",
+   "date": "2026-12-11",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://database.ilga.org/chile-lgbti",
+   "title": "ILGA World Database: Chile",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 18,
+   "url": "https://freedomhouse.org/country/chile/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 18,
+   "to": 16,
+   "text": "18 recorded killings since 2016 in a population of about 20 million."
+  }
+ ],
+ "line": 70
+}

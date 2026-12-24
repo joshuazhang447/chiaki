@@ -1,0 +1,199 @@
+main > .news {
+  padding-top: clamp(2.5rem, 4.5vw, 4.5rem);
+  padding-bottom: clamp(4.5rem, 8vw, 8rem);
+}
+main > section + .news {
+  padding-top: clamp(4.5rem, 8vw, 8rem);
+}
+.news #sift {
+  --soft: #e6ece1;
+}
+.news .t p {
+  text-wrap: balance;
+}
+.news > .btn {
+  margin-top: 1.5rem;
+}
+
+.stories {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 0 var(--gap);
+}
+.stories > h2 {
+  grid-column: 1 / -1;
+  font: 700 clamp(2.125rem, 3.8vw, 4rem) / 1.05 var(--show);
+  letter-spacing: -0.02em;
+  margin: clamp(3rem, 5.5vw, 5.5rem) 0 clamp(1.25rem, 2vw, 2rem);
+}
+
+.story {
+  --in: clamp(1.2rem, 1.6vw, 1.75rem);
+  grid-column: span 4;
+  grid-row: span 4;
+  display: grid;
+  grid-template-rows: auto auto auto 1fr;
+  grid-template-rows: subgrid;
+  margin-bottom: var(--gap);
+  background: var(--soft);
+  border-radius: var(--stem);
+  border-end-end-radius: 44px;
+  overflow: hidden;
+}
+.story .picture {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--c);
+}
+.story .shape {
+  position: absolute;
+  inset: 13% 12% 7%;
+  width: 76%;
+  height: 80%;
+  overflow: visible;
+  fill: var(--on-land);
+}
+.story .where {
+  background: var(--c);
+  color: var(--on);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  padding: 0.7rem var(--in) 0.8rem;
+}
+.story .where b {
+  font: 700 1.5rem/1.2 var(--show);
+}
+.story time {
+  display: block;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 0.35rem;
+}
+.story .where span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+.story .where svg {
+  width: 14px;
+  height: 14px;
+}
+.story .say {
+  padding: 1.3rem var(--in) 0;
+}
+.story h3 {
+  font: 700 clamp(1.375rem, 1.7vw, 1.75rem) / 1.25 var(--show);
+  text-wrap: pretty;
+}
+.story .say > p {
+  margin-top: 0.6rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.story .proof {
+  align-self: start;
+  margin: 1.3rem var(--in) 1.7rem;
+}
+.story[data-size='half'] {
+  grid-column: span 6;
+}
+.story[data-size='half'] .picture {
+  aspect-ratio: 16 / 9;
+}
+.story[data-size='half'] h3 {
+  font-size: clamp(1.5rem, 2.1vw, 2.25rem);
+}
+.story:is([data-size='lead'], [data-size='wide']) {
+  grid-column: 1 / -1;
+  background: var(--c);
+  color: var(--on);
+}
+
+@media (min-width: 761px) {
+  .story:is([data-size='lead'], [data-size='wide']) {
+    --in: clamp(1.4rem, 2.6vw, 2.75rem);
+    grid-row: span 1;
+    grid-template:
+      'picture where' auto 'picture say' auto 'picture proof' 1fr / minmax(0, 7fr)
+      minmax(0, 5fr);
+    border-end-end-radius: 72px;
+  }
+  .story[data-size='lead'] {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 5fr);
+  }
+  .story:is([data-size='lead'], [data-size='wide']) .picture {
+    grid-area: picture;
+    aspect-ratio: auto;
+    border-inline-end: var(--gap) solid #fff;
+  }
+  .story:is([data-size='lead'], [data-size='wide']) .picture::before {
+    content: '';
+    display: block;
+    padding-top: 66.66%;
+  }
+  .story[data-size='wide'] .picture::before {
+    padding-top: 56.25%;
+  }
+  .story:is([data-size='lead'], [data-size='wide']) .where {
+    padding-top: calc(var(--in) * 0.9);
+  }
+  .story:is([data-size='lead'], [data-size='wide']) .proof {
+    align-self: end;
+    margin-bottom: var(--in);
+  }
+  .story[data-size='lead'] h3 {
+    font-size: clamp(1.625rem, 3vw, 3.25rem);
+    text-wrap: balance;
+    line-height: 1.14;
+    letter-spacing: -0.015em;
+  }
+  .story[data-size='lead'] .where b {
+    font-size: clamp(1.75rem, 2.4vw, 2.5rem);
+  }
+  .story[data-size='wide'] .where b {
+    font-size: clamp(1.5rem, 1.9vw, 2rem);
+  }
+  .story[data-size='wide'] h3 {
+    font-size: clamp(1.5rem, 2.3vw, 2.5rem);
+    line-height: 1.18;
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .news .t {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem 2rem;
+  }
+  .news .t > div {
+    max-width: 26rem;
+  }
+  .story[data-size^='third'] {
+    grid-column: span 6;
+  }
+  .story[data-size='third-odd'] {
+    grid-column: 1 / -1;
+  }
+  .story[data-size='third-odd'] .picture {
+    aspect-ratio: 5 / 2;
+  }
+}
+@media (max-width: 760px) {
+  .stories .story {
+    grid-column: 1 / -1;
+  }
+  .story .picture {
+    aspect-ratio: 16 / 9;
+  }
+  .story[data-size='lead'] .picture {
+    aspect-ratio: 3 / 2;
+  }
+  .story[data-size='lead'] h3 {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+}

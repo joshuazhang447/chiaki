@@ -1,0 +1,232 @@
+{
+ "entries": 7,
+ "years": "2016 to 2024",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Same-sex intimacy is legal, but there is no legal gender recognition and no protection by gender identity. Voters rejected a gender equality referendum in 2016 amid claims that it would help trans people.",
+ "life": "Trans advocates speak openly, and politicians and union leaders have answered with ridicule or hostility.",
+ "events": [
+  {
+   "id": "BHS-001",
+   "date": "26 Apr 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Bahamas Transgender Intersex United launches the \"Bahamian Trans Lives Matter\" campaign.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BHS-002",
+   "date": "May 2016",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A member of parliament suggests exiling trans people to a separate island. He later says it was a joke.",
+   "sources": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "BHS-003",
+   "date": "Oct 2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Trans activists from five Caribbean countries form a regional advocacy group.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BHS-004",
+   "date": "Sep 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Bahamian trans activists take part in a White House listening session.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BHS-005",
+   "date": "Sep 2022",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "A trans student at Windsor School becomes a national controversy. Activist Alexus D'Marco praises the school for creating a safe space.",
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "BHS-006",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The teachers' union president says trans topics do not belong in schools.",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "BHS-007",
+   "date": "Jun 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Taylor Casey, a Black trans woman from Chicago, disappears during a yoga retreat. Her family criticises the search.",
+   "who": "Not stated",
+   "sources": [
+    12,
+    13
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "30/100 overall, 44 legal, 16 public opinion",
+  "Freedom in the World 2026": "90/100, Free",
+  "Global Acceptance Index 2017–2020": "4.09 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.tribune242.com/news/2016/apr/27/transgender-plea-rights/",
+   "title": "Transgender plea for rights",
+   "publisher": "tribune242.com",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://thenassauguardian.com/2016/04/27/transgender-community-were-human-too/",
+   "title": "Transgender community: We're human too",
+   "publisher": "The Nassau Guardian",
+   "date": "27 April 2016",
+   "archive": "https://web.archive.org/web/20171110063234/https://thenassauguardian.com/2016/04/27/transgender-community-were-human-too/",
+   "test": "gone"
+  },
+  {
+   "n": 3,
+   "url": "https://www.washingtonblade.com/2016/05/06/bahamian-lawmaker-proposes-exile-for-transgender-people/",
+   "title": "Bahamian lawmaker proposes exile for transgender people",
+   "publisher": "Washington Blade",
+   "date": "2016-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2016/05/10/politician-plan-to-exile-trans-bahamians-was-a-joke/",
+   "title": "Politician: Plan to exile trans Bahamians was a joke",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-05-10",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2016/05/03/politician-proposes-island-exile-for-trans-bahamians/",
+   "title": "Politician proposes island exile for trans Bahamians",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-05-03",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2017/10/13/caribbean-trans-activists-form-advocacy-group/",
+   "title": "Caribbean trans activists form advocacy group",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.washingtonblade.com/2021/09/28/transgender-intersex-activists-participate-in-white-house-listening-session/",
+   "title": "Transgender, intersex activists participate in White House listening session",
+   "publisher": "Washington Blade",
+   "date": "2021-09-28",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://thenassauguardian.com/concern-and-support-expressed-over-reported-trans-student-at-windsor-school/",
+   "title": "Concern and support expressed over reported trans student at Windsor School",
+   "publisher": "The Nassau Guardian",
+   "date": "2022-09-09",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://thenassauguardian.com/dmarco-trans-students-have-a-right-to-education/",
+   "title": "D'Marco: Trans students have a right to education",
+   "publisher": "The Nassau Guardian",
+   "date": "2022-09-10",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "http://www.tribune242.com/news/2023/apr/03/transgender-education-not-our-schools/",
+   "title": "Transgender education is not for our schools",
+   "publisher": "The Tribune",
+   "date": "2023-04-04",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "http://www.tribune242.com/news/2023/mar/29/trans-activist-backs-presidents-comment/",
+   "title": "Trans-activist backs BUT president's comment",
+   "publisher": "The Tribune",
+   "date": "2023-03-30",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.washingtonblade.com/2024/07/11/black-transgender-woman-from-chicago-disappears-in-the-bahamas/",
+   "title": "Black transgender woman from Chicago disappears in the Bahamas",
+   "publisher": "Washington Blade",
+   "date": "2024-07-11",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2024/07/11/taylor-casey-missing-bhamas-trans/",
+   "title": "Mother of missing US trans woman criticises search efforts",
+   "publisher": "PinkNews",
+   "date": "2024-07-11",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/bahamas-lgbti",
+   "title": "ILGA World Database: Bahamas",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/bahamas",
+   "title": "Equaldex: Bahamas",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/bahamas/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 17,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Bahamas",
+   "title": "LGBTQ rights in the Bahamas",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

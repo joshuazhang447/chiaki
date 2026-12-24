@@ -1,0 +1,2796 @@
+{
+ "entries": 89,
+ "years": "1998 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: in state custody (5), police or state forces (5), one or two people (2), government or officials (2), employer or business (2), school or university (1).",
+ "note": "",
+ "few": "",
+ "law": "Federal policy turned sharply against trans people on 20 January 2025: federal recognition ended, passports reverted to sex at birth, trans service members were banned and youth care was targeted through funding rules. The Supreme Court has since allowed state bans on youth care and on trans girls in school sport. Protection now depends almost entirely on the state, and the range runs from full legal protection to felony penalties for using a bathroom.",
+ "life": "Attitudes are split down party lines rather than uniformly hostile, and the community is one of the largest and best organised in the world. Trans Murder Monitoring recorded 29 killings in the year to September 2026, mostly of Black and Brown trans women.",
+ "events": [
+  {
+   "id": "USA-001",
+   "date": "28 Nov 1998",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rita Hester, a Black trans woman, is stabbed to death in Boston. Her death leads to the first Trans Day of Remembrance.",
+   "who": "Not stated",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "USA-002",
+   "date": "Dec 2016",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "The US Transgender Survey of 27,715 people is published. It is the largest study of trans life in the country.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "USA-003",
+   "date": "22 Feb 2017",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Trump administration withdraws federal guidance that protected trans pupils.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "USA-004",
+   "date": "26 Jul 2017",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Trump announces that trans people cannot serve in the armed forces in \"any capacity\".",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "USA-005",
+   "date": "13 May 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Roxsana Hernández, a trans asylum seeker from Honduras, dies of dehydration nine days after immigration officers took her into custody.",
+   "who": "In state custody",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "USA-006",
+   "date": "1 Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans asylum seeker Johana Medina Leon from El Salvador dies in Texas after immigration detention. She had asked for medical help for weeks.",
+   "who": "In state custody",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "USA-007",
+   "date": "7 Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Layleen Polanco, a trans woman, is found dead in a cell on Rikers Island in New York.",
+   "who": "In state custody",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "USA-008",
+   "date": "25 Jun 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Kansas agrees to let trans people correct their birth certificates.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "USA-009",
+   "date": "27 May 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer shoots dead Tony McDade, a Black trans man, in Tallahassee.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "USA-010",
+   "date": "12 Jun 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health department removes trans people from federal health care protections.",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "USA-011",
+   "date": "15 Jun 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Bostock v. Clayton County: the Supreme Court rules that firing someone for being transgender is illegal sex discrimination.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "USA-012",
+   "date": "26 Mar 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Arkansas bans trans girls and women from school sports.",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "USA-013",
+   "date": "6 Apr 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Arkansas becomes the first state to ban transition care for minors.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "USA-014",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The memorial project Remembering Our Dead records 59 violent deaths of trans people in the United States, the highest yearly number in its list.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "USA-015",
+   "date": "24 Feb 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The governor of Texas orders officials to investigate parents for \"child abuse\" if their trans children receive care.",
+   "sources": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "USA-016",
+   "date": "8 Apr 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Alabama makes transition care for minors illegal and limits school toilets by birth sex.",
+   "sources": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "USA-017",
+   "date": "11 Apr 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Passports become available with an X marker and with self-selected M or F.",
+   "who": "Government or parliament",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "USA-018",
+   "date": "19 Nov 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gunman kills five people at Club Q, an LGBTQ club in Colorado Springs. Two of them are trans.",
+   "who": "One or two people",
+   "sources": [
+    22,
+    23
+   ]
+  },
+  {
+   "id": "USA-019",
+   "date": "14 Dec 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Reporting shows that the Texas attorney general asked for a list of residents who had changed the gender on their driving licence.",
+   "sources": [
+    24,
+    25
+   ]
+  },
+  {
+   "id": "USA-020",
+   "date": "13 Apr 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Missouri issues an emergency rule that almost ends transition care for adults. A judge blocks it in May.",
+   "sources": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "USA-021",
+   "date": "17 May 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Florida bans transition care for minors and limits it for adults. It also bans trans people from public toilets that match their gender.",
+   "sources": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "USA-022",
+   "date": "17 May 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Florida's new law also stops nurses from prescribing hormones to adults. Clinics start to drop adult trans patients, because nurses had given most of this care.",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "USA-023",
+   "date": "20 Jun 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Vanderbilt University hands the medical records of trans patients to Tennessee's attorney general.",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "USA-024",
+   "date": "23 Jun 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal court blocks Florida's law against drag performances.",
+   "who": "Court",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "USA-025",
+   "date": "26 Jan 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Florida stops gender changes on driver's licences. An official letter says that \"misrepresenting\" one's gender is fraud, with criminal penalties.",
+   "who": "Government or parliament",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "USA-026",
+   "date": "8 Feb 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Nex Benedict, a 16-year-old nonbinary student in Oklahoma, dies one day after a fight in a school toilet. Federal investigators later find that the school district ignored harassment.",
+   "who": "Not stated",
+   "sources": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "USA-027",
+   "date": "Aug 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Texas stops gender changes on driver's licences, even with a court order.",
+   "who": "Government or parliament",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "USA-028",
+   "date": "Nov 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Delaware elects Sarah McBride, the first openly trans member of Congress.",
+   "sources": [
+    38
+   ]
+  },
+  {
+   "id": "USA-029",
+   "date": "20 Jan 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Executive Order 14168 tells federal agencies to recognise only sex assigned at birth, remove \"gender ideology\" and stop issuing matching passports.",
+   "who": "Government or parliament",
+   "sources": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "USA-030",
+   "date": "28 Jan 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A second executive order directs agencies to cut federal support for transition care for anyone under 19.",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "USA-031",
+   "date": "5 Feb 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "President Trump signs an order to keep trans women and girls out of women's sports.",
+   "sources": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "USA-032",
+   "date": "14 Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Sam Nordquist, a trans man, is found dead in New York State after weeks of torture. Two women receive life sentences without parole in September 2026.",
+   "who": "One or two people",
+   "sources": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": "USA-033",
+   "date": "14 Feb 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government removes the words \"transgender\" and \"queer\" from the website of the Stonewall National Monument.",
+   "who": "Government or officials",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "USA-034",
+   "date": "15 Feb 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The federal job discrimination agency asks courts to drop cases that it had brought for trans workers.",
+   "sources": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "USA-035",
+   "date": "25 Feb 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The State Department tells officials to bar trans athletes from the country for life if their visa forms show a different sex.",
+   "who": "Government or parliament",
+   "sources": [
+    49
+   ]
+  },
+  {
+   "id": "USA-036",
+   "date": "28 Feb 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Iowa removes gender identity from its civil rights law. It is the first state to take civil rights away from a protected group.",
+   "who": "Government or parliament",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "USA-037",
+   "date": "18 Mar 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal judge blocks the ban on trans people in the armed forces. The Supreme Court lets the ban take effect in May.",
+   "who": "Court",
+   "sources": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "USA-038",
+   "date": "19 Mar 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest Marcy Rheintgen, a 20-year-old trans student, because she washes her hands in the women's toilet of the Florida Capitol. She is held in a men's jail.",
+   "who": "Police or state forces",
+   "sources": [
+    53
+   ]
+  },
+  {
+   "id": "USA-039",
+   "date": "18 Apr 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Mississippi's Supreme Court refuses a name change to a 16-year-old trans boy, although both parents support him.",
+   "who": "Court",
+   "sources": [
+    54
+   ]
+  },
+  {
+   "id": "USA-040",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A school district in Florida lets a teacher go because she called a trans pupil by the pupil's chosen name.",
+   "sources": [
+    55
+   ]
+  },
+  {
+   "id": "USA-041",
+   "date": "8 May 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Pentagon orders the removal of trans service members after the Supreme Court lets the ban proceed.",
+   "who": "Government or parliament",
+   "sources": [
+    56
+   ]
+  },
+  {
+   "id": "USA-042",
+   "date": "16 May 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Staff in a South Carolina bar insult a trans man and police detain him, because he used the women's toilet.",
+   "who": "Employer or business, Police or state forces",
+   "sources": [
+    57
+   ]
+  },
+  {
+   "id": "USA-043",
+   "date": "18 Jun 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "United States v. Skrmetti: the Supreme Court upholds Tennessee's ban on gender-affirming care for minors, clearing the way for similar bans in more than 20 states.",
+   "who": "Court",
+   "sources": [
+    58,
+    59
+   ]
+  },
+  {
+   "id": "USA-044",
+   "date": "9 Jul 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Justice Department demands records from about 20 clinics that treat trans young people.",
+   "sources": [
+    60
+   ]
+  },
+  {
+   "id": "USA-045",
+   "date": "17 Jul 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Puerto Rico bans hormone treatment and surgery for trans people under 21.",
+   "sources": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "USA-046",
+   "date": "1 Aug 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "New Hampshire is the first state in New England to ban transition care for minors.",
+   "sources": [
+    63
+   ]
+  },
+  {
+   "id": "USA-047",
+   "date": "19 Aug 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The government stops transition care in the health insurance of federal employees.",
+   "sources": [
+    64
+   ]
+  },
+  {
+   "id": "USA-048",
+   "date": "21 Aug 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The Justice Department demands complete records on trans youth care from hospitals.",
+   "sources": [
+    65
+   ]
+  },
+  {
+   "id": "USA-049",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Texas moves a bathroom ban for schools, airports and other public buildings through a special session. The ban is now in force and has led to detentions.",
+   "who": "Government or parliament",
+   "sources": [
+    66,
+    67
+   ]
+  },
+  {
+   "id": "USA-050",
+   "date": "4 Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Justice Department officials discuss how to ban trans people from owning guns.",
+   "who": "Government or parliament",
+   "sources": [
+    68
+   ]
+  },
+  {
+   "id": "USA-051",
+   "date": "27 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans detainees in a Louisiana immigration centre report forced labour and sexual abuse.",
+   "who": "In state custody",
+   "sources": [
+    69,
+    70
+   ]
+  },
+  {
+   "id": "USA-052",
+   "date": "7 Oct 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The attorney general of Texas announces undercover operations against left-wing groups and names \"transgenderism\" as a cause of violence.",
+   "who": "Government or officials",
+   "sources": [
+    71
+   ]
+  },
+  {
+   "id": "USA-053",
+   "date": "6 Nov 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court lets the State Department enforce the birth-sex passport rule while the lawsuit continues.",
+   "who": "Court",
+   "sources": [
+    72,
+    73
+   ]
+  },
+  {
+   "id": "USA-054",
+   "date": "17 Dec 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The House of Representatives passes a bill that would send doctors to prison for giving transition care to minors.",
+   "who": "Government or parliament",
+   "sources": [
+    74
+   ]
+  },
+  {
+   "id": "USA-055",
+   "date": "8 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A survey-based estimate says more than 400,000 trans people have moved to another state since the 2024 election.",
+   "sources": [
+    75
+   ]
+  },
+  {
+   "id": "USA-056",
+   "date": "19 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The Guardian visits a Dutch refugee camp where trans Americans ask for asylum. They describe fear, abuse and lost rights.",
+   "sources": [
+    76
+   ]
+  },
+  {
+   "id": "USA-057",
+   "date": "26 Feb 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Kansas tells trans residents that their driver's licences are invalid and must be surrendered. Driving on one becomes a misdemeanour.",
+   "who": "Government or parliament",
+   "sources": [
+    77
+   ]
+  },
+  {
+   "id": "USA-058",
+   "date": "Feb 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A children's hospital in Minnesota pauses care for trans patients under federal pressure. It starts again in April, after a court ruling.",
+   "sources": [
+    78
+   ]
+  },
+  {
+   "id": "USA-059",
+   "date": "2 Mar 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court blocks California's privacy rules for trans pupils.",
+   "who": "Court",
+   "sources": [
+    79
+   ]
+  },
+  {
+   "id": "USA-060",
+   "date": "2 Mar 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The attorney general of Texas says that therapists who support trans children commit child abuse. They could lose their licences.",
+   "sources": [
+    80
+   ]
+  },
+  {
+   "id": "USA-061",
+   "date": "11 Mar 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A federal appeals court allows state limits on transition care for adults. It is the first ruling of this kind.",
+   "who": "Court",
+   "sources": [
+    81
+   ]
+  },
+  {
+   "id": "USA-062",
+   "date": "27 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Idaho passes the harshest bathroom law in the country, with felony penalties of up to five years. It extends to private businesses.",
+   "who": "Government or parliament",
+   "sources": [
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "id": "USA-063",
+   "date": "31 Mar 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Supreme Court rules against state bans on conversion therapy. Colorado passes a redrafted ban in June.",
+   "who": "Court",
+   "sources": [
+    85,
+    86
+   ]
+  },
+  {
+   "id": "USA-064",
+   "date": "3 Apr 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Idaho arrest people at a sit-in against the state's toilet law.",
+   "who": "Police or state forces",
+   "sources": [
+    87
+   ]
+  },
+  {
+   "id": "USA-065",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Texas Tech University forbids student research projects about sexual orientation and gender identity.",
+   "who": "School or university",
+   "sources": [
+    88
+   ]
+  },
+  {
+   "id": "USA-066",
+   "date": "7 May 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Tennessee's HB 754 requires clinics to report prescriber, dosage and surgery data on trans patients to the state health department, which must publish yearly reports.",
+   "sources": [
+    89,
+    90
+   ]
+  },
+  {
+   "id": "USA-067",
+   "date": "12 May 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "NYU Langone in New York receives what is believed to be the first federal criminal subpoena of a hospital over trans youth care.",
+   "sources": [
+    91
+   ]
+  },
+  {
+   "id": "USA-068",
+   "date": "15 May 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A legal deal forces Texas Children's Hospital to open a clinic that reverses transition care.",
+   "sources": [
+    92
+   ]
+  },
+  {
+   "id": "USA-069",
+   "date": "4 Jun 2026",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Hawaii passes a law that protects providers and patients of transition care.",
+   "sources": [
+    93
+   ]
+  },
+  {
+   "id": "USA-070",
+   "date": "30 Jun 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Little v. Hecox and West Virginia v. B.P.J.: the Supreme Court upholds state bans on trans girls and women in school sport.",
+   "who": "Court",
+   "sources": [
+    94,
+    95
+   ]
+  },
+  {
+   "id": "USA-071",
+   "date": "Jun 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "An intersex teacher in Florida files a complaint. His school made him resign after a parent falsely said that he was trans.",
+   "sources": [
+    96
+   ]
+  },
+  {
+   "id": "USA-072",
+   "date": "8 Aug 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Staff at a public water park in Kansas call the police on three trans men. State law forces them to use the women's changing room.",
+   "who": "Employer or business, Police or state forces",
+   "sources": [
+    97
+   ]
+  },
+  {
+   "id": "USA-073",
+   "date": "11 Aug 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The federal government ends Medicaid and CHIP funding for transition care for minors.",
+   "sources": [
+    98
+   ]
+  },
+  {
+   "id": "USA-074",
+   "date": "19 Aug 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Ohio stops trans people from changing the gender on their driving licence or ID card.",
+   "who": "Government or parliament",
+   "sources": [
+    99
+   ]
+  },
+  {
+   "id": "USA-075",
+   "date": "20 Aug 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Kansas judge finds that the state probably broke the law when it cancelled the driver's licence of a trans woman.",
+   "who": "Court",
+   "sources": [
+    100
+   ]
+  },
+  {
+   "id": "USA-076",
+   "date": "3 Sep 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Twenty-one states sue to stop a federal rule that ends Medicaid and CHIP funding for transition care for minors.",
+   "who": "Court",
+   "sources": [
+    101
+   ]
+  },
+  {
+   "id": "USA-077",
+   "date": "9 Oct 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Tennessee appeals court overturns the conviction of the man who shot Paris Lee six times, saying jurors should have been told she was trans when weighing his self-defence claim.",
+   "who": "Court",
+   "sources": [
+    102
+   ]
+  },
+  {
+   "id": "USA-078",
+   "date": "21 Oct 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court blocks a White House policy on where trans people are held in federal prisons.",
+   "who": "Court",
+   "sources": [
+    103
+   ]
+  },
+  {
+   "id": "USA-079",
+   "date": "3 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Voters in four states approve bans on trans pupils in school sport, but Missouri voters reject a measure tied to a youth-care ban and many candidates who ran on anti-trans messages lose.",
+   "sources": [
+    104,
+    105,
+    106
+   ]
+  },
+  {
+   "id": "USA-080",
+   "date": "18 Nov 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal appeals court keeps the Pentagon from discharging 27 trans service members while the case continues. A full trial on the military ban is set for 4 January 2027.",
+   "who": "Court",
+   "sources": [
+    107,
+    108
+   ]
+  },
+  {
+   "id": "USA-081",
+   "date": "20 Nov 2026",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A new trans youth clinic opens in Massachusetts despite federal pressure.",
+   "sources": [
+    109
+   ]
+  },
+  {
+   "id": "USA-082",
+   "date": "20 Nov 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Sarah McBride becomes the first trans person in an elected leadership role in Congress.",
+   "sources": [
+    38
+   ]
+  },
+  {
+   "id": "USA-083",
+   "date": "20 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Q, a trans woman from Venezuela who had sought safety in Michigan, is killed in Venezuela after her arrest and deportation by immigration officers.",
+   "who": "Not stated",
+   "sources": [
+    110
+   ]
+  },
+  {
+   "id": "USA-084",
+   "date": "4 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women held in men's immigration detention centres report sexual abuse, long isolation and refused medical care to the Guardian.",
+   "who": "In state custody",
+   "sources": [
+    111
+   ]
+  },
+  {
+   "id": "USA-085",
+   "date": "9 Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A federal judge rules that the airport security agency broke the law when it barred a trans officer from searching passengers.",
+   "who": "Court",
+   "sources": [
+    112
+   ]
+  },
+  {
+   "id": "USA-086",
+   "date": "15 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The health department's final rule says gender dysphoria is no longer protected under federal disability law.",
+   "who": "Government or parliament",
+   "sources": [
+    113
+   ]
+  },
+  {
+   "id": "USA-087",
+   "date": "15 Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Montana judge permanently strikes down the state's bathroom ban as unconstitutional.",
+   "who": "Court",
+   "sources": [
+    114
+   ]
+  },
+  {
+   "id": "USA-088",
+   "date": "18 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "New visa vetting rules look at whether applicants have supported gender-affirming care for minors.",
+   "who": "Government or parliament",
+   "sources": [
+    115,
+    116
+   ]
+  },
+  {
+   "id": "USA-089",
+   "date": "20 Dec 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Ohio's Supreme Court upholds the ban on transition care for minors.",
+   "who": "Court",
+   "sources": [
+    117
+   ]
+  }
+ ],
+ "killings": {
+  "total": 662,
+  "since": "January 2025",
+  "byYear": [
+   [
+    1998,
+    10
+   ],
+   [
+    1999,
+    14
+   ],
+   [
+    2000,
+    10
+   ],
+   [
+    2001,
+    14
+   ],
+   [
+    2002,
+    16
+   ],
+   [
+    2003,
+    17
+   ],
+   [
+    2004,
+    18
+   ],
+   [
+    2005,
+    17
+   ],
+   [
+    2006,
+    9
+   ],
+   [
+    2007,
+    7
+   ],
+   [
+    2008,
+    15
+   ],
+   [
+    2009,
+    15
+   ],
+   [
+    2010,
+    14
+   ],
+   [
+    2011,
+    15
+   ],
+   [
+    2012,
+    15
+   ],
+   [
+    2013,
+    23
+   ],
+   [
+    2014,
+    14
+   ],
+   [
+    2015,
+    22
+   ],
+   [
+    2016,
+    26
+   ],
+   [
+    2017,
+    33
+   ],
+   [
+    2018,
+    28
+   ],
+   [
+    2019,
+    30
+   ],
+   [
+    2020,
+    46
+   ],
+   [
+    2021,
+    59
+   ],
+   [
+    2022,
+    44
+   ],
+   [
+    2023,
+    41
+   ],
+   [
+    2024,
+    39
+   ],
+   [
+    2025,
+    25
+   ],
+   [
+    2026,
+    26
+   ]
+  ],
+  "other": 252,
+  "records": [
+   {
+    "date": "31 Jan 2025",
+    "place": "Ottawa County, Oklahoma",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/31/aubrey-dameron_ottawa-county-oklahoma-usa_9760eec7"
+   },
+   {
+    "date": "11 Feb 2025",
+    "place": "Southfield, Michigan",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/11/tahiry-broom_southfield-michigan-usa_ccfc15b3"
+   },
+   {
+    "date": "14 Feb 2025",
+    "place": "Canandaigua, New York",
+    "how": "tortured and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/14/sam-nordquist_canandaigua-new-york-usa_e8c057e4"
+   },
+   {
+    "date": "16 Feb 2025",
+    "place": "Tabor City, North Carolina",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/16/ervianna-johnson_tabor-city-north-carolina-usa_50ee0b90"
+   },
+   {
+    "date": "21 Feb 2025",
+    "place": "Milwaukee, Wisconsin",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/21/amyri-dior_milwaukee-wisconsin-usa_65fafc6c"
+   },
+   {
+    "date": "27 Feb 2025",
+    "place": "Los Angeles, California",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/27/linda-becerra-moran_los-angeles-california-usa_e35f8ea7"
+   },
+   {
+    "date": "21 Mar 2025",
+    "place": "Oxford, Mississippi",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/21/charlene-cook_oxford-mississippi-usa_fab69d28"
+   },
+   {
+    "date": "31 Mar 2025",
+    "place": "Autaugaville, Alabama",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/31/kaitoria-lecynthia-bankz-kai_autaugaville-alabama-usa_d1f53985"
+   },
+   {
+    "date": "24 Apr 2025",
+    "place": "St Louis, Missouri",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/24/kelsey-elem_st-louis-missouri-usa_15d7bf85"
+   },
+   {
+    "date": "17 May 2025",
+    "place": "Memphis, Tennessee",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/17/shyparius-dupree_memphis-tennessee-usa_2a00e090"
+   },
+   {
+    "date": "24 May 2025",
+    "place": "Detroit, Michigan",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/24/karmin-wells_detroit-michigan-usa_57d2570a"
+   },
+   {
+    "date": "1 Jun 2025",
+    "place": "San Antonio, Texas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/01/jonathan-joss_san-antonio-texas-usa_ffdb53f7"
+   },
+   {
+    "date": "7 Jun 2025",
+    "place": "Cincinnati, Ohio",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/07/laura-schueler_cincinnati-ohio-usa_7070e841"
+   },
+   {
+    "date": "19 Jun 2025",
+    "place": "Canton, Ohio",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/19/jj-godbey_canton-ohio-usa_2a71b832"
+   },
+   {
+    "date": "21 Jun 2025",
+    "place": "Detroit, Michigan",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/21/christina-hayes_detroit-michigan-usa_609fb95d"
+   },
+   {
+    "date": "27 Jun 2025",
+    "place": "Indianapolis",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/27/kamora-woods_indianapolis-usa_a24ac8ba"
+   },
+   {
+    "date": "5 Jul 2025",
+    "place": "Washington, D.C.",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/05/dream-johnson_washington-dc-usa_7460cdc2"
+   },
+   {
+    "date": "11 Aug 2025",
+    "place": "Louisville, Kentucky",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/11/blair-a-sawyer_louisville-kentucky-usa_fe67247d"
+   },
+   {
+    "date": "11 Aug 2025",
+    "place": "Austin, Texas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/11/rosa-machuca_austin-texas-usa_615a715d"
+   },
+   {
+    "date": "18 Aug 2025",
+    "place": "Lynchburg, Virginia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/18/kasi-rhea-kaeyy-holmes_lynchburg-virginia-usa_2d919951"
+   },
+   {
+    "date": "18 Aug 2025",
+    "place": "Caldwell, Idaho",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/18/onyx-cornish_caldwell-idaho-usa_04e431a4"
+   },
+   {
+    "date": "26 Sep 2025",
+    "place": "Charlotte, North Carolina",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/26/tiara-love-tori-jackson_charlotte-north-carolina-usa_74835e56"
+   },
+   {
+    "date": "15 Oct 2025",
+    "place": "Carrollton, Georgia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/15/cormac-robinson_carrollton-georgia-usa_bd53fdd7"
+   },
+   {
+    "date": "15 Nov 2025",
+    "place": "Tampa, Florida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/15/girlalala_tampa-florida-usa_884556e8"
+   },
+   {
+    "date": "26 Nov 2025",
+    "place": "Wise County, Virginia",
+    "how": "unlawfully killed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/26/lilith-hailey_wise-county-virginia-usa_647c9c71"
+   },
+   {
+    "date": "2 Jan 2026",
+    "place": "Houston, Texas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/02/jade-roberts_houston-texas-usa_7d357b9b"
+   },
+   {
+    "date": "13 Mar 2026",
+    "place": "Petersburg, Virginia",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/13/shyyell-diamond-sanchez-mccray-mabel_petersburg-virginia-usa_5be7ef13"
+   },
+   {
+    "date": "9 Apr 2026",
+    "place": "Chicago, Illinois",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/09/davonta-curtis_chicago-illinois-usa_efa059d4"
+   },
+   {
+    "date": "13 Apr 2026",
+    "place": "San Francisco, California",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/13/danielle-spillman_san-francisco-california-usa_b38f3373"
+   },
+   {
+    "date": "17 Apr 2026",
+    "place": "Binghamton, New York",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/17/aleanna-royal-belcher_binghamton-new-york-usa_1ac35159"
+   },
+   {
+    "date": "17 Apr 2026",
+    "place": "Dallas, Texas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/17/paris-harris_dallas-texas-usa_50d61559"
+   },
+   {
+    "date": "18 Apr 2026",
+    "place": "Candy Kitchen, New Mexico",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/18/lucas-redbeard-knapp-luca_candy-kitchen-new-mexico-usa_e463bec6"
+   },
+   {
+    "date": "28 Apr 2026",
+    "place": "Fort Pierce, Florida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/28/lanessa-rodriguez_fort-pierce-florida-usa_e02095be"
+   },
+   {
+    "date": "5 May 2026",
+    "place": "Dunnellon, Florida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/05/hailey-spot-singleton_dunnellon-florida-usa_232f2228"
+   },
+   {
+    "date": "10 May 2026",
+    "place": "Seattle, Washington",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/10/juniper-blessing_seattle-washington-usa_94886db0"
+   },
+   {
+    "date": "17 May 2026",
+    "place": "New York City",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/17/erykah-caldwell_new-york-city-usa_61359b16"
+   },
+   {
+    "date": "20 May 2026",
+    "place": "Raleigh, Illinois",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/20/nathaniel-potts_raleigh-illinois-usa_ce32418b"
+   },
+   {
+    "date": "24 May 2026",
+    "place": "Las Vegas, Nevada",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/24/leia-trysiss-ali_las-vegas-nevada-usa_c998be37"
+   },
+   {
+    "date": "25 May 2026",
+    "place": "Houston, Texas",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/25/persia-amarra-conway_houston-texas-usa_7815a5ea"
+   },
+   {
+    "date": "8 Jun 2026",
+    "place": "Alexandria, Louisiana",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/08/marlow-trottie_alexandria-louisiana-usa_dfbeb40a"
+   },
+   {
+    "date": "19 Jun 2026",
+    "place": "Grand Junction, Colorado",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/19/patti-wilson_grand-junction-colorado-usa_faff4bd4"
+   },
+   {
+    "date": "22 Jun 2026",
+    "place": "Mobile, Alabama",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/22/ladaijah-walters_mobile-alabama-usa_c47fdc9c"
+   },
+   {
+    "date": "23 Jun 2026",
+    "place": "Baltimore, Maryland",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/23/asia-williams_baltimore-maryland-usa_679f261e"
+   },
+   {
+    "date": "5 Jul 2026",
+    "place": "Belle Glade, Florida",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/05/jayla-mcgee_belle-glade-florida-usa_c2d51fa7"
+   },
+   {
+    "date": "4 Aug 2026",
+    "place": "Halawa, Hawaii",
+    "how": "beaten and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/04/denise-foster_halawa-hawaii-usa_2f3e64a3"
+   },
+   {
+    "date": "5 Aug 2026",
+    "place": "Portland, Maine",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/05/juju-nadeau_portland-maine-usa_1def8d54"
+   },
+   {
+    "date": "17 Aug 2026",
+    "place": "St Louis, Missouri",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/17/jhene-cordelia-audrict_st-louis-missouri-usa_b67ada6a"
+   },
+   {
+    "date": "11 Sep 2026",
+    "place": "Baltimore, Maryland",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/11/sophie-lee_baltimore-maryland-usa_ef91e59d"
+   },
+   {
+    "date": "26 Sep 2026",
+    "place": "Dublin, California",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/26/jonathan-mckinsey_dublin-california-usa_fb9eac5f"
+   },
+   {
+    "date": "3 Oct 2026",
+    "place": "Minneapolis, Minnesota",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/03/stella-nez-perce_minneapolis-minnesota-usa_aaf387f6"
+   },
+   {
+    "date": "6 Oct 2026",
+    "place": "Houston, Texas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/06/alonzo-orozco_houston-texas-usa_3bb5bb52"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Varies. Self-declaration: varies. Surgery: varies. Minors: varies",
+  "Change of legal gender": "Varies by Region",
+  "Non-binary recognition": "Varies by Region",
+  "Gender-affirming care": "Varies by Region",
+  "Work discrimination law covers": "Varies by Region",
+  "Hate crime law covers": "Varies by Region",
+  "Conversion practices": "Varies by Region",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Equality Index": "65/100 overall, 76 legal, 54 public opinion",
+  "Freedom in the World 2026": "81/100, Free",
+  "Global Acceptance Index 2017–2020": "7.42 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     43
+    ],
+    [
+     "support",
+     43
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     43
+    ],
+    [
+     "support",
+     41
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     40
+    ],
+    [
+     "support",
+     44
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/united-states",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://tdor.translivesmatter.info/reports/1998/11/28/rita-hester_boston-massachusetts-usa_1e497cc2",
+   "title": "Memorial record: Boston, Massachusetts, 1998-11-28",
+   "publisher": "Remembering Our Dead",
+   "date": "1998-11-28",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://transequality.org/sites/default/files/docs/usts/USTS-Executive-Summary-Dec17.pdf",
+   "title": "The Report of the 2015 US Transgender Survey Executive Summary",
+   "publisher": "transequality.org",
+   "date": "December 2016",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.huffpost.com/entry/donald-trump-transgender_n_58ac4fe8e4b0a855d1d9d278",
+   "title": "Trump Administration Rescinds Protections For Transgender Students",
+   "publisher": "HuffPost",
+   "date": "2017-02-22",
+   "archive": "https://web.archive.org/web/20170223013451/https://www.huffingtonpost.com/entry/donald-trump-transgender_us_58ac4fe8e4b0a855d1d9d278",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.bbc.com/news/world-us-canada-40729996",
+   "title": "Trump: Transgender people 'can't serve' US military",
+   "publisher": "BBC",
+   "date": "July 26, 2017",
+   "archive": "https://web.archive.org/web/20170729073833/http://www.bbc.com/news/world-us-canada-40729996",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://tdor.translivesmatter.info/reports/2018/05/13/nino-fortson_atlanta-georgia-usa_84682480",
+   "title": "Memorial record: Atlanta, Georgia, 2018-05-13",
+   "publisher": "Remembering Our Dead",
+   "date": "2018-05-13",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://tdor.translivesmatter.info/reports/2019/06/01/chynal-lindsey_dallas-texas-usa_ddae4420",
+   "title": "Memorial record: Dallas, Texas, 2019-06-01",
+   "publisher": "Remembering Our Dead",
+   "date": "2019-06-01",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://tdor.translivesmatter.info/reports/2019/06/07/layleen-cubilette-polanco-xtravaganza_rikers-island-new-york-usa_348e3f2b",
+   "title": "Memorial record: Rikers Island, New York, 2019-06-07",
+   "publisher": "Remembering Our Dead",
+   "date": "2019-06-07",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.nbcnews.com/feature/nbc-out/kansas-allow-trans-residents-change-birth-certificates-n1021411",
+   "title": "Kansas to allow trans residents to change birth certificates",
+   "publisher": "NBC News",
+   "date": "June 25, 2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://tdor.translivesmatter.info/reports/2020/05/27/tony-mcdade_tallahassee-florida-usa_c66634d0",
+   "title": "Memorial record: Tallahassee, Florida, 2020-05-27",
+   "publisher": "Remembering Our Dead",
+   "date": "2020-05-27",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.npr.org/sections/health-shots/2020/06/12/868073068/transgender-health-protections-reversed-by-trump-administration",
+   "title": "Transgender Health Protections Reversed By Trump Administration",
+   "publisher": "npr.org",
+   "date": "June 12, 2020",
+   "test": "blocked"
+  },
+  {
+   "n": 11,
+   "url": "https://www.huffpost.com/entry/us-restores-transgender-health-protections_n_6099311de4b012351603d287",
+   "title": "Reversing Trump, U.S. Restores Transgender Health Protections",
+   "publisher": "HuffPost",
+   "date": "2021-05-10",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.arkansasonline.com/news/2020/jun/15/justices-rule-lgbt-people-protected-job-discrimina/",
+   "title": "Justices rule LGBT people protected from job discrimination",
+   "publisher": "Arkansas Democrat-Gazette",
+   "date": "June 15, 2020",
+   "archive": "https://web.archive.org/web/20200615161641/https://www.arkansasonline.com/news/2020/jun/15/justices-rule-lgbt-people-protected-job-discrimina/",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.nbcnews.com/feature/nbc-out/arkansas-governor-signs-transgender-sports-ban-law-n1262162",
+   "title": "Arkansas governor signs transgender sports ban into law",
+   "publisher": "NBC News",
+   "date": "March 26, 2021",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrc.org/press-releases/west-virginia-gov-jim-justice-signs-anti-trans-sports-bill-into-law",
+   "title": "West Virginia Gov. Jim Justice Signs Anti-Trans Sports Bill into Law",
+   "publisher": "Human Rights Campaign",
+   "date": "April 28, 2021",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.ualrpublicradio.org/post/arkansas-lawmakers-override-veto-enact-transgender-youth-treatment-ban",
+   "title": "Arkansas Lawmakers Override Veto, Enact Transgender Youth Treatment Ban",
+   "publisher": "Associated Press",
+   "date": "6 April 2021",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tdor.translivesmatter.info/reports?from=2021-01-01&to=2021-12-31&country=USA",
+   "title": "Remembering Our Dead - Reports",
+   "publisher": "tdor.translivesmatter.info",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.cbsnews.com/news/transgender-gender-transitioning-procedures-child-abuse-texas/",
+   "title": "Texas Governor Greg Abbott orders state agencies to investigate gender-transitioning procedures as child abuse",
+   "publisher": "CBS News",
+   "date": "February 24, 2022",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.nbcnews.com/nbc-out/out-politics-and-policy/texas-governor-calls-citizens-report-parents-transgender-kids-abuse-rcna17455",
+   "title": "Texas governor calls on citizens to report parents of transgender kids for abuse",
+   "publisher": "NBC News",
+   "date": "February 23, 2022",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://abcnews.com/US/alabama-legislature-passes-dont-gay-trans-care-bathroom/story?id=83940764",
+   "title": "Alabama governor signs 'Don't Say Gay,' trans care and bathroom ban bills",
+   "publisher": "ABC News",
+   "date": "April 8, 2022",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.huffpost.com/entry/alabama-law-transgender-youth_n_625093b5e4b0be72bfe91a02",
+   "title": "Alabama Governor Signs Law Banning Transgender Medication",
+   "publisher": "HuffPost",
+   "date": "2022-04-08",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://2021-2025.state.gov/x-gender-marker-available-on-u-s-passports-starting-april-11/",
+   "title": "X gender marker available on u s passports starting april 11",
+   "publisher": "2021-2025.state.gov",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://tdor.translivesmatter.info/reports/2022/11/19/daniel-davis-aston_colorado-springs-usa_bcffd2df",
+   "title": "Memorial record: Colorado Springs, 2022-11-19",
+   "publisher": "Remembering Our Dead",
+   "date": "2022-11-19",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.vice.com/en/article/elon-musk-twitter-colorado-shooting-anti-trans-reinstated/",
+   "title": "Elon Musk's Twitter Reinstates Anti-Trans Activists on Same Weekend as Club Q Attacked",
+   "publisher": "vice.com",
+   "date": "November 21, 2022",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.washingtonpost.com/nation/2022/12/14/texas-transgender-data-paxton/",
+   "title": "Texas attorney general's office sought state data on transgender Texans",
+   "publisher": "The Washington Post",
+   "date": "2022-12-14",
+   "test": "blocked"
+  },
+  {
+   "n": 25,
+   "url": "https://www.erininthemorning.com/p/texas-just-tried-to-get-a-list-of",
+   "title": "Texas Just Tried To Get A List Of All Trans People. Other States Consider Registries.",
+   "publisher": "Erin in the Morning",
+   "date": "2022-12-14",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.vice.com/en/article/missouri-gender-affirming-care-ban/",
+   "title": "Gender-Affirming Care for Adults Is Now Basically Banned in Missouri",
+   "publisher": "Vice",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://thehill.com/homenews/state-watch/3949521-missouri-ag-issues-emergency-order-restricting-gender-affirming-health-care/",
+   "title": "Missouri AG issues emergency order restricting gender-affirming health care",
+   "publisher": "The Hill",
+   "date": "April 13, 2023",
+   "test": "blocked"
+  },
+  {
+   "n": 28,
+   "url": "https://www.huffpost.com/entry/transgender-health-missouri_n_6450cfaae4b04997b579a580",
+   "title": "Judge Blocks Missouri Rule That Would Limit Transgender Care",
+   "publisher": "HuffPost",
+   "date": "2023-05-02",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.nbcnews.com/nbc-out/out-politics-and-policy/desantis-signs-dont-say-gay-expansion-gender-affirming-care-ban-rcna84698",
+   "title": "DeSantis signs 'Don't Say Gay' expansion, gender-affirming care ban",
+   "publisher": "NBC News",
+   "date": "2023-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.losangelesblade.com/2023/05/11/trans-patients-being-dropped-as-florida-law-bans-up-to-80/",
+   "title": "Trans patients being dropped as Florida law bans \"Up To 80%\"",
+   "publisher": "Los Angeles Blade",
+   "date": "May 11, 2023",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.erininthemorning.com/p/trans-patients-being-dropped-as-florida",
+   "title": "Trans Patients Being Dropped As Florida Law Bans \"Up To 80%\" Of Adult Gender Affirming Care",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.tennessean.com/story/news/health/2023/06/20/vanderbilt-university-m-turns-over-transgender-patient-medical-records-to-tennessee-attorney-general/70338356007/",
+   "title": "Vanderbilt turns over transgender patient records to state in attorney general probe",
+   "publisher": "The Tennessean",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.reuters.com/legal/us-court-blocks-florida-law-restricting-drag-performances-2023-06-23/",
+   "title": "U.S. court blocks Florida law restricting drag performances",
+   "publisher": "Reuters",
+   "date": "June 23, 2023",
+   "archive": "https://web.archive.org/web/20230626154342/https://www.reuters.com/legal/us-court-blocks-florida-law-restricting-drag-performances-2023-06-23/",
+   "test": "blocked"
+  },
+  {
+   "n": 34,
+   "url": "https://www.erininthemorning.com/p/florida-misrepresenting-gender-on",
+   "title": "Florida: \"Misrepresenting\" Gender On Drivers Licenses Is Fraud, Changes Now Banned",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.cnn.com/2024/11/14/us/nex-benedict-title-ix-violations",
+   "title": "After suicide of nonbinary teen, DOE finds multiple Title IX violations at Oklahoma school district | CNN",
+   "publisher": "cnn.com",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://tdor.translivesmatter.info/reports/2024/02/08/nex-benedict_owasso-oklahoma-usa_7ffac810",
+   "title": "Memorial record: Owasso, Oklahoma, 2024-02-08",
+   "publisher": "Remembering Our Dead",
+   "date": "2024-02-08",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.erininthemorning.com/p/texas-dps-may-begin-reverting-trans",
+   "title": "Texas DPS May Begin Reverting Trans People's Valid Drivers Licenses",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://www.thepinknews.com/2026/11/20/sarah-mcbride-house-leadership-2026/",
+   "title": "Sarah McBride becomes the first trans person elected to Congress leadership",
+   "publisher": "PinkNews",
+   "date": "2026-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/",
+   "title": "Defending Women from Gender Ideology Extremism and Restoring Biological Truth to the Federal Government",
+   "publisher": "The White House",
+   "date": "January 21, 2025",
+   "archive": "https://web.archive.org/web/20250121214116/https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-executive-order-gender-lgbtq-b2683184.html",
+   "title": "Trump 'gender ideology' executive orders seek to deny existence of trans people and end DEI",
+   "publisher": "The Independent",
+   "date": "January 21, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://www.theguardian.com/us-news/2025/jan/28/trump-executive-order-transgender-transition",
+   "title": "Trump signs executive order to curtail gender transition for people under 19",
+   "publisher": "The Guardian",
+   "date": "2025-01-28",
+   "archive": "https://web.archive.org/web/20251004115731/https://www.theguardian.com/us-news/2025/jan/28/trump-executive-order-transgender-transition",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.theguardian.com/us-news/2025/feb/05/trump-trans-athletes-ban",
+   "title": "Trump signs executive order banning trans athletes from women's sports",
+   "publisher": "The Guardian",
+   "date": "February 5, 2025",
+   "archive": "https://web.archive.org/web/20250607073942/https://www.theguardian.com/us-news/2025/feb/05/trump-trans-athletes-ban",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.cbsnews.com/news/trump-executive-order-banning-transgender-athletes-womens-sports/",
+   "title": "Trump signs executive order that will ban transgender athletes from women's sports",
+   "publisher": "CBS News",
+   "date": "February 5, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://abcnews.com/US/2-women-sentenced-life-parole-murder-transgender-man/story?id=136277975",
+   "title": "2 women sentenced to life without parole for murder of transgender man Sam Nordquist",
+   "publisher": "abcnews.com",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://tdor.translivesmatter.info/reports/2025/02/14/sam-nordquist_canandaigua-new-york-usa_e8c057e4",
+   "title": "Memorial record: Canandaigua, New York, 2025-02-14",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-02-14",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://www.nbcnews.com/nbc-out/out-news/references-transgender-queer-removed-stonewall-monuments-webpage-rcna192204",
+   "title": "References to transgender and queer removed from Stonewall National Monument's web page",
+   "publisher": "NBC News",
+   "date": "February 14, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://www.theguardian.com/us-news/2025/feb/15/transgender-equal-employment-opportunity-commission",
+   "title": "US civil rights agency seeks to dismiss gender-identity discrimination cases",
+   "publisher": "The Guardian",
+   "date": "February 15, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.huffpost.com/entry/eeoc-gender-discrimination-lawsuit-drop_n_67b12ecbe4b059dad8b38c2c",
+   "title": "EEOC Seeks To Drop Transgender Discrimination Cases, Citing Trump's Executive Order",
+   "publisher": "HuffPost",
+   "date": "2025-02-16",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.theguardian.com/us-news/2025/feb/25/visa-ban-transgender-athletes",
+   "title": "US threatens permanent visa bans on trans athletes based on sex markers",
+   "publisher": "The Guardian",
+   "date": "February 25, 2025",
+   "archive": "https://web.archive.org/web/20250823010020/https://www.theguardian.com/us-news/2025/feb/25/visa-ban-transgender-athletes",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.nbcnews.com/nbc-out/out-politics-and-policy/iowa-governor-bill-removes-gender-identity-civil-rights-kim-reynolds-rcna194301",
+   "title": "Iowa governor signs bill removing gender identity from state civil rights protections",
+   "publisher": "NBC News",
+   "date": "February 28, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.theguardian.com/us-news/2025/mar/18/judge-blocks-trump-executive-order-trans-military-ban",
+   "title": "US judge blocks Trump's ban on trans people serving in the military",
+   "publisher": "The Guardian",
+   "date": "March 18, 2025",
+   "archive": "https://web.archive.org/web/20250821084400/https://www.theguardian.com/us-news/2025/mar/18/judge-blocks-trump-executive-order-trans-military-ban",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://www.nytimes.com/2025/05/06/us/politics/supreme-court-transgender-troops.html",
+   "title": "Supreme Court Lets Trump Enforce Transgender Troop Ban as Cases Proceed",
+   "publisher": "The New York Times",
+   "date": "2025-05-06",
+   "test": "blocked"
+  },
+  {
+   "n": 53,
+   "url": "https://www.erininthemorning.com/p/trans-woman-arrested-sent-to-mens",
+   "title": "Trans Woman Arrested, Sent to Men’s Jail For Entering Florida Capitol Bathroom",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://www.advocate.com/law/mississippi-transgender-teen-name-change",
+   "title": "Transgender teen can't legally change name until age 21, Mississippi Supreme Court rules",
+   "publisher": "The Advocate",
+   "date": "April 18, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 55,
+   "url": "https://www.erininthemorning.com/p/florida-teacher-loses-job-over-trans",
+   "title": "Florida Teacher Loses Job Over Trans Student’s Name, But Community Fights Back",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 56,
+   "url": "https://media.defense.gov/2025/May/08/2003706668/-1/-1/1/IMPLEMENTING-POLICY-ON-PRIORITIZING-MILITARY-EXCELLENCE-AND-READINESS.PDF",
+   "title": "IMPLEMENTING POLICY ON PRIORITIZING MILITARY EXCELLENCE AND READINESS",
+   "publisher": "media.defense.gov",
+   "test": "blocked"
+  },
+  {
+   "n": 57,
+   "url": "https://www.erininthemorning.com/p/trans-man-detained-after-using-womens",
+   "title": "Trans Man Detained After Using Women’s Restroom in South Carolina",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 58,
+   "url": "https://www.theguardian.com/society/2025/jun/18/tennessee-supreme-court-gender-affirming-care-skrmetti",
+   "title": "US supreme court upholds Tennessee ban on youth gender-affirming care",
+   "publisher": "The Guardian",
+   "date": "June 18, 2025",
+   "archive": "https://web.archive.org/web/20251011160420/https://www.theguardian.com/society/2025/jun/18/tennessee-supreme-court-gender-affirming-care-skrmetti",
+   "test": "ok"
+  },
+  {
+   "n": 59,
+   "url": "https://www.pbs.org/newshour/politics/supreme-court-delivers-major-blow-to-transgender-rights-upholding-tennessee-ban-on-gender-affirming-care-for-minors",
+   "title": "Supreme Court delivers major blow to transgender rights, upholding Tennessee ban on gender-affirming care for minors",
+   "publisher": "pbs.org",
+   "test": "ok"
+  },
+  {
+   "n": 60,
+   "url": "https://www.erininthemorning.com/p/trumps-doj-subpoenas-trans-care-records",
+   "title": "Trump’s DOJ Subpoenas Trans Care Records From 20 Hospitals",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 61,
+   "url": "https://apnews.com/article/puerto-rico-ban-hormone-therapy-surgery-transgender-5c35540ee48e385c640fc493a95a0822",
+   "title": "Puerto Rico bans hormone therapy and gender surgery for transgender youth",
+   "publisher": "AP",
+   "date": "2025-07-17",
+   "test": "blocked"
+  },
+  {
+   "n": 62,
+   "url": "https://www.advocate.com/news/puerto-rico-gender-affirming-care",
+   "title": "Breaking: Puerto Rico's governor just signed one of the harshest gender-affirming care laws yet",
+   "publisher": "The Advocate (magazine)",
+   "date": "2025-02-18",
+   "test": "ok"
+  },
+  {
+   "n": 63,
+   "url": "https://www.bostonglobe.com/2025/08/01/metro/nh-bans-gender-affirming-care-minors/",
+   "title": "New Hampshire becomes first state in New England to ban gender-affirming care for minors",
+   "publisher": "The Boston Globe",
+   "date": "2025-08-01",
+   "test": "ok"
+  },
+  {
+   "n": 64,
+   "url": "https://www.advocate.com/politics/federal-insurance-gender-affirming-care",
+   "title": "Trump quietly bans federal health insurance from covering gender-affirming care",
+   "publisher": "The Advocate (magazine)",
+   "date": "August 19, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 65,
+   "url": "https://www.them.us/story/trump-doj-subpoena-trans-youth-care-records",
+   "title": "DOJ Demands \"Every Writing or Record\" of Trans Youth Care From Hospitals",
+   "publisher": "Them",
+   "date": "2025-08-21",
+   "test": "ok"
+  },
+  {
+   "n": 66,
+   "url": "https://www.erininthemorning.com/p/broad-trans-bathroom-ban-passes-texas",
+   "title": "Broad Trans Bathroom Ban Passes Texas Senate in Special Session",
+   "publisher": "Erin in the Morning",
+   "date": "2025-08-19",
+   "test": "ok"
+  },
+  {
+   "n": 67,
+   "url": "https://www.erininthemorning.com/p/anti-trans-national-legal-risk-assessment-bb2",
+   "title": "Anti-Trans National Legal Risk Assessment Map: July 2026",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 68,
+   "url": "https://www.cnn.com/2025/09/04/politics/transgender-firearms-justice-department-second-amendment",
+   "title": "Trump DOJ is looking at ways to ban transgender Americans from owning guns, sources say",
+   "publisher": "cnn.com",
+   "date": "September 4, 2025",
+   "archive": "https://web.archive.org/web/20250904212351/https://www.cnn.com/2025/09/04/politics/transgender-firearms-justice-department-second-amendment",
+   "test": "ok"
+  },
+  {
+   "n": 69,
+   "url": "https://www.newsweek.com/ice-detention-louisiana-transgender-detainees-abuse-complaint-10483607",
+   "title": "ICE Warden Put Transgender Detainees into Forced Labor Program: Complaint",
+   "publisher": "Newsweek",
+   "date": "2025-09-27",
+   "test": "ok"
+  },
+  {
+   "n": 70,
+   "url": "https://www.lgbtqnation.com/2025/10/ice-allegedly-subjected-trans-men-to-forced-labor-in-womens-facility/",
+   "title": "ICE allegedly subjected trans men to forced labor & sexual abuse in women's facility",
+   "publisher": "LGBTQ Nation",
+   "test": "ok"
+  },
+  {
+   "n": 71,
+   "url": "https://www.erininthemorning.com/p/texas-ag-ken-paxton-announces-undercover",
+   "title": "Texas AG Ken Paxton Announces Undercover Operations Into \"Antifa,\" Citing \"Transgenderism\"",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 72,
+   "url": "https://www.erininthemorning.com/p/scotus-rules-against-trans-peoples",
+   "title": "SCOTUS Rules Against Trans People's Passport Gender Markers In Shadow Docket Ruling",
+   "publisher": "Erin in the Morning",
+   "date": "2025-11-06",
+   "archive": "https://web.archive.org/web/20261023034320/https://www.erininthemorning.com/p/scotus-rules-against-trans-peoples",
+   "test": "ok"
+  },
+  {
+   "n": 73,
+   "url": "https://apnews.com/article/trump-transgender-nonbinary-passport-sex-marker-5040c6412e06a072889af30cfae97462",
+   "title": "Trump transgender nonbinary passport sex marker 5040c6412e06a072889af30cfae97462",
+   "publisher": "AP",
+   "test": "blocked"
+  },
+  {
+   "n": 74,
+   "url": "https://www.cnn.com/2025/12/17/politics/house-bill-criminalizing-gender-affirming-care-minors",
+   "title": "House passes bill criminalizing gender-affirming care for minors",
+   "publisher": "cnn.com",
+   "date": "December 17, 2025",
+   "test": "ok"
+  },
+  {
+   "n": 75,
+   "url": "https://www.erininthemorning.com/p/over-400000-transgender-people-have",
+   "title": "Over 400,000 Transgender People Have Moved States Since Trump's Election",
+   "publisher": "Erin in the Morning",
+   "date": "2026-01-08",
+   "test": "ok"
+  },
+  {
+   "n": 76,
+   "url": "https://www.theguardian.com/world/2026/jan/19/i-was-afraid-for-my-life-the-transgender-refugees-fleeing-trumps-america",
+   "title": "‘No other option’: inside the refugee camp for trans Americans fleeing Trump",
+   "publisher": "The Guardian",
+   "test": "ok"
+  },
+  {
+   "n": 77,
+   "url": "https://www.erininthemorning.com/p/kansas-sends-letters-to-trans-people",
+   "title": "Kansas Sends Letters To Trans People Demanding The Immediate Surrender Of Drivers Licenses",
+   "publisher": "Erin in the Morning",
+   "date": "2026-02-26",
+   "test": "ok"
+  },
+  {
+   "n": 78,
+   "url": "https://www.erininthemorning.com/p/hospitals-nationwide-caved-to-trump",
+   "title": "Hospitals Nationwide Caved to Trump on Trans Youth Care. Children's Minnesota Is One of the First to Bring It Back.",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 79,
+   "url": "https://www.reuters.com/world/us/us-supreme-court-blocks-california-privacy-protections-transgender-students-2026-03-02/",
+   "title": "US Supreme Court blocks California privacy protections for transgender students",
+   "publisher": "Reuters",
+   "date": "March 2, 2026",
+   "test": "blocked"
+  },
+  {
+   "n": 80,
+   "url": "https://www.erininthemorning.com/p/texas-ag-paxton-declares-therapists",
+   "title": "Texas AG Paxton Declares Therapists Affirming Trans Youth To Be Illegal And Child Abuse",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 81,
+   "url": "https://www.advocate.com/politics/national/court-bans-adult-genderaffirming-care",
+   "title": "U.S. court allows state bans on gender-affirming care for adults in unprecedented ruling",
+   "publisher": "The Advocate (magazine)",
+   "date": "March 11, 2026",
+   "archive": "https://web.archive.org/web/20260312174222/https://www.advocate.com/politics/national/court-bans-adult-genderaffirming-care",
+   "test": "ok"
+  },
+  {
+   "n": 82,
+   "url": "https://www.erininthemorning.com/p/idaho-passes-most-extreme-bathroom",
+   "title": "Idaho Passes Most Extreme Bathroom Ban In Nation, Creating Path To Life In Prison",
+   "publisher": "Erin in the Morning",
+   "date": "2026-03-27",
+   "test": "ok"
+  },
+  {
+   "n": 83,
+   "url": "https://apnews.com/article/idaho-legislature-transgender-bathroom-ban-jail-ee10cda1df43979e0cf92cb73352187e",
+   "title": "Idaho transgender bathroom bill is the strictest in the nation and likely veto-proof",
+   "publisher": "AP",
+   "date": "March 27, 2026",
+   "test": "blocked"
+  },
+  {
+   "n": 84,
+   "url": "https://thehill.com/homenews/state-watch/5805263-idaho-transgender-bathroom-law/amp/",
+   "title": "Idaho expands transgender bathroom ban to private businesses",
+   "publisher": "The Hill (newspaper)",
+   "date": "March 27, 2026",
+   "test": "ok"
+  },
+  {
+   "n": 85,
+   "url": "https://www.erininthemorning.com/p/supreme-court-rules-against-conversion",
+   "title": "Supreme Court Rules Against Conversion Therapy Bans On Transgender Day Of Visibility",
+   "publisher": "Erin in the Morning",
+   "date": "2026-03-31",
+   "test": "ok"
+  },
+  {
+   "n": 86,
+   "url": "https://www.erininthemorning.com/p/colorado-gov-polis-signs-new-conversion",
+   "title": "Colorado Gov. Polis Signs New Conversion Therapy Ban, Defying Supreme Court",
+   "publisher": "Erin in the Morning",
+   "date": "2026-06-03",
+   "test": "ok"
+  },
+  {
+   "n": 87,
+   "url": "https://www.erininthemorning.com/p/demonstrators-arrested-after-sit",
+   "title": "Demonstrators Arrested After Sit-In In Idaho Protesting Extreme Felony Trans Bathroom Ban",
+   "publisher": "Erin in the Morning",
+   "date": "2026-04-03",
+   "test": "ok"
+  },
+  {
+   "n": 88,
+   "url": "https://www.erininthemorning.com/p/texas-tech-issues-ban-on-students",
+   "title": "Texas Tech Issues Ban On Students Writing On LGBTQ+ Topics",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 89,
+   "url": "https://www.equaldex.com/region/united-states",
+   "title": "Equaldex: United States",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 90,
+   "url": "https://www.erininthemorning.com/p/tennessees-latest-pride-ban-would",
+   "title": "Tennessee's Latest Pride Ban Would Outlaw Even The Equal Sign On Government Property",
+   "publisher": "Erin in the Morning",
+   "date": "2026-12-09",
+   "test": "ok"
+  },
+  {
+   "n": 91,
+   "url": "https://www.erininthemorning.com/p/nyu-langone-first-known-hospital",
+   "title": "NYU Langone First Known Hospital to Face Federal Criminal Subpoena Over Trans Youth Care",
+   "publisher": "Erin in the Morning",
+   "date": "2026-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 92,
+   "url": "https://www.texastribune.org/2026/05/15/texas-children-transgender-transition-settlement-attorney-general/",
+   "title": "Texas Children’s Hospital must create country’s first “detransition clinic” under legal settlement with state",
+   "publisher": "The Texas Tribute",
+   "date": "May 15, 2026",
+   "test": "ok"
+  },
+  {
+   "n": 93,
+   "url": "https://www.erininthemorning.com/p/hawaii-governor-signs-powerful-trans",
+   "title": "Hawai'i Governor Signs Powerful Trans Shield Law Bill Just In Time For Pride",
+   "publisher": "Erin in the Morning",
+   "date": "June 4, 2026",
+   "test": "ok"
+  },
+  {
+   "n": 94,
+   "url": "https://news.bloomberglaw.com/us-law-week/supreme-court-lets-states-ban-trans-athletes-from-female-teams",
+   "title": "Supreme Court Lets States Ban Trans Athletes in Female Teams (2)",
+   "publisher": "news.bloomberglaw.com",
+   "test": "ok"
+  },
+  {
+   "n": 95,
+   "url": "https://www.nclrights.org/about-us/press-release/national-center-for-lgbtq-rights-responds-to-the-supreme-courts-decision-on-transgender-student-athletes/",
+   "title": "National Center for LGBTQ Rights Responds to the Supreme Court’s Decision on Transgender Student Athletes",
+   "publisher": "nclrights.org",
+   "test": "ok"
+  },
+  {
+   "n": 96,
+   "url": "https://www.erininthemorning.com/p/intersex-teacher-fired-in-florida",
+   "title": "Intersex Teacher Fired in Florida After Parent Falsely Claims He Is Trans, ACLU Says",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 97,
+   "url": "https://www.erininthemorning.com/p/police-called-on-trans-men-using",
+   "title": "Police Called on Trans Men Using Women's Restroom As Required By Kansas Law",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 98,
+   "url": "https://www.groom.com/resources/cms-finalizes-rule-ending-federal-medicaid-and-chip-funding-for-pediatric-gender-102nhsa/",
+   "title": "CMS Finalizes Rule Ending Federal Medicaid and CHIP Funding for Pediatric Gender-Affirming Care",
+   "publisher": "Groom Law Group",
+   "date": "2026-08-13",
+   "test": "ok"
+  },
+  {
+   "n": 99,
+   "url": "https://www.advocate.com/politics/states/ohio-gender-marker-change-ban",
+   "title": "Ohio abruptly blocks transgender people from changing gender markers on IDs",
+   "publisher": "The Advocate (magazine)",
+   "date": "August 19, 2026",
+   "test": "ok"
+  },
+  {
+   "n": 100,
+   "url": "https://www.erininthemorning.com/p/kansas-woman-sues-state-gets-license",
+   "title": "Kansas Woman Sues State, Gets License Back — For Now",
+   "publisher": "Erin in the Morning",
+   "test": "ok"
+  },
+  {
+   "n": 101,
+   "url": "https://www.erininthemorning.com/p/21-states-sue-federal-government",
+   "title": "21 States Sue Federal Government To Block Anti-Trans Under-19 Medicaid Ban",
+   "publisher": "Erin in the Morning",
+   "date": "2026-09-03",
+   "test": "ok"
+  },
+  {
+   "n": 102,
+   "url": "https://www.erininthemorning.com/p/killing-of-woman-may-have-been-justifiable",
+   "title": "Killing of Woman May Have Been Justifiable Because She Was Trans, Tennessee Court Rules",
+   "publisher": "Erin in the Morning",
+   "date": "2026-10-09",
+   "test": "ok"
+  },
+  {
+   "n": 103,
+   "url": "https://www.washingtonblade.com/2026/10/21/supreme-court-blocks-white-house-anti-trans-prison-policy/",
+   "title": "Supreme Court blocks White House anti-trans prison policy",
+   "publisher": "Washington Blade",
+   "date": "2026-10-21",
+   "test": "ok"
+  },
+  {
+   "n": 104,
+   "url": "https://19thnews.org/2026/11/election-results-sports-trans-athletes/",
+   "title": "Ballot measures banning trans student-athletes pass in four states",
+   "publisher": "19thnews.org",
+   "date": "2026-11-04",
+   "test": "ok"
+  },
+  {
+   "n": 105,
+   "url": "https://www.thepinknews.com/2026/11/04/missouri-amendment-3-2026/",
+   "title": "Missouri voters reject ballot measure seeking to add trans youth care restrictions to constitution",
+   "publisher": "PinkNews",
+   "date": "2026-11-04",
+   "test": "ok"
+  },
+  {
+   "n": 106,
+   "url": "https://19thnews.org/2026/11/midterms-anti-transgender-republican-rhetoric/",
+   "title": "Republicans bet everything on anti-trans messaging. It didn’t pay off.",
+   "publisher": "19thnews.org",
+   "date": "2026-11-10",
+   "test": "ok"
+  },
+  {
+   "n": 107,
+   "url": "https://www.metroweekly.com/2026/11/court-rejects-trump-bid-discharge-27-trans-troops/",
+   "title": "Court Rejects Trump Bid to Discharge 27 Trans Troops",
+   "publisher": "metroweekly.com",
+   "date": "2026-11-19",
+   "test": "ok"
+  },
+  {
+   "n": 108,
+   "url": "https://www.washingtonblade.com/2026/12/21/transgender-military-ban-trial-set-to-begin-jan-4-in-d-c-federal-court/",
+   "title": "Transgender military ban trial set to begin Jan. 4 in D.C. federal court",
+   "publisher": "Washington Blade",
+   "date": "2026-12-21",
+   "test": "ok"
+  },
+  {
+   "n": 109,
+   "url": "https://www.erininthemorning.com/p/massachusetts-trans-youth-care-clinic",
+   "title": "Massachusetts Trans Youth Care Clinic Opens, Vowing To Provide Care Despite Trump’s Threats",
+   "publisher": "Erin in the Morning",
+   "date": "2026-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 110,
+   "url": "https://www.michiganpublic.org/arts-life/2026-11-20/transgender-venezuelan-woman-ice-detention-deportation",
+   "title": "She came to Michigan seeking safety. After deportation, she was killed in Venezuela.",
+   "publisher": "michiganpublic.org",
+   "test": "ok"
+  },
+  {
+   "n": 111,
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trans-women-ice-detention-centers",
+   "title": "Trans women allege abuse and isolation while detained in men’s ICE facilities: ‘I am always afraid of being assaulted’",
+   "publisher": "The Guardian",
+   "test": "ok"
+  },
+  {
+   "n": 112,
+   "url": "https://www.metroweekly.com/2026/12/trans-tsa-officer-dulles-pat-down-ruling/",
+   "title": "Trans TSA Officer at Dulles Wins Discrimination Ruling Over Pat-Down Ban",
+   "publisher": "metroweekly.com",
+   "date": "2026-12-09",
+   "test": "ok"
+  },
+  {
+   "n": 113,
+   "url": "https://www.washingtonblade.com/2026/12/15/final-hhs-rule-will-no-longer-protect-gender-dysphoria-under-federal-disability-law/",
+   "title": "Final HHS rule will no longer protect gender dysphoria under federal disability law",
+   "publisher": "Washington Blade",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 114,
+   "url": "https://www.metroweekly.com/2026/12/montana-judge-strikes-down-anti-trans-bathroom-ban/",
+   "title": "Montana Judge Permanently Strikes Down Anti-Trans Bathroom Ban",
+   "publisher": "metroweekly.com",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 115,
+   "url": "https://www.washingtonblade.com/2026/12/18/visa-applicants-to-be-vetted-for-support-of-gender-affirming-care-for-minors/",
+   "title": "Visa applicants to be vetted for support of gender-affirming care for minors",
+   "publisher": "Washington Blade",
+   "date": "2026-12-18",
+   "test": "ok"
+  },
+  {
+   "n": 116,
+   "url": "https://www.metroweekly.com/2026/12/trump-visa-order-trans-rights-supporters/",
+   "title": "Support Trans Rights? Trump’s New Visa Order Could Keep You Out",
+   "publisher": "metroweekly.com",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 117,
+   "url": "https://www.thepinknews.com/2026/12/20/ohio-trans-care-ban-2026/",
+   "title": "Ohio Supreme Court upholds ban on gender-affirming care for trans youth",
+   "publisher": "PinkNews",
+   "date": "2026-12-20",
+   "test": "ok"
+  },
+  {
+   "n": 118,
+   "url": "https://database.ilga.org/united-states-of-america-lgbti",
+   "title": "ILGA World Database: United States of America",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 119,
+   "url": "https://freedomhouse.org/country/united-states/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 120,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/united-states",
+   "title": "World Report 2026: United States",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 121,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_United_States",
+   "title": "LGBTQ rights in the United States",
+   "publisher": "Wikipedia"
+  },
+  {
+   "n": 122,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_the_United_States",
+   "title": "Transgender rights in the United States",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 17,
+   "to": 15,
+   "text": "397 recorded killings since 2016 in a population of about 335 million."
+  },
+  {
+   "text": "This is a national average with wide differences between states. See the state table."
+  }
+ ],
+ "decided": "The United States is “Stay and watch” as a national average, but some states are far more dangerous.",
+ "line": 50,
+ "states": [
+  {
+   "name": "Florida",
+   "risk": "Do not travel",
+   "policy": "Negative",
+   "score": -7.5,
+   "level": 3
+  },
+  {
+   "name": "Idaho",
+   "risk": "Do not travel",
+   "policy": "Negative",
+   "score": -13.5,
+   "level": 3
+  },
+  {
+   "name": "Kansas",
+   "risk": "Do not travel",
+   "policy": "Negative",
+   "score": -6.25,
+   "level": 3
+  },
+  {
+   "name": "Texas",
+   "risk": "Do not travel",
+   "policy": "Negative",
+   "score": -8.5,
+   "level": 3
+  },
+  {
+   "name": "Alabama",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -8.5,
+   "level": 2
+  },
+  {
+   "name": "Arkansas",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -10.25,
+   "level": 2
+  },
+  {
+   "name": "Indiana",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -8.5,
+   "level": 2
+  },
+  {
+   "name": "Iowa",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -10.0,
+   "level": 2
+  },
+  {
+   "name": "Louisiana",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -8.75,
+   "level": 2
+  },
+  {
+   "name": "Mississippi",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -7.5,
+   "level": 2
+  },
+  {
+   "name": "North Dakota",
+   "risk": "Worst laws",
+   "policy": "Low",
+   "score": 1.0,
+   "level": 2
+  },
+  {
+   "name": "Ohio",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -5.0,
+   "level": 2
+  },
+  {
+   "name": "Oklahoma",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -8.75,
+   "level": 2
+  },
+  {
+   "name": "South Carolina",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -9.75,
+   "level": 2
+  },
+  {
+   "name": "South Dakota",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -9.5,
+   "level": 2
+  },
+  {
+   "name": "Tennessee",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -12.75,
+   "level": 2
+  },
+  {
+   "name": "Utah",
+   "risk": "Worst laws",
+   "policy": "Low",
+   "score": 1.25,
+   "level": 2
+  },
+  {
+   "name": "West Virginia",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -3.25,
+   "level": 2
+  },
+  {
+   "name": "Wyoming",
+   "risk": "Worst laws",
+   "policy": "Negative",
+   "score": -9.0,
+   "level": 2
+  },
+  {
+   "name": "Georgia",
+   "risk": "High risk",
+   "policy": "Negative",
+   "score": -2.75,
+   "level": 2
+  },
+  {
+   "name": "Missouri",
+   "risk": "High risk",
+   "policy": "Negative",
+   "score": -4.0,
+   "level": 2
+  },
+  {
+   "name": "Montana",
+   "risk": "High risk",
+   "policy": "Negative",
+   "score": -4.75,
+   "level": 2
+  },
+  {
+   "name": "Nebraska",
+   "risk": "High risk",
+   "policy": "Negative",
+   "score": -3.0,
+   "level": 2
+  },
+  {
+   "name": "New Hampshire",
+   "risk": "High risk",
+   "policy": "Medium",
+   "score": 15.75,
+   "level": 2
+  },
+  {
+   "name": "Alaska",
+   "risk": "Moderate risk",
+   "policy": "Low",
+   "score": 4.0,
+   "level": 1
+  },
+  {
+   "name": "Kentucky",
+   "risk": "Moderate risk",
+   "policy": "Negative",
+   "score": -0.25,
+   "level": 1
+  },
+  {
+   "name": "North Carolina",
+   "risk": "Moderate risk",
+   "policy": "Negative",
+   "score": -0.5,
+   "level": 1
+  },
+  {
+   "name": "Arizona",
+   "risk": "Low risk",
+   "policy": "Low",
+   "score": 1.5,
+   "level": 1
+  },
+  {
+   "name": "Delaware",
+   "risk": "Low risk",
+   "policy": "Medium",
+   "score": 16.5,
+   "level": 1
+  },
+  {
+   "name": "Washington, D.C.",
+   "risk": "Low risk",
+   "policy": "High",
+   "score": 21.75,
+   "level": 1
+  },
+  {
+   "name": "Maine",
+   "risk": "Low risk",
+   "policy": "High",
+   "score": 23.0,
+   "level": 1
+  },
+  {
+   "name": "Michigan",
+   "risk": "Low risk",
+   "policy": "Medium",
+   "score": 15.25,
+   "level": 1
+  },
+  {
+   "name": "Nevada",
+   "risk": "Low risk",
+   "policy": "High",
+   "score": 19.75,
+   "level": 1
+  },
+  {
+   "name": "Pennsylvania",
+   "risk": "Low risk",
+   "policy": "Fair",
+   "score": 9.75,
+   "level": 1
+  },
+  {
+   "name": "Virginia",
+   "risk": "Low risk",
+   "policy": "Fair",
+   "score": 11.75,
+   "level": 1
+  },
+  {
+   "name": "Wisconsin",
+   "risk": "Low risk",
+   "policy": "Low",
+   "score": 4.75,
+   "level": 1
+  },
+  {
+   "name": "California",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 23.25,
+   "level": 1
+  },
+  {
+   "name": "Colorado",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 21.75,
+   "level": 1
+  },
+  {
+   "name": "Connecticut",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 21.25,
+   "level": 1
+  },
+  {
+   "name": "Hawaii",
+   "risk": "Most protective",
+   "policy": "Medium",
+   "score": 17.25,
+   "level": 1
+  },
+  {
+   "name": "Illinois",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 22.5,
+   "level": 1
+  },
+  {
+   "name": "Maryland",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 22.0,
+   "level": 1
+  },
+  {
+   "name": "Massachusetts",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 20.75,
+   "level": 1
+  },
+  {
+   "name": "Minnesota",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 20.25,
+   "level": 1
+  },
+  {
+   "name": "New Jersey",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 22.5,
+   "level": 1
+  },
+  {
+   "name": "New Mexico",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 19.5,
+   "level": 1
+  },
+  {
+   "name": "New York",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 23.5,
+   "level": 1
+  },
+  {
+   "name": "Oregon",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 21.0,
+   "level": 1
+  },
+  {
+   "name": "Rhode Island",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 19.25,
+   "level": 1
+  },
+  {
+   "name": "Vermont",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 20.0,
+   "level": 1
+  },
+  {
+   "name": "Washington",
+   "risk": "Most protective",
+   "policy": "High",
+   "score": 20.5,
+   "level": 1
+  }
+ ]
+}

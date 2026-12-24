@@ -1,0 +1,354 @@
+{
+ "entries": 15,
+ "years": "2013 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "",
+ "law": "Courts have carried trans rights forward: marriage in 2013, ID cards without full surgery in 2023 and public toilets in 2025. The new ID policy still asks for some surgery, ongoing hormones and random blood tests, and activist Henry Tse is challenging it. There is no gender recognition law and no discrimination cover.",
+ "life": "Physical safety is high and public opinion is fairly positive. Space for events and funding is shrinking, and venues cancel bookings.",
+ "events": [
+  {
+   "id": "HKG-001",
+   "date": "13 May 2013",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "W v. Registrar of Marriages: the Court of Final Appeal lets a trans woman marry her boyfriend.",
+   "who": "Court",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "HKG-002",
+   "date": "23 Jun 2017",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "An inter-departmental group opens a public consultation on a gender recognition law. No bill follows.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "HKG-003",
+   "date": "Mar 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A clothing chain apologises to a trans woman who was not allowed to use the changing room.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "HKG-004",
+   "date": "6 Feb 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Henry Tse wins at the Court of Final Appeal, which rejects compulsory full surgery for ID changes.",
+   "who": "Court",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "HKG-005",
+   "date": "11 Mar 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government stops all gender changes on ID cards after it loses in the top court.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "HKG-006",
+   "date": "3 Apr 2024",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The government's new policy still requires chest or genital surgery and hormone monitoring.",
+   "who": "Government or parliament",
+   "sources": [
+    7,
+    5
+   ]
+  },
+  {
+   "id": "HKG-007",
+   "date": "29 Apr 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Activist Henry Tse receives a corrected ID card after seven years of court cases.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "HKG-008",
+   "date": "2 Dec 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman says she was refused entry and held in a men's area at the border.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "HKG-009",
+   "date": "30 Apr 2025",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Henry Tse files a new legal challenge against the ID card policy.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "HKG-010",
+   "date": "15 May 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Almost a third of LGBTQ respondents in a survey report moderate to severe depression.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "HKG-011",
+   "date": "23 Jul 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court rules that trans people can use public toilets that match their gender.",
+   "who": "Court",
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "HKG-012",
+   "date": "10 Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Legislative Council votes down a limited bill on same-sex partnerships.",
+   "who": "Government or parliament",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "HKG-013",
+   "date": "6 May 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A trans former pupil sues her secondary school over hair rules.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "HKG-014",
+   "date": "15 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Pride event loses its venue to a \"booking overlap\", the second cancellation in a row for its organisers.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "HKG-015",
+   "date": "15 Dec 2026",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The government proposes to repeal unequal colonial-era offences on gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2012. Self-declaration: no. Surgery: not required. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Unknown",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Unknown",
+  "Conversion practices": "Ambiguous",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "Not covered",
+  "Freedom in the World 2026": "Not scored in the dataset used",
+  "Global Acceptance Index 2017–2020": "6.38 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.bbc.co.uk/news/world-asia-china-22506472",
+   "title": "Hong Kong court supports transsexual right to wed",
+   "publisher": "BBC",
+   "date": "13 May 2013",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.info.gov.hk/gia/general/201706/23/P2017062300575.htm",
+   "title": "info.gov.hk page",
+   "publisher": "info.gov.hk",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://coconuts.co/hongkong/news/clothing-chain-6ixty8ight-apologizes-to-transgender-shopper-after-refusing-to-let-her-use-changing-room/",
+   "title": "Clothing chain 6IXTY8IGHT apologizes to transgender shopper after refusing to let her use changing room",
+   "publisher": "Coconuts",
+   "date": "2021-03-16",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2023/02/17/hong-kong-trans-henry-tse/",
+   "title": "Trans man who won historic Hong Kong legal case still can’t ‘live a normal life’",
+   "publisher": "PinkNews",
+   "date": "2023-02-17",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Hong_Kong",
+   "title": "LGBTQ rights in Hong Kong",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://hongkongfp.com/2023/03/11/hong-kong-suspends-applications-to-change-gender-marker-on-id-cards-following-top-court-defeat/",
+   "title": "Hong Kong suspends applications to change gender marker on ID cards following top court defeat",
+   "publisher": "Hong Kong Free Press",
+   "date": "2023-03-11",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2024/04/04/hong-kong-trans-gender-marker-violates-bodily-integrity-lgbtq/",
+   "title": "Hong Kong’s surgery for ID change policy slammed by trans activists",
+   "publisher": "PinkNews",
+   "date": "2024-04-04",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://hongkongfp.com/2024/04/29/hong-kong-trans-activist-gets-new-id-card-after-incredibly-difficult-7-year-legal-battle/",
+   "title": "Hong Kong trans activist gets new ID card after ‘incredibly difficult’ 7-year legal battle",
+   "publisher": "Hong Kong Free Press",
+   "date": "2024-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2024/12/02/hong-kong-transgender-rights/",
+   "title": "‘Traumatising’: Trans woman says she was denied entry to Hong Kong and held in male detention area",
+   "publisher": "PinkNews",
+   "date": "2024-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://hongkongfp.com/2025/04/30/hong-kong-trans-activist-launches-new-legal-challenge-over-id-card-gender-policy/",
+   "title": "Hong Kong trans activist launches new legal challenge over ID card gender policy",
+   "publisher": "Hong Kong Free Press",
+   "date": "2025-04-30",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://hongkongfp.com/2025/05/15/almost-one-third-of-lgbtq-identifying-people-report-symptoms-of-moderate-to-severe-depression-survey-finds/",
+   "title": "Almost one-third of LGBTQ-identifying people report symptoms of moderate to severe depression, survey finds",
+   "publisher": "Hong Kong Free Press",
+   "date": "2025-05-15",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://hongkongfp.com/2025/07/23/transgender-people-have-right-to-use-public-toilets-in-line-with-their-affirmed-genders-hong-kong-court-rules/",
+   "title": "Transgender people have right to use public toilets in line with their affirmed genders, Hong Kong court rules",
+   "publisher": "Hong Kong Free Press",
+   "date": "2025-07-23",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2025/07/23/trans-women-have-right-to-use-womens-bathrooms-rules-hong-kong-judge/",
+   "title": "Trans women have right to use women’s bathrooms, rules Hong Kong judge",
+   "publisher": "PinkNews",
+   "date": "2025-07-23",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://hongkongfp.com/2025/09/11/lgbtq-activists-disappointed-as-same-sex-partners-bill-vetoed-beijing-says-outcome-shows-legco-not-rubber-stamp/",
+   "title": "LGBTQ activists ‘disappointed’ as same-sex partners bill vetoed; Beijing says outcome shows LegCo not ‘rubber stamp’",
+   "publisher": "Hong Kong Free Press",
+   "date": "2025-09-11",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://hongkongfp.com/2026/05/06/trans-woman-sues-former-secondary-school-over-discriminatory-hair-policies/",
+   "title": "Trans alum sues former secondary school over ‘discriminatory’ hair policies",
+   "publisher": "Hong Kong Free Press",
+   "date": "2026-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://hongkongfp.com/2026/10/15/hong-kong-pride-event-axed-due-to-booking-overlap-marking-groups-2nd-consecutive-venue-cancellation/",
+   "title": "Hong Kong Pride event axed due to ‘booking overlap,’ marking group’s 2nd consecutive venue cancellation",
+   "publisher": "Hong Kong Free Press",
+   "date": "2026-10-15",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.losangelesblade.com/2026/12/14/hong-kong-proposes-scrapping-anti-gay-colonial-laws/",
+   "title": "Hong Kong proposes scrapping anti-gay colonial laws",
+   "publisher": "Los Angeles Blade",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/hong-kong-china-lgbti",
+   "title": "ILGA World Database: Hong Kong (China)",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://www.equaldex.com/region/hong-kong",
+   "title": "Equaldex: Hong Kong",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/china",
+   "title": "World Report 2026: Hong Kong",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "E",
+     5
+    ]
+   ],
+   "text": "Freedom House rates Hong Kong separately, and civic space has closed since 2020."
+  }
+ ]
+}

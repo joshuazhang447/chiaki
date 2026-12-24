@@ -1,0 +1,1391 @@
+{
+ "entries": 60,
+ "years": "1871 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), group or mob (3), one or two people (3), family (2), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "India went from one of Asia's best court records to a sharp reversal. An amendment in force since 31 March 2026 removes self-identification, limits who counts as transgender and requires a medical board. It also creates very heavy penalties for \"alluring\" someone into a trans identity, which frightens families, doctors and organisers. The Supreme Court is hearing challenges and in December 2026 protected doctors who give consensual care.",
+ "life": "Hijra and kinnar communities have a recognised religious and social role, and trans people hold public office. At the same time most face family rejection, police harassment and a labour market that leaves begging and sex work. Conditions differ greatly between states: Kerala, Tamil Nadu and Karnataka have stronger welfare policies.",
+ "events": [
+  {
+   "id": "IND-001",
+   "date": "1871",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "British rule labels hijras a \"criminal tribe\".",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "IND-002",
+   "date": "1994",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Hijras can vote as a third sex.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "IND-003",
+   "date": "15 Apr 2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "NALSA v. Union of India: the Supreme Court recognises a third gender and the right to self-identify.",
+   "who": "Court",
+   "sources": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "IND-004",
+   "date": "27 Nov 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Bengaluru detain 167 trans women in one sweep and later release them.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "IND-005",
+   "date": "20 Jan 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Hyderabad detain a young hijra for questioning about the murder of another hijra.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "IND-006",
+   "date": "4 Jul 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fifteen trans people say that police beat them near the bus station in Kochi and took them into custody. Some of them work for the new metro.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "IND-007",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Prithika Yashini becomes the first trans officer of a state police force, in Tamil Nadu.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "IND-008",
+   "date": "7 May 2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A 22-year-old trans man in Kerala dies by suicide after doctors demand his parents' consent for surgery and his family refuses.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "IND-009",
+   "date": "26 May 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob in Hyderabad attacks four trans women because of false rumours about child kidnappers. One of the women is killed.",
+   "who": "Group or mob",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "IND-010",
+   "date": "6 Sep 2018",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The Supreme Court ends the ban on gay sex.",
+   "who": "Court",
+   "sources": [
+    1,
+    9
+   ]
+  },
+  {
+   "id": "IND-011",
+   "date": "Sep 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men attack trans woman Yasmeen at home in Hyderabad and rob her because she does not pay \"protection\" money. Police arrest a suspect seven months later.",
+   "who": "One or two people",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "IND-012",
+   "date": "5 Dec 2019",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The Transgender Persons Act bans discrimination but adds a certificate system that activists reject.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1,
+    11
+   ]
+  },
+  {
+   "id": "IND-013",
+   "date": "2020 to 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police register only 20 cases under the Transgender Persons Act in four years, and none of them in northern or central India.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "IND-014",
+   "date": "8 Jun 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Kerala High Court orders the state to give trans people medicine, identity cards and food cards during the pandemic.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "IND-015",
+   "date": "21 Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women Anushka and Bhavani and their partner are found murdered in wells in Tirunelveli, Tamil Nadu. They had hoped to adopt a child.",
+   "who": "Not stated",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "IND-016",
+   "date": "20 Jul 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans woman Anannyah Kumari Alex, 28, dies in Kerala days after she speaks about failed surgery. A fact-finding team later blames gross medical negligence.",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "IND-017",
+   "date": "30 Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man in Salem district, Tamil Nadu, kills his teenage trans sister Dakshayani. He tells police that her identity brought shame on the family.",
+   "who": "Family",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "IND-018",
+   "date": "Dec 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Akshita, a 19-year-old trans woman in Salem, is murdered by men hired by her own mother. Police arrest the mother and five men.",
+   "who": "Family",
+   "sources": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "IND-019",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Madras High Court bans attempts to \"cure\" LGBTQ people. Tamil Nadu becomes the first state with such a ban.",
+   "who": "Court",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "IND-020",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A national welfare scheme with shelters and health cover starts.",
+   "who": "Government or parliament",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "IND-021",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men in Thoothukudi district, Tamil Nadu, attack trans women and cut off their hair. Police arrest them.",
+   "who": "One or two people",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "IND-022",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A private school in Uttar Pradesh forces teacher Jane Kaushik to resign after students and staff learn that she is trans.",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "IND-023",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court rules for Shanavi Ponnusamy, whom Air India refused to hire.",
+   "who": "Court",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "IND-024",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Official statistics count nine trans people among the murder victims of the year.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IND-025",
+   "date": "13 Feb 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Odisha lets a dependent trans child of a state employee claim the family pension.",
+   "who": "Government or parliament",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "IND-026",
+   "date": "27 Apr 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Bombay High Court tells Maharashtra to make sure that schools and colleges update trans people's names and gender in their records.",
+   "who": "Court",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "IND-027",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Visakhapatnam open a case against four men who molested a trans woman.",
+   "who": "Group or mob",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IND-028",
+   "date": "7 Jul 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Telangana High Court strikes down a 1919 law that let police arrest trans people for their clothes or dancing.",
+   "who": "Court",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IND-029",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Hyderabad arrest 19 people and accuse them of being \"fake\" trans women.",
+   "who": "Police or state forces",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IND-030",
+   "date": "Aug 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Madras High Court tells Tamil Nadu to take first steps to give trans people seats in local councils.",
+   "who": "Court",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IND-031",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The human rights commission says that trans people still face discrimination in jobs and healthcare despite the 2019 law.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "IND-032",
+   "date": "Feb 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob in Chennai takes a trans software engineer for a child kidnapper, strips her and beats her. Police arrest two men.",
+   "who": "Group or mob",
+   "sources": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "IND-033",
+   "date": "17 May 2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Several colleges in Tamil Nadu refuse to admit a trans woman or tell her to dress as a man. One college accepts her.",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "IND-034",
+   "date": "Jun 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Calcutta High Court orders West Bengal to reserve 1% of public jobs for trans people.",
+   "who": "Court",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "IND-035",
+   "date": "23 Dec 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Migrant trans women in Kerala say that police beat them. State support schemes do not cover them.",
+   "who": "Police or state forces",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "IND-036",
+   "date": "24 May 2025",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The Supreme Court asks the government to reconsider the blood donation ban for trans people.",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "IND-037",
+   "date": "Jun 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Andhra Pradesh High Court rules that trans women are women in law.",
+   "who": "Court",
+   "sources": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "IND-038",
+   "date": "15 Jul 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "India's first trans health clinic reopens after losing US funding.",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "IND-039",
+   "date": "15 Sep 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Tamil Nadu's medical council warns doctors that \"conversion\" treatment of trans people brings severe penalties.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "IND-040",
+   "date": "15 Oct 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "About 24 trans people in Indore harm themselves in a joint protest. They demand the arrest of two men accused of raping and blackmailing a trans person.",
+   "who": "One or two people",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "IND-041",
+   "date": "20 Oct 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Jane Kaushik v. Union of India: the Supreme Court sets up a committee to draft an equality policy.",
+   "who": "Court",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "IND-042",
+   "date": "14 Nov 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Andhra Pradesh High Court orders the state to create a job quota for trans people within six months.",
+   "who": "Court",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "IND-043",
+   "date": "22 Dec 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Reporting shows that very few trans people benefit from the national housing programme.",
+   "sources": [
+    38
+   ]
+  },
+  {
+   "id": "IND-044",
+   "date": "27 Feb 2026",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Activists push for a better count of trans people in the 2026 census.",
+   "sources": [
+    39
+   ]
+  },
+  {
+   "id": "IND-045",
+   "date": "24 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The lower house passes the amendment that ends self-identification. Trans people protest across the country.",
+   "who": "Government or parliament",
+   "sources": [
+    40,
+    41
+   ]
+  },
+  {
+   "id": "IND-046",
+   "date": "25 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A committee set up by the Supreme Court asks the government to withdraw the amendment, because it breaks the 2014 NALSA ruling. Parliament passes it anyway.",
+   "sources": [
+    42
+   ]
+  },
+  {
+   "id": "IND-047",
+   "date": "31 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The amended Transgender Persons Act takes effect with a medical board and new crimes that can bring life in prison.",
+   "who": "Government or parliament",
+   "sources": [
+    43,
+    11
+   ]
+  },
+  {
+   "id": "IND-048",
+   "date": "4 May 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Supreme Court asks the government to answer challenges to the amended law but does not suspend it.",
+   "who": "Court",
+   "sources": [
+    44
+   ]
+  },
+  {
+   "id": "IND-049",
+   "date": "7 May 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Karnataka High Court lets two trans people continue their hormone treatment while it hears their case.",
+   "who": "Court",
+   "sources": [
+    45
+   ]
+  },
+  {
+   "id": "IND-050",
+   "date": "15 Jun 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Supreme Court stops four high courts from hearing challenges to the amended law and takes over the question.",
+   "who": "Court",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "IND-051",
+   "date": "29 Jun 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Reporting shows that some hospitals in Karnataka have stopped transition care since the law changed. In Tamil Nadu it has slowed down.",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "id": "IND-052",
+   "date": "3 Aug 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Supreme Court judges say that the amended law cannot cancel rights already granted. A lawyer tells them that the national portal for trans ID cards no longer works.",
+   "who": "Court",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "IND-053",
+   "date": "17 Aug 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government tells the Supreme Court that trans ID cards issued before the amendment stay valid.",
+   "who": "Government or parliament",
+   "sources": [
+    49
+   ]
+  },
+  {
+   "id": "IND-054",
+   "date": "24 Aug 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A planned law on foreign funding could cut support to LGBTQ groups.",
+   "who": "Government or officials",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "IND-055",
+   "date": "5 Oct 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Doctors \"quietly withdraw\" from treating trans patients because they fear the new crimes in the law.",
+   "sources": [
+    51
+   ]
+  },
+  {
+   "id": "IND-056",
+   "date": "21 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "A trans nurse in Tamil Nadu gets her prison job back through the courts. She had been sent home after her surgery and is still owed two years of pay.",
+   "sources": [
+    52
+   ]
+  },
+  {
+   "id": "IND-057",
+   "date": "30 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A revision of the voter lists removes many trans voters. In West Bengal, 250 of 1,811 \"other gender\" voters lose their place.",
+   "sources": [
+    53
+   ]
+  },
+  {
+   "id": "IND-058",
+   "date": "15 Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court protects doctors who provide consensual gender-affirming care from coercive action.",
+   "who": "Court",
+   "sources": [
+    54,
+    55
+   ]
+  },
+  {
+   "id": "IND-059",
+   "date": "15 Dec 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Four trans candidates who passed the police exam block a road in Chennai to demand their jobs. Police detain them for several hours.",
+   "sources": [
+    56
+   ]
+  },
+  {
+   "id": "IND-060",
+   "date": "Dec 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Kerala High Court rules that a man can be prosecuted for raping a trans woman.",
+   "who": "Court",
+   "sources": [
+    57
+   ]
+  }
+ ],
+ "killings": {
+  "total": 134,
+  "since": "January 2025",
+  "byYear": [
+   [
+    2002,
+    1
+   ],
+   [
+    2004,
+    1
+   ],
+   [
+    2005,
+    2
+   ],
+   [
+    2006,
+    1
+   ],
+   [
+    2009,
+    4
+   ],
+   [
+    2010,
+    2
+   ],
+   [
+    2011,
+    3
+   ],
+   [
+    2012,
+    7
+   ],
+   [
+    2013,
+    5
+   ],
+   [
+    2014,
+    4
+   ],
+   [
+    2015,
+    3
+   ],
+   [
+    2016,
+    7
+   ],
+   [
+    2017,
+    3
+   ],
+   [
+    2018,
+    6
+   ],
+   [
+    2019,
+    8
+   ],
+   [
+    2020,
+    12
+   ],
+   [
+    2021,
+    13
+   ],
+   [
+    2022,
+    7
+   ],
+   [
+    2023,
+    18
+   ],
+   [
+    2024,
+    12
+   ],
+   [
+    2025,
+    7
+   ],
+   [
+    2026,
+    8
+   ]
+  ],
+  "other": 51,
+  "records": [
+   {
+    "date": "10 Jan 2025",
+    "place": "Nirmal, Telanga",
+    "how": "beaten and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/10/adige-shashank_nirmal-telanga-india_3962ce8c"
+   },
+   {
+    "date": "15 Feb 2025",
+    "place": "Hyderabad, Telegana",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/15/name-unknown_hyderabad-telegana-india_200e9372"
+   },
+   {
+    "date": "19 Mar 2025",
+    "place": "Anakapalli, Andhra Pradesh",
+    "how": "raped, murdered and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/19/indira-deepa_anakapalli-andhra-pradesh-india_4d88c614"
+   },
+   {
+    "date": "20 Apr 2025",
+    "place": "Bengaluru, Karnataka",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/04/20/tanushree_bengaluru-karnataka-india_6d59d97b"
+   },
+   {
+    "date": "4 Aug 2025",
+    "place": "Delhi",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/04/annu_delhi-india_058101f1"
+   },
+   {
+    "date": "10 Aug 2025",
+    "place": "Kanpur, Uttar Pradesh",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/10/kajal_kanpur-uttar-pradesh-india_0340e725"
+   },
+   {
+    "date": "10 Sep 2025",
+    "place": "Neemrana, Rajasthan",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/10/madhu-sharma_neemrana-rajasthan-india_e3ab71b0"
+   },
+   {
+    "date": "3 Jan 2026",
+    "place": "Chennai, Tamil Nadu",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/03/shilpa_chennai-tamil-nadu-india_d637a34a"
+   },
+   {
+    "date": "1 Feb 2026",
+    "place": "Bhubaneswar, Odisha",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/01/anjali_bhubaneswar-odisha-india_afbc2d23"
+   },
+   {
+    "date": "18 Feb 2026",
+    "place": "Ballari, Karnataka",
+    "how": "suspected homicide",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/18/suhasini_ballari-karnataka-india_1def8799"
+   },
+   {
+    "date": "16 Apr 2026",
+    "place": "Bathinda, Punjab",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/16/sarabjit-kaur_bathinda-punjab-india_65014029"
+   },
+   {
+    "date": "26 Apr 2026",
+    "place": "Challavaripalle, Andhra Pradesh",
+    "how": "kidnapped and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/26/mallika_challavaripalle-andhra-pradesh-india_a0df3638"
+   },
+   {
+    "date": "24 May 2026",
+    "place": "Greater Noida, Uttar Pradesh",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/24/chandini_greater-noida-uttar-pradesh-india_1d68ce0e"
+   },
+   {
+    "date": "19 Aug 2026",
+    "place": "Rangia, Assam",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/19/asma_rangia-assam-india_f7cf4623"
+   },
+   {
+    "date": "22 Aug 2026",
+    "place": "Bengaluru, Karnataka",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/22/devi_bengaluru-karnataka-india_cbd7dbe2"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2019. Self-declaration: no. Surgery: required. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Gender identity only",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Varies by Region",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Legal",
+  "Equality Index": "52/100 overall, 50 legal, 53 public opinion",
+  "Freedom in the World 2026": "62/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "5.28 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Attitude toward transgender people",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     20
+    ],
+    [
+     "agree",
+     71
+    ]
+   ]
+  },
+  {
+   "asked": "Attitude toward gender reassignment surgery",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     20
+    ],
+    [
+     "agree",
+     69
+    ]
+   ]
+  },
+  {
+   "asked": "Allowing transgender people to adopt",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     20
+    ],
+    [
+     "agree",
+     74
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/india",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_India",
+   "title": "LGBTQ rights in India",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/india-lgbti",
+   "title": "ILGA World Database: India",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2014/11/27/167-transgender-women-detained-in-india/",
+   "title": "167 transgender women detained, then released in India",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-11-27",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2015/02/05/india-enforce-ruling-protecting-transgender-people",
+   "title": "India: Enforce Ruling Protecting Transgender People",
+   "publisher": "Human Rights Watch",
+   "date": "2015-02-05",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thenewsminute.com/kerala/we-were-pushed-beaten-15-transgender-persons-accuse-police-brutality-kochi-64763",
+   "title": "'We were pushed, beaten': 15 transgender persons accuse police of brutality in Kochi",
+   "publisher": "The News Minute",
+   "date": "2017-07-06",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/india/",
+   "title": "2017 Country Report on Human Rights Practices: India",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thenewsminute.com/kerala/how-transphobia-and-ignorance-doctors-drove-kerala-trans-man-suicide-81116",
+   "title": "How transphobia and ignorance of doctors drove a Kerala trans man to suicide",
+   "publisher": "The News Minute",
+   "date": "2018-05-11",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thenewsminute.com/telangana/transgender-woman-killed-hyderabad-mob-another-victim-fake-whatsapp-forwards-81995",
+   "title": "Transgender woman killed by Hyderabad mob, another victim of fake WhatsApp forwards",
+   "publisher": "The News Minute",
+   "date": "2018-05-27",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/news/2018/09/06/india-supreme-court-strikes-down-sodomy-law",
+   "title": "India supreme court strikes down sodomy law",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thenewsminute.com/telangana/after-multiple-attacks-trans-women-history-sheeter-arrested-hyderabad-99512",
+   "title": "After multiple attacks on trans women, history sheeter arrested in Hyderabad",
+   "publisher": "The News Minute",
+   "date": "2019-04-05",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.equaldex.com/region/india",
+   "title": "Equaldex: India",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.queerbeat.org/stories/indias-crime-data-would-have-you-believe-that-trans-people-barely-face-any-violence-heres-why-that-doesnt-add-up/",
+   "title": "India’s crime data would have you believe that trans people barely face any violence—here’s why that doesn’t add up",
+   "publisher": "Queerbeat",
+   "date": "2026-01-30",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/india/",
+   "title": "2020 Country Report on Human Rights Practices: India",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2020/08/24/trans-women-strangled-murder-india-tamil-nadu-palayankottai-anushka-bhavani/",
+   "title": "Two trans women and their partner murdered and thrown down a well by a man they paid to help them adopt a child",
+   "publisher": "PinkNews",
+   "date": "2020-08-24",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thenewsminute.com/kerala/kerala-trans-woman-suicide-fact-finding-team-alleges-gross-medical-negligence-163539",
+   "title": "Kerala trans woman suicide: Fact-finding team alleges gross medical negligence",
+   "publisher": "The News Minute",
+   "date": "2022-05-03",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://theleaflet.in/women-and-children/a-transgender-womans-death-and-the-need-for-urgent-revamp-of-sex-reassignment-surgery",
+   "title": "A transgender woman’s death, and the need for urgent revamp of sex reassignment surgery",
+   "publisher": "The Leaflet",
+   "date": "2021-07-30",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.thenewsminute.com/tamil-nadu/trans-girl-murdered-tn-why-india-s-preference-birth-families-dangerous-154974",
+   "title": "Trans girl murdered in TN: Why India’s preference for birth families is dangerous",
+   "publisher": "The News Minute",
+   "date": "2021-09-07",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.thenewsminute.com/tamil-nadu/tn-woman-murders-transgender-daughter-using-hired-goons-arrested-159047",
+   "title": "TN woman murders transgender daughter using hired goons, arrested",
+   "publisher": "The News Minute",
+   "date": "2021-12-22",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.indiatoday.in/india/story/woman-arrested-for-killing-her-son-for-becoming-transperson-in-salem-1890415-2021-12-21",
+   "title": "Woman arrested for killing her son for 'becoming' transperson in Salem",
+   "publisher": "India Today",
+   "date": "2021-12-21",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458950",
+   "title": "Response to information request IND201139.E: India: Situation and treatment of family members of individuals with diverse sexual orientation, gender identity and expressi",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2024-05-22",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://76crimes.com/2022/02/23/india-rolls-out-program-to-mainstream-transgender-people/",
+   "title": "India rolls out program to mainstream transgender people",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-02-23",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://indianexpress.com/article/cities/chennai/tamil-nadu-two-men-arrested-for-attacking-transgender-women-8205931/",
+   "title": "Tamil Nadu: Two men arrested for attacking transgender women, chopping off hair",
+   "publisher": "The Indian Express",
+   "date": "2022-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.thehindu.com/news/national/other-states/transwoman-teacher-forced-to-resign-by-up-private-school/article66231542.ece",
+   "title": "Transwoman teacher ‘forced to resign’ by U.P. private school",
+   "publisher": "The Hindu",
+   "date": "2022-12-07",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://globalvoices.org/2025/11/02/how-indias-higher-judiciary-is-steadily-advancing-transgender-rights-amid-global-anti-trans-backlash/",
+   "title": "How India's higher judiciary is steadily advancing transgender rights amid global anti-trans backlash",
+   "publisher": "Global Voices",
+   "date": "2025-11-02",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.gov.uk/government/publications/india-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-and-expression-india-december-2025-accessible",
+   "title": "Country note on gender identity: India, paragraph 10.4.4",
+   "publisher": "UK Home Office",
+   "date": "December 2025",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/india/",
+   "title": "2023 Country Report on Human Rights Practices: India",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.newindianexpress.com/cities/chennai/2024/Feb/21/chennai-two-held-for-stripping-attacking-transwoman",
+   "title": "Chennai: Two held for stripping, attacking trans woman",
+   "publisher": "The New Indian Express",
+   "date": "2024-02-21",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.thenewsminute.com/tamil-nadu/chennai-mob-assumes-trans-software-engineer-is-child-kidnapper-assaults-her",
+   "title": "Chennai: Mob assumes trans software engineer is child kidnapper, assaults her",
+   "publisher": "The News Minute",
+   "date": "2024-02-21",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2024/May/17/tamil-nadu-colleges-deny-admission-to-trans-woman-want-her-to-dress-up-as-man",
+   "title": "Tamil Nadu: Colleges deny admission to trans woman, want her to dress up as man",
+   "publisher": "The New Indian Express",
+   "date": "2024-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.scconline.com/blog/post/2024/06/17/calcutta-high-court-directs-1percent-transgender-persons-public-employment-legal-news/",
+   "title": "Calcutta HC directs 1% reservation for Transgender Persons in Public Employment| SCC Times",
+   "publisher": "SCC Online",
+   "date": "2024-06-17",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.thenewsminute.com/kerala/xenophobia-and-police-brutality-haunt-migrant-trans-women-in-kerala",
+   "title": "Xenophobia and police brutality haunt migrant trans women in Kerala",
+   "publisher": "The News Minute",
+   "date": "2024-12-23",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.washingtonblade.com/2025/05/24/indian-supreme-court-orders-government-to-reconsider-blood-donor-policy/",
+   "title": "Indian Supreme Court orders government to reconsider trans blood donor policy",
+   "publisher": "Washington Blade",
+   "date": "2025-05-24",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.thepinknews.com/2025/06/26/india-trans-women-high-court-decision/",
+   "title": "Indian court rules trans women are women and ‘legally entitled to recognition’",
+   "publisher": "PinkNews",
+   "date": "2025-06-26",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/india",
+   "title": "World Report 2026: India",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.thepinknews.com/2025/07/15/indias-first-trans-clinic-reopens-after-being-targeted-by-trumps-usaid-cuts/",
+   "title": "India’s first trans clinic reopens after being targeted by Trump’s USAID cuts",
+   "publisher": "PinkNews",
+   "date": "2025-07-15",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.hindustantimes.com/india-news/in-demand-for-arrest-of-rape-accused-24-transgender-attempt-mass-suicide-in-madhya-pradeshs-indore-101760596112548.html",
+   "title": "In demand for arrest of rape accused, 24 transgender attempt mass suicide in Madhya Pradesh's Indore | India News",
+   "publisher": "Hindustan Times",
+   "date": "2025-10-16",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.newindianexpress.com/states/andhra-pradesh/2025/Nov/15/andhra-pradesh-hc-orders-transgender-job-reservations-directs-govt-to-implement-policy-within-six-months",
+   "title": "Andhra Pradesh HC orders transgender job reservations, directs govt to implement policy within six months",
+   "publisher": "The New Indian Express",
+   "date": "2025-11-15",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://www.washingtonblade.com/2025/12/22/few-transgender-people-benefit-from-indias-low-income-housing-program/",
+   "title": "Few transgender people benefit from India’s low-income housing program",
+   "publisher": "Washington Blade",
+   "date": "2025-12-22",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.washingtonblade.com/2026/02/27/activists-push-for-better-counting-of-transgender-indians-in-2026-census/",
+   "title": "Activists push for better counting of transgender Indians in 2026 Census",
+   "publisher": "Washington Blade",
+   "date": "2026-02-27",
+   "archive": "https://web.archive.org/web/20261023002154/https://www.washingtonblade.com/2026/02/27/activists-push-for-better-counting-of-transgender-indians-in-2026-census/",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.thepinknews.com/2026/03/25/india-trans-rights-protection-bill/",
+   "title": "India passes limiting trans protection bill that redefines who qualifies as trans",
+   "publisher": "PinkNews",
+   "date": "2026-03-25",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://globalvoices.org/2026/03/23/undoing-a-decade-of-progress-for-transgender-rights-in-india/",
+   "title": "Undoing a decade of progress for transgender rights in India",
+   "publisher": "Global Voices",
+   "date": "2026-03-23",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.thehindu.com/news/national/supreme-court-appointed-panel-asks-centre-to-withdraw-transgender-bill-that-removes-right-to-gender-self-determination/article70782729.ece",
+   "title": "SC-appointed panel asks Centre to withdraw Transgender Bill that removes right to self-determination",
+   "publisher": "The Hindu",
+   "date": "2026-03-25",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.amnesty.org/en/latest/news/2026/03/india-presidential-approval-of-regressive-transgender-bill-a-major-step-backward-for-human-rights/",
+   "title": "India presidential approval of regressive transgender bill a major step backward for human rights",
+   "publisher": "Amnesty International",
+   "test": "blocked"
+  },
+  {
+   "n": 44,
+   "url": "https://lawbeat.in/top-stories/breaking-supreme-court-refuses-to-stay-transgender-persons-act-2026-1587386",
+   "title": "Breaking: Supreme Court Refuses To Stay Transgender Persons Act, 2026",
+   "publisher": "LawBeat",
+   "date": "2026-05-03",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-permits-hormone-replacement-therapy-transwomen-533378",
+   "title": "Karnataka High Court Permits Continuation Of Hormone Replacement Therapy For Two Transgender Persons...",
+   "publisher": "Live Law",
+   "date": "2026-05-07",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://www.thehindu.com/news/national/supreme-court-stays-proceedings-before-hcs-on-pleas-challenging-transgender-law/article71104201.ece",
+   "title": "Supreme Court stays High Court proceedings on challenges to new transgender law",
+   "publisher": "The Hindu",
+   "date": "2026-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://behanbox.com/2026/06/29/no-surgery-hormones-or-recognition-how-indias-new-trans-law-is-erasing-transmasculine-identities/",
+   "title": "No Surgery, Hormones, Or Recognition: How India’s New Trans Law Is Erasing Transmasculine Identities",
+   "publisher": "BehanBox",
+   "date": "2026-06-29",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.livelaw.in/top-stories/transgender-amendment-2026-cannot-cancel-vested-rights-says-supreme-court-orally-seeks-centres-response-544076",
+   "title": "Transgender Amendment 2026 Cannot Cancel Vested Rights, Says Supreme Court Orally; Seeks Centre's...",
+   "publisher": "Live Law",
+   "date": "2026-08-03",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.livelaw.in/top-stories/already-issued-transgender-identity-cards-will-continue-centre-tells-supreme-court-on-challenge-to-2026-amendment-546084",
+   "title": "Already Issued Transgender Identity Cards Won't Be Affected By 2026 Amendment : Centre Tells Supreme...",
+   "publisher": "Live Law",
+   "date": "2026-08-17",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.washingtonblade.com/2026/08/24/proposed-indian-foreign-funding-law-overhaul-could-further-pressure-lgbtq-groups/",
+   "title": "Proposed Indian foreign funding law overhaul could further pressure LGBTQ groups",
+   "publisher": "Washington Blade",
+   "date": "2026-08-24",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.queerbeat.org/stories/doctors-are-quietly-withdrawing-from-treating-trans-patients-after-the-trans-amendment-act/",
+   "title": "Doctors are “quietly withdrawing” from treating trans patients after the Trans Amendment Act",
+   "publisher": "Queerbeat",
+   "date": "2026-10-05",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Oct/21/tamil-nadu-trans-woman-gets-her-job-back-salary-dues-not-paid",
+   "title": "Tamil Nadu trans woman gets her job back; salary dues not paid",
+   "publisher": "The New Indian Express",
+   "date": "2026-10-21",
+   "test": "ok"
+  },
+  {
+   "n": 53,
+   "url": "https://www.washingtonblade.com/2026/10/30/activists-fear-india-voter-roll-purge-disproportionately-targets-trans-lgbtq-people/",
+   "title": "Activists fear India voter roll purge disproportionately targets trans, LGBTQ people",
+   "publisher": "Washington Blade",
+   "date": "2026-10-30",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://www.nationalheraldindia.com/national/sc-protects-doctors-providing-consensual-gender-affirming-care-from-coercive-action",
+   "title": "SC protects doctors providing consensual gender-affirming care from coercive action",
+   "publisher": "National Herald",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 55,
+   "url": "https://www.deshabhimani.com/News/national/supreme-court-protects-doctors-providing-gender-affirming-care-to-transgender-persons-no3",
+   "title": "No action should be taken against doctors who provide treatment to transgender persons with their consent: Supreme Court",
+   "publisher": "Deshabhimani",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 56,
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/16/four-transgender-candidates-seek-appointment-as-police-constables-stage-protest",
+   "title": "Four transgender candidates seek appointment as police constables, stage protest",
+   "publisher": "New Indian Express",
+   "date": "2026-12-17",
+   "test": "ok"
+  },
+  {
+   "n": 57,
+   "url": "https://kashmirobserver.net/2026/12/17/kerala-hc-man-can-be-prosecuted-for-raping-transgender-woman/",
+   "title": "Kerala HC: Man Can Be Prosecuted for Raping Transgender Woman",
+   "publisher": "Kashmir Observer",
+   "date": "2026-12-17",
+   "test": "ok"
+  },
+  {
+   "n": 58,
+   "url": "https://freedomhouse.org/country/india/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 14,
+   "to": 13,
+   "text": "101 recorded killings since 2016 in a population of about 1430 million."
+  },
+  {
+   "hand": [
+    [
+     "A",
+     6
+    ]
+   ],
+   "text": "Self-identification removed by the 2026 amendment, after the ILGA data was collected."
+  },
+  {
+   "text": "India protected trans rights in law until 2026. The level reflects the direction of travel as well as daily life."
+  }
+ ]
+}

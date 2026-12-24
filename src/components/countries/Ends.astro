@@ -1,0 +1,38 @@
+---
+import { atlas } from '../../data/atlas.ts';
+import Mini from '../Mini.astro';
+import Shape from '../Shape.astro';
+
+const TEN = 10;
+const ends = [
+  { title: 'Ten highest', level: 0, places: atlas.slice(0, TEN) },
+  { title: 'Ten lowest', level: 3, places: atlas.slice(-TEN).reverse() },
+];
+---
+
+<div class="ends">
+  {ends.map(({ title, level, places: [first, ...others] }) => (
+    <article data-l={level}>
+      <h2>{title}</h2>
+      <a class="first" href={first.href}>
+        <Shape code={first.code} />
+        <span>
+          <b>{first.overall.toFixed(1)}</b>
+          {first.name}
+        </span>
+      </a>
+      <ol>
+        {others.map(({ code, name, overall, rank, href }) => (
+          <li value={rank}>
+            <a href={href}>
+              <span>{rank}</span>
+              <Mini code={code} />
+              <span>{name}</span>
+              <b>{overall.toFixed(1)}</b>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </article>
+  ))}
+</div>

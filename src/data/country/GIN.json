@@ -1,0 +1,136 @@
+{
+ "entries": 6,
+ "years": "1988 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: in state custody (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Homosexuality is punished with up to three years in prison. Trans people are sometimes jailed \"for their protection\" and placed with men. A 2024 HIV law names sexual minorities among people who need care.",
+ "life": "Violence and family rejection are widespread and there is almost no reporting from inside the country.",
+ "events": [
+  {
+   "id": "GIN-001",
+   "date": "1988",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code makes homosexuality a crime.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GIN-002",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code keeps the ban on homosexuality.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GIN-003",
+   "date": "28 Sep 2021",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Activists say that imams and conspiracy theories stir up hatred of LGBTI people, and that the military coup makes them feel less safe.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "GIN-004",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans prisoners are held in crowded cells with people of another gender, where other inmates beat and rape them.",
+   "who": "In state custody",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GIN-005",
+   "date": "12 Jan 2024",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A law on HIV includes sexual minorities by orientation and identity.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GIN-006",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal gender recognition exists.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "17/100 overall, 19 legal, 14 public opinion",
+  "Freedom in the World 2026": "28/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.06 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/guinea",
+   "title": "Equaldex: Guinea",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Guinea",
+   "title": "LGBTQ rights in Guinea",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2021/09/28/lgbti-citizens-on-edge-in-west-africa-part-2-guinea-after-a-coup/",
+   "title": "LGBTI citizens on edge in West Africa. (Part 2: Guinea after the coup)",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-09-28",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/guinea/",
+   "title": "2022 Country Report on Human Rights Practices: Guinea",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://database.ilga.org/guinea-lgbti",
+   "title": "ILGA World Database: Guinea",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/guinea/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

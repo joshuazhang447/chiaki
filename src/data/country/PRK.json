@@ -1,0 +1,149 @@
+{
+ "entries": 5,
+ "years": "2008 to 2026",
+ "who": "",
+ "note": "Resources unavailable. No independent source inside the country can be reached.",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Resources unavailable. No independent organisation, media or research can work in the country. There is no evidence of any access to transition care or of recognised gender changes, although one law mentions sex changes on documents. All speech is controlled by the state.",
+ "life": "Testimony from people who left suggests that most North Koreans have never heard the word transgender. Anyone seen as different risks punishment for \"decadent\" or anti-socialist behaviour.",
+ "events": [
+  {
+   "id": "PRK-001",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "North Korea opposes UN statements against violence based on sexual orientation and gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PRK-002",
+   "date": "28 Apr 2009",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The criminal code punishes bringing in or sharing \"decadent\" culture.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "PRK-003",
+   "date": "Mar 2011",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "North Korea opposes a second UN statement on violence based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PRK-004",
+   "date": "26 Sep 2019",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A North Korean refugee says he did not know trans people existed until he escaped.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "PRK-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Freedom House scores the country 3 out of 100 for political rights and civil liberties.",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "37/100 overall, 37 legal, no data public opinion",
+  "Freedom in the World 2026": "3/100, Not Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_North_Korea",
+   "title": "LGBTQ rights in North Korea",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/north-korea-lgbti",
+   "title": "ILGA World Database: North Korea",
+   "publisher": "ILGA World Database",
+   "archive": "https://web.archive.org/web/20261019222126/https://database.ilga.org/north-korea-lgbti",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/north-korea",
+   "title": "Equaldex: North Korea",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2019/09/26/north-korea-youtuber-trans-fled-jang-myung-jin/",
+   "title": "North Korean YouTuber says he didn’t know trans people existed till he fled the country",
+   "publisher": "PinkNews",
+   "date": "2019-09-26",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://freedomhouse.org/country/north-korea/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/north-korea",
+   "title": "World Report 2026: North Korea",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "A",
+     0
+    ],
+    [
+     "E",
+     0
+    ],
+    [
+     "G",
+     3
+    ]
+   ],
+   "text": "A clause on paper with no known use; no survey exists."
+  },
+  {
+   "text": "The highest danger level applies because the state controls all of life and no independent source can report."
+  }
+ ]
+}

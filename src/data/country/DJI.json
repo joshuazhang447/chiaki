@@ -1,0 +1,111 @@
+{
+ "entries": 5,
+ "years": "1995 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Homosexual acts are not named in the law, but \"morality\" clauses are used. There is no recognition, protection or registered group.",
+ "life": "Religious norms are strict and people live in secret.",
+ "events": [
+  {
+   "id": "DJI-001",
+   "date": "1995",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The penal code punishes material \"contrary to decency\".",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "DJI-002",
+   "date": "Jun 2011",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Djibouti votes against the first UN resolution on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "DJI-003",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal gender recognition exists.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "DJI-004",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Healthcare",
+   "text": "Transition care is not available.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "DJI-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Freedom House scores the country 24 out of 100.",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "33/100 overall, 33 legal, no data public opinion",
+  "Freedom in the World 2026": "24/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.89 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/djibouti-lgbti",
+   "title": "ILGA World Database: Djibouti",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Djibouti",
+   "title": "LGBTQ rights in Djibouti",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/djibouti",
+   "title": "Equaldex: Djibouti",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://freedomhouse.org/country/djibouti/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House",
+   "test": "ok"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+---
+import type { ComponentProps } from 'astro/types';
+import Icon from './Icon.astro';
+import Sources from './Sources.astro';
+
+type Props = ComponentProps<typeof Sources> & { copy?: boolean };
+
+const { sources, copy = true } = Astro.props;
+---
+
+<details class="proof">
+  <summary>
+    {sources.length === 1 ? '1 source' : `${sources.length} sources`}
+    <Icon name="down" />
+  </summary>
+  <div>
+    {copy && (
+      <button class="btn btn--small btn--soft" type="button" data-copy>
+        <span>Copy with sources</span>
+      </button>
+    )}
+    <Sources sources={sources} />
+  </div>
+</details>

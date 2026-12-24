@@ -1,0 +1,111 @@
+---
+import Evidence from '../../../components/country/Evidence.astro';
+import Hero from '../../../components/country/Hero.astro';
+import Neighbours from '../../../components/country/Neighbours.astro';
+import Remembering from '../../../components/country/Remembering.astro';
+import Rights from '../../../components/country/Rights.astro';
+import Scores from '../../../components/country/Scores.astro';
+import SourceList from '../../../components/country/SourceList.astro';
+import States from '../../../components/country/States.astro';
+import { countries, inText, typeset } from '../../../data/country.ts';
+import { usesScript } from '../../../data/languages.ts';
+import { nav } from '../../../data/nav.ts';
+import { slugOf } from '../../../data/pages.ts';
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/country.css';
+
+export function getStaticPaths() {
+  return countries.map(({ place, country }) => ({
+    params: { country: slugOf(place.name) },
+    props: { place, country },
+  }));
+}
+
+const { place, country } = Astro.props;
+const { note, few, law, life, killings, states, sources, entries } = country;
+const titles = sources.flatMap(({ title, publisher, url }) => [title, publisher, decodeURI(url)]);
+const scripts = ['ar', 'fa'].some((language) => usesScript(language, titles)) ? ['arabic'] : [];
+if (usesScript('ru', titles)) scripts.push('cyrillic');
+if (usesScript('zh-Hans', titles)) scripts.push('simplified-chinese');
+
+const jumps = [
+  { href: '#rights', label: 'Rights' },
+  ...(states ? [{ href: '#states', label: 'States', count: states.length }] : []),
+  { href: '#scores', label: 'Scores' },
+  { href: '#evidence', label: 'Evidence', count: entries },
+  { href: '#sources', label: 'Sources', count: sources.length },
+  ...(killings
+    ? [
+        {
+          href: '#remembering',
+          label: 'Remembering',
+          count: killings.total.toLocaleString('en-US'),
+        },
+      ]
+    : []),
+];
+---
+
+<Base
+  title={`${place.name}, Chiaki by One Among Us`}
+  description={`How trans people are treated in ${inText(place)}: rights, scores, and ${entries} entries with ${sources.length} sources. A One Among Us project.`}
+  nav={nav}
+  section="/en/countries/"
+  scripts={scripts}
+>
+  <Hero place={place} country={country} />
+  <nav class="strip strip--wrap jumps" aria-label="On this page">
+    {jumps.map(({ href, label, count }) => (
+      <a href={href}>
+        {label}
+        {count && <small>{count}</small>}
+      </a>
+    ))}
+  </nav>
+  <section class="short">
+    {note && <p class="alert">{note}</p>}
+    <div class="pair">
+      <div>
+        <h2>The law</h2>
+        <p>{typeset(law)}</p>
+      </div>
+      <div>
+        <h2>Daily life</h2>
+        <p>{typeset(life)}</p>
+      </div>
+    </div>
+    {few && <p class="few-known">{few}</p>}
+  </section>
+  <Rights place={place} country={country} />
+  {states && <States states={states} />}
+  <Scores place={place} country={country} />
+  <Evidence country={country} name={place.name} />
+  <SourceList country={country} name={place.name} />
+  {killings && <Remembering place={place} killings={killings} />}
+  <Neighbours place={place} />
+</Base>
+
+<noscript>
+  <style>
+    .log li[hidden],
+    .sl li[hidden],
+    .mourn li[hidden] {
+      display: grid !important;
+    }
+    #sift,
+    .tools,
+    .srctools,
+    .mine,
+    .more,
+    #everyone,
+    #care button,
+    [data-copy] {
+      display: none !important;
+    }
+  </style>
+</noscript>
+
+<script>
+  import '../../../scripts/copy.js';
+  import '../../../scripts/country.js';
+</script>

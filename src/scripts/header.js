@@ -1,0 +1,124 @@
+import countries from '../data/countries.json';
+import { LEVELS } from '../data/levels.ts';
+import { pages } from '../data/pages.ts';
+import { url } from '../data/url.ts';
+import { $, $$, escapeHtml } from './dom.js';
+import { ARABIC, matchRank } from './search.js';
+
+const SUGGESTED = new Set(['CHN', 'JPN', 'RUS', 'USA']);
+const MOST_RESULTS = 5;
+
+const site = $('.topbar .site');
+const menu = $('.site .menu');
+const search = $('#search');
+const input = $('#q');
+const results = $('#res');
+const openers = $$('[data-find]');
+
+for (const link of $$('.leave')) {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    location.replace(link.href);
+  });
+}
+
+function closeMenu() {
+  site.classList.remove('open');
+  menu.setAttribute('aria-expanded', 'false');
+}
+
+function toggleSearch(open) {
+  search.hidden = !open;
+  openers.forEach((button) => button.setAttribute('aria-expanded', String(open)));
+  if (!open) return;
+  closeMenu();
+  input.focus();
+  input.select();
+}
+
+menu.addEventListener('click', () => {
+  toggleSearch(false);
+  menu.setAttribute('aria-expanded', String(site.classList.toggle('open')));
+});
+$$('.topbar nav a').forEach((link) => link.addEventListener('click', closeMenu));
+openers.forEach((button) => button.addEventListener('click', () => toggleSearch(search.hidden)));
+
+const focusOpener = () => openers.find((button) => button.offsetWidth)?.focus();
+
+$('#shut').addEventListener('click', () => {
+  toggleSearch(false);
+  focusOpener();
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  if (!search.hidden) {
+    toggleSearch(false);
+    focusOpener();
+  } else if (site.classList.contains('open')) {
+    closeMenu();
+    menu.focus();
+  }
+});
+document.addEventListener('pointerdown', (event) => {
+  if (!search.hidden && !event.target.closest('#search, [data-find]')) toggleSearch(false);
+});
+
+let hits = [];
+let selected = 0;
+
+const levelMark = (level) => {
+  const bars = LEVELS.map((_, i) => `<i${i === level ? ' class="on"' : ''}></i>`).join('');
+  return `<span class="lv" data-l="${level}"><span aria-hidden="true">${bars}</span>${LEVELS[level].name}</span>`;
+};
+
+function drawResults() {
+  const inArabic = ARABIC.test(input.value);
+  results.innerHTML =
+    hits
+      .map((country, i) => {
+        const flag = `<img class="flag" src="${url(`/flags/${country.code}.svg`)}" alt="">`;
+        const other = inArabic
+          ? `<span lang="ar" dir="rtl">${country.ar}</span>`
+          : `<span lang="zh-Hant">${country.zh}</span>`;
+        return `<li data-l="${country.level}"><button type="button" value="${country.code}"${i === selected ? ' class="hit"' : ''}><span>${flag}</span><b>${escapeHtml(country.name)}${other}</b><span>${levelMark(country.level)}</span></button></li>`;
+      })
+      .join('') ||
+    '<li class="nil">No country matches. Check the spelling, or try its Arabic, Chinese or Japanese name.</li>';
+}
+
+function runSearch() {
+  const typed = input.value.trim();
+  hits = typed
+    ? countries
+        .map((country) => [country, matchRank(country, typed)])
+        .filter(([, rank]) => rank !== null)
+        .sort((a, b) => a[1] - b[1])
+        .map(([country]) => country)
+    : countries.filter((country) => SUGGESTED.has(country.code));
+  hits = hits.slice(0, MOST_RESULTS);
+  selected = 0;
+  drawResults();
+}
+
+input.addEventListener('input', runSearch);
+input.addEventListener('keydown', (event) => {
+  if (/^Arrow(Up|Down)$/.test(event.key) && hits.length) {
+    event.preventDefault();
+    const step = event.key === 'ArrowDown' ? 1 : -1;
+    selected = (selected + step + hits.length) % hits.length;
+    drawResults();
+  }
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    $('.hit', results)?.click();
+  }
+});
+results.addEventListener('click', (event) => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  toggleSearch(false);
+  const pick = new CustomEvent('country', { detail: button.value, cancelable: true });
+  if (document.dispatchEvent(pick))
+    location.href = pages[button.value] ?? url(`/en/#${button.value}`);
+});
+runSearch();

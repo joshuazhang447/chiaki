@@ -1,0 +1,428 @@
+{
+ "entries": 21,
+ "years": "2005 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (4), family (2), police or state forces (2), one or two people (1), government or officials (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "Kyrgyzstan once had one of the region's simplest procedures. Recognition stopped in 2020-21, positive information has been restricted since 2023, and a bill introduced in January 2026 would ban recognition and transition care outright.",
+ "life": "Trans women face beatings, police extortion and detention. Groups in Bishkek continue to work, with less money and more risk.",
+ "events": [
+  {
+   "id": "KGZ-001",
+   "date": "2005",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A health law allows adults to seek transition care.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "KGZ-002",
+   "date": "6 Oct 2008",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch reports beatings and rape of lesbians and trans men by relatives, strangers and police.",
+   "who": "Family, Police or state forces, Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KGZ-003",
+   "date": "Jan 2014",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The first gender-affirming surgery is performed in Bishkek.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "KGZ-004",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three men surround a trans woman, demand money and threaten her while one of their group films it.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "KGZ-005",
+   "date": "2017",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A national clinical guide sets out a clear procedure for gender recognition.",
+   "sources": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "KGZ-006",
+   "date": "Oct 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Bishkek court rules that a television station broke the law when it broadcast a video of a trans woman that led to a wave of hate.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KGZ-007",
+   "date": "8 Mar 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Nationalists attack public debate after trans and lesbian marchers join the Women's Day march.",
+   "who": "Group or mob",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "KGZ-008",
+   "date": "5 May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A taxi driver assaults two trans women in Bishkek.",
+   "who": "One or two people",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KGZ-009",
+   "date": "Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A brother finds and beats a trans woman who had hidden from her family.",
+   "who": "Family",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "KGZ-010",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Two district offices refuse gender recognition to a trans man and a trans woman.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "KGZ-011",
+   "date": "Jun 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A client sexually assaults a trans woman. Four other men then threaten and beat her.",
+   "who": "Group or mob",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "KGZ-012",
+   "date": "7 Nov 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new civil status law removes the recognition procedure.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    9
+   ]
+  },
+  {
+   "id": "KGZ-013",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The US State Department records that trans women are often forced out of their jobs.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "KGZ-014",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "An administrative court orders gender recognition for a trans man, although a new law no longer contains the procedure.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "KGZ-015",
+   "date": "14 Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A child-protection law restricts information about \"non-traditional\" relations.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "KGZ-016",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Kyrgyz Indigo reports \"conversion\" practices with force and abuse, mostly by religious figures.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "KGZ-017",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police use the law against brothels as a reason to raid the homes of trans women.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "KGZ-018",
+   "date": "Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five trans women fall seriously ill in a detention centre.",
+   "who": "In state custody",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "KGZ-019",
+   "date": "30 Jan 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A bill is published that bans recognition and restricts care.",
+   "who": "Government or parliament",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "KGZ-020",
+   "date": "15 Jun 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Human Rights Watch says a bill against gender recognition would force trans people to carry false documents.",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "KGZ-021",
+   "date": "18 Jul 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The \"family values\" bill moves forward with a ban on reassignment and surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but banned for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "22/100 overall, 34 legal, 10 public opinion",
+  "Freedom in the World 2026": "25/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.16 out of 10",
+  "Trans Rights Index 2026": "1 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Kyrgyzstan",
+   "title": "LGBTQ rights in Kyrgyzstan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/news/2008/10/06/kyrgyzstan-protect-lesbians-and-transgender-men-abuse",
+   "title": "Kyrgyzstan: Protect Lesbians and Transgender Men From Abuse",
+   "publisher": "Human Rights Watch",
+   "date": "2008-10-06",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.rferl.org/a/first--kyrgyz-sex-change/25255342.html",
+   "title": "First Kyrgyz Sex-Change Op A 'Success'",
+   "publisher": "Radio Free Europe/Radio Liberty",
+   "date": "2014-02-06",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/kyrgyz-republic/",
+   "title": "2016 Country Report on Human Rights Practices: Kyrgyzstan",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://database.ilga.org/kyrgyzstan-lgbti",
+   "title": "ILGA World Database: Kyrgyzstan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=67",
+   "title": "Annual Review 2020: Kyrgyzstan, p. 67 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=68",
+   "title": "Annual Review 2020: Kyrgyzstan, p. 68 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=69",
+   "title": "Annual Review 2021: Kyrgyzstan, p. 69 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.equaldex.com/region/kyrgyzstan",
+   "title": "Equaldex: Kyrgyzstan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/kyrgyzstan/",
+   "title": "2020 Country Report on Human Rights Practices: Kyrgyzstan",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=86",
+   "title": "Annual Review 2022: Kyrgyzstan, p. 86 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/kyrgyz-republic/",
+   "title": "2023 Country Report on Human Rights Practices: Kyrgyzstan",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=88",
+   "title": "Annual Review 2025: Kyrgyzstan, p. 88 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Kyrgyzstan.pdf",
+   "title": "Annual Review 2026: Kyrgyzstan",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://tgeu.org/kyrgyzstan-introduced-a-new-bill-pathologising-trans-people-and-enforcing-gender-conformity/",
+   "title": "Kyrgyzstan introduced a new bill pathologising trans people and enforcing gender conformity",
+   "publisher": "TGEU",
+   "date": "2026-03-04",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/news/2026/06/14/kyrgyzstan-anti-trans-bill-threatens-rights",
+   "title": "Kyrgyzstan: Anti-Trans Bill Threatens Rights",
+   "publisher": "Human Rights Watch",
+   "date": "2026-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.azattyk.org/a/33780669.html",
+   "title": "HRW: Draft law in Kyrgyzstan may restrict transgender rights",
+   "publisher": "Azattyk Unalgysy",
+   "date": "2026-06-16",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.lifenews.sk/47040/kirgizsky-navrh-zakona-o-rodinnych-hodnotach-zakazuje-zmenu-pohlavia-prislusne-operacie",
+   "title": "Kyrgyzstan's draft law on family values bans gender reassignment and related surgeries",
+   "publisher": "LifeNews Slovakia",
+   "date": "2026-07-18",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/kyrgyzstan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/kyrgyzstan",
+   "title": "World Report 2026: Kyrgyzstan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 8,
+   "to": 6,
+   "text": "raids on homes and the end of the recognition procedure."
+  },
+  {
+   "part": 7,
+   "from": 9,
+   "to": 7,
+   "text": "assaults by strangers, clients and relatives."
+  }
+ ]
+}

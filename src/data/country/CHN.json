@@ -1,0 +1,1053 @@
+{
+ "entries": 51,
+ "years": "1983 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), employer or business (4), government or officials (3), family (2), one or two people (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "Trans people are not criminalised and can change their ID card and household register, but only after surgery. In practice, trans medical care requires family consent regardless of age, alongside police clearance for surgery. Online sale of hormones has been banned since December 2022. Free speech on trans topics is closing: accounts, films, events and support centres have been shut since 2021. A leaked Supreme People's Court letter in May 2026 said discrimination by gender identity is unlawful, but posts about it were removed.",
+ "life": "Polls show more openness than officials do, especially among young urban people. Family is the weak point: many trans people are cut off, and some are forced into psychiatric \"correction\". Work depends heavily on ID matching appearance.",
+ "events": [
+  {
+   "id": "CHN-001",
+   "date": "1983",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Zhang Kesha becomes the first known person in China to have gender-affirming surgery.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "CHN-002",
+   "date": "2002",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Ministry of Public Security confirms that people can change the sex on their household register after surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CHN-003",
+   "date": "2014 to 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Two gay men win court cases against conversion therapy clinics. The rulings are later used as background in trans cases.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CHN-004",
+   "date": "28 Jan 2015",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A report finds that discrimination forces many trans people in China into sex work. One trans woman in Beijing says that no one gives her a regular job because her ID says \"male\".",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CHN-005",
+   "date": "Jan 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans sex worker says that police arrest her at least twice a year, search her whole body and force her to undress. Researchers interview 70 trans women in Beijing and Shanghai.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "CHN-006",
+   "date": "Jul 2015",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A trans woman from Sichuan who had surgery in Thailand cannot easily change her ID in China, because officials ask for proof from a Chinese hospital.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "CHN-007",
+   "date": "28 Oct 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A father in Liaocheng, Shandong, pushes his 22-year-old trans child from the fifth floor.",
+   "who": "Family",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CHN-008",
+   "date": "11 Apr 2016",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "An arbitration panel in Guiyang hears China's first trans job discrimination case. A company had dismissed \"Mr C\", a trans man, for wearing men's clothes.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CHN-009",
+   "date": "8 May 2016",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Parents trick a 27-year-old trans woman into a van that takes her to a \"correction\" school in Changsha, four years after her surgery. Staff cut off her hair while she begs them to stop.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "CHN-010",
+   "date": "10 Jun 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman who works as a masseuse is raped and robbed in a hotel in Hefei. A lawyer says the law may not count it as rape because she is trans.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "CHN-011",
+   "date": "Jul 2017",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Guizhou court rules that the dismissal of \"Mr C\" was unlawful.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "CHN-012",
+   "date": "Nov 2017",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Human Rights Watch documents forced confinement, medication and electric shocks in Chinese \"conversion therapy\". Two trans women are among the people interviewed.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "CHN-013",
+   "date": "3 Mar 2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The family of trans girl Huang Xiaodi, 17, tricks her into a closed \"correction\" school in Chongqing. She escapes three times from two schools before her father gives up.",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "CHN-014",
+   "date": "9 Jun 2018",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A private psychiatric hospital in Taiyuan holds a trans teenager at the wish of the family.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "CHN-015",
+   "date": "13 Jun 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman in Jiaxing falls from a window when village officials and police come to take her to a psychiatric hospital with her father. Police had already returned her to her violent parents.",
+   "who": "Police or state forces",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "CHN-016",
+   "date": "Dec 2018",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A Hangzhou company dismisses its employee Xiaolan within a month of her return from transition surgery. The case goes to court as a dispute over equal employment.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "CHN-017",
+   "date": "3 Dec 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman known online for her language skills dies by suicide. Thousands of web users mourn her and tell of families who cut them off.",
+   "who": "Family",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "CHN-018",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A survey counts more than 96 institutions in mainland China that offer \"conversion therapy\".",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "CHN-019",
+   "date": "Jan 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Hangzhou court rejects the claim of a trans woman who was dismissed soon after her surgery. The company says that she was late. The hearing of her appeal follows in May.",
+   "who": "Court",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "CHN-020",
+   "date": "Jul 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Beijing court protects a trans woman who was fired after transition and asks society to respect gender identity.",
+   "who": "Court",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "CHN-021",
+   "date": "29 Nov 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Three men who say they are police take trans student Kecheng, 18, from her home in Weifang to a \"correction\" school. The real police tell her friends not to worry because parents do not harm their children.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "CHN-022",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A mother in Shandong sends her 18-year-old trans daughter Zhu Yi to a \"conversion\" programme with injections, electric shocks and confinement.",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "CHN-023",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Several trans workers sue employers who dismissed them.",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "CHN-024",
+   "date": "9 Apr 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Police in Wenzhou set up a team to investigate the online sale of \"sex change\" medicine after media reports about a chat group of trans women.",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "CHN-025",
+   "date": "Jul 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "WeChat deletes dozens of student LGBTQ accounts overnight.",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "CHN-026",
+   "date": "Sep 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Regulators tell broadcasters to end \"sissy\" portrayals of men.",
+   "who": "Government or officials",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "CHN-027",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A children's hospital in Shanghai opens the first multidisciplinary clinic for trans young people.",
+   "weak": "reference",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "CHN-028",
+   "date": "9 Mar 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 21-year-old trans person is stabbed to death in a Wuhan shopping centre where they worked. Authorities try to suppress the news.",
+   "who": "One or two people",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "CHN-029",
+   "date": "1 Dec 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Online sale of estradiol, cyproterone and testosterone is banned. Many trans people lose their only source of medicine.",
+   "sources": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "CHN-030",
+   "date": "2022",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "New rules lower the age for surgery to 18 and accept newer diagnoses. Surgery is still required for documents.",
+   "weak": "reference",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "CHN-031",
+   "date": "4 Jan 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Reporters describe the first clinics for trans teenagers. Parents threaten the doctor and accuse him of being under \"foreign influence\".",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "CHN-032",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "An editor at the newspaper Southern Weekly tells a trans reporter to cut her hair or lose her job. When she speaks about it online months later, a police officer tells her to stop contacting him.",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "CHN-033",
+   "date": "26 Apr 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans women tell Radio Free Asia that the ban on online hormone sales pushes them to the black market and to fraudsters.",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "CHN-034",
+   "date": "3 May 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Lai Ke is arrested at Hong Kong airport on her way from Shanghai to Canada. Friends say that police in mainland China had harassed her. Her partner is imprisoned there in June.",
+   "who": "Police or state forces",
+   "sources": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "CHN-035",
+   "date": "May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Beijing LGBT Center, which ran trans health research and a doctor list, closes.",
+   "sources": [
+    27,
+    35
+   ]
+  },
+  {
+   "id": "CHN-036",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "WeChat censors another wave of LGBTQ and feminist accounts.",
+   "who": "Government or officials",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "CHN-037",
+   "date": "Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police question a trans woman for ten hours and press her to confess to \"kidnapping\", because she helped an adult trans friend leave her family. They return the friend to the family that had locked her up.",
+   "who": "Police or state forces",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "CHN-038",
+   "date": "2 Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Lai Ke finishes a 15-month sentence in Hong Kong and faces removal to mainland China. Prison staff had refused her hormones and kept her alone.",
+   "who": "In state custody",
+   "sources": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "CHN-039",
+   "date": "31 Oct 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Changli, Hebei, settles the first known case against conversion therapy for a trans person. Ling'er, held for 97 days and given seven electric shock sessions, receives 60,000 yuan.",
+   "who": "Court",
+   "sources": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "CHN-040",
+   "date": "27 Jan 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Shows by trans dancer Jin Xing are cancelled in several cities without a clear reason.",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "CHN-041",
+   "date": "4 Aug 2025",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "A poll finds that 53% of people in China say LGBTQ+ people should be accepted in society.",
+   "sources": [
+    42
+   ]
+  },
+  {
+   "id": "CHN-042",
+   "date": "27 Oct 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Shanghai court orders an insurance company to pay the medical bills of a trans customer. The company had cancelled the policy after the surgery.",
+   "who": "Court",
+   "sources": [
+    43
+   ]
+  },
+  {
+   "id": "CHN-043",
+   "date": "Nov 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The dating apps Blued and Finka disappear from app stores in China.",
+   "sources": [
+    44
+   ]
+  },
+  {
+   "id": "CHN-044",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A community report says more than a third of trans people obtain hormones outside the medical system.",
+   "sources": [
+    45
+   ]
+  },
+  {
+   "id": "CHN-045",
+   "date": "6 Mar 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "WeChat closes many accounts about gender equality and LGBT mental health in one night, two days before Women's Day.",
+   "who": "Employer or business",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "CHN-046",
+   "date": "8 May 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Supreme People's Court research office answers a student's petition and says discrimination based on gender identity or expression is unlawful. The letter has not been independently verified, and posts about it are deleted.",
+   "who": "Court",
+   "sources": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "CHN-047",
+   "date": "31 May 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Beijing event about gender expression at the German cultural centre cannot take place because the venue is blocked. Police question two drag artists for almost seven hours.",
+   "who": "Police or state forces",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "CHN-048",
+   "date": "May 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "WeChat suspends several channels that reported on the court office's answer about gender identity.",
+   "who": "Employer or business",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "CHN-049",
+   "date": "17 Jun 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "WeChat suspends the account of a Beijing centre that supports LGBT victims of violence.",
+   "who": "Employer or business",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "CHN-050",
+   "date": "19 Jun 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The app Red Note bans the account of a Paris bookshop that had advertised a trans film.",
+   "who": "Employer or business",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "id": "CHN-051",
+   "date": "30 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Beijing's queer film festival is cancelled after harassment by the authorities.",
+   "who": "Government or officials",
+   "sources": [
+    51
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "other": 1,
+  "records": [
+   {
+    "date": "28 Oct 2015",
+    "place": "Liaocheng, Shandong",
+    "how": "defenestrated",
+    "url": "https://tdor.translivesmatter.info/reports/2015/10/28/xiaofeng-zhang_liaocheng-shandong-china_6226cb36"
+   },
+   {
+    "date": "9 Mar 2022",
+    "place": "Wuhan, Hubei",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/03/09/luo_wuhan-hubei-china_02bba92b"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2002. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "56/100 overall, 47 legal, 66 public opinion",
+  "Freedom in the World 2026": "9/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.69 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Attitude toward transgender people",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     22
+    ],
+    [
+     "agree",
+     63
+    ]
+   ]
+  },
+  {
+   "asked": "Attitude toward gender reassignment surgery",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     19
+    ],
+    [
+     "agree",
+     66
+    ]
+   ]
+  },
+  {
+   "asked": "Allowing transgender people to adopt",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     22
+    ],
+    [
+     "agree",
+     65
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/china",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.whatsonweibo.com/?p=2915",
+   "title": "Behind the Spotlights of Transgender China",
+   "publisher": "whatsonweibo.com",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://foreignpolicy.com/2025/01/23/china-trans-rights-gender-affirming-surgery-parental-consent/",
+   "title": "In China, Gender Transitions Are a Family Affair",
+   "publisher": "foreignpolicy.com",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/china-lgbti",
+   "title": "ILGA World Database: China",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://news.transchinese.org/%E6%9C%AA%E5%88%86%E7%B1%BB/cn_%E4%B8%AD%E5%9B%BD%E9%A6%96%E5%AE%97%E8%B7%A8%E6%80%A7%E5%88%AB%E2%80%9C%E6%89%AD%E8%BD%AC%E6%B2%BB%E7%96%97%E2%80%9D%E8%AF%89%E8%AE%BC%EF%BC%9A%E5%8E%9F%E5%91%8A%E8%8E%B7%E5%8C%BB%E9%99%A2%E8%B5%94%E5%81%BF/",
+   "title": "中国首宗跨性别“扭转治疗”诉讼：原告获医院赔偿 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://news.transchinese.org/%E6%90%9C%E7%8B%90%E6%96%B0%E9%97%BB/news_%E6%8A%A5%E5%91%8A%E7%A7%B0%E4%B8%AD%E5%9B%BD%E8%B7%A8%E6%80%A7%E5%88%AB%E8%80%85%E9%81%AD%E6%AD%A7%E8%A7%86%E5%A4%9A%E6%95%B0%E8%A2%AB%E8%BF%AB%E4%BB%8E%E4%BA%8B%E6%80%A7%E5%B7%A5%E4%BD%9C_-_%E6%96%B0%E9%97%BB-_%E6%90%9C%E7%8B%90/",
+   "title": "报告称中国跨性别者遭歧视 多数被迫从事性工作 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://news.transchinese.org/%E6%9C%AA%E5%88%86%E7%B1%BB/www_%E4%B8%AD%E5%9B%BD%E8%B7%A8%E6%80%A7%E5%88%AB%E6%80%A7%E5%B7%A5%E4%BD%9C%E8%80%85%E4%BA%B2%E8%BF%B0%EF%BC%9A%E8%AD%A6%E5%AF%9F%E7%99%BE%E8%88%AC%E5%87%8C%E8%BE%B1_-_%E6%96%87%E5%AD%A6%E5%9F%8E/",
+   "title": "中国跨性别性工作者亲述：警察百般凌辱 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://news.transchinese.org/%E6%9C%AA%E5%88%86%E7%B1%BB/news_%E5%9B%9B%E5%B7%9D%E5%B0%8F%E4%BC%99%E6%B3%B0%E5%9B%BD%E5%8F%98%E6%80%A7%E5%BD%92%E5%9B%BD%E8%BA%AB%E4%BB%BD%E8%AF%81%E2%80%9C%E7%94%B7%E5%8F%98%E5%A5%B3%E2%80%9D%E6%9C%89%E7%82%B9%E9%9A%BE_-_%E5%A4%AE%E5%B9%BF%E7%BD%91/",
+   "title": "四川小伙泰国变性归国 身份证“男变女”有点难 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://tdor.translivesmatter.info/reports/2015/10/28/xiaofeng-zhang_liaocheng-shandong-china_6226cb36",
+   "title": "Memorial record: Liaocheng, Shandong, 2015-10-28",
+   "publisher": "Remembering Our Dead",
+   "date": "2015-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://news.transchinese.org/%E6%90%9C%E7%8B%90%E6%96%B0%E9%97%BB/news_%E4%B8%AD%E5%9B%BD%E9%A6%96%E4%BE%8B%E8%B7%A8%E6%80%A7%E5%88%AB%E5%B0%B1%E4%B8%9A%E6%AD%A7%E8%A7%86%E6%A1%88%EF%BC%9A%E5%A5%B3%E6%80%A7%E7%A9%BF%E7%94%B7%E8%A3%85%E8%A2%AB%E5%BC%80%E9%99%A4_-_%E6%96%B0%E9%97%BB-_%E6%90%9C%E7%8B%90/",
+   "title": "中国首例跨性别就业歧视案：女性穿男装被开除 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://news.transchinese.org/%E6%90%9C%E7%8B%90%E6%96%B0%E9%97%BB/www_27%E5%B2%81%E8%B7%A8%E6%80%A7%E5%88%AB%E8%80%85%E8%A2%AB%E9%80%81%E7%9F%AB%E6%B2%BB%E6%9C%BA%E6%9E%84%EF%BC%9A%E6%99%8B%E5%8D%87%E4%B8%BA%E8%80%81%E5%B8%88%EF%BC%8C%E4%B8%BE%E6%8A%A5%E7%94%B7%E5%A5%B3%E7%94%9F%E7%8B%AC%E5%A4%84_-_%E6%90%9C%E7%8B%90/",
+   "title": "27岁跨性别者被送矫治机构：晋升为老师，举报男女生独处 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://news.transchinese.org/%E6%96%B0%E6%B5%AA%E6%96%B0%E9%97%BB/news_%E5%8F%98%E6%80%A7%E5%A5%B3%E9%85%92%E5%BA%97%E5%B8%AE%E4%BA%BA%E6%8C%89%E6%91%A9%E9%81%AD%E5%BC%BA%E5%A5%B8/",
+   "title": "变性女酒店帮人按摩遭强奸 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/china-includes-tibet-hong-kong-and-macau/",
+   "title": "2017 Country Report on Human Rights Practices: China",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/report/2017/11/16/have-you-considered-your-parents-happiness/conversion-therapy-against-lgbt-people",
+   "title": "Conversion therapy against lgbt people",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepaper.cn/newsDetail_forward_8043273",
+   "title": "19岁跨性别者的三次“逃亡”",
+   "publisher": "thepaper.cn",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.sohu.com/a/409734711_120181387",
+   "title": "跨性别少年逃离“矫治”学校",
+   "publisher": "sohu.com",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://chinadigitaltimes.net/chinese/586526.html",
+   "title": "【网络民议】跨性别者被家人关进太原安定医院",
+   "publisher": "China Digital Times",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://chinadigitaltimes.net/chinese/586751.html",
+   "title": "【立此存照】嘉兴跨性别女遭父母拘禁 欲对其强行“治疗”",
+   "publisher": "China Digital Times",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://news.transchinese.org/%E6%9C%AA%E5%88%86%E7%B1%BB/ori_%E5%8F%98%E6%80%A7%E5%90%8E%E4%B8%A2%E4%BA%86%E5%B7%A5%E4%BD%9C%EF%BC%9F%E6%9D%AD%E5%B7%9E%E6%B3%95%E9%99%A2%E5%85%AC%E5%BC%80%E5%AE%A1%E7%90%86%E4%B8%80%E8%B5%B7%E8%B7%A8%E6%80%A7%E5%88%AB%E5%B9%B3%E7%AD%89%E5%B0%B1%E4%B8%9A%E6%9D%83%E7%BA%A0%E7%BA%B7%E6%A1%88/",
+   "title": "变性后丢了工作？杭州法院公开审理一起跨性别平等就业权纠纷案 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://news.transchinese.org/%E7%BD%91%E6%98%93%E6%96%B0%E9%97%BB/www_12%E6%9C%883%E5%8F%B7%EF%BC%8C%E4%B8%80%E4%B8%AA%E8%B7%A8%E6%80%A7%E5%88%AB%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90%E8%87%AA%E6%9D%80%E4%BA%86%EF%BC%8C%E5%87%A0%E4%B9%8E%E6%95%B4%E4%B8%AA%E7%9F%A5%E4%B9%8E%E9%83%BD%E5%9C%A8%E4%B8%BA%E5%A5%B9%E9%BB%98%E5%93%80163/",
+   "title": "12月3号，一个跨性别的小姐姐自杀了，几乎整个知乎都在为她默哀 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://news.transchinese.org/%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB/m_%E5%85%A8%E5%9B%BD%E9%A6%96%E4%BE%8B%E8%B7%A8%E6%80%A7%E5%88%AB%E8%80%85%E5%B9%B3%E7%AD%89%E5%B0%B1%E4%B8%9A%E6%9D%83%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%BC%80%E5%BA%AD%EF%BC%8C%E5%B0%86%E6%8B%A9%E6%9C%9F%E5%AE%A3%E5%88%A4/",
+   "title": "全国首例跨性别者平等就业权纠纷案二审开庭，将择期宣判 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.jaacapopen.org/article/S2949-7329(25)00082-1/fulltext",
+   "title": "Review: Mental Health and Health Care Needs in Transgender and Gender Diverse Youth in China",
+   "publisher": "jaacapopen.org",
+   "date": "4 August 2025",
+   "test": "blocked"
+  },
+  {
+   "n": 22,
+   "url": "https://news.transchinese.org/%E6%9C%AA%E5%88%86%E7%B1%BB/html_%E5%AF%BB%E6%89%BE%E5%8F%AF%E6%A9%99%EF%BC%9A%E7%9F%AB%E6%AD%A3%E6%B2%BB%E7%96%97%E9%A3%8E%E6%B3%A2%E8%83%8C%E5%90%8E%EF%BC%8C%E8%B7%A8%E6%80%A7%E5%88%AB%E5%A5%B3%E5%AD%A9%E7%9A%84%E8%87%AA%E6%95%91%E8%A1%8C%E5%8A%A8-%E5%85%A8%E7%8E%B0%E5%9C%A8%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99/",
+   "title": "寻找可橙：矫正治疗风波背后，跨性别女孩的自救行动 - 全现在官方网站 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://news.transchinese.org/%E6%96%B0%E6%B5%AA%E6%96%B0%E9%97%BB/news_%E8%B7%A8%E6%80%A7%E5%88%AB%E5%A5%B3%E5%AD%A9%E9%81%AD%E2%80%9C%E6%80%A7%E5%88%AB%E6%89%AD%E8%BD%AC%E6%B2%BB%E7%96%97%E2%80%9D%EF%BC%9A%E8%A2%AB%E6%AF%8D%E4%BA%B2%E9%80%81%E5%8E%BB%E6%B3%A8%E5%B0%84%E7%94%B5%E5%87%BB_-_%E6%96%B0%E6%B5%AA%E6%96%B0%E9%97%BB/",
+   "title": "跨性别女孩遭“性别扭转治疗”：被母亲送去注射电击 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/china/",
+   "title": "2020 Country Report on Human Rights Practices: China",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://news.transchinese.org/%E5%87%A4%E5%87%B0%E7%BD%91/news_%E6%9C%89%E4%BA%BA%E9%80%9A%E8%BF%87%E7%BD%91%E7%BB%9C%E9%9D%9E%E6%B3%95%E8%B4%A9%E5%8D%96%E5%8F%98%E6%80%A7%E8%8D%AF%EF%BC%9F%E6%B5%99%E6%B1%9F%E6%B8%A9%E5%B7%9E%E8%AD%A6%E6%96%B9%EF%BC%9A%E5%B7%B2%E5%BC%80%E5%B1%95%E8%B0%83%E6%9F%A5/",
+   "title": "有人通过网络非法贩卖变性药？浙江温州警方：已开展调查 - 跨性别新闻档案",
+   "publisher": "Trans Chinese News",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://chinadigitaltimes.net/2021/09/space-for-chinas-lgbtq-communities-continues-to-shrink/",
+   "title": "Space for China’s LGBTQ+ Communities Continues to Shrink",
+   "publisher": "China Digital Times",
+   "date": "2021-09-03",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_China",
+   "title": "LGBTQ rights in China",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://tdor.translivesmatter.info/reports/2022/03/09/luo_wuhan-hubei-china_02bba92b",
+   "title": "Memorial record: Wuhan, Hubei, 2022-03-09",
+   "publisher": "Remembering Our Dead",
+   "date": "2022-03-09",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.rfa.org/mandarin/ytbdzhuantixilie/diaocha-baodao/mz-04262023144931.html",
+   "title": "调查报道 | 中国跨性别女性的困境：买不到药的\"药娘\"",
+   "publisher": "Radio Free Asia",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%B7%A8%E6%80%A7%E5%88%AB%E6%9D%83%E7%9B%8A",
+   "title": "中国跨性别者 - 维基百科，自由的百科全书",
+   "publisher": "zh.wikipedia.org",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://chinadigitaltimes.net/chinese/691714.html",
+   "title": "真实故事计划｜在跨性别青少年门诊，目睹中国家庭的撕裂",
+   "publisher": "China Digital Times",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://chinadigitaltimes.net/chinese/705347.html",
+   "title": "希德尼尼尼Sydney｜在中国传媒业求生的跨性别女性：我2023年回国去《南方周末》当记者，让我补上了国内职场歧视这一课",
+   "publisher": "China Digital Times",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.amnesty.org/en/latest/news/2024/03/hong-kong-transgender-activist-must-not-be-deported-to-mainland-china/",
+   "title": "Hong Kong: Transgender activist must not be deported to mainland China",
+   "publisher": "Amnesty International",
+   "date": "2024-03-01",
+   "test": "blocked"
+  },
+  {
+   "n": 34,
+   "url": "https://www.amnesty.org.uk/latest/hong-kong-transgender-activist-danger-being-sent-back-mainland-china/",
+   "title": "Hong Kong: Transgender activist in danger of being sent back to mainland China",
+   "publisher": "Amnesty International UK",
+   "date": "2024-03-01",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.washingtonblade.com/2023/05/17/chinese-government-forces-beijing-lgbt-center-to-close/",
+   "title": "Chinese government forces beijing lgbt center to close",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://chinadigitaltimes.net/2023/08/wechat-targets-lgbtq-and-feminist-accounts-in-mass-censorship-event/",
+   "title": "WeChat Targets LGBTQ+ and Feminist Accounts In Mass Censorship Event",
+   "publisher": "China Digital Times",
+   "date": "2023-08-30",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.theguardian.com/global-development/2024/jan/15/its-difficult-to-survive-chinas-lgbtq-advocates-face-jail-and-forced-confession",
+   "title": "'It's difficult to survive': China's LGBTQ+ advocates face jail and forced confession",
+   "publisher": "The Guardian",
+   "date": "15 January 2024",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://chinadigitaltimes.net/chinese/713402.html",
+   "title": "chinadigitaltimes.net page",
+   "publisher": "China Digital Times",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://zh.wikinews.org/zh-cn/%E4%B8%AD%E5%9C%8B%E9%A6%96%E5%AE%97%E8%B7%A8%E6%80%A7%E5%88%A5%E3%80%8C%E8%BD%89%E5%8C%96%E6%B2%BB%E7%99%82%E3%80%8D%E8%A8%B4%E8%A8%9F_%E5%8E%9F%E5%91%8A%E7%8D%B2%E9%86%AB%E9%99%A2%E8%B3%A0%E5%84%9F",
+   "title": "中国首宗跨性别“转化治疗”诉讼 原告获医院赔偿 - 维基新闻，自由的新闻源",
+   "publisher": "zh.wikinews.org",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.wenxuecity.com/news/2024/12/11/125909510.html",
+   "title": "中国首宗跨性别",
+   "publisher": "wenxuecity.com",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://chinadigitaltimes.net/2025/01/one-step-forward-two-steps-back-for-transgender-rights-in-china/",
+   "title": "One Step Forward, Two Steps Back for Transgender Rights in China",
+   "publisher": "China Digital Times",
+   "date": "2025-01-27",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.thepinknews.com/2025/08/04/china-lgbtq-rights-population-poll/",
+   "title": "More than half of Chinese citizens support LGBTQ+ rights, poll suggests",
+   "publisher": "PinkNews",
+   "date": "2025-08-04",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.thepaper.cn/newsDetail_forward_31844705",
+   "title": "全国首例变性人商业医保拒赔案宣判 友邦保险被判全额理赔",
+   "publisher": "thepaper.cn",
+   "date": "2025-10-27",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://www.thepinknews.com/2025/11/10/apple-caves-to-pressure-from-chinese-government-and-pulls-gay-dating-apps/",
+   "title": "Apple caves to pressure from Chinese government and pulls gay dating apps",
+   "publisher": "PinkNews",
+   "date": "2025-11-10",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://chiyu.it/posts/2025/report3",
+   "title": "中国跨性别者生存困境研究报告 | 池鱼小栈",
+   "publisher": "chiyu.it",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://chinadigitaltimes.net/chinese/725703.html",
+   "title": "异见｜妇女节前夕多家性别平等机构与个人帐号被封禁",
+   "publisher": "China Digital Times",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://www.washingtonblade.com/2026/05/27/chinas-top-court-acknowledges-anti-lgbtq-discrimination/",
+   "title": "China’s top court acknowledges anti-LGBTQ discrimination",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.pekingnology.com/p/chinas-top-court-appears-to-privately",
+   "title": "China’s Top Court Appears to Privately Say Anti-LGBT Discrimination Is Unlawful",
+   "publisher": "pekingnology.com",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.internationalemploymentlawyer.com/news/has-chinas-top-court-signalled-shift-lgbtq-rights",
+   "title": "Has China’s top court signalled a shift in LGBTQ rights? - International Employment Lawyer",
+   "publisher": "internationalemploymentlawyer.com",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.hrw.org/news/2026/06/25/china-social-media-films-censored-around-pride-month",
+   "title": "China: Social Media, Films Censored Around Pride Month",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.theguardian.com/world/2026/oct/30/beijing-queer-film-festival-cancelled-after-police-harassment",
+   "title": "Beijing Queer film festival cancelled after harassment from authorities",
+   "publisher": "The Guardian",
+   "date": "2026-10-30",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://www.equaldex.com/region/china",
+   "title": "Equaldex: China",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 53,
+   "url": "https://freedomhouse.org/country/china/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 54,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/china",
+   "title": "World Report 2026: China",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 10,
+   "to": 8,
+   "text": "police helped to take a trans woman to a psychiatric hospital, and trans sex workers report repeated arrests and strip searches."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     2
+    ],
+    [
+     "G",
+     17
+    ]
+   ],
+   "text": "One unverified court letter and scattered case law, no statute."
+  },
+  {
+   "text": "Care, documents, free speech and community are all under pressure, which is why both scores are low."
+  }
+ ],
+ "decided": "No law bans being trans, but censorship, police pressure and the closure of support groups leave less room every year."
+}

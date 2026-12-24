@@ -1,0 +1,314 @@
+{
+ "entries": 11,
+ "years": "2000 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: court (2), police or state forces (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Trans identity is not recognised and people are arrested for clothing or online posts under morality and cybercrime rules. Same-sex acts can in principle carry the death penalty. Care is limited to intersex people.",
+ "life": "Families have hunted relatives abroad. The 2023 death of Eden Knight, a Saudi trans woman pressured into detransition, became an international case.",
+ "events": [
+  {
+   "id": "SAU-001",
+   "date": "2000",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Nine men are sentenced to long prison terms and lashes for cross-dressing and homosexual relations.",
+   "who": "Court",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SAU-002",
+   "date": "6 Apr 2005",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "More than 100 men face prison and flogging because they \"behaved like women\" at a party in Jeddah.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SAU-003",
+   "date": "2 May 2014",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Medical rules limit surgery to intersex patients.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SAU-004",
+   "date": "26 Feb 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest 35 trans Pakistani women in Riyadh. Two are reported beaten to death, and activists say that one was tortured in custody.",
+   "who": "Police or state forces",
+   "sources": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "SAU-005",
+   "date": "13 Apr 2017",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch calls for an investigation into the death of a trans woman.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SAU-006",
+   "date": "12 Feb 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Malaysian trans celebrity Nur Sajat is criticised for a pilgrimage in women's clothing.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "SAU-007",
+   "date": "27 Jul 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Saudi court sentences a Yemeni blogger to ten months in prison and deportation for a post that supports equal rights for LGBT people.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "SAU-008",
+   "date": "12 Mar 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Eden Knight dies by suicide after being taken back to Saudi Arabia and forced to detransition.",
+   "who": "Not stated",
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "SAU-009",
+   "date": "6 Jun 2024",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A non-binary Saudi asylum seeker is refused in the United Kingdom and says return is impossible.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "SAU-010",
+   "date": "12 Feb 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The BBC reports that a lawyer in Eden Knight's case had links to the Saudi embassy in Washington.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "SAU-011",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Online content on gender identity is still prosecuted under the cybercrime law.",
+   "who": "Government or officials",
+   "sources": [
+    16
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "other": 1,
+  "records": [
+   {
+    "date": "28 Feb 2017",
+    "place": "Riyadh",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/28/amna_riyadh-saudi-arabia_bc0e43e4"
+   },
+   {
+    "date": "28 Feb 2017",
+    "place": "Riyadh",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/28/meeno_riyadh-saudi-arabia_2833b6d9"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (death penalty as punishment)",
+  "Equality Index": "13/100 overall, 5 legal, 22 public opinion",
+  "Freedom in the World 2026": "9/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.60 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.glapn.org/sodomylaws/world/saudi_arabia/saudinews02.htm",
+   "title": "Nine Saudi Transvestites Jailed",
+   "publisher": "glapn.org",
+   "date": "16 April 2000",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/news/2005/04/06/saudi-arabia-men-behaving-women-face-flogging",
+   "title": "Saudi Arabia: Men ‘Behaving Like Women’ Face Flogging",
+   "publisher": "Human Rights Watch",
+   "date": "2005-04-06",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/saudi-arabia",
+   "title": "Equaldex: Saudi Arabia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.newsweek.com/saudi-arabia-pakistan-transgender-lgbt-transgender-rights-hate-crimes-564544",
+   "title": "35 Trans Women Arrested, 2 Killed at Saudi Arabia Party",
+   "publisher": "Newsweek",
+   "date": "2017-03-06",
+   "archive": "https://web.archive.org/web/20170309164223/https://www.newsweek.com/saudi-arabia-pakistan-transgender-lgbt-transgender-rights-hate-crimes-564544",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/saudi-arabia/",
+   "title": "2017 Country Report on Human Rights Practices: Saudi Arabia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2017/04/13/saudi-arabia-investigate-transgender-womans-death",
+   "title": "Saudi Arabia: Investigate Transgender Woman’s Death",
+   "publisher": "Human Rights Watch",
+   "date": "2017-04-13",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://ilga.org/wp-content/uploads/2023/11/ILGA_State_Sponsored_Homophobia_2017_WEB.pdf",
+   "title": "State-Sponsored Homophobia: A World Survey of Laws: Criminalisation, protection and recognition of same-sex love.",
+   "publisher": "Geneva: ILGA",
+   "date": "May 2017",
+   "archive": "https://web.archive.org/web/20190422204557/https://ilga.org/downloads/2017/ILGA_State_Sponsored_Homophobia_2017_WEB.pdf",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.independent.co.uk/news/world/middle-east/transgender-pakistani-saudi-arabia-tortured-death-amna-meeno-11-custody-lgbt-rights-human-a7607446.html",
+   "title": "Two transgender Pakistanis 'tortured to death' by police in Saudi Arabia",
+   "publisher": "The Independent",
+   "date": "3 March 2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.mambaonline.com/2017/04/13/saudi-arabia-must-investigate-transgender-womans-death/",
+   "title": "Saudi Arabia must investigate transgender woman’s death",
+   "publisher": "MambaOnline",
+   "date": "2017-04-13",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2020/02/12/malaysia-trans-trip-to-mecca-generates-controversy/",
+   "title": "Malaysia: Trans trip to Mecca generates controversy",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-02-12",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/news/2020/07/27/saudi-arabia-yemeni-blogger-convicted-supporting-lgbt-rights",
+   "title": "Saudi Arabia: Yemeni Blogger Convicted for Supporting LGBT Rights",
+   "publisher": "Human Rights Watch",
+   "date": "2020-07-27",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.vice.com/en/article/eden-knight-believed-dead-after-forced-detransition-saudi-arabia/",
+   "title": "A Young Saudi Trans Woman Is Believed Dead After Being Lured From the US and Forced to Detransition",
+   "publisher": "vice.com",
+   "date": "16 March 2023",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.rollingstone.com/culture/culture-features/eden-knight-saudi-trans-suicide-1234698274/",
+   "title": "Saudi Trans Woman's Devastating Suicide Note Leaves Her Community Outraged",
+   "publisher": "Rolling Stone",
+   "date": "2023-03-16",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.thepinknews.com/2024/06/06/saudi-arabia-non-binary-influencer-asylum/",
+   "title": "Non-binary Saudi influencer has UK asylum claim rejected: ‘I can’t go back’",
+   "publisher": "PinkNews",
+   "date": "2024-06-06",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.thepinknews.com/2025/02/12/eden-knight-saudi-arabia-trans/",
+   "title": "Lawyer mentioned in trans student’s suicide note had Saudi embassy links, BBC claims",
+   "publisher": "PinkNews",
+   "date": "2025-02-12",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://database.ilga.org/saudi-arabia-lgbti",
+   "title": "ILGA World Database: Saudi Arabia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/saudi-arabia",
+   "title": "World Report 2026: Saudi Arabia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 19,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saudi_Arabia",
+   "title": "LGBTQ rights in Saudi Arabia",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "entries": 27,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (7), group or mob (2).",
+ "note": "",
+ "few": "",
+ "law": "A 2016 health ministry circular lets people get a gender recognition certificate with a medical diagnosis and no surgery. A court petition against it was dismissed in 2026. Old laws on \"personation\" and gay sex are still used by police.",
+ "life": "Public opinion is conservative and trans people report poor treatment by police and hospitals. Community groups are active and Pride is held.",
+ "events": [
+  {
+   "id": "LKA-001",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Hospital staff in Gampola lift the clothes of trans man Eshan after an operation to show his body to visitors.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LKA-002",
+   "date": "Jul 2010",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Drunk men strip and sexually assault trans woman Kavitha on a road in Jaffna. She does not go to the police because she expects no help.",
+   "who": "Group or mob",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LKA-003",
+   "date": "2012",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men come to the home of trans woman Fathima, hold her down, beat her and cut her hair.",
+   "who": "Group or mob",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LKA-004",
+   "date": "2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer in Colombo rapes Jeewani, a 17-year-old trans girl, while another officer waits outside.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LKA-005",
+   "date": "Jan 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer at Colombo Fort station drags trans student Diyana by the hair and kicks her in the back. She has back pain ever since.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LKA-006",
+   "date": "May 2015",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police stop Diyana and three friends on their way home from a dance and hold them overnight in a men's cell without food or water.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LKA-007",
+   "date": "Jun 2016",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government issues guidelines for gender recognition certificates.",
+   "who": "Government or parliament",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "LKA-008",
+   "date": "15 Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch reports arbitrary detention and abuse of trans people by police.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "LKA-009",
+   "date": "2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Niluka Ekanayake becomes the first trans provincial governor.",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LKA-010",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "UN officials note that police use the Vagrancy Ordinance to detain trans people they suspect of sex work.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LKA-011",
+   "date": "18 Jan 2017",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The cabinet refuses to add gender identity to a rights plan.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LKA-012",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women say that police harass and mistreat them so often that they would not report a crime.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "LKA-013",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Police force a trans man to have a \"virginity test\". A magistrate dismisses the case and accepts his gender certificate and his marriage.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "LKA-014",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A bar in Colombo refuses entry to a trans person because of her appearance.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "LKA-015",
+   "date": "4 Oct 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer in Galle insults a trans person who wants to report a problem and tells her to \"behave like a man\".",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "LKA-016",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A UN committee rules against the country's ban on sex between women.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "LKA-017",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans people say that it is hard to get a gender recognition certificate, because a psychiatrist must assess them first.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "LKA-018",
+   "date": "Mar 2023",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The human rights commission publishes rules for police on respect for trans people.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "LKA-019",
+   "date": "May 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court finds that a bill to end the ban on gay sex would be constitutional. It is never passed.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "LKA-020",
+   "date": "8 Jun 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study of complaints finds that police and health workers are among those who most often violate the rights of LGBTQ people.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "LKA-021",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Hormone injections for trans men are no longer available.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "LKA-022",
+   "date": "19 Sep 2023",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "The labour minister meets trans people to talk about their rights at work. The impersonation law is still used to detain trans people.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "LKA-023",
+   "date": "2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Court of Appeal rules that a police trainer must follow the new police order against arbitrary arrest and harassment of trans people.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "LKA-024",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Women Empowerment Act bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "LKA-025",
+   "date": "23 Jun 2025",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Malaiyaga Pride brings visibility to the hill country.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "LKA-026",
+   "date": "10 Feb 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The tourism board withdraws support for LGBTQ travel after religious criticism.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "LKA-027",
+   "date": "22 Jul 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court dismisses a petition against the government circulars on gender recognition because it was filed too late.",
+   "who": "Court",
+   "sources": [
+    19
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2016. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "30/100 overall, 27 legal, 34 public opinion",
+  "Freedom in the World 2026": "63/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.23 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.hrw.org/report/2016/08/15/all-five-fingers-are-not-same/discrimination-grounds-gender-identity-and-sexual",
+   "title": "“All Five Fingers Are Not the Same”",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/sri-lanka-lgbti",
+   "title": "ILGA World Database: Sri Lanka",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/sri-lanka",
+   "title": "Equaldex: Sri Lanka",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/video-photos/video/2016/08/15/sri-lanka-transgender-people-sexual-minorities-face-discrimination",
+   "title": "Sri Lanka: Transgender People, Sexual Minorities Face Discrimination",
+   "publisher": "Human Rights Watch",
+   "date": "2016-08-15",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Sri_Lanka",
+   "title": "LGBTQ rights in Sri Lanka",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/sri-lanka/",
+   "title": "2016 Country Report on Human Rights Practices: Sri Lanka",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2017/country-chapters/sri-lanka",
+   "title": "World Report 2017: Sri Lanka",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2017",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/news/2020/10/20/sri-lanka-forced-anal-exams-homosexuality-prosecutions",
+   "title": "Sri Lanka: Forced Anal Exams in Homosexuality Prosecutions",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://groundviews.org/2020/10/22/arrests-and-harassment-of-lgbtiq-persons/",
+   "title": "Arrests and Harassment of LGBTIQ Persons",
+   "publisher": "Groundviews",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.gov.uk/government/publications/sri-lanka-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-sri-lanka-november-2021-accessible-version",
+   "title": "Country note on gender identity: Sri Lanka, paragraph 9.6.8",
+   "publisher": "UK Home Office",
+   "date": "September 2024",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2023/01/05/2022-in-worldwide-lgbt-rights-progress-part-4-asia/",
+   "title": "2022 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/sri-lanka/",
+   "title": "2022 Country Report on Human Rights Practices: Sri Lanka",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/sri-lanka/",
+   "title": "2023 Country Report on Human Rights Practices: Sri Lanka",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.washingtonblade.com/2026/04/13/sri-lankan-government-withdraws-support-for-lgbtq-tourism-initiative/",
+   "title": "Sri Lankan government withdraws support for LGBTQ tourism initiative",
+   "publisher": "Washington Blade",
+   "date": "2026-04-14",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://economynext.com/sri-lankas-police-health-workers-mostly-violate-rights-of-lgbtq-community-report-123009/",
+   "title": "Sri Lanka’s police, health workers mostly violate rights of LGBTQ community – report",
+   "publisher": "EconomyNext",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://economynext.com/sri-lankas-labor-minister-talks-workplace-rights-with-transgender-community-131875/",
+   "title": "Sri Lanka’s labor minister talks workplace rights with transgender community",
+   "publisher": "EconomyNext",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2026/01/03/2025-lgbtq-rights-update-many-bright-spots-in-asia-amid-the-gloom/",
+   "title": "2025 LGBTQ rights update: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://globalvoices.org/2025/06/23/battling-stigma-and-discrimination-malaiyaga-pride-cuts-a-pioneering-path-in-sri-lanka/",
+   "title": "Battling stigma and discrimination, Malaiyaga Pride cuts a pioneering path in Sri Lanka",
+   "publisher": "Global Voices",
+   "date": "2025-06-23",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.seithy.com/breifNews.php?newsID=351888&category=TamilNews&language=tamil",
+   "title": "Petition against circular allowing gender identity change dismissed!",
+   "publisher": "Seithy",
+   "date": "2026-07-22",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/sri-lanka/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/sri-lanka",
+   "title": "World Report 2026: Sri Lanka",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 15,
+   "to": 12,
+   "text": "beatings by relatives and attacks in public are common, the Australian government reports."
+  }
+ ]
+}

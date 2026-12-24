@@ -1,0 +1,64 @@
+---
+import { atlas } from '../../data/atlas.ts';
+import { bandOf, LEVELS } from '../../data/levels.ts';
+import Shape from '../Shape.astro';
+
+const LOWER = 0.6;
+const brazil = atlas.find(({ code }) => code === 'BRA')!;
+const sides = [
+  { name: 'The law', value: brazil.law },
+  { name: 'Daily life', value: brazil.life },
+].map((side) => {
+  const lower = side.value === Math.min(brazil.law, brazil.life);
+  const weight = lower ? LOWER : 1 - LOWER;
+  return { ...side, lower, percent: Math.round(weight * 100), points: side.value * weight };
+});
+---
+
+<div class="example">
+  <a class="who" data-l={brazil.level} href={brazil.href}>
+    <Shape code={brazil.code} />
+    <span>
+      {brazil.name}
+      <b>{brazil.overall.toFixed(1)}</b>
+      {LEVELS[brazil.level].name}
+    </span>
+  </a>
+  <div class="sum">
+    <h2>The lower score carries more weight</h2>
+    <p>
+      The lower of the two scores counts for 60% of the overall score, and the higher one for 40%.
+      Good laws offer little protection where daily life is dangerous, and a friendly society cannot
+      replace missing documents.
+    </p>
+    <dl>
+      {sides.map(({ name, value, lower, percent, points }) => (
+        <div data-l={bandOf(value)}>
+          <dt>
+            {name}
+            <small>{lower ? 'lower score' : 'higher score'}</small>
+          </dt>
+          <dd class="bar" style={`--v: ${value}`}>
+            {value}
+          </dd>
+          <dd>
+            {percent}% of {value}
+          </dd>
+          <dd>
+            <b>{points.toFixed(1)}</b>
+          </dd>
+        </div>
+      ))}
+      <div data-l={brazil.level}>
+        <dt>Overall</dt>
+        <dd class="bar" style={`--v: ${brazil.overall}`}>
+          {brazil.overall.toFixed(1)}
+        </dd>
+        <dd>total</dd>
+        <dd>
+          <b>{brazil.overall.toFixed(1)}</b>
+        </dd>
+      </div>
+    </dl>
+  </div>
+</div>

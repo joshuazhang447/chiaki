@@ -1,0 +1,41 @@
+---
+import { betterLaws, kinderThanLaws } from '../../data/atlas.ts';
+import { bandOf } from '../../data/levels.ts';
+import Mini from '../Mini.astro';
+
+const sides = [
+  { title: 'Better laws than daily life', places: betterLaws },
+  { title: 'Kinder than their laws', places: kinderThanLaws },
+];
+---
+
+<div class="apart">
+  {sides.map(({ title, places }) => (
+    <div>
+      <h3>{title}</h3>
+      <ul>
+        {places.map(({ code, name, level, law, life, href }) => (
+          <li>
+            <a class="tile" data-l={level} href={href} tabindex="-1" aria-hidden="true">
+              <Mini code={code} />
+            </a>
+            <h4>
+              <a href={href}>{name}</a>
+            </h4>
+            <dl>
+              {[
+                { label: 'The law', value: law },
+                { label: 'Daily life', value: life },
+              ].map(({ label, value }) => (
+                <div data-l={bandOf(value)}>
+                  <dt>{label}</dt>
+                  <dd style={`--v: ${value}`}>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+</div>

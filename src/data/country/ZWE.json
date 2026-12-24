@@ -1,0 +1,289 @@
+{
+ "entries": 13,
+ "years": "2012 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Sex between men is a crime, documents cannot be changed and parliament is studying a ban on \"promotion\". A 2019 court ruling said trans people have the same rights as everyone else.",
+ "life": "Police harassment, kidnapping and sexual violence have been reported. Several leading trans activists live in exile.",
+ "events": [
+  {
+   "id": "ZWE-001",
+   "date": "6 Sep 2012",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid the organisation GALZ.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ZWE-002",
+   "date": "Jan 2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest trans activist Rikki Nathanson because she used a women's toilet.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ZWE-003",
+   "date": "7 May 2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Rikki Nathanson receives asylum in the United States.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ZWE-004",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court orders damages for trans activist Rikki Nathanson over her arrest in 2014 and says that trans people are part of society.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ZWE-005",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Some parents force trans children and young people into mental institutions, the US State Department reports. The same report returns in 2022.",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ZWE-006",
+   "date": "23 Nov 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans woman wins asylum in the United States.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ZWE-007",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A study by the group GALZ finds that one in three lesbian, bisexual and trans women has suffered violence for who she is.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ZWE-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A community leader says that police do not react when trans women are beaten or sexually assaulted.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ZWE-009",
+   "date": "20 Feb 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The vice president attacks a scholarship for LGBTQ students.",
+   "who": "Government or officials",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ZWE-010",
+   "date": "9 Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is kidnapped and sexually assaulted.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ZWE-011",
+   "date": "Jul 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The government starts a legal reform for intersex people.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ZWE-012",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament considers a ban on \"promotion\" of LGBT rights.",
+   "who": "Government or parliament",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "ZWE-013",
+   "date": "3 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The human rights commission asks for a third gender marker and an end to unregulated surgery on intersex children. It says the law ignores intersex people.",
+   "who": "Government or parliament",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "13/100 overall, 16 legal, 10 public opinion",
+  "Freedom in the World 2026": "25/100, Not Free",
+  "Global Acceptance Index 2017–2020": "1.57 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2012/09/06/zimbabwe-lgbt-group-resists-raids-arrests-harassment/",
+   "title": "Zimbabwe LGBT group resists raids, arrests, harassment",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2012-09-06",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Zimbabwe",
+   "title": "LGBTQ rights in Zimbabwe",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.washingtonblade.com/2019/05/07/transgender-activist-from-zimbabwe-receives-asylum-in-us/",
+   "title": "Transgender activist from Zimbabwe receives asylum in US",
+   "publisher": "Washington Blade",
+   "date": "2019-05-07",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.washingtonblade.com/2019/11/18/zimbabwe-judge-issues-landmark-transgender-rights-ruling/",
+   "title": "Zimbabwe judge issues landmark transgender rights ruling",
+   "publisher": "Washington Blade",
+   "date": "2019-11-18",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/zimbabwe/",
+   "title": "2019 Country Report on Human Rights Practices: Zimbabwe",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/zimbabwe/",
+   "title": "2022 Country Report on Human Rights Practices: Zimbabwe",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.washingtonblade.com/2021/11/23/transgender-zimbabwean-woman-in-md-wins-asylum-case/",
+   "title": "Transgender Zimbabwean woman in Md. wins asylum case",
+   "publisher": "Washington Blade",
+   "date": "2021-11-23",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-gender-identity-and-expression-zimbabwe-july-2024-accessible",
+   "title": "Country note on gender identity: Zimbabwe, paragraph 13.1.7",
+   "publisher": "UK Home Office",
+   "date": "July 2024",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.washingtonblade.com/2024/02/20/zimbabwean-vice-president-reiterates-strong-opposition-to-lgbtq-rights/",
+   "title": "Zimbabwean vice president reiterates strong opposition to LGBTQ rights",
+   "publisher": "Washington Blade",
+   "date": "2024-02-20",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2024/07/09/transgender-woman-kidnapped-sexually-assaulted-in-zimbabwe/",
+   "title": "Transgender woman kidnapped, sexually assaulted in Zimbabwe",
+   "publisher": "Washington Blade",
+   "date": "2024-07-09",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/zimbabwe",
+   "title": "World Report 2026: Zimbabwe",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://news.pindula.co.zw/2026/11/05/zhrc-calls-for-third-gender-marker-to-recognise-intersex-people/",
+   "title": "ZHRC calls for third gender marker to recognise intersex people",
+   "publisher": "Pindula (Zimbabwe)",
+   "date": "2026-11-06",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/zimbabwe-lgbti",
+   "title": "ILGA World Database: Zimbabwe",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/zimbabwe",
+   "title": "Equaldex: Zimbabwe",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/zimbabwe/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

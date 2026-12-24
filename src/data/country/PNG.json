@@ -1,0 +1,214 @@
+{
+ "entries": 8,
+ "years": "2011 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), one or two people (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "There is no recognition and the colonial ban on sex between men carries up to 14 years in prison, though it is rarely used. Bougainville's draft constitution would ban discrimination by gender identity.",
+ "life": "Violence is widespread, and a 2011 study named police as one of the main sources. Hanuabada, a village in Port Moresby, is a partial refuge.",
+ "events": [
+  {
+   "id": "PNG-001",
+   "date": "2011",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A study finds that police are among the main attackers of trans people.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PNG-002",
+   "date": "19 Oct 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The killing of a gay man leads to a call for a proper investigation.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "PNG-003",
+   "date": "2 Oct 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Health officials say stigma keeps people away from HIV testing, and trans people are among those they worry about.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "PNG-004",
+   "date": "8 Jun 2023",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The community asks publicly for acceptance, and religious groups object.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "PNG-005",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The prime minister says he will not end the ban on gay sex.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "PNG-006",
+   "date": "16 Aug 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "An HIV expert says that the ban on gay sex, with up to 14 years in prison, keeps LGBT+ people away from clinics.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "PNG-007",
+   "date": "2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A draft constitution for Bougainville bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "PNG-008",
+   "date": "29 Apr 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Sex workers, one of them a trans woman, describe their lives in Port Moresby. One says clients often attack them and almost kill them.",
+   "who": "One or two people",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "25 Dec 2015",
+    "place": "Madang",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2015/12/25/name-unknown_madang-papua-new-guinea_a3c6cfc1"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "25/100 overall, 25 legal, no data public opinion",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "61/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "Not covered"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+   "title": "LGBTQ rights in Papua New Guinea",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2016/10/19/outcry-over-slaying-of-openly-gay-man-in-papua-new-guinea/",
+   "title": "Outcry over slaying of openly gay man in Papua New Guinea",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-10-19",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.thenational.com.pg/concerns-over-drop-in-hiv-testing/",
+   "title": "Concerns over drop in HIV testing",
+   "publisher": "The National (Papua New Guinea)",
+   "date": "2022-10-02",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thenational.com.pg/gay-community-pursues-acceptance/",
+   "title": "Gay community pursues acceptance",
+   "publisher": "The National (Papua New Guinea)",
+   "date": "2023-06-08",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.thenational.com.pg/society-against-pride-values/",
+   "title": "Society against Pride values",
+   "publisher": "The National (Papua New Guinea)",
+   "date": "2023-06-08",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2024/01/03/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-4-africa-and-oceania/",
+   "title": "2023 LGBT rights progress: Africa and Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/08/16/access-to-prep-in-papua-new-guinea-current-challenges/",
+   "title": "Anti-LGBT bias vs. medical advances against HIV: One nation’s story",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-08-16",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2026/01/06/2025-lgbtq-rights-update-mixed-results-in-oceania/",
+   "title": "2025 LGBTQ rights update: Mixed results in Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-06",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thenational.com.pg/sex-workers-speak-out-about-hiv-in-papua-new-guinea/",
+   "title": "Sex workers speak out about HIV in Papua New Guinea",
+   "publisher": "The National (Papua New Guinea)",
+   "date": "2026-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/papua-new-guinea-lgbti",
+   "title": "ILGA World Database: Papua New Guinea",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 11,
+   "url": "https://www.equaldex.com/region/papua-new-guinea",
+   "title": "Equaldex: Papua New Guinea",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/papua-new-guinea/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

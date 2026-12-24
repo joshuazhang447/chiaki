@@ -1,0 +1,643 @@
+{
+ "entries": 33,
+ "years": "1988 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (11), in state custody (3), one or two people (1), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Police use \"debauchery\", prostitution and cybercrime laws to entrap and jail trans women. Recognition was closed off to everyone except intersex people in December 2024. In March 2026 a court ordered the medical syndicate to process a trans patient's case, a first of its kind.",
+ "life": "Trans people are outed online and held in men's prisons, where forced examinations, rape and long solitary confinement are reported. Most surgery happens in private clinics without approval, and one man bled to death after it.",
+ "events": [
+  {
+   "id": "EGY-001",
+   "date": "1988",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "Student Sally Mursi's surgery starts a national dispute with Al-Azhar University.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "EGY-002",
+   "date": "5 Sep 2003",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Medical ethics rules limit surgery to people with a \"biological\" need.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "EGY-003",
+   "date": "2013",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "New ethics rules of the medical syndicate allow surgery for trans patients after two years of psychiatric care and approval by a committee.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "EGY-004",
+   "date": "Feb 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Morals police arrest seven people described as trans at a birthday party in a Cairo club.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "EGY-005",
+   "date": "May 2015",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest two people described as trans on charges of sex work.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "EGY-006",
+   "date": "12 Jul 2015",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The religious authority Al-Azhar has stopped approvals of surgery for trans patients. The committee approved ten operations in 2013 and eleven in 2014.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "EGY-007",
+   "date": "Jan 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Reports say that police use social media and dating apps to trap people who they think are gay or trans.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "EGY-008",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court refuses to recognise a trans man on the basis of a religious ruling and a forensic report.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "EGY-009",
+   "date": "Sep 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "After fans raise a rainbow flag at a concert, security forces arrest as many as 75 gay and trans people and activists within two months. Media are told to show no positive coverage.",
+   "who": "Police or state forces",
+   "sources": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "EGY-010",
+   "date": "Sep 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police use Facebook to lure Hanan, a 17-year-old trans girl, to a restaurant in Cairo. Officers strip her and beat her, and a doctor carries out a forced anal examination.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "EGY-011",
+   "date": "6 Mar 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police drag Malak el-Kashef from her home at night and beat her. She reports a forced anal examination, sexual assault, and 135 days alone in a men's prison without her medicines.",
+   "who": "In state custody",
+   "sources": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "EGY-012",
+   "date": "Mar 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans man Hossam Ahmed is arrested in a café in Cairo on terrorism charges. He is held in a women's prison until September 2020 and subjected to invasive examinations.",
+   "who": "Police or state forces",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "EGY-013",
+   "date": "15 Jan 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Cairo arrest Tina, a 34-year-old trans woman from Cyprus. She is held for 13 months in a police station and reports that officers and other men raped her many times.",
+   "who": "In state custody",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "EGY-014",
+   "date": "21 Feb 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans man Hossam Ahmed writes from a women's prison that officers harass him and beat other prisoners to make them accuse him. His hormones are stopped.",
+   "who": "In state custody",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "EGY-015",
+   "date": "1 Jun 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court rejects a request for separate cells for trans detainees. Malak el-Kashef brought the case after abuse in a men's prison.",
+   "who": "Court",
+   "sources": [
+    14,
+    10
+   ]
+  },
+  {
+   "id": "EGY-016",
+   "date": "23 Jun 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Two lawyers sue an actor and his trans son because of a post in memory of activist Sarah Hegazi.",
+   "who": "One or two people",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "EGY-017",
+   "date": "Jun 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activist Sarah Hegazi, jailed and tortured after the flag protest, dies by suicide in Canada.",
+   "who": "Not stated",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "EGY-018",
+   "date": "1 Oct 2020",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents torture, beatings, forced anal examinations and \"virginity tests\" of LGBT detainees by Egyptian police.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "EGY-019",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans refugee is held for six months at a Cairo police station, where a police officer sexually assaults her.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "EGY-020",
+   "date": "Feb 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Surgery needs approval from a committee of doctors and religious scholars, who accept only a \"biological\" reason.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "EGY-021",
+   "date": "6 May 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Border guards refuse to let two trans tourists from Israel enter Sinai because their looks do not match the sex in their passports.",
+   "who": "Police or state forces",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "EGY-022",
+   "date": "26 Aug 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Ezz Eldin, a 26-year-old trans man, bleeds to death after surgery in an underground clinic. Hospitals refuse this care to trans people.",
+   "sources": [
+    6,
+    20
+   ]
+  },
+  {
+   "id": "EGY-023",
+   "date": "Jan 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men kidnaps a trans refugee at knifepoint and rapes her. She does not go to the police, because an officer assaulted her in 2020.",
+   "who": "Group or mob",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "EGY-024",
+   "date": "8 Apr 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Human Rights Watch finds that trans people in Egypt have no clear way to change their documents and so face arrests and loss of work, housing and care.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "EGY-025",
+   "date": "Apr 2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Two rights groups report that Egyptian prison staff use systematic sexual violence against detainees, including trans men and women.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "EGY-026",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human rights groups say that prosecutors still order forced examinations of trans women and gay men.",
+   "who": "Police or state forces",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "EGY-027",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The dating app Grindr warns its users in Egypt after more reports of police traps.",
+   "who": "Police or state forces",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "EGY-028",
+   "date": "12 Dec 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A rule change limits recognition to intersex people.",
+   "who": "Government or parliament",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "EGY-029",
+   "date": "27 Aug 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "An Egyptian news site on parliament reports that no law says how trans prisoners must be held. A doctor calls for them to be isolated.",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "EGY-030",
+   "date": "23 Mar 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Administrative Court orders the medical syndicate's committee to complete a trans client's case.",
+   "who": "Court",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "EGY-031",
+   "date": "12 Jun 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Reporting shows how dating apps and social media are used to trap LGBTQ+ people.",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "EGY-032",
+   "date": "24 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest two Brazilian trans tourists, both 22, in Alexandria over TikTok videos called indecent. They are released on bail.",
+   "who": "Police or state forces",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "EGY-033",
+   "date": "13 Nov 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Egypt and the United States try to remove LGBTQ+ language from a UN resolution on killings. The attempt fails by 74 votes to 69.",
+   "who": "Government or parliament",
+   "sources": [
+    30
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "10/100 overall, 4 legal, 15 public opinion",
+  "Freedom in the World 2026": "18/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.48 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/Sally_Mursi",
+   "title": "Sally Mursi",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/egypt",
+   "title": "Equaldex: Egypt",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://egyptianstreets.com/2015/07/12/the-untold-stories-of-egypt-transgender-community/",
+   "title": "The Untold Story Of Egypt’s Transgender Community",
+   "publisher": "Egyptian Streets",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2016/country-chapters/egypt",
+   "title": "World Report 2016: Egypt",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2016",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/egypt/",
+   "title": "2016 Country Report on Human Rights Practices: Egypt",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2021/11/10/discriminatory-system-killed-transgender-man-egypt",
+   "title": "A Discriminatory System Killed a Transgender Man in Egypt",
+   "publisher": "Human Rights Watch",
+   "date": "2021-11-10",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/news/2017/10/06/egypt-mass-arrests-amid-lgbt-media-blackout",
+   "title": "Egypt: Mass Arrests Amid LGBT Media Blackout",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.youm7.com/story/2017/9/30/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%8A%D8%AD%D8%B8%D8%B1-%D8%B8%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%AB%D9%84%D9%8A%D9%8A%D9%86/3436215",
+   "title": "\"الأعلى للإعلام\" يحظر ظهور المثليين",
+   "publisher": "اليوم السابع",
+   "date": "September 30, 2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hrw.org/world-report/2018/country-chapters/egypt",
+   "title": "World Report 2018: Egypt",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2018",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.hrw.org/news/2020/10/01/egypt-security-forces-abuse-torture-lgbt-people",
+   "title": "Egypt: Security Forces Abuse, Torture LGBT People",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.washingtonblade.com/2019/03/11/transgender-political-activist-in-egypt-arrested-for-misusing-social-media/",
+   "title": "Transgender political activist in Egypt arrested for ‘misusing social media’",
+   "publisher": "Washington Blade",
+   "date": "2019-03-11",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2019/07/16/trans-activist-released-120-days-solitary-confinement/",
+   "title": "Trans activist released after 120 days in solitary confinement in male prison",
+   "publisher": "PinkNews",
+   "date": "2019-07-16",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/egypt",
+   "title": "World Report 2020: Egypt",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/egypt/",
+   "title": "2020 Country Report on Human Rights Practices: Egypt",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.hrw.org/report/2023/02/21/all-terror-because-photo/digital-targeting-and-its-offline-consequences-lgbt",
+   "title": "Digital targeting and its offline consequences lgbt",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.nytimes.com/2020/06/15/world/middleeast/egypt-gay-suicide-sarah-hegazi.html",
+   "title": "Arrested for Waving Rainbow Flag, a Gay Egyptian Takes Her Life",
+   "publisher": "The New York Times",
+   "date": "June 15, 2020",
+   "test": "blocked"
+  },
+  {
+   "n": 17,
+   "url": "https://www.thepinknews.com/2020/06/25/noor-hesham-selim-egypt-transgender-instagram-lawsuit-sara-hegazy/",
+   "title": "Egyptian actor’s trans son sued for ‘promoting homosexuality’ with tribute to pioneering activist Sara Hegazy",
+   "publisher": "PinkNews",
+   "date": "2020-06-25",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.hrw.org/news/2022/11/24/egypt-sexually-abused-refugees-find-no-justice",
+   "title": "Egypt: Sexually Abused Refugees Find No Justice",
+   "publisher": "Human Rights Watch",
+   "date": "2022-11-24",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/egypt/",
+   "title": "2021 Country Report on Human Rights Practices: Egypt",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://76crimes.com/2022/04/13/egypt-lebanon-tunisia-tough-territory-for-trans-people/",
+   "title": "Egypt lebanon tunisia tough territory for trans people",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/news/2022/04/08/tough-territory-transgender-people-middle-east-and-north-africa",
+   "title": "Tough Territory for Transgender People in the Middle East and North Africa",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/egypt",
+   "title": "World Report 2023: Egypt",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/egypt/",
+   "title": "2022 Country Report on Human Rights Practices: Egypt",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/egypt/",
+   "title": "2023 Country Report on Human Rights Practices: Egypt",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://cairo52.com/2024/12/12/egypt-moves-to-close-a-loophole-allowing-transgender-individuals-access-to-legal-gender-recognition/",
+   "title": "Egypt Moves to Close a Loophole Allowing Transgender Individuals Access to Legal Gender Recognition | Cairo 52 Legal Research Institute",
+   "publisher": "cairo52.com",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.parlmany.com/News/2/583555/%D9%83%D9%8A%D9%81-%D9%8A%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%88%D9%84-%D8%AC%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%AC%D9%88%D9%86-%D9%81%D8%B1%D8%A7%D8%BA-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%89-%D9%81%D9%8A",
+   "title": "كيف يتعامل مع المتحول جنسيا في السجون؟.. \"فراغ تشريعى\" في كيفية التعامل مع المتهم صاحب \"العبور الجندرى\".. وعُرضه للمضايقات والتنمر داخل الحجز.. ومطالبات بإصدار تشريع وتدخ",
+   "publisher": "Parlmany",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://76crimes.com/2026/04/23/egyptian-court-trans-gender-transition/",
+   "title": "Egyptian court victory for trans people seeking gender transition",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-04-23",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://globalvoices.org/2026/06/12/for-lgbtq-people-in-egypt-the-internet-is-both-a-lifeline-and-a-trap/",
+   "title": "For LGBTQ+ people in Egypt, the internet is both a lifeline and a trap",
+   "publisher": "Global Voices",
+   "date": "2026-06-12",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://sabahagadir.ma/492148.html",
+   "title": "Will they be sent to a men's prison? Controversy surrounds the fate of two Brazilian transgender tourists.",
+   "publisher": "Sabah Agadir (Morocco)",
+   "date": "2026-10-24",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://gaypagessa.com/2026/11/23/us-joins-egypt-in-bid-to-remove-lgbtq-rights-language-from-un-resolution/",
+   "title": "US joins Egypt in bid to remove LGBTQ+ rights language from UN resolution",
+   "publisher": "Gay Pages",
+   "date": "2026-11-23",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://database.ilga.org/egypt-lgbti",
+   "title": "ILGA World Database: Egypt",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 32,
+   "url": "https://freedomhouse.org/country/egypt/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 33,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/egypt",
+   "title": "World Report 2026: Egypt",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  },
+  {
+   "n": 34,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+   "title": "LGBTQ rights in Egypt",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

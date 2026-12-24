@@ -1,0 +1,438 @@
+{
+ "entries": 20,
+ "years": "2010 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (3), one or two people (1), employer or business (1), police or state forces (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "Albania has strong discrimination and hate-crime law and approved hormone therapy for adults in April 2026. Legal gender recognition does not exist, and religious leaders and the opposition campaign against any change.",
+ "life": "Surveys show that most LGBTI people have faced or seen discrimination, and almost half are thinking of emigrating.",
+ "events": [
+  {
+   "id": "ALB-001",
+   "date": "4 Feb 2010",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament unanimously passes an anti-discrimination law with gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ALB-002",
+   "date": "4 May 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The criminal code treats hate crimes by gender identity as aggravated.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ALB-003",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The first Miss Trans Albania contest is held in Tirana.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ALB-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police ask a trans woman to withdraw her report of an attack. Two weeks later the same man attacks her again and puts her in hospital.",
+   "who": "One or two people",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ALB-005",
+   "date": "12 Nov 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five men attack a homeless trans woman who took part in a march.",
+   "who": "Group or mob",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "ALB-006",
+   "date": "May 2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Psychologists are banned from offering conversion therapy.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "ALB-007",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A survey of LGBTI people documents 33 cases of physical violence and 16 cases of rape.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ALB-008",
+   "date": "14 Apr 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Taxi drivers refuse to serve a trans person.",
+   "who": "Employer or business",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ALB-009",
+   "date": "Jun 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Ten young men assault a trans person in Tirana.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ALB-010",
+   "date": "2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The anti-discrimination commissioner rules against a Tirana taxi company whose drivers refused trans passengers.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ALB-011",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A trans woman sues the civil registry because it refuses to change her name and gender.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ALB-012",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police tell a trans person's hostile relatives where that person is, after the person asks police for protection.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ALB-013",
+   "date": "May 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of men attacks a trans woman near the Tirana city hall.",
+   "who": "Group or mob",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "ALB-014",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Groups count 22 trans women who were evicted from their homes since 2019 because of their gender identity.",
+   "sources": [
+    12,
+    10
+   ]
+  },
+  {
+   "id": "ALB-015",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A member of parliament attacks the draft equality law for naming trans and non-binary people.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "ALB-016",
+   "date": "6 Nov 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament adopts a gender equality law that names gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    14,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "ALB-017",
+   "date": "30 Mar 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Member of parliament Tritan Shehu proposes to ban gender identity from schoolbooks and public spaces.",
+   "who": "Government or officials",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "ALB-018",
+   "date": "28 Apr 2026",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A health order allows hormone therapy for trans adults for the first time.",
+   "sources": [
+    4,
+    17
+   ]
+  },
+  {
+   "id": "ALB-019",
+   "date": "31 May 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Interreligious Council demands a public debate on hormone therapy, and TV panels attack the decision to allow it.",
+   "sources": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "ALB-020",
+   "date": "17 Aug 2026",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "Officials clarify that hormones will not be subsidised.",
+   "sources": [
+    20
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "19 Sep 2009",
+    "place": "Tirana",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2009/09/19/kristina-muca_tirana-albania_5c44072e"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "48/100 overall, 68 legal, 28 public opinion",
+  "Freedom in the World 2026": "69/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.65 out of 10",
+  "Trans Rights Index 2026": "10 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Albania",
+   "title": "LGBTQ rights in Albania",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/albania/",
+   "title": "2018 Country Report on Human Rights Practices: Albania",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=22",
+   "title": "Annual Review 2020: Albania, p. 22 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/albania",
+   "title": "Equaldex: Albania",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=21",
+   "title": "Annual Review 2021: Albania, p. 21 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.thepinknews.com/2021/04/14/trans-taxi-passenger-refused-service-albania-lgbt/",
+   "title": "Trans person cruelly refused by taxi drivers ‘who could not conceive putting them in their cars’",
+   "publisher": "PinkNews",
+   "date": "2021-04-14",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=25",
+   "title": "Annual Review 2022: Albania, p. 25 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/albania/",
+   "title": "2021 Country Report on Human Rights Practices: Albania",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=30",
+   "title": "Annual Review 2024: Albania, p. 30 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/albania/",
+   "title": "2023 Country Report on Human Rights Practices: Albania",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=28",
+   "title": "Annual Review 2025: Albania, p. 28 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=29",
+   "title": "Annual Review 2025: Albania, p. 29 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Albania.pdf",
+   "title": "Annual Review 2026: Albania",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://inspektoriatipunes.gov.al/wp-content/uploads/2025/12/ligj-2025-11-06-64.pdf",
+   "title": "inspektoriatipunes.gov.al document",
+   "publisher": "inspektoriatipunes.gov.al",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://tgeu.org/historic-win-albania-adopts-inclusive-law-on-gender-equality/",
+   "title": "Historic win: Albania adopts inclusive Law “On Gender Equality”",
+   "publisher": "TGEU",
+   "date": "2025-10-28",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.balkanweb.com/en/The-concept-of-gender-fluid-should-not-be-included-in-school-textbooks.-Tritan-Shehu-presents-the-initiative%3A-a-law-is-needed-to-protect-children-and-adolescents./",
+   "title": "\"The concept of 'gender fluid' should not be included in school textbooks\", Tritan Shehu presents the initiative: A law is needed to protect children and adolescents!",
+   "publisher": "BalkanWeb",
+   "date": "2026-03-30",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://tgeu.org/trans-rights-index-map-2026/",
+   "title": "Trans Rights Index & Map 2026: Movements and courts hold the line despite political threats and inaction",
+   "publisher": "TGEU",
+   "date": "2026-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://gazetashqiptare.al/2026/05/30/terapia-hormonale-ne-qsut-per-personat-transgjinore-keshilli-nderfetar-shqiperise-duhet-transparence-te-behet-publike-baza-shkencore-ligjore-dhe-etike/",
+   "title": "Hormone therapy in the QSUT for transgender people, Interreligious Council of Albania",
+   "publisher": "Gazeta Shqiptare",
+   "date": "2026-06-01",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://top-channel.tv/video/alarmante-femijet-mund-te-bejne-kura-transgjinore-shperthen-studio-kunder-vendimit-te-ministrise/",
+   "title": "Alarming! Children can undergo transgender treatment / Studio explodes against the ministry's decision",
+   "publisher": "Top Channel",
+   "date": "2026-05-31",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://balkaninsight.com/2026/08/17/no-subsidies-for-hormone-therapy-for-trans-people-in-albania/bi/",
+   "title": "No Subsidies for Hormone Therapy for Trans People in Albania",
+   "publisher": "Balkan Insight",
+   "date": "2026-08-17",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://database.ilga.org/albania-lgbti",
+   "title": "ILGA World Database: Albania",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 22,
+   "url": "https://freedomhouse.org/country/albania/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 14,
+   "to": 12,
+   "text": "groups of men attacked trans people in Tirana in 2019, 2021 and 2024."
+  }
+ ]
+}

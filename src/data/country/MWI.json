@@ -1,0 +1,313 @@
+{
+ "entries": 14,
+ "years": "2009 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), one or two people (1), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex relations bring up to 14 years in prison, and the Constitutional Court kept this ban in 2024. The 2015 marriage law fixes sex at birth. A new national coalition is pushing for reform.",
+ "life": "Trans people are often seen as gay men and beaten. A few speak in public.",
+ "events": [
+  {
+   "id": "MWI-001",
+   "date": "Dec 2009",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans woman Tiwonge Chimbalanga and her partner are arrested after an engagement party. They are sentenced to 14 years.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MWI-002",
+   "date": "29 May 2010",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The president pardons trans woman Tiwonge Chimbalanga and her partner, who had been sentenced to 14 years.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MWI-003",
+   "date": "10 Dec 2012",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Tiwonge Chimbalanga speaks from exile in South Africa.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MWI-004",
+   "date": "17 Apr 2015",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A marriage law defines sex as sex at birth.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MWI-005",
+   "date": "26 Oct 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Human Rights Watch documents arbitrary arrests, beatings and refusals of healthcare for LGBT people in Malawi.",
+   "who": "Not stated",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "MWI-006",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man shouts insults at trans man Lawrence Phiri in a bar in Lilongwe and wounds him badly on the head.",
+   "who": "One or two people",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MWI-007",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Broadcasting rules ban hate messages based on gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MWI-008",
+   "date": "Jul 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob beats a trans woman to death. No news report about the case is known.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MWI-009",
+   "date": "Dec 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court in Mangochi sentences trans woman Jana Gonani to eight years. Two counts say that she deceived people by living as a woman.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MWI-010",
+   "date": "28 Jun 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The High Court, sitting as the constitutional court, refuses to end the ban on gay sex.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MWI-011",
+   "date": "3 Aug 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "People report problems with healthcare.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MWI-012",
+   "date": "2 Apr 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "An LGBTIQ+ coalition starts and calls for law reform.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MWI-013",
+   "date": "15 Sep 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A debate continues over what \"against the order of nature\" means.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MWI-014",
+   "date": "19 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Community members ask for protection, healthcare and jobs.",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "3 Jul 2021",
+    "place": "place not known",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2021/07/03/grace-mahoro_malawi_e663cadb"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Protected in some contexts",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "10/100 overall, 15 legal, 5 public opinion",
+  "Freedom in the World 2026": "68/100, Free",
+  "Global Acceptance Index 2017–2020": "1.75 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malawi",
+   "title": "LGBTQ rights in Malawi",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2012/12/10/jailed-for-first-try-at-gay-wedding-malawian-wants-another/",
+   "title": "Jailed for first try at gay wedding, Malawian wants another",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2012-12-10",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/malawi",
+   "title": "Equaldex: Malawi",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2018/10/26/malawi-arrests-violence-against-lgbt-people",
+   "title": "Malawi: Arrests, Violence against LGBT People",
+   "publisher": "Human Rights Watch",
+   "date": "2018-10-26",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/video-photos/video/2018/10/26/video-violence-police-abuse-lgbt-people-malawi",
+   "title": "Video: Violence, Police Abuse of LGBT People in Malawi",
+   "publisher": "Human Rights Watch",
+   "date": "2018-10-26",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/malawi/",
+   "title": "2019 Country Report on Human Rights Practices: Malawi",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://tdor.translivesmatter.info/reports/2021/07/03/grace-mahoro_malawi_e663cadb",
+   "title": "Memorial record: -, 2021-07-03",
+   "publisher": "Remembering Our Dead",
+   "date": "2021-07-03",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/malawi/",
+   "title": "2022 Country Report on Human Rights Practices: Malawi",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2024/07/01/malawi-court-refuses-to-overturn-anti-lgbtq-laws/",
+   "title": "Malawi court refuses to overturn anti-LGBTQ+ laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-07-01",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2024/08/03/malawi-lgbtq-struggle-health-care/",
+   "title": "Malawi LGBTQ communities struggle to access health care",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-08-03",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2026/04/02/malawi-lgbtiq-coalition-launches-in-malawi-vows-to-push-legal-reforms/",
+   "title": "LGBTIQ+ coalition launches in Malawi, vows to push legal reforms",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-04-02",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://mwnation.com/what-is-sex-against-the-order-of-nature/",
+   "title": "What is sex against the order of nature?",
+   "publisher": "The Nation (Malawi)",
+   "date": "2026-09-15",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.malawivoice.com/2026/10/18/malawi-gays-lesbians-want-protection-better-access-to-healthcare-jobs/",
+   "title": "Malawi Gays, Lesbians Want Protection, Better Access to Healthcare, Jobs",
+   "publisher": "Malawi Voice",
+   "date": "2026-10-19",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/malawi-lgbti",
+   "title": "ILGA World Database: Malawi",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/malawi/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/malawi",
+   "title": "World Report 2026: Malawi",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

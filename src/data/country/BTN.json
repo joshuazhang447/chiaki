@@ -1,0 +1,125 @@
+{
+ "entries": 5,
+ "years": "2016 to 2022",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Bhutan has no specific law, but trans people can change documents with a psychiatrist's certificate and a letter from a community group. The ban on \"unnatural\" sex was lifted in 2021. There is no transition care in the country.",
+ "life": "Society is calm and mostly tolerant, especially in villages. Trans women report bullying at school and very high levels of distress.",
+ "events": [
+  {
+   "id": "BTN-001",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A health survey finds that 42% of trans women had attempted suicide more than once.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BTN-002",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Community groups confirm that gender markers can be changed.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "BTN-003",
+   "date": "21 Jan 2020",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Parliament debates ending the ban on \"unnatural sex\".",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "BTN-004",
+   "date": "Feb 2021",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "The King signs a law that decriminalises same-sex relations.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BTN-005",
+   "date": "Jun 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Tashi Choden, an openly gay woman, is chosen as Miss Bhutan and speaks for LGBTQ youth.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible. Self-declaration: no. Surgery: not required. Minors: unclear",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Protected in some contexts",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "51/100 overall, 52 legal, 50 public opinion",
+  "Freedom in the World 2026": "69/100, Free",
+  "Global Acceptance Index 2017–2020": "4.18 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Bhutan",
+   "title": "LGBTQ rights in Bhutan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/bhutan",
+   "title": "Equaldex: Bhutan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/bhutan-lgbti",
+   "title": "ILGA World Database: Bhutan",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2020/01/21/global-struggles-for-lgbtiq-rights-latest-news-from-the-front-lines/",
+   "title": "Global struggles for LGBTIQ rights: Latest news from the front lines",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-01-21",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://gayles.tv/tashi-choden-la-miss-universo-de-butan-es-abiertamente-lesbiana/",
+   "title": "Tashi Choden, Miss Universe from Bhutan, is openly lesbian",
+   "publisher": "gayles.tv",
+   "date": "2022-07-21",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://freedomhouse.org/country/bhutan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

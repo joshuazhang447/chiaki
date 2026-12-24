@@ -1,0 +1,212 @@
+{
+ "entries": 8,
+ "years": "2012 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The 2019 Gender Autonomy Act gives everyone, including minors with support, self-declared recognition, an X marker and care based on informed consent. Iceland met 30 of 32 criteria in TGEU's 2026 index, the best in Europe and Central Asia.",
+ "life": "Public acceptance is the highest measured anywhere. Imported anti-trans talking points appear online but have little political weight.",
+ "events": [
+  {
+   "id": "ISL-001",
+   "date": "11 Jun 2012",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament passes the first recognition law, based on a diagnosis.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ISL-002",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The penal code protects gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "ISL-003",
+   "date": "11 Jun 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Employment discrimination by gender identity is banned.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ISL-004",
+   "date": "18 Jun 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Autonomy Act passes. No diagnosis or treatment is needed to change the register.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "ISL-005",
+   "date": "2019",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The Gender Autonomy Act also opens care through informed consent and ends the old psychiatric waiting period.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ISL-006",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A parliamentary bill updates other laws so that trans and non-binary people are named correctly.",
+   "who": "Government or parliament",
+   "weak": "headline",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "ISL-007",
+   "date": "Jun 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Iceland bans conversion practices.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ISL-008",
+   "date": "26 May 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Iceland leads the Trans Rights Index for another year.",
+   "sources": [
+    9,
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2012. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "93/100 overall, 96 legal, 90 public opinion",
+  "Freedom in the World 2026": "95/100, Free",
+  "Global Acceptance Index 2017–2020": "9.78 out of 10",
+  "Trans Rights Index 2026": "30 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.ilga-europe.org/home/guide_europe/country_by_country/iceland/iceland_adopts_a_new_comprehensive_law_on_trans_issues",
+   "title": "Iceland adopts a new comprehensive law on trans issues",
+   "publisher": "ILGA-Europe",
+   "archive": "https://web.archive.org/web/20130927135353/http://www.ilga-europe.org/home/guide_europe/country_by_country/iceland/iceland_adopts_a_new_comprehensive_law_on_trans_issues",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Iceland",
+   "title": "LGBTQ rights in Iceland",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://www.parliament.am/library/Qreakan/islandia.pdf",
+   "title": "The General Penal Code",
+   "publisher": "parliament.am",
+   "archive": "https://web.archive.org/web/20180421030816/http://www.parliament.am/library/Qreakan/islandia.pdf",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://queer.pl/news/206755/parada-rownosci-w-mediach-i-w-rzeczywistosci",
+   "title": "Parada rownosci w mediach i w rzeczywistosci",
+   "publisher": "queer.pl",
+   "test": "blocked"
+  },
+  {
+   "n": 5,
+   "url": "https://grapevine.is/news/2019/06/19/iceland-passes-major-gender-identity-law-the-fight-is-far-from-over/",
+   "title": "Iceland Passes Major Gender Identity Law: \"The Fight Is Far From Over\"",
+   "publisher": "The Reykjavik Grapevine",
+   "date": "June 19, 2019",
+   "archive": "https://web.archive.org/web/20190625212543/https://grapevine.is/news/2019/06/19/iceland-passes-major-gender-identity-law-the-fight-is-far-from-over/",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.althingi.is/altext/154/s/0103.html",
+   "title": "103/154 bill: amendment of various laws to improve the status of transgender people",
+   "publisher": "althingi.is",
+   "date": "2023-09-19",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://www.althingi.is/altext/erindi/154/154-392.pdf?utm_source=althingi&utm_medium=vefur&utm_campaign=erindi_10",
+   "title": "Commentary on the amendment of various laws to improve the status of transgender people (names and IDs)",
+   "publisher": "althingi.is",
+   "date": "2023-10-28",
+   "test": "blocked"
+  },
+  {
+   "n": 8,
+   "url": "https://www.equaldex.com/region/iceland",
+   "title": "Equaldex: Iceland",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2026/05/26/trans-rights-europe-iceland-2026/",
+   "title": "Iceland ranks top in 2026 map of most trans-friendly countries in Europe",
+   "publisher": "PinkNews",
+   "date": "2026-05-26",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://transrightsmap.tgeu.org/",
+   "title": "TGEU Trans Rights Index & Map 2026",
+   "publisher": "TGEU",
+   "date": "2026",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/iceland-lgbti",
+   "title": "ILGA World Database: Iceland",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/iceland/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

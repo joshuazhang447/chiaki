@@ -1,0 +1,244 @@
+{
+ "entries": 10,
+ "years": "2018 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (2).",
+ "note": "",
+ "few": "",
+ "law": "Homosexuality is not a crime and groups can work, but there is no recognition. Benin will host a regional LGBTQ activists' forum.",
+ "life": "Beatings of trans women have been filmed and shared. Young people thrown out by their families depend on a few shelters.",
+ "events": [
+  {
+   "id": "BEN-001",
+   "date": "2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A digital law bans incitement to hatred by sexual orientation.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BEN-002",
+   "date": "29 Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fifteen men beat a trans woman at a bar in Bohicon. The police photograph her genitals and accuse her of deceiving the men.",
+   "who": "Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BEN-003",
+   "date": "1 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd strips and beats three trans women at a bar in Cotonou.",
+   "who": "Group or mob",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BEN-004",
+   "date": "29 Jun 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court in Cotonou sentences a man to six months in prison for the attack on three trans women in a bar.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "BEN-005",
+   "date": "4 Jul 2021",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A French court removes Benin from the list of \"safe\" countries because of danger for LGBT people.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BEN-006",
+   "date": "Dec 2021",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "The national human rights commission reports its concern for the rights of trans people.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BEN-007",
+   "date": "9 Apr 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The Hirondelles Club offers shelter to young people.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BEN-008",
+   "date": "5 Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman who had fled Benin after an assault in a bar is murdered in Ivory Coast.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BEN-009",
+   "date": "24 Mar 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A commentator says development projects ignore LGBT+ workers.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BEN-010",
+   "date": "24 Jun 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Activists announce a Pride Social Forum in Benin.",
+   "sources": [
+    10
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "29/100 overall, 41 legal, 16 public opinion",
+  "Freedom in the World 2026": "61/100, Partly Free",
+  "Hate crime law covers": "No protections",
+  "Global Acceptance Index 2017–2020": "3.88 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Benin",
+   "title": "LGBTQ rights in Benin",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/benin/",
+   "title": "2020 Country Report on Human Rights Practices: Benin",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.thepinknews.com/2021/05/06/benin-trans-women-attacked-stripped-beaten/",
+   "title": "Trans women speak out after being forcibly stripped and pelted with bottles by crowd of 200 men",
+   "publisher": "PinkNews",
+   "date": "2021-05-06",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/benin/",
+   "title": "2021 Country Report on Human Rights Practices: Benin",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2021/07/04/france-drops-homophobic-senegal-ghana-benin-from-safe-countries-list/",
+   "title": "France drops homophobic Senegal, Ghana, Benin from ‘safe’ countries list",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-07-04",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/benin/",
+   "title": "2022 Country Report on Human Rights Practices: Benin",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/04/09/help-for-lgbt-youths-in-benin-where-anti-gay-lynchings-are-commonplace/",
+   "title": "Help for LGBT youths in Benin, where anti-gay lynchings are commonplace",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-04-09",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2025/04/14/transfemicide-in-abidjan-shakes-ivory-coast/",
+   "title": "Murder of trans woman shakes Ivory Coast",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-04-14",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/03/24/west-african-viewpoint-seeking-jobs-for-lgbt-youths-in-benin/",
+   "title": "West African viewpoint: Seeking jobs for LGBT+ youths in Benin",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-03-24",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2026/06/24/pride-social-forum-to-unite-lgbtq-african-activists-in-benin/",
+   "title": "Pride Social Forum to unite LGBTQ African activists in Benin",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-24",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/benin-lgbti",
+   "title": "ILGA World Database: Benin",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://www.equaldex.com/region/benin",
+   "title": "Equaldex: Benin",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/benin/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 13,
+   "to": 11,
+   "text": "police humiliated a trans woman who reported an attack."
+  },
+  {
+   "part": 7,
+   "from": 8,
+   "to": 7,
+   "text": "group attacks on trans women in 2020 and 2021."
+  }
+ ]
+}

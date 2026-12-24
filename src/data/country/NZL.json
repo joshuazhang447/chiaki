@@ -1,0 +1,385 @@
+{
+ "entries": 16,
+ "years": "1995 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "New Zealand has had self-identification for birth certificates since June 2023 and bans conversion practices. The conservative government tried to end puberty blockers for new patients in December 2025. The High Court struck the rule down in October 2026. A bill to define \"woman\" by biology had government support in May 2026.",
+ "life": "Public life is relaxed and Māori and Pacific trans identities are recognised. A small, loud movement disrupts events and waiting lists for surgery are long.",
+ "events": [
+  {
+   "id": "NZL-001",
+   "date": "1995",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The birth registration law lets courts change a sex marker.",
+   "who": "Court",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "NZL-002",
+   "date": "27 Nov 1999",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Georgina Beyer becomes the world's first openly trans member of a national parliament.",
+   "weak": "reference",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "NZL-003",
+   "date": "2006",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Crown Law Office says trans people are already covered by sex discrimination law.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "NZL-004",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Parliament bans conversion practices.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "NZL-005",
+   "date": "25 Mar 2023",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Large crowds oppose British activist Posie Parker in Auckland, and she leaves.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "NZL-006",
+   "date": "15 Jun 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Self-identification for birth certificates takes effect.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "NZL-007",
+   "date": "16 Feb 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Destiny Church members storm Auckland Pride events.",
+   "who": "Group or mob",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NZL-008",
+   "date": "15 Aug 2025",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A US family with a trans child moves to New Zealand for safety.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NZL-009",
+   "date": "19 Nov 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The government announces a ban on puberty blockers for new trans patients.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "NZL-010",
+   "date": "Dec 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court pauses the puberty blocker ban before it starts.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "NZL-011",
+   "date": "2025",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "The Law Commission recommends naming gender identity in the Human Rights Act.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "NZL-012",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government orders Sport NZ to drop its trans inclusion guide.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NZL-013",
+   "date": "20 May 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "National and ACT say they will support a bill to define \"woman\" and \"man\" by biology.",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "NZL-014",
+   "date": "14 Jul 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The prison service apologises to a trans man who works as an officer and pays him compensation. It had barred him from searching male prisoners.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "NZL-015",
+   "date": "Oct 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court rules that the ban on puberty blockers was unlawful and discriminatory.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NZL-016",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police investigate an anti-trans death threat painted near the University of Otago.",
+   "who": "Not stated",
+   "sources": [
+    13
+   ]
+  }
+ ],
+ "killings": {
+  "total": 4,
+  "records": [
+   {
+    "date": "22 Dec 2002",
+    "place": "Auckland",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2002/12/22/georgina-matehaere_auckland-new-zealand_673fea54"
+   },
+   {
+    "date": "9 Feb 2004",
+    "place": "South Auckland",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2004/02/09/name-unknown_south-auckland-new-zealand_9bb927b8"
+   },
+   {
+    "date": "6 May 2009",
+    "place": "Upper Hutt, Wellington",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2009/05/06/diksy-jones_upper-hutt-wellington-new-zealand_cb6b0676"
+   },
+   {
+    "date": "11 Feb 2018",
+    "place": "Wellington",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2018/02/11/zenith-campbell-zena_wellington-new-zealand_4545b170"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 1995. Self-declaration: yes. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "80/100 overall, 95 legal, 65 public opinion",
+  "Freedom in the World 2026": "99/100, Free",
+  "Global Acceptance Index 2017–2020": "8.23 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of transgender discrimination",
+   "year": 2023,
+   "answers": [
+    [
+     "a great deal/fair amount",
+     63
+    ],
+    [
+     "not much/not at all",
+     20
+    ]
+   ]
+  },
+  {
+   "asked": "Support for transgender discrimination protection",
+   "year": 2023,
+   "answers": [
+    [
+     "disagree",
+     8
+    ],
+    [
+     "agree",
+     84
+    ]
+   ]
+  },
+  {
+   "asked": "Support for teens’ access to gender-affirming care",
+   "year": 2023,
+   "answers": [
+    [
+     "disagree",
+     26
+    ],
+    [
+     "agree",
+     59
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/new-zealand",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/new-zealand-lgbti",
+   "title": "ILGA World Database: New Zealand",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_New_Zealand",
+   "title": "Transgender rights in New Zealand",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_New_Zealand",
+   "title": "LGBTQ rights in New Zealand",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.washingtonblade.com/2023/03/27/transgender-activists-allies-in-new-zealand-shut-down-british-terf/",
+   "title": "Transgender activists, allies in New Zealand shut down British TERF",
+   "publisher": "Washington Blade",
+   "date": "2023-03-27",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/new-zealand",
+   "title": "Equaldex: New Zealand",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.starobserver.com.au/news/destiny-church-disrupts-auckland-pride-events/235455",
+   "title": "Destiny Church Disrupts Auckland Pride Events",
+   "publisher": "Star Observer",
+   "date": "2025-02-16",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2025/08/15/colorado-couple-with-trans-child-flee-us-for-new-zealand-we-knew-we-had-to-get-out/",
+   "title": "Colorado couple with trans child flee US for New Zealand: ‘We knew we had to get out’",
+   "publisher": "PinkNews",
+   "date": "2025-08-15",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2025/11/20/new-zealand-puberty-blockers-trans-ban/",
+   "title": "New Zealand bans puberty blockers for trans youth to ‘align approach with UK’",
+   "publisher": "PinkNews",
+   "date": "2025-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/06/2025-lgbtq-rights-update-mixed-results-in-oceania/",
+   "title": "2025 LGBTQ rights update: Mixed results in Oceania",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-06",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.rnz.co.nz/news/political/595798/nz-first-s-gender-bill-to-be-supported-by-national-act",
+   "title": "NZ First's gender bill to be supported by National, ACT",
+   "publisher": "RNZ",
+   "date": "2026-05-20",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.nzherald.co.nz/nz/transgender-prison-officer-receives-apology-and-compensation-after-being-barred-from-searching-male-prisoners/3Y5YNRVPCVH6FEOPFXIUNDMXGI/",
+   "title": "Transgender prison officer receives apology and compensation after being barred from searching male prisoners",
+   "publisher": "New Zealand Herald",
+   "date": "2026-07-14",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.washingtonblade.com/2026/10/22/new-zealand-high-court-strikes-down-puberty-blocker-ban/",
+   "title": "New Zealand High Court strikes down puberty blocker ban",
+   "publisher": "Washington Blade",
+   "date": "2026-10-22",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.odt.co.nz/news/dunedin/police-investigate-disguising-anti-trans-death-threat-spray-painted-near-otago-uni-campus-p11xzqtg",
+   "title": "Police investigate 'disgusting' anti-trans death threat spray-painted near Otago Uni campus",
+   "publisher": "Otago Daily Times",
+   "date": "2026-12-16",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/new-zealand/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

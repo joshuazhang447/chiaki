@@ -1,0 +1,680 @@
+{
+ "entries": 36,
+ "years": "1999 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (6), group or mob (2), government or officials (2), one or two people (1), religious leaders (1).",
+ "note": "",
+ "few": "",
+ "law": "Gay sex brings up to 14 years in prison and, in some northern states, a possible death sentence under Islamic law. Several northern states also punish men who dress or behave as women. A 2014 law makes LGBTQ groups and \"public show\" of same-sex affection a crime. Documents cannot be changed.",
+ "life": "Blackmail, entrapment through dating apps, mob attacks and eviction are common. Nigeria also has a large queer arts scene, and well-known trans women who live with constant risk.",
+ "events": [
+  {
+   "id": "NGA-001",
+   "date": "1999 to 2002",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Twelve northern states adopt Islamic criminal codes that punish cross-dressing.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "NGA-002",
+   "date": "Jan 2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Same-Sex Marriage (Prohibition) Act brings 10 to 14 years in prison and bans LGBTQ organisations.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "NGA-003",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd beats an intersex person to death in Edo state.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "NGA-004",
+   "date": "31 Aug 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Lagos police stop the birthday party of trans celebrity Bobrisky. Officers have orders to arrest her and \"any other crossdresser\".",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "NGA-005",
+   "date": "24 Sep 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The head of a federal culture agency publicly promises to fight Bobrisky. Rights groups warn that his threats put trans people in danger.",
+   "who": "Government or officials",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "NGA-006",
+   "date": "Aug 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Members of a vigilante group beat a trans woman, strip her naked and parade her in public.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "NGA-007",
+   "date": "14 Jan 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Activists announce the first trans beauty pageant.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "NGA-008",
+   "date": "Feb 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A bill in Taraba state proposes life in prison for trans people.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NGA-009",
+   "date": "1 Nov 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A trans man tells Al Jazeera that his family sent him to a church for \"conversion\" after a relative found him with a woman.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "NGA-010",
+   "date": "Apr 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A bill in parliament would send people to prison for cross-dressing.",
+   "who": "Government or parliament",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "NGA-011",
+   "date": "Jun 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Asaba arrest sex worker Amarachi after she raises the alarm about two men. A court charges her with sex \"against the order of nature\", which can bring 14 years in prison.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "NGA-012",
+   "date": "12 Jul 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A study finds that trans people in Lagos avoid HIV clinics because they fear that staff will hand them over to the authorities.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-013",
+   "date": "Jul 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "In a survey of 2,011 LGBT Nigerians, 49% say that they went through attempts to change their orientation or gender identity.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-014",
+   "date": "18 Dec 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Kano's religious police raid what they call a gay wedding and hold 19 guests. They say that \"cross-dressers\" are among them and send the group to \"counselling\".",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "NGA-015",
+   "date": "31 Jan 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A Dutch government report finds that Nigerian laws against \"vagabonds\" make it a crime to live openly as trans, and that no law allows a change of legal gender.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "NGA-016",
+   "date": "10 Jun 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans people are held in prison after they were the victims of an attack.",
+   "who": "Not stated",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "NGA-017",
+   "date": "28 Aug 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid a hotel in Ekpan, Delta state, over an alleged gay wedding and detain at least 67 people.",
+   "who": "Police or state forces",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "NGA-018",
+   "date": "29 Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 27-year-old man assaults a trans woman because of who she is and forces her to send him money. He is charged.",
+   "who": "One or two people",
+   "sources": [
+    16,
+    12
+   ]
+  },
+  {
+   "id": "NGA-019",
+   "date": "4 Oct 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman flees to another city after her transition videos spread online and the threats turn physical.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-020",
+   "date": "31 Oct 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A sharia court in Kano sentences eight people to ten lashes each for cross-dressing. They were arrested at a wedding.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-021",
+   "date": "Dec 2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A trans woman testifies openly in a Lagos court against a man who had lured, beaten and robbed her. The magistrate gives her a fair hearing.",
+   "who": "Court",
+   "sources": [
+    17,
+    12
+   ]
+  },
+  {
+   "id": "NGA-022",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group TIERs helps 65 LGBT people who were lured into violent traps through dating apps.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-023",
+   "date": "Feb 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police announce arrest orders against people who shared their sexuality or gender identity in a TikTok trend.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "NGA-024",
+   "date": "5 Apr 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans celebrity Bobrisky is arrested and later sentenced to six months for \"abuse of the naira\".",
+   "who": "Police or state forces",
+   "sources": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "NGA-025",
+   "date": "Apr 2024",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "A police spokesman says that cross-dressing is not a crime. It stays illegal in the northern states with sharia law.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "NGA-026",
+   "date": "10 Jun 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Performer Fola Francis describes being forced out of her home.",
+   "who": "Not stated",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "NGA-027",
+   "date": "9 Jul 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The governor of Kano orders the religious police to act against groups that support LGBTQ rights.",
+   "who": "Government or officials",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "NGA-028",
+   "date": "8 Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "TikTok personality Abuja Area Mama is found dead on a road in the capital.",
+   "who": "Not stated",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "NGA-029",
+   "date": "Aug 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans people are killed within one month.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-030",
+   "date": "5 Dec 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "About 60 clerics demand that the 14-year prison term for gay relationships also cover cross-dressing.",
+   "who": "Religious leaders",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-031",
+   "date": "16 Dec 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Tinubu approves military rules that ban cross-dressing and any LGBTQ activity by members of the armed forces.",
+   "who": "Government or parliament",
+   "sources": [
+    25,
+    12
+   ]
+  },
+  {
+   "id": "NGA-032",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The group TIERs supports a trans woman whose school withholds her results although she attended all classes.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "NGA-033",
+   "date": "Jan 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "TIERs reports 556 incidents that affected 850 LGBT+ people in 29 states.",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "NGA-034",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The governor of Kano sends parliament a bill against same-sex marriage.",
+   "who": "Government or parliament",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "NGA-035",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A student at Madonna University dies after a beating over suspected homosexuality.",
+   "who": "Not stated",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "NGA-036",
+   "date": "30 Jul 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A college expels two students for homosexual activity.",
+   "sources": [
+    29
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "8 Aug 2024",
+    "place": "Abuja, Federal Capital Territory",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2024/08/08/chantelle-ifeanyi-abuja-area-mama_abuja-federal-capital-territory-nigeria_ff76670a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Varies by Region",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Varies by Region",
+  "Equality Index": "11/100 overall, 7 legal, 15 public opinion",
+  "Freedom in the World 2026": "44/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.18 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.aljazeera.com/features/2021/11/1/i-feel-invisible-the-challenges-of-being-trans-in-nigeria",
+   "title": "‘I feel invisible’: The challenges of being trans in Nigeria",
+   "publisher": "aljazeera.com",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Nigeria",
+   "title": "LGBTQ rights in Nigeria",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/nigeria-lgbti",
+   "title": "ILGA World Database: Nigeria",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2023/01/31/general-country-of-origin-information-report-nigeria-january-2023/Country+of+Origin+Information+Report+Nigeria+January+2023.pdf",
+   "title": "General Country of Origin Information Report: Nigeria",
+   "publisher": "Dutch Ministry of Foreign Affairs",
+   "date": "2023-01-31",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.naijanews.com/2019/08/31/police-bobriskys-birthday-party-cross-dresser/",
+   "title": "Police Crash Bobrisky’s Birthday Party As Cross-dresser Flees",
+   "publisher": "Naija News",
+   "date": "2019-08-31",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2019/09/25/nigeria-ngos-and-activists-condemn-threats-against-trans-celebrity/",
+   "title": "Nigeria: NGO’s and activists condemn threats against trans celebrity",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-09-25",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458224",
+   "title": "Response to information request NGA200343.E: Nigeria: Anti-LGBTQ vigilante groups, including their objectives, structure, activities, and areas of influence; response of ",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2020-10-29",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2021/01/14/nigeria-is-about-to-get-its-first-trans-beauty-pageant/",
+   "title": "Nigeria is about to get its first trans beauty pageant",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-01-14",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458719",
+   "title": "Response to information request NGA201198.E: Nigeria: Treatment of individuals with diverse sexual orientation and gender identity and expression and sex characteristics ",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2022-11-02",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.mambaonline.com/2022/04/21/bill-aims-to-jail-people-for-cross-dressing-in-nigeria/",
+   "title": "Bill aims to jail people for cross-dressing in Nigeria",
+   "publisher": "MambaOnline",
+   "date": "2022-04-21",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2022/07/12/nigeria-cross-dressing-sex-worker-released-on-bail-risks-14-year-sentence/",
+   "title": "Nigeria: Cross-dressing sex worker released on bail, risks 14-year sentence",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-07-12",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.gov.uk/government/publications/nigeria-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-gender-identity-and-expression-and-sex-characteristics-nigeria-june-2025-accessible",
+   "title": "Country note on gender identity: Nigeria, paragraph 12.1.11",
+   "publisher": "UK Home Office",
+   "date": "June 2025",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.bbc.com/news/world-africa-64033115",
+   "title": "Islamic police raid 'gay wedding' in Nigeria's Kano city",
+   "publisher": "BBC",
+   "date": "2022-12-20",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://76crimes.com/2023/06/10/heres-how-well-help-2-trans-nigerians-imprisoned-after-being-attacked/",
+   "title": "Here’s how we’ll help 2 trans Nigerians imprisoned after being attacked",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-06-10",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.aljazeera.com/news/2023/8/29/more-than-60-people-arrested-at-a-gay-wedding-in-southern-nigeria",
+   "title": "More than 60 people arrested at a gay wedding in southern Nigeria",
+   "publisher": "Al Jazeera",
+   "date": "2023-08-29",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/nigeria/",
+   "title": "2023 Country Report on Human Rights Practices: Nigeria",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.openlynews.com/i/?id=f07a0a13-cad6-4ea0-a5e8-faac42a47621",
+   "title": "OPINION: As a lawyer in Nigeria, one trans woman has renewed my hope",
+   "publisher": "openlynews.com",
+   "date": "2024-01-18",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://76crimes.com/2024/02/20/nigerian-police-threaten-crackdown-over-viral-lgbt-tiktok-trend/",
+   "title": "Nigerian Police threaten crackdown over viral LGBT TikTok trend",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-02-20",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.washingtonblade.com/2024/04/09/prominent-transgender-woman-in-nigeria-arrested-charged-with-defacing-currency/",
+   "title": "Prominent transgender woman in Nigeria arrested, charged with defacing currency",
+   "publisher": "Washington Blade",
+   "date": "2024-04-09",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.mambaonline.com/2024/04/30/nigeria-calls-for-release-of-trans-celebrity-bobrisky/",
+   "title": "Nigeria: Calls for Release of Trans Celebrity Bobrisky",
+   "publisher": "MambaOnline",
+   "date": "2024-04-30",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.euaa.europa.eu/sites/default/files/publications/2024-07/2024_07_EUAA_COI_Report_Nigeria_Country_Focus.pdf",
+   "title": "Country Focus: Nigeria",
+   "publisher": "EUAA",
+   "date": "2024-07",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.washingtonblade.com/2024/06/10/queer-nigerians-still-struggle-with-housing-discrimination-and-homelessness/",
+   "title": "Queer Nigerians still struggle with housing discrimination and homelessness",
+   "publisher": "Washington Blade",
+   "date": "2024-06-10",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.arise.tv/kano-governor-yusuf-orders-crackdown-on-lgbtq-advocacy/",
+   "title": "Kano Governor Yusuf Orders Crackdown on LGBTQ Advocacy",
+   "publisher": "Arise News",
+   "date": "2024-07-09",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.mambaonline.com/2024/08/10/nigeria-lgbtiq-community-shaken-by-murder-of-trans-social-media-figure/",
+   "title": "Nigeria: LGBTIQ+ Community Shaken by Murder of Trans Social Media Figure",
+   "publisher": "MambaOnline",
+   "date": "2024-08-10",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://guardian.ng/news/nigeria-bans-military-personnel-from-homosexuality-crossdressing-others/",
+   "title": "Nigeria bans military personnel from homosexuality, crossdressing, others",
+   "publisher": "The Guardian Nigeria News",
+   "date": "2025-01-12",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/nigeria",
+   "title": "World Report 2026: Nigeria",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://76crimes.com/2026/08/31/how-nigerias-anti-gay-law-fuels-violence-against-the-lgbtq-community/",
+   "title": "How Nigeria’s anti-gay law fuels violence against the LGBTQ community",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-08-31",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://76crimes.com/2026/07/30/nigerian-college-expels-two-students-for-homosexual-activity/",
+   "title": "Nigerian college expels two students for homosexual activity",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-07-30",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.equaldex.com/region/nigeria",
+   "title": "Equaldex: Nigeria",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 31,
+   "url": "https://freedomhouse.org/country/nigeria/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 5,
+   "to": 4,
+   "text": "three killings within one month in 2024 and traps through dating apps."
+  }
+ ]
+}

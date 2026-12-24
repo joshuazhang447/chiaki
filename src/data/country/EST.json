@@ -1,0 +1,249 @@
+{
+ "entries": 10,
+ "years": "1991 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1).",
+ "note": "",
+ "few": "",
+ "law": "Recognition needs a medical commission's decision but not surgery. The rules date from 1999 and everyone agrees they are out of date. Discrimination law treats gender identity as part of sex.",
+ "life": "Attitudes have improved quickly, especially among young people. Services are small and centred on Tallinn.",
+ "events": [
+  {
+   "id": "EST-001",
+   "date": "20 Aug 1991",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Independence ends Soviet censorship.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "EST-002",
+   "date": "6 Apr 1992",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Kristel Regina becomes the first person in independent Estonia to correct her birth certificate.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "EST-003",
+   "date": "7 May 1999",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A ministerial regulation sets the medical commission procedure that is still used.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "EST-004",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A survey finds that 68 percent of LGBT pupils have been harassed at school.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "EST-005",
+   "date": "Dec 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The interior ministry confirms that people can change legal sex and stay married.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "EST-006",
+   "date": "Feb 2022",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "A new process is introduced for young people's care.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "EST-007",
+   "date": "Jul 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man murders a Black trans woman who had moved to Estonia. He receives 12 years in prison.",
+   "who": "One or two people",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "EST-008",
+   "date": "Jun 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government approves a bill against hate speech that covers gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "EST-009",
+   "date": "15 Jun 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Estonian LGBT Association backs a new equality law with wider cover.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "EST-010",
+   "date": "16 May 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Russia declares an Estonian organisation \"undesirable\" for supporting LGBT people.",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "9 Jul 2022",
+    "place": "Talinn, Harju",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/07/09/sabrina-houston_talinn-harju-estonia_96b64fb8"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2002. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Equality Index": "58/100 overall, 72 legal, 44 public opinion",
+  "Freedom in the World 2026": "96/100, Free",
+  "Global Acceptance Index 2017–2020": "5.25 out of 10",
+  "Trans Rights Index 2026": "15 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     24
+    ],
+    [
+     "rare",
+     40
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/estonia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/estonia",
+   "title": "Equaldex: Estonia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Estonia",
+   "title": "LGBTQ rights in Estonia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/estonia-lgbti",
+   "title": "ILGA World Database: Estonia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=45",
+   "title": "Annual Review 2020: Estonia, p. 45 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://news.err.ee/1608422681/minister-could-apply-to-annul-marriages-if-participants-change-sex",
+   "title": "Minister could apply to annul marriages if participants change sex",
+   "publisher": "news.err.ee",
+   "date": "2021-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=60",
+   "title": "Annual Review 2024: Estonia, p. 60 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/estonia/",
+   "title": "2022 Country Report on Human Rights Practices: Estonia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.lgbt.ee/post/eesti-lgbt-uhing-toetab-soolise-vordsuse-ja-vordsete-voimaluste-seaduse-eelnoud",
+   "title": "The Estonian LGBT Association supports the draft law on gender equality and equal opportunities",
+   "publisher": "lgbt.ee",
+   "date": "2024-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://lenta.ru/news/2025/05/15/v-rossii-priznali-nezhelatelnoy-organizatsiyu-iz-estonii-za-podderzhku-idey-lgbt/",
+   "title": "Russia Declares Estonian Organization Undesirable for Supporting LGBT Ideas",
+   "publisher": "Lenta",
+   "date": "2025-05-16",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/estonia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Estonia.pdf",
+   "title": "Annual Review 2026: Estonia",
+   "publisher": "ILGA-Europe",
+   "date": "Feb 2026"
+  }
+ ]
+}

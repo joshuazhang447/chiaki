@@ -1,0 +1,457 @@
+{
+ "entries": 17,
+ "years": "2016 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (2), one or two people (1), police or state forces (1), in state custody (1), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Paraguay offers no legal recognition and no general anti-discrimination law. Schools have been banned from teaching about \"gender ideology\" since 2017, and officials regularly present trans rights as a threat.",
+ "life": "Trans women report police violence, poor prison conditions and unsolved killings, while a small movement marches every year.",
+ "events": [
+  {
+   "id": "PRY-001",
+   "date": "Oct 2016",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Health ministry Resolution 695 tells staff to use trans patients' chosen names.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "PRY-002",
+   "date": "Dec 2016",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Yren Rotela and Mariana Sepúlveda sue for the right to change their names. Courts have resisted ever since.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "PRY-003",
+   "date": "5 Oct 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The education minister bans all school material on \"gender ideology\" and says he would burn such books himself.",
+   "who": "Government or officials",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "PRY-004",
+   "date": "27 Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Ada Gómez Rivas, 29, is stabbed and burned in Paraguarí. A 19-year-old man confesses.",
+   "who": "One or two people",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "PRY-005",
+   "date": "Jun 2019",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A prosecutor appeals against a name change for a trans person. He uses a 1987 law on \"ridiculous names\".",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "PRY-006",
+   "date": "Oct 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A man receives 25 years in prison for the murder of a trans person. It is the first conviction of this kind in Paraguay.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "PRY-007",
+   "date": "15 Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women in Ciudad del Este accuse navy sailors of torture.",
+   "who": "Police or state forces",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "PRY-008",
+   "date": "11 Nov 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Gabi Cabrera is killed in San Lorenzo, five days after a group of men attacked her.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "PRY-009",
+   "date": "31 Dec 2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "On New Year's Eve a nightclub turns away an artist in a skirt and says its house rules ban trans people and \"men in dresses\".",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "PRY-010",
+   "date": "2022",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A law bans the medical treatment of sexual orientation as an illness.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "PRY-011",
+   "date": "26 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans prisoner is stabbed to death in her cell in Pedro Juan Caballero prison. Three inmates are charged.",
+   "who": "In state custody",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "PRY-012",
+   "date": "8 Sep 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "An appeal court cancels a ruling that let trans woman Mariana Sepúlveda change her name.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "PRY-013",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Asunción's city government bans a vigil for trans activist Yahaira López.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "PRY-014",
+   "date": "28 Jun 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "About ten trans people gather at the Palace of Justice in Asunción to demand recognition of their names.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "PRY-015",
+   "date": "31 Aug 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A study of 60 trans people who were or are in prison describes violence, extortion, sexual exploitation and shared cells with men.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "PRY-016",
+   "date": "17 Oct 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "About a hundred people march in Asunción against discrimination and the lack of ID that matches their gender.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "PRY-017",
+   "date": "21 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Religious and conservative groups march in Asunción against \"gender ideology\" and give Congress a proposal for prison sentences for \"promoting\" it to minors.",
+   "who": "Court",
+   "sources": [
+    18,
+    19
+   ]
+  }
+ ],
+ "killings": {
+  "total": 10,
+  "other": 1,
+  "records": [
+   {
+    "date": "10 Oct 2010",
+    "place": "Asunción, Distrito Capital",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/10/10/luisana-luis-gaspar-rojas_asuncion-distrito-capital-paraguay_4f381fcb"
+   },
+   {
+    "date": "23 Mar 2012",
+    "place": "Ciudad del Este, Alto Paraná",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/03/23/perlita-eduardo-cano_ciudad-del-este-alto-parana-paraguay_89f770aa"
+   },
+   {
+    "date": "22 Jul 2013",
+    "place": "Fernando de la Mora, Central",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/07/22/nadine-ivan-alejandro-mareco_fernando-de-la-mora-central-paraguay_544ee856"
+   },
+   {
+    "date": "2 Nov 2015",
+    "place": "Ciudad del Este, Alto Paraná",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2015/11/02/marilina_ciudad-del-este-alto-parana-paraguay_cd3a68db"
+   },
+   {
+    "date": "6 Dec 2016",
+    "place": "Ciudad del Este, Alto Parana",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/12/06/andrea-gonzalez_ciudad-del-este-alto-parana-paraguay_0f498e95"
+   },
+   {
+    "date": "15 Oct 2017",
+    "place": "San Lorenzo, Central",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/10/15/romina-vargas-florentin_san-lorenzo-central-paraguay_e5bf40d1"
+   },
+   {
+    "date": "27 Aug 2018",
+    "place": "Paraguarí ",
+    "how": "stabbed and burned",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/27/ada-mia-naomi-gomez-rivas_paraguari-paraguay_1cea758a"
+   },
+   {
+    "date": "27 Sep 2018",
+    "place": "Obligado, Itapúa",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/09/27/nikol-ortellado_obligado-itapua-paraguay_5b737106"
+   },
+   {
+    "date": "7 Oct 2019",
+    "place": "Zanja Pytá, Amambay",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/10/07/marcelino-soler-fernandez-soledad-fernandez_zanja-pyta-amambay-paraguay_59216d5b"
+   },
+   {
+    "date": "26 Jan 2023",
+    "place": "Pedro Juan Caballero, Amambay",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/26/franchesca-gomez_pedro-juan-caballero-amambay-paraguay_7bf6044c"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "35/100 overall, 38 legal, 31 public opinion",
+  "Freedom in the World 2026": "63/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "4.74 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.abc.com.py/nacionales/trans-podran-utilizar-su-nombre-social-1535811.html",
+   "title": "Trans podrán utilizar su nombre social en clínicas",
+   "publisher": "abc.com.py",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://www.panambi.org.py/noticias/detalle/132/Las+personas+Trans+podr%C3%A1n+utilizar+su+nombre+social+en+cl%C3%ADnicas.++",
+   "title": "Las personas Trans podrán utilizar su nombre social en clínicas",
+   "publisher": "panambi.org.py",
+   "archive": "https://web.archive.org/web/20181120015015/http://www.panambi.org.py/noticias/detalle/132/Las+personas+Trans+podr%C3%A1n+utilizar+su+nombre+social+en+cl%C3%ADnicas.++",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "https://www.paraguay.com/nacionales/mujeres-trans-inician-tramite-para-cambiar-de-nombre-156091",
+   "title": "Mujeres trans inician trámite para cambiar de nombre",
+   "publisher": "paraguay.com",
+   "archive": "https://web.archive.org/web/20230306221153/https://www.paraguay.com/nacionales/mujeres-trans-inician-tramite-para-cambiar-de-nombre-156091",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Paraguay",
+   "title": "LGBTQ rights in Paraguay",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/paraguay",
+   "title": "Equaldex: Paraguay",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.pinknews.co.uk/2017/10/20/paraguay-will-burn-books-which-dont-promote-traditional-gender-ideology/",
+   "title": "Paraguay will 'burn books' which don't promote 'traditional gender ideology'",
+   "publisher": "pinknews.co.uk",
+   "date": "20 October 2017",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://tdor.translivesmatter.info/reports/2018/08/27/ada-mia-naomi-gomez-rivas_paraguari-paraguay_1cea758a",
+   "title": "Memorial record: Paraguarí , 2018-08-27",
+   "publisher": "Remembering Our Dead",
+   "date": "2018-08-27",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/paraguay/",
+   "title": "2019 Country Report on Human Rights Practices: Paraguay",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/paraguay/",
+   "title": "2020 Country Report on Human Rights Practices: Paraguay",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/paraguay/",
+   "title": "2021 Country Report on Human Rights Practices: Paraguay",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/paraguay/",
+   "title": "2022 Country Report on Human Rights Practices: Paraguay",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2023/01/03/46137/",
+   "title": "2022 LGBT rights progress: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://tdor.translivesmatter.info/reports/2023/01/26/franchesca-gomez_pedro-juan-caballero-amambay-paraguay_7bf6044c",
+   "title": "Memorial record: Pedro Juan Caballero, Amambay, 2023-01-26",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-01-26",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/paraguay/",
+   "title": "2023 Country Report on Human Rights Practices: Paraguay",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.cronica.com.py/actualidad/348525-personas-trans-se-manifiestan-para-que-sus-nombres-sean-reconocidos",
+   "title": "Trans people are demonstrating to have their names recognized",
+   "publisher": "Crónica (Paraguay)",
+   "date": "2026-06-28",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.abc.com.py/internacionales/2026/08/31/personas-trans-en-carceles-paraguayas-denuncian-violencia-y-atencion-de-salud-insuficiente/?outputType=amp",
+   "title": "Trans people in Paraguayan prisons denounce violence and insufficient health care",
+   "publisher": "ABC Color",
+   "date": "2026-09-01",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.abc.com.py/internacionales/2026/10/17/la-comunidad-trans-de-paraguay-marcha-para-exigir-el-fin-de-la-discriminacion/?outputType=amp",
+   "title": "The trans community in Paraguay marches to demand an end to discrimination",
+   "publisher": "ABC Color",
+   "date": "2026-10-18",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.abc.es/espana/grupos-conservadores-paraguayos-piden-carcel-promover-ideologia-20261021191535-nt.html",
+   "title": "Conservative Paraguayan groups are calling for jail time for promoting \"gender ideology\" to minors",
+   "publisher": "ABC (Spain)",
+   "date": "2026-10-23",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.rdn.com.py/2026/10/20/convocan-a-marcha-contra-la-ideologia-de-genero-en-asuncion/",
+   "title": "A march against “gender ideology” has been called for in Asunción.",
+   "publisher": "rdn.com.py",
+   "date": "2026-10-20",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://database.ilga.org/paraguay-lgbti",
+   "title": "ILGA World Database: Paraguay",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 21,
+   "url": "https://freedomhouse.org/country/paraguay/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 10,
+   "to": 9,
+   "text": "three trans women report torture by navy sailors."
+  },
+  {
+   "part": 7,
+   "from": 9,
+   "to": 8,
+   "text": "6 recorded killings since 2016 in a population of about 7 million."
+  }
+ ],
+ "line": 28
+}

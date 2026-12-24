@@ -1,0 +1,1389 @@
+{
+ "entries": 49,
+ "years": "2004 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), one or two people (1), school or university (1), employer or business (1).",
+ "note": "",
+ "few": "",
+ "law": "Most states let trans people correct their birth certificate through a simple administrative request, following Supreme Court rulings in 2018 and 2019, and federal documents accept a non-binary marker. Access still depends on the state, and public clinics for transition care are few.",
+ "life": "Trans visibility, politics and activism are strong, but so is lethal violence. Trans Murder Monitoring counted 29 killings in the year to September 2026, the lowest since 2011 and still among the highest totals in the world.",
+ "events": [
+  {
+   "id": "MEX-001",
+   "date": "13 Mar 2004",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Mexico City becomes the first part of the country to allow a change of name and gender on birth certificates.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "MEX-002",
+   "date": "13 Nov 2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Mexico City drops the court and medical requirements. A declaration at the civil registry is now enough.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "MEX-003",
+   "date": "Mar 2016",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Rubí Suárez Araujo becomes Mexico's first trans city councillor, in Guanajuato.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MEX-004",
+   "date": "Oct 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Media report three killings of trans people within 13 days.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MEX-005",
+   "date": "Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The UN human rights office counts 17 hate killings in Veracruz in eight months. Nine victims are trans women.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MEX-006",
+   "date": "Oct 2018",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court rules that refusing to change a trans person's documents is unconstitutional, and says the process should be administrative and based on self-declaration.",
+   "who": "Court",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "MEX-007",
+   "date": "Nov 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "In a national survey, 66% of trans women say that someone has physically attacked them. 31% say that they have been detained because of who they are.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MEX-008",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Mireya Rodríguez Lemus is stabbed to death in Aquiles Serdán, Chihuahua.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MEX-009",
+   "date": "Aug 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Mexico City lets children from the age of 12 change the gender on their birth certificate.",
+   "who": "Government or parliament",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MEX-010",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Letra S documents the killing of 55 trans women in one year.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MEX-011",
+   "date": "16 Jan 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A client attacks activist and sex worker Natalia Lane in a Mexico City hotel, and she survives.",
+   "who": "One or two people",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "MEX-012",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court case leads to the first birth certificate with a non-binary marker.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "MEX-013",
+   "date": "Mar 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court extends gender recognition to children and teenagers.",
+   "who": "Court",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "MEX-014",
+   "date": "27 Jun 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "City police in Oaxaca detain Indigenous trans woman Lizeth Mendoza over an alleged robbery.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MEX-015",
+   "date": "4 Aug 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court sends soldiers to prison for 23 years for the killing of trans woman Naomi Nicole in 2020.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MEX-016",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Rights groups count 48 trans people among 87 LGBTQI+ people killed in 2022.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "MEX-017",
+   "date": "17 May 2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Passports and other federal IDs start to offer an X option.",
+   "who": "Government or parliament",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "MEX-018",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The national film archive in Mexico City stops activist Razzia Santillán from using a women's toilet and then files criminal charges against her.",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "MEX-019",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Letra S counts 43 murders of trans women in the year.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-020",
+   "date": "14 Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Samantha Gomes Fonseca is shot dead in a car in Mexico City. She had been a candidate for the Senate.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-021",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman who had been reported missing is found dead in Monterrey. A trans rights activist is found dead in the same month.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-022",
+   "date": "23 Aug 2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Mexico City makes the murder of trans women a crime of its own, with 35 to 70 years in prison. In December it creates a special investigation unit.",
+   "who": "Government or parliament",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-023",
+   "date": "2024",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Yucatán and Campeche pass gender recognition laws.",
+   "who": "Government or parliament",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "MEX-024",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The group Letra S counts 55 murders of trans women in the year, the highest number in three years.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-025",
+   "date": "Jan 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Veracruz passes a gender identity law. Human Rights Watch counts 23 states with an administrative procedure.",
+   "who": "Government or parliament",
+   "sources": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "MEX-026",
+   "date": "3 Mar 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Mexico City writes recognition of non-binary people into law.",
+   "who": "Government or parliament",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "MEX-027",
+   "date": "22 Mar 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Almost 93% of trans women in a Mexico City survey face high or very high barriers to a regular job. 78% suffer verbal or psychological violence.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-028",
+   "date": "8 Apr 2025",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "A free health centre for trans people opens in Guadalupe, near Monterrey.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-029",
+   "date": "21 May 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "More than half of 99 trans teenagers in a Mexico City survey are mocked or threatened at school. More than a quarter are attacked there.",
+   "who": "School or university",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-030",
+   "date": "Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A security guard attacks a trans woman and a trans man at work in Mexico City. Authorities had ignored several earlier complaints about him.",
+   "who": "Employer or business",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-031",
+   "date": "27 Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans sex worker says that police in Naucalpan tortured and threatened her in custody. The city does not answer her complaint.",
+   "who": "Police or state forces",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-032",
+   "date": "Jul 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Five states now punish transfemicide as a crime of its own.",
+   "who": "Government or parliament",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "MEX-033",
+   "date": "Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Official figures show that 148 trans people have been reported missing in Nuevo León since 2018.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-034",
+   "date": "5 Aug 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "People insult a trans woman in the women's toilet of a shopping centre in Mérida.",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-035",
+   "date": "12 Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans activist Katia Medina is murdered in southern Jalisco.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-036",
+   "date": "18 Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A young trans woman is murdered in Amacuzac, Morelos. Police arrest no one.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "MEX-037",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists count seven murders of trans women in one month. Police make an arrest in only one case.",
+   "who": "Not stated",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "MEX-038",
+   "date": "Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A national observatory counts 31 people killed between January and September 2025 because of their sexual orientation or gender identity.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "MEX-039",
+   "date": "27 Oct 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "María Mendoza Lucas, an Indigenous trans land defender, disappears in Puebla.",
+   "who": "Not stated",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "MEX-040",
+   "date": "Feb 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Jalisco court gives a 100-year sentence for the disappearance of Kenia Duarte and Karla García, the first conviction in the country for the disappearance of trans women.",
+   "who": "Court",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "MEX-041",
+   "date": "10 Apr 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The State of Mexico, the most populous state, recognises non-binary identities in its civil code.",
+   "who": "Government or parliament",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "MEX-042",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Querétaro's congress passes a gender identity law, but the governor vetoes it.",
+   "who": "Government or parliament",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "MEX-043",
+   "date": "Apr 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The man who attacked activist Natalia Lane is convicted of attempted femicide, the first such ruling for a trans sex worker who survived.",
+   "who": "Court",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "MEX-044",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists count 11 murders of trans women since January.",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "MEX-045",
+   "date": "20 May 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A man receives 20 years for the attempted murder of Natalia Lane, the first such sentence for an attack on a trans sex worker.",
+   "who": "Court",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "MEX-046",
+   "date": "Jul 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Four trans women are murdered in one week. The total for the year reaches 18.",
+   "who": "Not stated",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "MEX-047",
+   "date": "10 Sep 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Ten years after Paola Buenrostro was shot in Mexico City, a suspect is arrested and the killing is reclassified as femicide.",
+   "who": "Court",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "MEX-048",
+   "date": "Sep 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Nuevo León court gives 96 years in prison for the murders of two trans women and treats them as femicides.",
+   "who": "Court",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "MEX-049",
+   "date": "16 Dec 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The national film archive keeps a criminal complaint open against activist Razzia Santillán, who protested after being barred from its women's bathroom in 2023.",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 729,
+  "since": "January 2025",
+  "byYear": [
+   [
+    2008,
+    1
+   ],
+   [
+    2009,
+    9
+   ],
+   [
+    2010,
+    13
+   ],
+   [
+    2011,
+    28
+   ],
+   [
+    2012,
+    47
+   ],
+   [
+    2013,
+    37
+   ],
+   [
+    2014,
+    12
+   ],
+   [
+    2015,
+    17
+   ],
+   [
+    2016,
+    46
+   ],
+   [
+    2017,
+    62
+   ],
+   [
+    2018,
+    62
+   ],
+   [
+    2019,
+    61
+   ],
+   [
+    2020,
+    60
+   ],
+   [
+    2021,
+    47
+   ],
+   [
+    2022,
+    52
+   ],
+   [
+    2023,
+    45
+   ],
+   [
+    2024,
+    64
+   ],
+   [
+    2025,
+    38
+   ],
+   [
+    2026,
+    28
+   ]
+  ],
+  "other": 93,
+  "records": [
+   {
+    "date": "10 Jan 2025",
+    "place": "Santiago Jamiltepec, Oaxaca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/10/zulma-hernandez-mendoza_santiago-jamiltepec-oaxaca-mexico_7e001f6c"
+   },
+   {
+    "date": "13 Jan 2025",
+    "place": "Tacotalpa, Tabasco",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/13/alejandra-jimenez-susan-khloe_tacotalpa-tabasco-mexico_f857d042"
+   },
+   {
+    "date": "13 Jan 2025",
+    "place": "Juchitán, Oaxaca",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/13/c-hernandez-cutino_juchitan-oaxaca-mexico_75e21d20"
+   },
+   {
+    "date": "17 Jan 2025",
+    "place": "Tijuana, Baja California",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/17/name-unknown_tijuana-baja-california-mexico_452db34d"
+   },
+   {
+    "date": "31 Jan 2025",
+    "place": "Huehuetoca, Estado de México",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2025/01/31/name-unknown_huehuetoca-estado-de-mexico-mexico_213cce1d"
+   },
+   {
+    "date": "26 Feb 2025",
+    "place": "Zapopan, Jalisco",
+    "how": "kidnapped and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/26/jennifer-michaell-chavez-ramos_zapopan-jalisco-mexico_43954b23"
+   },
+   {
+    "date": "30 Mar 2025",
+    "place": "Quechultenango, Guerrero",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/03/30/alicia_quechultenango-guerrero-mexico_a09f884b"
+   },
+   {
+    "date": "10 May 2025",
+    "place": "Ciudad Juárez, Chihuahua",
+    "how": "stabbed and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/10/tania-monserrat-marquez_ciudad-juarez-chihuahua-mexico_6d943743"
+   },
+   {
+    "date": "12 May 2025",
+    "place": "Coatzacoalcos, Veracruz",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/12/name-unknown_coatzacoalcos-veracruz-mexico_9596a20e"
+   },
+   {
+    "date": "28 May 2025",
+    "place": "Ciudad de México, CDMX",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/05/28/name-unknown_ciudad-de-mexico-cdmx-mexico_4b2e6ed4"
+   },
+   {
+    "date": "3 Jun 2025",
+    "place": "Ciudad Juárez, Chihuahua",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/03/name-unknown_ciudad-juarez-chihuahua-mexico_31bb3bdc"
+   },
+   {
+    "date": "3 Jun 2025",
+    "place": "Colima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/03/paulina_colima-mexico_3254ad21"
+   },
+   {
+    "date": "13 Jun 2025",
+    "place": "Apatzingán, Michoacán",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/13/jimena_apatzingan-michoacan-mexico_d696e3bc"
+   },
+   {
+    "date": "18 Jun 2025",
+    "place": "Guadalupe, Nuevo León",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/18/chabela-rodriguez_guadalupe-nuevo-leon-mexico_cd94ce85"
+   },
+   {
+    "date": "19 Jun 2025",
+    "place": "Zamora, Michoacán",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/19/carla_zamora-michoacan-mexico_fcd9e2a3"
+   },
+   {
+    "date": "19 Jun 2025",
+    "place": "Cuernavaca, Morelos",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/19/name-unknown_cuernavaca-morelos-mexico_0fc8e51b"
+   },
+   {
+    "date": "28 Jun 2025",
+    "place": "Ahome, Sinaloa",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/28/valeria-la-vale_ahome-sinaloa-mexico_1d040c79"
+   },
+   {
+    "date": "30 Jun 2025",
+    "place": "Guadalupe, Nuevo León",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/30/f-f-lopez-el-banito_guadalupe-nuevo-leon-mexico_ab7047cc"
+   },
+   {
+    "date": "2 Jul 2025",
+    "place": "Emiliano Zapata, Veracruz",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/02/alexis-noe-velazquez-delgado_emiliano-zapata-veracruz-mexico_8ca1b8a3"
+   },
+   {
+    "date": "5 Jul 2025",
+    "place": "Manzanillo, Colima",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/05/chio_manzanillo-colima-mexico_d03c56a0"
+   },
+   {
+    "date": "14 Jul 2025",
+    "place": "Juan José Ríos, Sinaloa",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/14/rosario-blanco-la-charis_juan-jose-rios-sinaloa-mexico_a384c789"
+   },
+   {
+    "date": "14 Jul 2025",
+    "place": "Acapulco, Guerrero",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/14/name-unknown_acapulco-guerrero-mexico_f774434b"
+   },
+   {
+    "date": "26 Jul 2025",
+    "place": "Colima",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/26/name-unknown_colima-mexico_dfe8feeb"
+   },
+   {
+    "date": "5 Aug 2025",
+    "place": "Ciudad Juárez, Chihuahua",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/05/elizabeth-sanchez-eli_ciudad-juarez-chihuahua-mexico_c806bd67"
+   },
+   {
+    "date": "9 Aug 2025",
+    "place": "Zapotlán el Grande, Jalisco",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/09/katia-daniela-medina_zapotlan-el-grande-jalisco-mexico_7ff8c7fc"
+   },
+   {
+    "date": "15 Aug 2025",
+    "place": "León, Guanajuato",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/15/monica-hernandez-moni_leon-guanajuato-mexico_11a6e03e"
+   },
+   {
+    "date": "16 Aug 2025",
+    "place": "Tepatitlán de Morelos, Jalisco",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/16/joselinne-paez_tepatitlan-de-morelos-jalisco-mexico_45b85e1d"
+   },
+   {
+    "date": "19 Aug 2025",
+    "place": "Amacuzac, Morelos",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/19/michelle-iturbe_amacuzac-morelos-mexico_ff19cb3c"
+   },
+   {
+    "date": "20 Aug 2025",
+    "place": "Jonuta, Tabasco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/20/monserrat-martinez-la-monse_jonuta-tabasco-mexico_c9458aeb"
+   },
+   {
+    "date": "21 Aug 2025",
+    "place": "Ciudad de Mexico, CDMX",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/21/guadalupe-arias-lupe_ciudad-de-mexico-cdmx-mexico_85841073"
+   },
+   {
+    "date": "22 Aug 2025",
+    "place": "Cárdenas, Tabasco",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/22/name-unknown_cardenas-tabasco-mexico_4d4e877f"
+   },
+   {
+    "date": "23 Aug 2025",
+    "place": "Ciudad Juárez, Chihuahua",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/08/23/nubia_ciudad-juarez-chihuahua-mexico_62a342eb"
+   },
+   {
+    "date": "11 Sep 2025",
+    "place": "Actopan, Veracruz",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/11/la-monse_actopan-veracruz-mexico_d1f64f31"
+   },
+   {
+    "date": "16 Sep 2025",
+    "place": "Culiacán, Sinaloa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/16/valeria_culiacan-sinaloa-mexico_619ea049"
+   },
+   {
+    "date": "26 Sep 2025",
+    "place": "Paraíso, Tabasco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/09/26/kika_paraiso-tabasco-mexico_a4c1e5e5"
+   },
+   {
+    "date": "3 Oct 2025",
+    "place": "Tlaquepaque, Jalisco",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/03/name-unknown_tlaquepaque-jalisco-mexico_f78f4720"
+   },
+   {
+    "date": "31 Oct 2025",
+    "place": "León, Guanajuato",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2025/10/31/juana-cecilia-ceci_leon-guanajuato-mexico_8516df60"
+   },
+   {
+    "date": "4 Nov 2025",
+    "place": "Tehuacán, Puebla",
+    "how": "asphixiated",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/04/grecia-nery_tehuacan-puebla-mexico_ea3d486b"
+   },
+   {
+    "date": "1 Jan 2026",
+    "place": "Puerto Vallarta, Jalisco",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/01/luva-noemi-madera-covarrubias_puerto-vallarta-jalisco-mexico_4f059779"
+   },
+   {
+    "date": "4 Jan 2026",
+    "place": "Ciudad de México, CDMX",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/01/04/aitana_ciudad-de-mexico-cdmx-mexico_94b88604"
+   },
+   {
+    "date": "8 Feb 2026",
+    "place": "Chilpancingo, Guerrero",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/08/ares-navarrete_chilpancingo-guerrero-mexico_12a187bc"
+   },
+   {
+    "date": "16 Feb 2026",
+    "place": "Melcho Ocampo, Estado de México",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/16/name-unknown_melcho-ocampo-estado-de-mexico-mexico_a7250954"
+   },
+   {
+    "date": "26 Feb 2026",
+    "place": "Cuernavaca, Morelos",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/02/26/kimberly-joseline-ramos-beltran-fanny_cuernavaca-morelos-mexico_e38fb602"
+   },
+   {
+    "date": "6 Mar 2026",
+    "place": "Ciudad de México, CDMX",
+    "how": "tortured and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/06/nayrobi-flores-arcia_ciudad-de-mexico-cdmx-mexico_a1853830"
+   },
+   {
+    "date": "28 Mar 2026",
+    "place": "Azoyú, Guerrero",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/28/estrella-vazquez-cruz_azoyu-guerrero-mexico_825f2921"
+   },
+   {
+    "date": "1 Apr 2026",
+    "place": "Culiacán, Sinaloa",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/01/la-zamantha_culiacan-sinaloa-mexico_e9a2e06b"
+   },
+   {
+    "date": "2 Apr 2026",
+    "place": "Cancún, Quintana Roo",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/02/name-unknown_cancun-quintana-roo-mexico_0918bcaa"
+   },
+   {
+    "date": "6 Apr 2026",
+    "place": "Tlayacapan, Morelos",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/06/sabrina-loza_tlayacapan-morelos-mexico_6fa30069"
+   },
+   {
+    "date": "11 Apr 2026",
+    "place": "Morelia, Michoacán",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/11/daniela-martinez-silva_morelia-michoacan-mexico_82262d17"
+   },
+   {
+    "date": "16 Apr 2026",
+    "place": "San José del Cabo, Baja California Sur",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/16/dayana-gallegos_san-jose-del-cabo-baja-california-sur-mexico_b4898a8a"
+   },
+   {
+    "date": "18 Apr 2026",
+    "place": "Cintalapa de Figueroa, Chiapas",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/18/fernanda-palacios_cintalapa-de-figueroa-chiapas-mexico_038b4b77"
+   },
+   {
+    "date": "21 Apr 2026",
+    "place": "Punto de Ayutla, Querétaro",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/04/21/caroba_punto-de-ayutla-queretaro-mexico_3d9c733b"
+   },
+   {
+    "date": "7 May 2026",
+    "place": "Mexicaltzingo, Estado de México",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/07/esthefania-delgado-fanny_mexicaltzingo-estado-de-mexico-mexico_6aa0bbcc"
+   },
+   {
+    "date": "13 May 2026",
+    "place": "Texcalyacac, Estado de México",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/13/ashley-bernal-garcia_texcalyacac-estado-de-mexico-mexico_f10de27d"
+   },
+   {
+    "date": "2 Jun 2026",
+    "place": "Ciudad de México, CDMX",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/02/rubi-mejia_ciudad-de-mexico-cdmx-mexico_caa954bb"
+   },
+   {
+    "date": "16 Jul 2026",
+    "place": "Mexicali, Baja California",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/16/vega-mojarro_mexicali-baja-california-mexico_d371fe29"
+   },
+   {
+    "date": "17 Jul 2026",
+    "place": "Ciudad de México, CDMX",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/17/queta-palafox_ciudad-de-mexico-cdmx-mexico_066d0bab"
+   },
+   {
+    "date": "21 Jul 2026",
+    "place": "Agua Prieta, Sonora",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/21/samantha-rivas_agua-prieta-sonora-mexico_5a593a92"
+   },
+   {
+    "date": "23 Jul 2026",
+    "place": "Cotija de la Paz, Michoacán",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/23/shakira_cotija-de-la-paz-michoacan-mexico_24980164"
+   },
+   {
+    "date": "29 Jul 2026",
+    "place": "Ciudad Jiménez, Chihuahua",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/29/luisa-cecilia-lightbourn-munoz_ciudad-jimenez-chihuahua-mexico_21033d06"
+   },
+   {
+    "date": "30 Jul 2026",
+    "place": "Iguala de la Independencia, Guerrero",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/07/30/alexa-bernabe-valadez_iguala-de-la-independencia-guerrero-mexico_f5642cac"
+   },
+   {
+    "date": "22 Aug 2026",
+    "place": "Zamora, Michoacán",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2026/08/22/mayra-rosalia_zamora-michoacan-mexico_6cd3f2da"
+   },
+   {
+    "date": "6 Oct 2026",
+    "place": "Naucalpan, Estado de México",
+    "how": "asphixiated",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/06/madison_naucalpan-estado-de-mexico-mexico_5fc58fd6"
+   },
+   {
+    "date": "17 Oct 2026",
+    "place": "Acapulco, Guerrero",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/17/barbara-simpson_acapulco-guerrero-mexico_b94494ea"
+   },
+   {
+    "date": "18 Oct 2026",
+    "place": "Ciudad del Carmen, Campeche",
+    "how": "asphixiated",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/18/gaby-mendoza_ciudad-del-carmen-campeche-mexico_8d731631"
+   },
+   {
+    "date": "29 Oct 2026",
+    "place": "Victoria de Durango",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/10/29/scarlet-alvarado_victoria-de-durango-mexico_a6c69c5c"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2009. Self-declaration: varies. Surgery: varies. Minors: available",
+  "Change of legal gender": "Varies by Region",
+  "Non-binary recognition": "Varies by Region",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Varies by Region",
+  "Hate crime law covers": "Varies by Region",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Equality Index": "70/100 overall, 86 legal, 55 public opinion",
+  "Freedom in the World 2026": "58/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "6.50 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     31
+    ],
+    [
+     "support",
+     59
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     40
+    ],
+    [
+     "support",
+     53
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     39
+    ],
+    [
+     "support",
+     52
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/mexico",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://outrightinternational.org/content/mexico-mexico-city-amends-civil-code-include-transgender-rights",
+   "title": "Mexico: Mexico City Amends Civil Code to Include Transgender Rights",
+   "publisher": "Global LGBT Human Rights",
+   "date": "15 June 2004",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "http://www.globalrights.org/site/DocServer/LGBT_ICCPR_Shadow_Report_Mexico.pdf",
+   "title": "\"The Violations of the Rights of Lesbian, Gay, Bisexual and Transgender Persons in Mexico: A Shadow Report\", submitted to the United Nations Human Rights Committee by The",
+   "publisher": "globalrights.org",
+   "archive": "https://web.archive.org/web/20120131114813/http://www.globalrights.org/site/DocServer/LGBT_ICCPR_Shadow_Report_Mexico.pdf",
+   "test": "gone"
+  },
+  {
+   "n": 3,
+   "url": "https://www.sdpnoticias.com/diversidad/identidad-aprueban-reforma-genero-ley.html",
+   "title": "Aprueban reforma a la ley de identidad de género en la Ciudad de México",
+   "publisher": "sdpnoticias.com",
+   "archive": "https://web.archive.org/web/20201028060900/https://www.sdpnoticias.com/diversidad/identidad-aprueban-reforma-genero-ley.html",
+   "test": "gone"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Mexico",
+   "title": "LGBTQ rights in Mexico",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/mexico/",
+   "title": "2016 Country Report on Human Rights Practices: Mexico",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/mexico/",
+   "title": "2018 Country Report on Human Rights Practices: Mexico",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/news/2018/10/29/mexico-transgender-ruling-beacon-change",
+   "title": "Mexico Transgender Ruling a Beacon for Change",
+   "publisher": "Human Rights Watch",
+   "date": "29 October 2018",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "http://desastre.mx/mexico/suprema-corte-declara-inconstitucional-negar-cambio-de-identidad-de-genero-a-personas-trans/",
+   "title": "Suprema Corte declara inconstitucional negar cambio de identidad de género a personas trans",
+   "publisher": "desastre.mx",
+   "date": "18 October 2018",
+   "archive": "https://web.archive.org/web/20190417164502/http://desastre.mx/mexico/suprema-corte-declara-inconstitucional-negar-cambio-de-identidad-de-genero-a-personas-trans/",
+   "test": "gone"
+  },
+  {
+   "n": 9,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=457877",
+   "title": "Response to information request MEX106340.E: Mexico: Situation of sexual and gender minorities, including in Mérida (Yucatán) and Monterrey (Nuevo León), including legisl",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2019-08-18",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458571",
+   "title": "Response to information request MEX200969.E: Mexico: Treatment of individuals based on their sexual orientation, gender identity and expression, and sex characteristics (",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2022-04-08",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/mexico/",
+   "title": "2021 Country Report on Human Rights Practices: Mexico",
+   "publisher": "US State Department",
+   "date": "2021",
+   "archive": "https://web.archive.org/web/20250213071451/https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/mexico/",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/mexico/",
+   "title": "2022 Country Report on Human Rights Practices: Mexico",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://agenciapresentes.org/2026/06/02/por-que-la-sentencia-por-el-caso-de-natalia-lane-es-historica-pero-insuficiente-el-juez-le-fallo-a-mujeres-trans-y-trabajadoras-sexuales/",
+   "title": "Por qué la sentencia por Natalia Lane es histórica pero insuficiente: “El juez le falló a mujeres trans y trabajadoras sexuales”",
+   "publisher": "Agencia Presentes",
+   "date": "2026-06-02",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.gaytimes.co.uk/life/mexico-issues-first-birth-certificate-with-a-non-binary-gender-marker-after-historic-court-ruling/",
+   "title": "Mexico issues first birth certificate with a non-binary gender marker after historic court ruling",
+   "publisher": "Gay Times",
+   "date": "2022-02-21",
+   "test": "blocked"
+  },
+  {
+   "n": 15,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/mexico",
+   "title": "World Report 2023: Mexico",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/mexico/",
+   "title": "2023 Country Report on Human Rights Practices: Mexico",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://outrightinternational.org/our-work/americas/mexico#:~:text=In%202022%2C%20the%20first%20nonbinary,all%20of%20Mexico%27s%2032%20states.",
+   "title": "outrightinternational.org page",
+   "publisher": "outrightinternational.org",
+   "test": "blocked"
+  },
+  {
+   "n": 18,
+   "url": "https://agenciapresentes.org/2026/12/15/criminalizar-la-protesta-trans-en-mexico-el-caso-de-razzia-santillan/",
+   "title": "Criminalizar la protesta trans en México: el caso de Razzia Santillán",
+   "publisher": "Agencia Presentes",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459159",
+   "title": "Response to information request MEX202395.E: Mexico: Treatment of individuals based on their sexual orientation, gender identity and expression, and sex characteristics (",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2026-01-27",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2025/country-chapters/mexico",
+   "title": "World Report 2025: Mexico",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2025",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.milenio.com/politica/congreso-de-veracruz-aprueba-ley-identidad-de-genero",
+   "title": "Congreso de Veracruz aprueba Ley Identidad de Género",
+   "publisher": "Grupo Milenio",
+   "date": "2025-01-04",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/mexico",
+   "title": "World Report 2026: Mexico",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.gaytimes.com/espanol/congreso-de-la-ciudad-de-mexico-aprueba-ley-que-reconoce-a-las-personas-no-binarias/",
+   "title": "CDMX aprueba ley que reconoce a las personas no binarias",
+   "publisher": "GAY TIMES",
+   "date": "2025-03-03",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://escandala.com/ya-son-cinco-estados-los-que-tipifican-el-transfeminicidio-en-mexico/",
+   "title": "¡Y vamos por más! Ya son cinco estados los que tipifican el transfeminicidio en México",
+   "publisher": "Escandala",
+   "date": "2025-07-04",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://agenciapresentes.org/2025/09/02/mexico-en-un-mes-hubo-siete-transfeminicidios/",
+   "title": "México: en un mes hubo siete transfeminicidios",
+   "publisher": "Agencia Presentes",
+   "date": "2025-09-02",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://agenciapresentes.org/2025/11/06/denuncian-la-desaparicion-de-maria-mujer-trans-activista-y-defensora-del-territorio-de-oaxaca/",
+   "title": "Denuncian la desaparición de María, mujer trans, activista y defensora del territorio de Oaxaca",
+   "publisher": "Agencia Presentes",
+   "date": "2025-11-06",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://agenciapresentes.org/2026/12/21/mexico-2026-sentencias-historicas-violencia-persistente-y-olvido-legislativo/",
+   "title": "Balance México 2026: Avances en la Justicia y deudas en derechos",
+   "publisher": "Agencia Presentes",
+   "date": "2026-12-21",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://edomexahora.com/2026/04/09/edomex-reconoce-identidad-de-genero-no-binaria-aprueban-reforma-a-codigo-civil/",
+   "title": "Edoméx reconoce identidad de género no binaria: aprueban reforma a Código Civil",
+   "publisher": "Edoméx AHORA",
+   "date": "2026-04-10",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://mexiconewsdaily.com/news/queretaro-governor-veto-gender-identity-law/",
+   "title": "Querétaro's gender identity law dead on arrival after governor announces veto",
+   "publisher": "Mexico News Daily",
+   "date": "2026-05-26",
+   "test": "blocked"
+  },
+  {
+   "n": 30,
+   "url": "https://agenciapresentes.org/2026/05/04/mexico-registran-11-transfeminicidios-desde-que-comenzo-2026/",
+   "title": "México: registran 11 transfeminicidios desde que comenzó 2026",
+   "publisher": "Agencia Presentes",
+   "date": "2026-05-04",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://agenciapresentes.org/2026/07/23/mexico-cuatro-transfeminicidios-en-una-semana-alertan-a-activistas/",
+   "title": "México: cuatro transfeminicidios en una semana alertan a activistas",
+   "publisher": "Agencia Presentes",
+   "date": "2026-07-23",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://agenciapresentes.org/2026/09/10/paola-buenrostro-en-un-precedente-historico-para-las-mujeres-trans-su-crimen-se-considera-feminicidio/",
+   "title": "Paola Buenrostro: «Fue feminicidio» dijo la Justicia y sentó precedente para mujeres trans",
+   "publisher": "Agencia Presentes",
+   "date": "2026-09-10",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://agenciapresentes.org/2026/09/30/transfeminicidio-en-mexico-sentencia-historica-y-olvido-legislativo-en-nuevo-leon/",
+   "title": "Transfeminicidio en México: sentencia histórica y olvido legislativo en Nuevo León",
+   "publisher": "Agencia Presentes",
+   "date": "2026-09-30",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://database.ilga.org/mexico-lgbti",
+   "title": "ILGA World Database: Mexico",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 35,
+   "url": "https://www.equaldex.com/region/mexico",
+   "title": "Equaldex: Mexico",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 36,
+   "url": "https://freedomhouse.org/country/mexico/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 16,
+   "to": 13,
+   "text": "soldiers killed a trans woman, and the state keeps charges against a trans activist."
+  },
+  {
+   "part": 7,
+   "from": 8,
+   "to": 6,
+   "text": "565 recorded killings since 2016 in a population of about 129 million."
+  },
+  {
+   "hand": [
+    [
+     "C",
+     10
+    ]
+   ],
+   "text": "Federal constitution and penal rules plus most states."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "entries": 14,
+ "years": "1972 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (6), group or mob (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "A law mentions gender change but no institution issues the required paper. Police have kept a register of LGBT people, and activism is almost impossible.",
+ "life": "Families often force trans people to marry or leave. Most reports come from anonymous groups and exiles.",
+ "events": [
+  {
+   "id": "TJK-001",
+   "date": "5 Apr 1972",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A trans man receives new documents after surgery, a first in the Soviet republic.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TJK-002",
+   "date": "1998",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Same-sex intimacy is legalised.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TJK-003",
+   "date": "20 Jan 2013",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A blogger describes how eight students beat a classmate in a toilet because they thought that he was gay.",
+   "who": "Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TJK-004",
+   "date": "Oct 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police compile a register of hundreds of people they believe to be gay or lesbian.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "TJK-005",
+   "date": "Sep 2018",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The government's chief physician says trans and gay people are mentally ill.",
+   "who": "Government or officials",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "TJK-006",
+   "date": "11 May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men who say they are police officers stop and assault a trans woman in the street.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TJK-007",
+   "date": "Feb 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Police stop a trans woman from boarding a plane because her passport does not match her appearance.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "TJK-008",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A registry office refuses recognition to a trans woman because she \"does not look like a woman\".",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "TJK-009",
+   "date": "Jul 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Gender identity is dropped from the final anti-discrimination law.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "TJK-010",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police detain LGBT people, search their phones for photos and charge many of them with spreading pornography.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "TJK-011",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rights groups document more than 20 serious cases against LGBT people, including torture and illegal seizure of phones.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "TJK-012",
+   "date": "Dec 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans woman is arrested on charges of distributing pornography.",
+   "who": "Police or state forces",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TJK-013",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "ILGA-Europe reports blackmail, fear of exposure and exclusion from work.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "TJK-014",
+   "date": "26 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Tajik trans women are among those detained in a raid in Moscow and face deportation.",
+   "who": "Police or state forces",
+   "weak": "headline",
+   "sources": [
+    11,
+    12
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "17 Sep 2019",
+    "place": "Dushanbe",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/09/17/name-unknown_dushanbe-tajikistan_8a560180"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "40/100 overall, 40 legal, no data public opinion",
+  "Freedom in the World 2026": "5/100, Not Free",
+  "Global Acceptance Index 2017–2020": "1.56 out of 10",
+  "Trans Rights Index 2026": "0 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/tajikistan",
+   "title": "Equaldex: Tajikistan",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://globalvoices.org/2013/01/20/tajikistan-remains-hell-for-gays/",
+   "title": "Tajikistan Remains ‘Hell for Gays’",
+   "publisher": "Global Voices",
+   "date": "2013-01-20",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/10/24/7-anti-lgbt-purges-we-can-stop-them/",
+   "title": "7 anti-LGBT purges: We can stop them?",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-10-24",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/tajikistan/",
+   "title": "2018 Country Report on Human Rights Practices: Tajikistan",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=107",
+   "title": "Annual Review 2020: Tajikistan, p. 107 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=111",
+   "title": "Annual Review 2021: Tajikistan, p. 111 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tajikistan",
+   "title": "LGBTQ rights in Tajikistan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=152",
+   "title": "Annual Review 2024: Tajikistan, p. 152 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=144",
+   "title": "Annual Review 2025: Tajikistan, p. 144 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Tajikistan.pdf",
+   "title": "Annual Review 2026: Tajikistan",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://vz.ru/amp/news/2026/11/25/1480579.html",
+   "title": "Police broke up a closed party for transgender people from Central Asia in Moscow.",
+   "publisher": "Vzglyad (Russia)",
+   "date": "2026-11-26",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://centralasia.media/news:2574511/",
+   "title": "Trans women from Kyrgyzstan, Tajikistan, and Uzbekistan were detained in Moscow. Video",
+   "publisher": "Central Asia Media",
+   "date": "2026-11-29",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://database.ilga.org/tajikistan-lgbti",
+   "title": "ILGA World Database: Tajikistan",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/tajikistan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 15,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/tajikistan",
+   "title": "World Report 2026: Tajikistan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 6,
+   "to": 4,
+   "text": "more than 20 serious cases of torture or illegal searches, and a police register."
+  },
+  {
+   "hand": [
+    [
+     "A",
+     3
+    ]
+   ],
+   "text": "The law mentions a change but no medical body issues the document."
+  }
+ ]
+}

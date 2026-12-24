@@ -1,0 +1,708 @@
+{
+ "entries": 37,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (10), group or mob (6), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "The 2023 Anti-Homosexuality Act allows life in prison and, in some cases, the death penalty. \"Promotion\" can bring 20 years. It treats trans identity as part of the offence and has closed most services. A trans woman was recognised on ID in 2021, but this route has ended.",
+ "life": "Evictions, blackmail, forced examinations and mob violence rose sharply after the law. Community groups survive in secret, and aid cuts in 2025 took away much of their support.",
+ "events": [
+  {
+   "id": "UGA-001",
+   "date": "22 Dec 2008",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court rules that constitutional rights apply to everyone regardless of gender identity.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "UGA-002",
+   "date": "18 Jun 2012",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid a training workshop for LGBT activists in Kampala.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "UGA-003",
+   "date": "4 Mar 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans sex worker Queen, 27, is tortured and killed, a few weeks after the anti-gay law takes effect.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "UGA-004",
+   "date": "5 May 2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans woman leaves prison on bail in one of the first cases under the 2014 law.",
+   "who": "Government or officials",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "UGA-005",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest a trans woman while the first Anti-Homosexuality Act is in force. Neighbours then threaten her and her mother, and the family has to move.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UGA-006",
+   "date": "4 Aug 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police lock the gates of a Pride pageant in Kampala, arrest more than 16 people and hold hundreds inside.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "UGA-007",
+   "date": "2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Reports say that police sexually assaulted trans people.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "UGA-008",
+   "date": "20 Aug 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest 33 trans people, most of them from Rwanda, at a training workshop.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "UGA-009",
+   "date": "5 Oct 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Brian Wasswa, a gender-nonconforming activist, dies after an attack at his home. It is the fourth LGBTQ-related killing in three months.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "UGA-010",
+   "date": "12 Oct 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men with hoods beat trans women Nash and Zari. Nash is missing afterwards.",
+   "who": "Group or mob",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "UGA-011",
+   "date": "23 Oct 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police force 16 gay and trans people to undergo medical examinations to \"gather evidence\" against them.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "UGA-012",
+   "date": "18 May 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Charges are dropped against 19 young people arrested at a shelter for homeless LGBT youth in March.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "UGA-013",
+   "date": "5 Jan 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A newspaper mocks a trans woman who was arrested in Soroti and gives her name. Activists say that such reports lead to harassment.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "UGA-014",
+   "date": "31 Mar 2021",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The legal aid group HRAPF counts 450 violations against LGBT people in 2019, up from 242 in 2018. State bodies are responsible for 388 of them.",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "UGA-015",
+   "date": "31 May 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid an LGBTQ youth shelter near Kampala and arrest 44 people. Courts free most of them on bail in early June.",
+   "who": "Police or state forces",
+   "sources": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "UGA-016",
+   "date": "16 Jul 2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "An appeal says that 524 trans people have no food during the Covid lockdown.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "UGA-017",
+   "date": "Oct 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Cleopatra Kambugu Kentaro is the first Ugandan with a legal gender change.",
+   "sources": [
+    1,
+    18
+   ]
+  },
+  {
+   "id": "UGA-018",
+   "date": "3 Aug 2022",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "The government bans Sexual Minorities Uganda, the country's best-known LGBT rights group.",
+   "who": "Government or parliament",
+   "sources": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "UGA-019",
+   "date": "10 Sep 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob rapes and beats a trans woman after an acquaintance lures her out of her house. Police report no findings.",
+   "who": "Group or mob",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "UGA-020",
+   "date": "Nov 2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study finds that 37 per cent of trans sex workers experience forced or violent sex.",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "UGA-021",
+   "date": "3 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman dies of brain injuries in Bundibugyo soon after her release from jail. Police had beaten and detained her in a raid three weeks before.",
+   "who": "Police or state forces",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "UGA-022",
+   "date": "20 Feb 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A landlord in Wakiso gives a church that shelters trans people 14 days to leave because \"boys behave like girls and girls behave like boys\".",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UGA-023",
+   "date": "18 Mar 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men rape a 19-year-old trans man who lives in a shelter in Kampala. The landlord and the village chairman then force the residents out.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UGA-024",
+   "date": "21 Mar 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "On the day parliament passes the Anti-Homosexuality Bill, police near Kampala insult a detained trans man and tell him that they will \"get him a man\".",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UGA-025",
+   "date": "17 Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Men beat trans woman Florence after she leaves a taxi. She spends almost a week in hospital. She reports the attack, but police take no action that she knows of.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UGA-026",
+   "date": "Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob in Kampala kidnaps a trans woman, strips her and forces her to walk through the streets. Police arrest her and not the attackers.",
+   "who": "Group or mob",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "UGA-027",
+   "date": "29 May 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Museveni signs the Anti-Homosexuality Act.",
+   "who": "Government or parliament",
+   "sources": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "UGA-028",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A beaten trans woman reaches a hospital in critical condition. Staff call the media and expose her instead of treating her.",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "UGA-029",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers set fire to the office of Trans Network Uganda and steal documents.",
+   "who": "Group or mob",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "UGA-030",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A landlady tells a group for trans men and intersex people that it must leave its office.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "UGA-031",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The US State Department reports forced anal examinations by police, and \"corrective rape\" of trans women and lesbians.",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "UGA-032",
+   "date": "3 Apr 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court keeps almost all of the Anti-Homosexuality Act.",
+   "who": "Court",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "UGA-033",
+   "date": "17 Jun 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The loss of US aid pushes the trans community to the edge.",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "UGA-034",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents widespread abuse since the Anti-Homosexuality Act.",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "UGA-035",
+   "date": "14 Jul 2026",
+   "kind": "Mixed",
+   "topic": "Speech and state action",
+   "text": "People celebrate in private because Pride events are impossible.",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "UGA-036",
+   "date": "18 Aug 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A Ugandan trans pastor is honoured at WorldPride in Amsterdam.",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "UGA-037",
+   "date": "17 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police investigate climate activist Bagiire Sharif after a fellow student accuses him of \"recruiting\" others into homosexuality.",
+   "who": "Police or state forces",
+   "sources": [
+    33
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "4 Mar 2014",
+    "place": "place not known",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2014/03/04/queen_uganda_3022a02f"
+   },
+   {
+    "date": "3 Jan 2023",
+    "place": "Bundibugyo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/01/03/name-unknown_bundibugyo-uganda_ba304ac4"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (death penalty as punishment)",
+  "Equality Index": "10/100 overall, 3 legal, 18 public opinion",
+  "Freedom in the World 2026": "33/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.63 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Uganda",
+   "title": "LGBTQ rights in Uganda",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2012/06/18/uganda-police-raid-lgbt-workshop/",
+   "title": "Uganda police raid LGBT rights workshop",
+   "publisher": "Erasing 76 Crimes",
+   "date": "18 June 2012",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://tdor.translivesmatter.info/reports/2014/03/04/queen_uganda_3022a02f",
+   "title": "Memorial record: -, 2014-03-04",
+   "publisher": "Remembering Our Dead",
+   "date": "2014-03-04",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2014/05/05/ugandan-transgender-woman-out-on-bail/",
+   "title": "Ugandan transgender woman out on bail",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-05-05",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/report/2025/05/26/theyre-putting-our-lives-risk/how-ugandas-anti-lgbt-climate-unleashes-abuse",
+   "title": "“They’re Putting Our Lives at Risk”",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.mambaonline.com/2016/08/06/rest-uganda-pride-postponed-following-brutal-police-crackdown/",
+   "title": "Rest of Uganda Pride postponed following brutal police crackdown",
+   "publisher": "MambaOnline",
+   "date": "6 August 2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/uganda/",
+   "title": "2016 Country Report on Human Rights Practices: Uganda",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.mambaonline.com/2019/08/22/33-transgender-people-arrested-in-uganda/",
+   "title": "33 transgender people arrested in Uganda",
+   "publisher": "MambaOnline",
+   "date": "2019-08-22",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.nbcnews.com/feature/nbc-out/amid-kill-gays-bill-uproar-ugandan-lgbtq-activist-killed-n1067336",
+   "title": "Amid 'Kill the Gays' bill uproar, Ugandan LGBTQ activist is killed",
+   "publisher": "NBC News",
+   "date": "19 October 2019",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2019/10/15/uganda-two-trans-women-brutally-attacked-one-is-missing/",
+   "title": "Uganda: Two trans women brutally attacked; one is missing",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/uganda/",
+   "title": "2019 Country Report on Human Rights Practices: Uganda",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/news/2020/05/11/uganda-drop-charges-against-19-homeless-youth",
+   "title": "Uganda: Drop Charges Against 19 Homeless Youth",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2021/01/05/uganda-media-bias-leads-to-harassment-of-trans-women/",
+   "title": "Uganda: Media bias leads to harassment of trans women",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://76crimes.com/2021/03/31/human-rights-violations-against-queer-and-trans-ugandans-on-the-increase/",
+   "title": "Human rights violations against queer and trans Ugandans on the increase",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.them.us/story/44-people-were-arrested-in-latest-raid-on-ugandas-lgbtq-community",
+   "title": "42 People Granted Bail Following Latest Raid Targeting Uganda's LGBTQ+ Community",
+   "publisher": "them.",
+   "date": "4 June 2021",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.pinknews.co.uk/2021/06/05/uganda-44-lgbt-people-detained-shelter-bail-frank-mugisha/",
+   "title": "Dozens of queer Ugandans finally freed on bail after police 'witch hunt'",
+   "publisher": "PinkNews",
+   "date": "5 June 2021",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2021/07/16/trans-ugandans-issue-desperate-food-appeal-as-lockdown-bites-harder/",
+   "title": "Trans Ugandans issue desperate food appeal as lockdown bites harder",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://76crimes.com/2021/10/18/at-last-a-ugandan-id-card-admits-trans-woman-is-a-woman/",
+   "title": "At last a ugandan id card admits trans woman is a woman",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.nbcnews.com/nbc-out/out-politics-and-policy/authorities-uganda-suspend-prominent-lgbtq-rights-group-rcna41990",
+   "title": "Authorities in Uganda suspend prominent LGBTQ rights group",
+   "publisher": "NBC News",
+   "date": "8 August 2022",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/uganda",
+   "title": "World Report 2023: Uganda",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/uganda/",
+   "title": "2022 Country Report on Human Rights Practices: Uganda",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://76crimes.com/2023/01/16/trans-and-lbq-sex-workers-most-hit-by-sexual-violence-uganda-report-says/",
+   "title": "Trans and LBQ sex workers most hit by sexual violence, Uganda report says",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://tdor.translivesmatter.info/reports/2023/01/03/name-unknown_bundibugyo-uganda_ba304ac4",
+   "title": "Memorial record: Bundibugyo, 2023-01-03",
+   "publisher": "Remembering Our Dead",
+   "date": "2023-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/uganda",
+   "title": "2023 Country Report on Human Rights Practices: Uganda",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.equaldex.com/region/uganda",
+   "title": "Equaldex: Uganda",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.washingtonblade.com/2023/05/29/ugandan-president-signs-anti-homosexuality-act/",
+   "title": "Ugandan president signs anti homosexuality act",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.gov.uk/government/publications/uganda-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-uganda-february-2022-accessible-version",
+   "title": "Country note on gender identity: Uganda, paragraph 15.4.6",
+   "publisher": "UK Home Office",
+   "date": "March 2025",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.thepinknews.com/2024/04/03/uganda-anti-homosexuality-bill-upheld-court/",
+   "title": "Uganda court upholds anti-gay death penalty bill",
+   "publisher": "PinkNews",
+   "date": "2024-04-03",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://76crimes.com/2025/06/17/usaid-cuts-ugandas-trans-community-brink/",
+   "title": "USAID cuts push Uganda’s trans community to the brink",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-06-17",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/uganda",
+   "title": "World Report 2026: Uganda",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://76crimes.com/2026/07/14/lgbtqi-ugandans-are-full-of-pride-despite-lack-of-pride-events/",
+   "title": "LGBTQI+ Ugandans are full of pride despite lack of Pride events",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-07-14",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://76crimes.com/2026/08/18/ugandan-trans-pastor-honored/",
+   "title": "Ugandan trans pastor honored at WorldPride Amsterdam",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-08-18",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://eagle.co.ug/2026/11/17/police-investigate-youth-activist-over-recruitment-of-colleagues-into-homosexuality/",
+   "title": "Police investigate youth activist over recruitment of colleagues into homosexuality",
+   "publisher": "Eagle Online",
+   "date": "2026-11-17",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://database.ilga.org/uganda-lgbti",
+   "title": "ILGA World Database: Uganda",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 35,
+   "url": "https://freedomhouse.org/country/uganda/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

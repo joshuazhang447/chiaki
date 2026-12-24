@@ -1,0 +1,119 @@
+{
+ "entries": 5,
+ "years": "2020 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Homosexual acts bring up to two years in prison under the 2020 penal code. No recognition, protection or organisation exists.",
+ "life": "People hide who they are. The first public trials since 2022 increased fear.",
+ "events": [
+  {
+   "id": "COM-001",
+   "date": "2020",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new penal code lowers the maximum prison term from five to two years.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COM-002",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The first case under the new code reaches court.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COM-003",
+   "date": "Dec 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Two women, 19 and 25, are convicted for their relationship, the first case of its kind in the country. They leave prison after six months.",
+   "who": "Court",
+   "sources": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "COM-004",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Law and policy",
+   "text": "No legal gender recognition exists.",
+   "weak": "reference",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "COM-005",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "No LGBT organisation is known in the country.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "19/100 overall, 18 legal, 19 public opinion",
+  "Freedom in the World 2026": "41/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.47 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Comoros",
+   "title": "LGBTQ rights in the Comoros",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://mannschaft.com/a/gegen-die-natur-lesbisches-paar-auf-den-komoren-verurteilt",
+   "title": "“Against nature”: Lesbian couple sentenced in the Comoros",
+   "publisher": "Mannschaft Magazin",
+   "date": "2024-12-29",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.equaldex.com/region/comoros",
+   "title": "Equaldex: Comoros",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/comoros-lgbti",
+   "title": "ILGA World Database: Comoros",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 5,
+   "url": "https://freedomhouse.org/country/comoros/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

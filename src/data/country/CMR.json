@@ -1,0 +1,687 @@
+{
+ "entries": 31,
+ "years": "2011 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (12), group or mob (6), one or two people (1).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex relations bring up to five years in prison, and trans women are arrested for how they look. ID cards cannot be changed. Activists face arrest, and several leaders fled in 2026.",
+ "life": "Neighbours, relatives and police are all sources of violence. A small but determined trans community organises events and was attacked at a Trans Day of Visibility pageant in 2026. Cameroon had its first case in the global murder count in 2026.",
+ "events": [
+  {
+   "id": "CMR-001",
+   "date": "Jul 2011",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police stop a car in Yaoundé and arrest two trans young people because they wear women's clothes. A court convicts them, but an appeal court overturns the conviction in January 2013.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "CMR-002",
+   "date": "17 May 2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Five human rights groups ask prosecutors to drop the case against the two trans young people arrested in 2011, whom an appeal court has already cleared.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "CMR-003",
+   "date": "1 Feb 2014",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A police officer in Limbe beats and arrests a trans sex worker. She is charged with homosexuality.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "CMR-004",
+   "date": "19 Jan 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Fifteen people attack trans woman Doloresse (also written Dolores) in Yaoundé with stones and clubs.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "CMR-005",
+   "date": "14 Mar 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd in Ebolowa strips a 16-year-old trans girl in public. She is then held in prison for being trans.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "CMR-006",
+   "date": "14 Jul 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Seven men beat trans woman Doloresse. Police let the men go and hold her.",
+   "who": "Group or mob, Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "CMR-007",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two local groups count 60 arrests and more than 200 cases of physical violence because of sexual orientation or gender identity.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "CMR-008",
+   "date": "30 Jun 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A leader of the trans community is almost killed in Yaoundé and goes into hiding.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "CMR-009",
+   "date": "Oct 2019",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A family throws out trans activist Nini, 22, and stops paying for her studies.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "CMR-010",
+   "date": "23 Mar 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans woman Ebro says that she only goes out at night because she is afraid.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "CMR-011",
+   "date": "17 May 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police in Bafoussam arrest about 50 LGBTI people at an event for the day against homophobia and transphobia.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "CMR-012",
+   "date": "8 Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gendarmes arrest trans women Shakiro and Patricia in Douala because of their appearance.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "CMR-013",
+   "date": "24 Feb 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police raid an HIV group in Bafoussam and arrest 13 people. They force a trans woman through an HIV test and an anal examination.",
+   "who": "Police or state forces",
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "CMR-014",
+   "date": "11 May 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Shakiro and Patricia are sentenced to five years for \"attempted homosexuality\".",
+   "who": "Court",
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "CMR-015",
+   "date": "16 Jul 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Shakiro and Patricia are released while their appeal is open.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "CMR-016",
+   "date": "Aug 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob beats trans women Shakiro and Patricia after their release from prison.",
+   "who": "Group or mob",
+   "sources": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "CMR-017",
+   "date": "19 Dec 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police stop a taxi and arrest Bea, a trans woman. Three days later they arrest and beat two staff members of a rights group who come to help her.",
+   "who": "Police or state forces",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "CMR-018",
+   "date": "10 Apr 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two LGBTQ people report an attack to the gendarmes. The officers beat them.",
+   "who": "Police or state forces",
+   "sources": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": "CMR-019",
+   "date": "9 May 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "An appeal court confirms the prison sentences of five years against Shakiro and Patricia.",
+   "who": "Court",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "CMR-020",
+   "date": "30 Sep 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid the health group Alternatives-Cameroun in Douala and arrest 13 people. Twelve of them are free by December.",
+   "who": "Police or state forces",
+   "sources": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "CMR-021",
+   "date": "17 Jan 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman escapes an attack started by a motorcycle driver.",
+   "who": "One or two people",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "CMR-022",
+   "date": "29 Sep 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans women in Cameroon share hormones through an informal network because the health system refuses them.",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "CMR-023",
+   "date": "27 Oct 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans people are among those arrested after the election.",
+   "who": "Police or state forces",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "CMR-024",
+   "date": "2 Mar 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Yas, a homeless trans woman in Douala, finds no shelter that is still open after the cuts in US aid.",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "CMR-025",
+   "date": "31 Mar 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Youths attack a trans pageant in Yaoundé on the Trans Day of Visibility.",
+   "who": "Group or mob",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "CMR-026",
+   "date": "13 Apr 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A trans woman in Yaoundé explains how police use her ID card, which cannot be corrected, to mock and threaten her.",
+   "who": "Government or parliament",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "CMR-027",
+   "date": "28 Apr 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Yas is attacked in public in Douala.",
+   "who": "Not stated",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "CMR-028",
+   "date": "12 May 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Doloresse, one of the first women in Cameroon to come out as trans in public, is found murdered in Yaoundé. She had survived prison and many attacks and arrests.",
+   "who": "Not stated",
+   "sources": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "CMR-029",
+   "date": "11 Aug 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "About ten LGBTI leaders now live in exile, and about twenty others have left their posts.",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "CMR-030",
+   "date": "Oct 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Yasmine, a trans woman, is beaten in the restaurant in Douala where she works. Bystanders stop a sexual assault.",
+   "who": "Group or mob",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "CMR-031",
+   "date": "30 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is robbed in Yaoundé, and police arrest her instead of helping.",
+   "who": "Police or state forces",
+   "sources": [
+    36
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "12 May 2026",
+    "place": "Yaoundé, Mfoundi",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/12/doloresse_yaounde-mfoundi-cameroon_52203a17"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "11/100 overall, 11 legal, 11 public opinion",
+  "Freedom in the World 2026": "15/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.79 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.hrw.org/news/2013/05/17/cameroon-drop-charges-against-2-transgender-youth",
+   "title": "Cameroon: Drop Charges Against 2 Transgender Youth",
+   "publisher": "Human Rights Watch",
+   "date": "2013-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2013/05/17/cameroon-drop-charges-against-2-transgender-youths/",
+   "title": "Cameroon: Drop charges against 2 transgender youths",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2013-05-17",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2014/02/03/cameroon-sex-worker-jailed-for-not-being-a-girl/",
+   "title": "Cameroon sex worker jailed for not being a girl",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2015/01/20/trans-woman-attacked-again-in-cameroon/",
+   "title": "Trans woman attacked again in Cameroon",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2017/03/31/2-weeks-so-far-in-cameroon-prison-for-being-trans/",
+   "title": "2 weeks (so far) in Cameroon prison for being trans",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2018/07/27/popular-trans-woman-beaten-and-arrested-in-cameroon/",
+   "title": "Popular trans woman beaten and arrested in Cameroon",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/cameroon",
+   "title": "World Report 2020: Cameroon",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2019/07/15/cameroon-trans-leader-in-hiding-after-transphobic-attack/",
+   "title": "Cameroon: Trans leader in hiding after transphobic attack",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2020/02/25/cameroon-family-evicts-their-activist-trans-daughter/",
+   "title": "Cameroon family evicts their activist trans daughter",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2020/03/23/because-im-trans-i-live-in-the-shadows-in-cameroon/",
+   "title": "Because I'm trans, I live in the shadows in Cameroon",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2020/05/25/lgbti-in-cameroon-50-arrested-on-covid-19-charges/",
+   "title": "LGBTI in Cameroon: 50 arrested on Covid-19 charges",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.hrw.org/news/2021/04/14/cameroon-wave-arrests-abuse-against-lgbt-people",
+   "title": "Cameroon: Wave of Arrests, Abuse Against LGBT People",
+   "publisher": "Human Rights Watch",
+   "date": "2021-04-14",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/cameroon/",
+   "title": "2021 Country Report on Human Rights Practices: Cameroon",
+   "publisher": "US State Department",
+   "date": "2021",
+   "archive": "https://web.archive.org/web/20250213004914/https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/cameroon/",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.mambaonline.com/2021/05/12/cameroonian-trans-celebrity-shakiro-and-friend-sentenced-to-prison/",
+   "title": "Cameroonian trans celebrity Shakiro and friend sentenced to prison",
+   "publisher": "MambaOnline",
+   "date": "2021-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2021/05/11/internet-trans-celebrity-shakiro-sentenced-to-5-years-in-prison/",
+   "title": "Internet trans celebrity Shakiro sentenced to 5 years in prison",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2021-05-11",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.mambaonline.com/2021/07/16/cameroon-transgender-women-released-for-now/",
+   "title": "Cameroon | Transgender women released – for now",
+   "publisher": "MambaOnline",
+   "date": "2021-07-16",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2021/08/14/two-transgender-women-attacked-in-cameroon-after-release-from-prison/",
+   "title": "Two transgender women attacked in Cameroon after release from prison",
+   "publisher": "Washington Blade",
+   "date": "2021-08-14",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.mambaonline.com/2021/08/11/cameroon-trans-celebrity-shakiro-attacked-after-jail-release/",
+   "title": "Cameroon | Trans celebrity Shakiro attacked after jail release",
+   "publisher": "MambaOnline",
+   "date": "2021-08-11",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://76crimes.com/2022/01/01/cameroon-police-arrest-trans-woman-then-her-would-be-rescuers/",
+   "title": "Cameroon: Police arrest trans woman, then her would-be rescuers",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/cameroon/",
+   "title": "2022 Country Report on Human Rights Practices: Cameroon",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/news/2022/05/11/cameroon-rising-violence-against-lgbti-people",
+   "title": "Cameroon: Rising Violence Against LGBTI People",
+   "publisher": "Human Rights Watch",
+   "date": "2022-05-11",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/cameroon/",
+   "title": "2023 Country Report on Human Rights Practices: Cameroon",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://76crimes.com/2024/10/03/cameroon-police-raid-alternatives-cameroon/",
+   "title": "Cameroon police arrest 13 in raid on pro-LGBTI organization that fights AIDS",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://76crimes.com/2024/12/23/alternatives-cameroon-provisional-release-of-two-detainees/",
+   "title": "Cameroon court has released 12 of 13 arrested in Sept. 30 raid",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://76crimes.com/2025/01/17/cameroon-narrow-escape-by-a-trans-woman/",
+   "title": "Cameroon: Narrow escape by a trans woman",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-17",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://76crimes.com/2025/09/29/no-legal-prescription-how-trans-women-in-cameroon-access-hormones/",
+   "title": "‘No legal prescription’: How trans women in Cameroon access hormones",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-09-29",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://76crimes.com/2025/10/27/cameroon-post-election-lgbt/",
+   "title": "LGBT people imprisoned amid post-election unrest in Cameroon",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-10-27",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://76crimes.com/2026/03/02/cameroon-homeless-trans-woman-illustrates-what-u-s-cutbacks-have-done/",
+   "title": "Cameroon: Homeless trans woman illustrates what U.S. cutbacks have done",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://76crimes.com/2026/04/21/cameroon-trans-beauty-pageant-attacked/",
+   "title": "Cameroon trans beauty pageant attacked on Trans Visibility Day",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-04-21",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://76crimes.com/2026/04/13/cameroon-trans-people-id-cards/",
+   "title": "Cameroon won’t allow trans people to update gender on national ID",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-04-13",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://76crimes.com/2026/04/28/cameroon-trans-woman-public-assault/",
+   "title": "Cameroon: Trans woman targeted in attempted public assault",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://76crimes.com/2026/05/13/cameroons-lgbtqi-community-mourns-the-loss-of-transgender-pioneer-doloresse/",
+   "title": "Cameroon’s LGBTQI community mourns the loss of transgender pioneer Doloresse",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-05-13",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://76crimes.com/2026/06/05/trans-woman-abused/",
+   "title": "Outrage over abuse of murdered trans woman even after her death",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-05",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://76crimes.com/2026/08/11/cameroons-lgbti-community-in-peril-as-leaders-flee/",
+   "title": "Cameroon’s LGBTI community in peril as leaders flee",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-08-11",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://76crimes.com/2026/11/04/trans-woman-attacked-again-in-cameroon-2/",
+   "title": "Trans woman attacked again in Cameroon",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-04",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://76crimes.com/2026/12/08/cameroon-trans-woman-arrested/",
+   "title": "Cameroon: Trans woman assaulted, robbed, then arrested",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-12-08",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://database.ilga.org/cameroon-lgbti",
+   "title": "ILGA World Database: Cameroon",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 38,
+   "url": "https://www.equaldex.com/region/cameroon",
+   "title": "Equaldex: Cameroon",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 39,
+   "url": "https://freedomhouse.org/country/cameroon/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 40,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Cameroon",
+   "title": "LGBTQ rights in Cameroon",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 4,
+   "to": 3,
+   "text": "mob attacks, a murder in 2026 and beatings by gendarmes."
+  }
+ ]
+}

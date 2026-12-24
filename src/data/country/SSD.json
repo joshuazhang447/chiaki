@@ -1,0 +1,175 @@
+{
+ "entries": 6,
+ "years": "2008 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1), police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The penal code punishes gay sex with up to 10 years in prison and men in \"women's clothes\" with up to three months. No group is allowed to register.",
+ "life": "War, hunger and armed groups affect everyone. LGBTQ refugees in Gorom camp report constant attacks.",
+ "events": [
+  {
+   "id": "SSD-001",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new penal code bans gay sex and cross-dressing.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SSD-002",
+   "date": "Sep 2017",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A minister says that security forces should arrest LGBTI people and hold them until they have children.",
+   "who": "Government or officials",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SSD-003",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBTQI people report that security forces arrest, torture and beat them.",
+   "who": "Police or state forces",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "SSD-004",
+   "date": "8 May 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBTQI+ refugees describe life without protection.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SSD-005",
+   "date": "20 Jun 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Refugees tell reporters about violence and lack of care.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SSD-006",
+   "date": "9 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "New refugees arrive from Ethiopia and find more danger.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "11/100 overall, 11 legal, no data public opinion",
+  "Freedom in the World 2026": "0/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.73 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_South_Sudan",
+   "title": "LGBTQ rights in South Sudan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/south-sudan/",
+   "title": "2017 Country Report on Human Rights Practices: South Sudan",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/south-sudan/",
+   "title": "2022 Country Report on Human Rights Practices: South Sudan",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/south-sudan/",
+   "title": "2023 Country Report on Human Rights Practices: South Sudan",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2025/05/08/lgbtqi-refugees-in-south-sudan-trapped-between-a-rock-and-a-hard-place/",
+   "title": "LGBTQI+ refugees in South Sudan trapped between a rock and a hard place",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-05-08",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.washingtonblade.com/2025/06/20/the-forgotten-struggle-lgbtq-refugees-and-asylum-seekers-in-south-sudan/",
+   "title": "The forgotten struggle: LGBTQ refugees and asylum seekers in South Sudan",
+   "publisher": "Washington Blade",
+   "date": "2025-06-20",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2026/11/09/fleeing-conflict-in-ethiopia-lgbt-refugees-find-violence-in-kenya-and-s-sudan/",
+   "title": "Fleeing conflict in Ethiopia, LGBT refugees find violence in Kenya and S. Sudan",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-09",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/south-sudan-lgbti",
+   "title": "ILGA World Database: South Sudan",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://www.equaldex.com/region/south-sudan",
+   "title": "Equaldex: South Sudan",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/south-sudan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/south-sudan",
+   "title": "World Report 2026: South Sudan",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

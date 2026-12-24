@@ -1,0 +1,210 @@
+{
+ "entries": 9,
+ "years": "2008 to 2024",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (3).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Bahrain has recognised gender changes in a few court cases, but a 2023 ruling rejected a trans man's claim as against Islamic law. \"Imitating the opposite sex\" can bring up to a year in prison.",
+ "life": "Trans people have a hidden but real presence. Police campaigns and hostile bills in parliament keep most from being open.",
+ "events": [
+  {
+   "id": "BHR-001",
+   "date": "2008",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "After a long case, a court lets a trans man change his documents.",
+   "who": "Court",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BHR-002",
+   "date": "2009",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A crackdown on cross-dressing begins after pressure from lawmakers.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BHR-003",
+   "date": "Apr 2014",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans sex workers lose an appeal against prison terms.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BHR-004",
+   "date": "23 Nov 2017",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court refuses to let a citizen change their name and documents after transition surgery.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "BHR-005",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch notes that the state prosecutes cross-dressing and \"gay parties\" as indecency.",
+   "who": "Government or officials",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BHR-006",
+   "date": "6 Dec 2021",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Shura Council declares homosexuality contrary to human values.",
+   "who": "Government or officials",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BHR-007",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court refuses access to transition surgery for a trans man.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BHR-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A bill to make gay sex a named crime is presented.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BHR-009",
+   "date": "15 Mar 2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Reporting covers a trans man who lost his court case for recognition and care.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Legal",
+  "Equality Index": "37/100 overall, 32 legal, 42 public opinion",
+  "Freedom in the World 2026": "12/100, Not Free",
+  "Hate crime law covers": "No protections",
+  "Global Acceptance Index 2017–2020": "5.73 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.state.gov/documents/organization/277481.pdf",
+   "title": "BAHRAIN 2017 HUMAN RIGHTS REPORT",
+   "publisher": "United States Department of State",
+   "date": "21 April 2018",
+   "archive": "https://web.archive.org/web/20180421053116/https://www.state.gov/documents/organization/277481.pdf",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Bahrain",
+   "title": "LGBTQ rights in Bahrain",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.thepinknews.com/2014/04/24/bahrain-transgender-prostitutes-lose-appeal-against-jail-term/",
+   "title": "Bahrain: Transgender prostitutes lose appeal against jail term",
+   "publisher": "PinkNews",
+   "date": "2014-04-24",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/bahrain/",
+   "title": "2017 Country Report on Human Rights Practices: Bahrain",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/bahrain/",
+   "title": "2019 Country Report on Human Rights Practices: Bahrain",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2024/03/15/bahrain-despite-trans-mans-appeal-sunni-focused-court-rejects-gender-affirming-care/",
+   "title": "Bahrain: Despite trans man’s appeal, Sunni-focused court rejects gender-affirming care",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-03-15",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/bahrain-lgbti",
+   "title": "ILGA World Database: Bahrain",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 9,
+   "url": "https://www.equaldex.com/region/bahrain",
+   "title": "Equaldex: Bahrain",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/bahrain/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/bahrain",
+   "title": "World Report 2026: Bahrain",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "entries": 5,
+ "years": "1987 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "The criminal code still punishes \"unnatural connexion\" between men with up to ten years. There is no legal gender recognition and no transition care on the island.",
+ "life": "Trans issues are rarely reported. Resources are limited.",
+ "events": [
+  {
+   "id": "GRD-001",
+   "date": "1 Jan 1987",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The amended criminal code keeps a ten-year penalty for sex between men, which also exposes trans women.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "GRD-002",
+   "date": "Sep 2015",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Lawyers and activists meet in Grenada to plan regional court cases against anti-LGBT laws.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "GRD-003",
+   "date": "Dec 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Grenadian groups join a new eastern Caribbean alliance.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "GRD-004",
+   "date": "Nov 2019",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Grenada is named as one of five countries where the laws will be challenged.",
+   "who": "Government or parliament",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GRD-005",
+   "date": "12 Nov 2026",
+   "kind": "Mixed",
+   "topic": "Wider LGBTI law",
+   "text": "The Trinidad ruling is seen as a precedent for the remaining countries, including Grenada.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Male illegal, female legal",
+  "Equality Index": "25/100 overall, 33 legal, 17 public opinion",
+  "Freedom in the World 2026": "89/100, Free",
+  "Global Acceptance Index 2017–2020": "3.88 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/grenada",
+   "title": "Equaldex: Grenada",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2015/09/24/lawyers-activists-target-anti-lgbt-bias-in-caribbean/",
+   "title": "Lawyers, activists target anti-LGBT bias in Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2015-09-24",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2016/12/13/human-rights-day-marks-launch-of-caribbean-alliance/",
+   "title": "Human Rights Day marks launch of Caribbean alliance",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2016-12-13",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2019/11/01/lawsuits-target-5-caribbean-nations-anti-gay-laws/",
+   "title": "Lawsuits target 5 Caribbean nations’ anti-gay laws",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-11-01",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://76crimes.com/2026/11/12/trinidad-consequences/",
+   "title": "Ruling against Trinidad's anti-gay laws sets precedent for others",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/grenada-lgbti",
+   "title": "ILGA World Database: Grenada",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 7,
+   "url": "https://freedomhouse.org/country/grenada/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+   "title": "LGBTQ rights in Grenada",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "C",
+     2
+    ]
+   ],
+   "text": "Cover comes from domestic-violence law only."
+  }
+ ]
+}

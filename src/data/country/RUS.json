@@ -1,0 +1,1736 @@
+{
+ "entries": 81,
+ "years": "1997 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (14), court (7), government or officials (3), one or two people (3), group or mob (1), in state custody (1), family (1).",
+ "note": "",
+ "few": "",
+ "law": "Russia banned legal and medical transition in July 2023, annulled trans people's marriages and took away their right to adopt. Since November 2023 the \"international LGBT movement\" has been classed as extremist, so support work, symbols and even online posts can lead to prison.",
+ "life": "Fear is general. Police raid venues, families are pressured, and help is run in secret from abroad. Border regions such as Chechnya have a record of torture and killing.",
+ "events": [
+  {
+   "id": "RUS-001",
+   "date": "1997",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A civil status law allows changes with a medical certificate.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "RUS-002",
+   "date": "22 Jun 2009",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is shot dead in Volgograd.",
+   "who": "Not stated",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "RUS-003",
+   "date": "Jun 2012",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans girl in Perm is barred from the state maths exam because the inspector says her ID does not match her. He laughs at her and calls the police.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "RUS-004",
+   "date": "Jun 2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The first federal \"gay propaganda\" law targets information for minors.",
+   "who": "Government or officials",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "RUS-005",
+   "date": "2014",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Courts in Novosibirsk refuse new documents to a trans man because he has not had surgery.",
+   "who": "Court",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "RUS-006",
+   "date": "Jan 2015",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A road safety decree lists \"transsexualism\" among disorders that can cost people their driving licence. The Health Ministry denies that trans people will lose the right to drive.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "RUS-007",
+   "date": "3 Aug 2015",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Moscow district court restricts the parental rights of a trans woman because of her gender identity and family life. It overturns an earlier ruling in her favour.",
+   "who": "Court",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "RUS-008",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Registry offices in St Petersburg refuse at least six trans applicants who have medical papers, some of them with proof of surgery.",
+   "who": "Government or parliament",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "RUS-009",
+   "date": "1 Feb 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Angela Likina is stabbed to death by a neighbour in Ufa. She was known from a video in which traffic police laugh at her documents.",
+   "who": "One or two people",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "RUS-010",
+   "date": "16 Feb 2016",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A St Petersburg court orders officials to correct the birth certificate of a trans man whom they had refused.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "RUS-011",
+   "date": "Feb 2016",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Trans woman Alina Davis is sent to a men's prison for two months for driving with a fake licence. Her documents still showed her as male.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "RUS-012",
+   "date": "31 Oct 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Raina Aliev is killed in Moscow three days after her wedding. Her father had called for her death on television, and she had reported the threat to the police.",
+   "who": "Not stated",
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "RUS-013",
+   "date": "Dec 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three men gang-rape a trans woman from Uzbekistan in Murmansk, film it and extort money from her. A court later gives them four years for extortion, but no one is charged with rape.",
+   "who": "Group or mob",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "RUS-014",
+   "date": "19 Jan 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is strangled in Voronezh.",
+   "who": "Not stated",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "RUS-015",
+   "date": "12 Feb 2018",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Yekaterinburg court refuses to return two foster children to Yulia Savinovskikh. Officials suspected that she was transitioning after breast surgery and social media posts.",
+   "who": "Court",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "RUS-016",
+   "date": "Feb 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A standard medical form makes recognition fairly simple for five years.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "RUS-017",
+   "date": "31 Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Both the women's and the men's jail in Moscow refuse to take trans man Nazar Gulevich after his arrest.",
+   "who": "Police or state forces",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "RUS-018",
+   "date": "Mar 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in St Petersburg hit and sexually harass a trans woman during questioning, according to the group Coming Out.",
+   "who": "Police or state forces",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "RUS-019",
+   "date": "9 Apr 2019",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A St Petersburg court rules that a printing house illegally fired Anna Grigorieva after she transitioned. It is the first ruling of its kind in Russia.",
+   "who": "Court",
+   "sources": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": "RUS-020",
+   "date": "10 Apr 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is strangled and dismembered in Kursk.",
+   "who": "Not stated",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "RUS-021",
+   "date": "8 May 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Makhachkala detain Olga Moskvitina, an intersex woman, at a street event and make her show her breasts. They publish her passport data, and she plans to leave Dagestan.",
+   "who": "Police or state forces",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "RUS-022",
+   "date": "Nov 2019",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Bryansk court sentences trans woman Michelle to three years in prison for sharing manga drawings. She faces a men's prison until a higher court overturns the verdict in January 2020.",
+   "who": "Court",
+   "sources": [
+    24,
+    25
+   ]
+  },
+  {
+   "id": "RUS-023",
+   "date": "13 Jan 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Tamara, a 23-year-old trans sex worker from Uzbekistan, disappears in St Petersburg. Her dismembered body is found in June, and police arrest an actor.",
+   "who": "One or two people",
+   "sources": [
+    26,
+    19
+   ]
+  },
+  {
+   "id": "RUS-024",
+   "date": "28 Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans man is attacked as he leaves a supermarket in the Kursk region.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "RUS-025",
+   "date": "17 Jun 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A St Petersburg court confirms compensation of almost two million roubles for Anastasia Vasilyeva, whom a printing house had dismissed after her transition.",
+   "who": "Court",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "RUS-026",
+   "date": "20 Jul 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A Moscow court jails trans activist Polina Simonenko for 14 days for a protest against a bill on gender recognition. She is sent to a men's detention centre.",
+   "who": "Court",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "RUS-027",
+   "date": "Jul 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Senators propose a family code that would ban legal gender recognition. Eight people are detained at a protest against it.",
+   "who": "Government or parliament",
+   "sources": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "RUS-028",
+   "date": "13 Oct 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is strangled and mutilated near Novosibirsk.",
+   "who": "Not stated",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "RUS-029",
+   "date": "Apr 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A St Petersburg court orders trans man Innokenty Alimov to undergo a gynaecological examination. He is then moved to a women's detention centre.",
+   "who": "Court",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "RUS-030",
+   "date": "27 May 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "On the day of his release from prison, trans man Nazar Gulevich is secretly deported to Belarus. Guards press him to sign papers and do not let him call his lawyer.",
+   "who": "In state custody",
+   "sources": [
+    33
+   ]
+  },
+  {
+   "id": "RUS-031",
+   "date": "6 Jul 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights rules in A.M. v. Russia that a trans woman was wrongly denied contact with her children. It is the court's first finding of discrimination because of gender identity.",
+   "who": "Court",
+   "sources": [
+    34
+   ]
+  },
+  {
+   "id": "RUS-032",
+   "date": "3 Aug 2021",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A St Petersburg court refuses to register a trans woman as the mother of her children. Their other mother has died.",
+   "who": "Court",
+   "sources": [
+    35
+   ]
+  },
+  {
+   "id": "RUS-033",
+   "date": "28 Jan 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A Voronezh court sends a trans man to a women's prison after a higher court cancelled his legal transition.",
+   "who": "Court",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "RUS-034",
+   "date": "17 Feb 2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The man who killed and dismembered a trans woman from Uzbekistan in 2020 walks free from a St Petersburg court. The judge calls the killing excessive self-defence.",
+   "who": "Court",
+   "sources": [
+    37
+   ]
+  },
+  {
+   "id": "RUS-035",
+   "date": "Feb 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The foundation Humanitarian Action in St Petersburg stops HIV outreach to trans people because of violent threats.",
+   "sources": [
+    38
+   ]
+  },
+  {
+   "id": "RUS-036",
+   "date": "1 Sep 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A St Petersburg court bans posts about trans people in two large online groups.",
+   "who": "Court",
+   "sources": [
+    39
+   ]
+  },
+  {
+   "id": "RUS-037",
+   "date": "29 Sep 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A former police officer receives nine years in prison for the murder of a trans woman near Novosibirsk in 2020. Her mother calls the sentence too mild.",
+   "who": "Court",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "RUS-038",
+   "date": "5 Dec 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The propaganda ban is extended to all ages and names gender change.",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "RUS-039",
+   "date": "7 Dec 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Border guards stop trans activist Katerina Mayers at a Moscow airport and do not let her leave the country.",
+   "who": "Police or state forces",
+   "sources": [
+    42
+   ]
+  },
+  {
+   "id": "RUS-040",
+   "date": "24 Jan 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police open a \"propaganda\" case against two trans women who stream online, after a member of parliament complains.",
+   "who": "Police or state forces",
+   "sources": [
+    43
+   ]
+  },
+  {
+   "id": "RUS-041",
+   "date": "22 Feb 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police detain Katerina Mayers and open a criminal case because she tried to leave the country. In August a court fines her 300,000 roubles.",
+   "who": "Police or state forces",
+   "sources": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": "RUS-042",
+   "date": "16 Mar 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court in Tyumen annuls a marriage after one spouse changed the gender marker in their documents.",
+   "who": "Court",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "RUS-043",
+   "date": "4 May 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Moscow court fines Yan Dvorkin, head of the trans support group Center T, 100,000 rubles for \"LGBT propaganda\".",
+   "who": "Court",
+   "sources": [
+    46
+   ]
+  },
+  {
+   "id": "RUS-044",
+   "date": "May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Justice Minister Konstantin Chuichenko says trans people should receive \"forced treatment\".",
+   "who": "Government or officials",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "id": "RUS-045",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Activist Aleksandr Sinko is detained and fined after protesting against the transition ban with a sign that asks for the right to be himself.",
+   "who": "Police or state forces",
+   "sources": [
+    48
+   ]
+  },
+  {
+   "id": "RUS-046",
+   "date": "13 Jul 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The security service FSB arrests trans man and activist Mark Kislitsyn for treason over a ten-dollar transfer to Ukraine. He receives 12 years in prison, and the Supreme Court upholds the sentence in March 2025.",
+   "who": "Court",
+   "sources": [
+    49,
+    50
+   ]
+  },
+  {
+   "id": "RUS-047",
+   "date": "20 Jul 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court in Irkutsk annuls the marriage of a trans person at the request of the registry office.",
+   "who": "Court",
+   "sources": [
+    51
+   ]
+  },
+  {
+   "id": "RUS-048",
+   "date": "24 Jul 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "President Putin signs the ban on transition care and document changes. Existing marriages are annulled.",
+   "who": "Government or parliament",
+   "sources": [
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "id": "RUS-049",
+   "date": "21 Sep 2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A clinic in Samara refuses to remove a tumour from the womb of a trans man. Staff say that the ban on transition forbids it.",
+   "sources": [
+    55
+   ]
+  },
+  {
+   "id": "RUS-050",
+   "date": "30 Nov 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The Supreme Court labels the \"LGBT movement\" extremist.",
+   "who": "Court",
+   "sources": [
+    56,
+    57
+   ]
+  },
+  {
+   "id": "RUS-051",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police summon trans people and question them about their medical certificates.",
+   "who": "Police or state forces",
+   "sources": [
+    58
+   ]
+  },
+  {
+   "id": "RUS-052",
+   "date": "15 Feb 2024",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Human Rights Watch reports the first convictions for \"extremism\" based on the ban of the \"international LGBT movement\".",
+   "sources": [
+    59
+   ]
+  },
+  {
+   "id": "RUS-053",
+   "date": "17 May 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "In a survey of 4,701 LGBT people, 43.5% report violence or pressure because of who they are, almost one and a half times as many as a year before.",
+   "who": "Not stated",
+   "sources": [
+    60
+   ]
+  },
+  {
+   "id": "RUS-054",
+   "date": "May 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Yulia Alyoshina, Russia's first trans politician, says that she will detransition. In June she explains that she did it under pressure and feared being locked in a psychiatric hospital.",
+   "who": "Government or officials",
+   "sources": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "RUS-055",
+   "date": "27 Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The BBC reports how a family tricked their trans daughter Ada into a \"conversion\" centre in Siberia, where a man handed her a knife and showed her a pig.",
+   "who": "Family",
+   "sources": [
+    63
+   ]
+  },
+  {
+   "id": "RUS-056",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police officers in Ufa beat a migrant trans sex worker and rob her of 100,000 rubles.",
+   "who": "Police or state forces",
+   "sources": [
+    61
+   ]
+  },
+  {
+   "id": "RUS-057",
+   "date": "8 Oct 2024",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A St Petersburg court refuses to take away the parental rights of the mother of a 16-year-old trans girl. The district administration had asked for it because of the girl's transition.",
+   "who": "Court",
+   "sources": [
+    64
+   ]
+  },
+  {
+   "id": "RUS-058",
+   "date": "23 Nov 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Adoption by citizens of countries that allow transition is banned.",
+   "who": "Government or parliament",
+   "sources": [
+    65
+   ]
+  },
+  {
+   "id": "RUS-059",
+   "date": "Nov 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A study by Coming Out finds that trans people increasingly need illegal or half-legal ways to get hormones.",
+   "sources": [
+    66
+   ]
+  },
+  {
+   "id": "RUS-060",
+   "date": "Dec 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Moscow detain a trans girl at a bus stop and take her to a military enlistment office.",
+   "who": "Police or state forces",
+   "sources": [
+    67
+   ]
+  },
+  {
+   "id": "RUS-061",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Volgograd court orders the detention and deportation of a trans sex worker from Tajikistan because of her online posts.",
+   "who": "Court",
+   "sources": [
+    68
+   ]
+  },
+  {
+   "id": "RUS-062",
+   "date": "25 Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A Krasnodar court orders the deportation of a trans sex worker from Uzbekistan because of an online advertisement.",
+   "who": "Court",
+   "sources": [
+    69
+   ]
+  },
+  {
+   "id": "RUS-063",
+   "date": "26 Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A married couple kills trans woman Arina Nefs Demchuk near St Petersburg and leaves her body by the Neva in two suitcases.",
+   "who": "One or two people",
+   "sources": [
+    70
+   ]
+  },
+  {
+   "id": "RUS-064",
+   "date": "Feb 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A supermarket in Vladimir dismisses a trans cashier after a hostile video about her spreads online.",
+   "sources": [
+    71
+   ]
+  },
+  {
+   "id": "RUS-065",
+   "date": "14 Mar 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Moscow court dissolves the foundation \"Transgender\" at the request of the Justice Ministry. Its staff have already left Russia.",
+   "who": "Court",
+   "sources": [
+    72
+   ]
+  },
+  {
+   "id": "RUS-066",
+   "date": "23 Sep 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A court in occupied Kerch sentences Crimean trans activist Lilia Khvylka in absentia to five and a half years in prison.",
+   "who": "Court",
+   "sources": [
+    73
+   ]
+  },
+  {
+   "id": "RUS-067",
+   "date": "Dec 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Three people are put under house arrest for organising drag nights in Ulyanovsk.",
+   "who": "Police or state forces",
+   "sources": [
+    74
+   ]
+  },
+  {
+   "id": "RUS-068",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "At least two people receive prison terms, of six and three years, for \"involvement\" in the movement.",
+   "sources": [
+    75
+   ]
+  },
+  {
+   "id": "RUS-069",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Russian researchers find that 94% of LGBTQ respondents hide who they are, and that 57% of trans respondents avoided medical care out of fear of discrimination.",
+   "sources": [
+    76
+   ]
+  },
+  {
+   "id": "RUS-070",
+   "date": "27 Jan 2026",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Russia lists the federation ILGA World as \"undesirable\". People who work with it can be sent to prison for up to six years.",
+   "who": "Government or parliament",
+   "sources": [
+    77
+   ]
+  },
+  {
+   "id": "RUS-071",
+   "date": "24 Feb 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A Chelyabinsk court sends a 23-year-old trans woman to a men's penal colony for four years over intimate photos and poems.",
+   "who": "Court",
+   "sources": [
+    78,
+    79
+   ]
+  },
+  {
+   "id": "RUS-072",
+   "date": "28 Apr 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health ministry adds \"transsexualism\" to the grounds for refusing blood donors. The order takes effect on 1 January 2027.",
+   "sources": [
+    80,
+    81
+   ]
+  },
+  {
+   "id": "RUS-073",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Centre T, the main trans support group, is banned as extremist. It keeps working from abroad.",
+   "sources": [
+    82
+   ]
+  },
+  {
+   "id": "RUS-074",
+   "date": "19 May 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A Novosibirsk court bans the trans support group T9 NSK as \"extremist\". It is the ninth such ban in three months.",
+   "who": "Court",
+   "sources": [
+    83
+   ]
+  },
+  {
+   "id": "RUS-075",
+   "date": "27 May 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A doctor promotes a \"transgender spectrum disorder\" diagnosis at a national congress.",
+   "sources": [
+    84
+   ]
+  },
+  {
+   "id": "RUS-076",
+   "date": "28 May 2026",
+   "kind": "Setback",
+   "topic": "Wider LGBTI law",
+   "text": "Human Rights Watch counts nine LGBT groups that courts banned as \"extremist\" between March and May 2026.",
+   "sources": [
+    85
+   ]
+  },
+  {
+   "id": "RUS-077",
+   "date": "31 Jul 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Centre T still helps people escape and runs a shelter in Armenia.",
+   "sources": [
+    82
+   ]
+  },
+  {
+   "id": "RUS-078",
+   "date": "7 Nov 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police take a 16-year-old trans girl from a board game club in Moscow. For two days, rights defenders cannot find out where she is.",
+   "who": "Police or state forces",
+   "sources": [
+    86
+   ]
+  },
+  {
+   "id": "RUS-079",
+   "date": "26 Nov 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Moscow police break up a private party of trans women from Central Asia. Those detained face deportation.",
+   "who": "Police or state forces",
+   "weak": "headline",
+   "sources": [
+    87,
+    88
+   ]
+  },
+  {
+   "id": "RUS-080",
+   "date": "Dec 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Radio Svoboda reports that a Russian court has cancelled a trans woman's new documents and her marriage against her will.",
+   "who": "Court",
+   "sources": [
+    89
+   ]
+  },
+  {
+   "id": "RUS-081",
+   "date": "Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police raid two Moscow clubs and detain trans women from Central Asia, who face deportation.",
+   "who": "Police or state forces",
+   "sources": [
+    90
+   ]
+  }
+ ],
+ "killings": {
+  "total": 14,
+  "other": 4,
+  "records": [
+   {
+    "date": "22 Jun 2009",
+    "place": "Volgograd",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/22/camilla_volgograd-russia_472133b2"
+   },
+   {
+    "date": "2 Jan 2011",
+    "place": "Pishchevka, Kostroma Oblast",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2011/01/02/alina-klia-dian_pishchevka-kostroma-oblast-russia_b4b99910"
+   },
+   {
+    "date": "9 Nov 2011",
+    "place": "Moscow",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2011/11/09/svetlana_moscow-russia_f0238a13"
+   },
+   {
+    "date": "4 Apr 2012",
+    "place": "Moscow",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2012/04/04/olga-tyan_moscow-russia_32f9e748"
+   },
+   {
+    "date": "1 Feb 2016",
+    "place": "Ufa, Bashkortostan",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/02/01/angela-likina_ufa-bashkortostan-russia_f7817dd0"
+   },
+   {
+    "date": "31 Oct 2016",
+    "place": "Moscow",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/31/raina-aliev_moscow-russia_b0f6ea0f"
+   },
+   {
+    "date": "19 Jan 2017",
+    "place": "Voronezh",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2017/01/19/kristina-trance_voronezh-russia_3aaa09bf"
+   },
+   {
+    "date": "31 Mar 2018",
+    "place": "Moscow",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/31/nastya-sapayev_moscow-russia_2141014b"
+   },
+   {
+    "date": "10 Apr 2019",
+    "place": "Kursk",
+    "how": "strangled and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/04/10/nika-surgutskaya_kursk-russia_c39ba102"
+   },
+   {
+    "date": "10 Jun 2019",
+    "place": "Nytva, Perm Krai",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/06/10/alex-milkovich_nytva-perm-krai-russia_8de55585"
+   },
+   {
+    "date": "13 Jan 2020",
+    "place": "Kirovsky District, Leningrad Oblast",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/13/tamara-khatamzhonov_kirovsky-district-leningrad-oblast-russia_8e86e062"
+   },
+   {
+    "date": "11 Feb 2020",
+    "place": "Chelyabinsk",
+    "how": "raped and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2020/02/11/valera_chelyabinsk-russia_ff1c0b3a"
+   },
+   {
+    "date": "13 Oct 2020",
+    "place": "Burmistrovo, Novosibirsk",
+    "how": "strangled and mutilated",
+    "url": "https://tdor.translivesmatter.info/reports/2020/10/13/viktoria-basakovskaya-vika_burmistrovo-novosibirsk-russia_d249afe2"
+   },
+   {
+    "date": "26 Feb 2025",
+    "place": "Murino, Leningrad Oblast",
+    "how": "murdered and dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/26/arina-nefs-demchuk_murino-leningrad-oblast-russia_1f995492"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Banned",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Same-sex relations": "Legal",
+  "Equality Index": "24/100 overall, 30 legal, 19 public opinion",
+  "Freedom in the World 2026": "12/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.28 out of 10",
+  "Trans Rights Index 2026": "0 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Attitude toward transgender people",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     74
+    ],
+    [
+     "agree",
+     18
+    ]
+   ]
+  },
+  {
+   "asked": "Attitude toward gender reassignment surgery",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     34
+    ],
+    [
+     "agree",
+     50
+    ]
+   ]
+  },
+  {
+   "asked": "Allowing transgender people to adopt",
+   "year": 2017,
+   "answers": [
+    [
+     "disagree",
+     63
+    ],
+    [
+     "agree",
+     27
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/russia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/russia-lgbti",
+   "title": "ILGA World Database: Russia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://tdor.translivesmatter.info/reports/2009/06/22/camilla_volgograd-russia_472133b2",
+   "title": "Memorial record: Volgograd, 2009-06-22",
+   "publisher": "Remembering Our Dead",
+   "date": "2009-06-22",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2013.pdf#page=187",
+   "title": "Annual Review 2013: Russia, p. 187 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2013",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=140",
+   "title": "Annual Review 2015: Russia, p. 140 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.theguardian.com/world/2015/jan/09/transgender-people-russia-banned-driving-legal-amendment-dmitry-medvedev",
+   "title": "Transgender people in Russia banned from driving, says legal amendment",
+   "publisher": "The Guardian",
+   "archive": "https://web.archive.org/web/20190428102359/https://www.theguardian.com/world/2015/jan/09/transgender-people-russia-banned-driving-legal-amendment-dmitry-medvedev",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "http://www.themoscowtimes.com/news/article/health-ministry-says-transsexuals-can-still-drive-in-russia/514313.html",
+   "title": "Health Ministry Says Transsexuals Can Still Drive in Russia",
+   "publisher": "The Moscow Times",
+   "date": "14 January 2015",
+   "archive": "https://web.archive.org/web/20160716194846/http://www.themoscowtimes.com/news/article/health-ministry-says-transsexuals-can-still-drive-in-russia/514313.html",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=139",
+   "title": "Annual Review 2016: Russia, p. 139 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=141",
+   "title": "Annual Review 2016: Russia, p. 141 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/russia/",
+   "title": "2016 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://tdor.translivesmatter.info/reports/2016/02/01/angela-likina_ufa-bashkortostan-russia_f7817dd0",
+   "title": "Memorial record: Ufa, Bashkortostan, 2016-02-01",
+   "publisher": "Remembering Our Dead",
+   "date": "2016-02-01",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=201",
+   "title": "Annual Review 2017: Russia, p. 201 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2016/11/05/trans-muslim-woman-killed-days-after-her-wedding/",
+   "title": "Trans Muslim woman killed days after her wedding",
+   "publisher": "PinkNews",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://tdor.translivesmatter.info/reports/2016/10/31/raina-aliev_moscow-russia_b0f6ea0f",
+   "title": "Memorial record: Moscow, 2016-10-31",
+   "publisher": "Remembering Our Dead",
+   "date": "2016-10-31",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/russia/",
+   "title": "2017 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://tdor.translivesmatter.info/reports/2017/01/19/kristina-trance_voronezh-russia_3aaa09bf",
+   "title": "Memorial record: Voronezh, 2017-01-19",
+   "publisher": "Remembering Our Dead",
+   "date": "2017-01-19",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/russia/",
+   "title": "2018 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Russia",
+   "title": "LGBTQ rights in Russia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.svoboda.org/a/29463753.html",
+   "title": "В Москве трансгендера не приняли ни в женский, ни в мужской СИЗО",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/russia/",
+   "title": "2020 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/russia/",
+   "title": "2019 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.hrw.org/news/2020/06/25/russian-court-rules-transgender-womans-firing-unlawful",
+   "title": "Russian court rules transgender womans firing unlawful",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://tdor.translivesmatter.info/reports/2019/04/10/nika-surgutskaya_kursk-russia_c39ba102",
+   "title": "Memorial record: Kursk, 2019-04-10",
+   "publisher": "Remembering Our Dead",
+   "date": "2019-04-10",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.svoboda.org/a/29928528.html",
+   "title": "\"Заставили грудь показать\". Трансгендер и полиция Махачкалы",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.themoscowtimes.com/2019/12/03/russian-trans-woman-jailed-for-manga-porn-faces-life-threatening-sentence-a68439",
+   "title": "Russian Trans Woman Jailed for ‘Manga Porn’ Faces Life-Threatening Sentence",
+   "publisher": "themoscowtimes.com",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.cbsnews.com/news/russia-court-overturns-transgender-woman-child-pornography-conviction-orders-retrial-today-2020-01-23/",
+   "title": "Russia court overturns transgender woman's child \"pornography\" conviction",
+   "publisher": "cbsnews.com",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.rferl.org/a/russia-transgender--gruesome-murder--vulnerability-lgbt/30864824.html",
+   "title": "'No One Wants To Testify': Gruesome Murder Case Highlights Vulnerability Of Russia's Transgender Population",
+   "publisher": "rferl.org",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.svoboda.org/a/30675212.html",
+   "title": "Петербург: трансгендер отсудила почти 2 млн рублей за незаконное увольнение",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.svoboda.org/a/30738075.html",
+   "title": "В Москве трансгендерную активистку отправили в мужской спецприёмник",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=96",
+   "title": "Annual Review 2021: Russia, p. 96 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://76crimes.com/2020/07/29/petition-opposes-legislation-to-limit-rights-of-trans-russians/",
+   "title": "Petition opposes legislation to limit rights of trans Russians",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2020-07-29",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://tdor.translivesmatter.info/reports/2020/10/13/viktoria-basakovskaya-vika_burmistrovo-novosibirsk-russia_d249afe2",
+   "title": "Memorial record: Burmistrovo, Novosibirsk, 2020-10-13",
+   "publisher": "Remembering Our Dead",
+   "date": "2020-10-13",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/russia/",
+   "title": "2021 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.currenttime.tv/a/31276663.html",
+   "title": "Трансгендерного мужчину Гулевича, который сегодня должен был выйти на свободу, тайно депортировали в Беларусь",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=121",
+   "title": "Annual Review 2022: Russia, p. 121 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://www.svoboda.org/a/31391906.html",
+   "title": "Петербург: суд не признал трансгендера матерью его детей",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.currenttime.tv/a/31677055.html",
+   "title": "29 января. На колени и хватит кричать",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.svoboda.org/a/31707824.html",
+   "title": "Расчленившего трансженщину петербуржца освободили в зале суда",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/russia/",
+   "title": "2022 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.svoboda.org/a/32014504.html",
+   "title": "Петербург: суд запретил посты о трансгендерности в двух пабликах",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.svoboda.org/a/32057563.html",
+   "title": "Экс-полицейский получил 9 лет за убийство трансгендерной девушки",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/russia",
+   "title": "World Report 2023: Russia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2023",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.svoboda.org/a/32167162.html",
+   "title": "ФСБ не выпустила трансгендера Катерину Майерс из России",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.currenttime.tv/a/32237690.html",
+   "title": "В России на трансгендерных блогерок возбудили административное дело о \"ЛГБТ-пропаганде\"",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 44,
+   "url": "https://www.svoboda.org/a/32283354.html",
+   "title": "Против трансгендерной активистки Катерины Майерс возбудили дело",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://www.svoboda.org/a/32556966.html",
+   "title": "Трансгендерную активистку оштрафовали на 300 тысяч рублей",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/russia/",
+   "title": "2023 Country Report on Human Rights Practices: Russia",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=126",
+   "title": "Annual Review 2024: Russia, p. 126 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=128",
+   "title": "Annual Review 2024: Russia, p. 128 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.themoscowtimes.com/2023/07/13/russia-detains-trans-activist-for-treason-a81824",
+   "title": "Russia Detains Trans Activist for ‘Treason’",
+   "publisher": "themoscowtimes.com",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.amnesty.org/en/latest/news/2025/03/russia-lengthy-prison-term-for-transgender-activist-a-punishment-for-anti-war-stance/",
+   "title": "Russia: Lengthy prison term for transgender activist a punishment for anti-war stance",
+   "publisher": "Amnesty International",
+   "test": "blocked"
+  },
+  {
+   "n": 51,
+   "url": "https://www.svoboda.org/a/32514595.html",
+   "title": "Иркутск: загс через суд расторг брак трансперсоны",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://76crimes.com/2023/08/11/russia-outlaws-gender-affirming-procedures/",
+   "title": "Russia outlaws gender-affirming procedures",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-08-11",
+   "test": "ok"
+  },
+  {
+   "n": 53,
+   "url": "https://www.nbcnews.com/nbc-out/out-news/russian-president-signs-legislation-outlawing-gender-affirming-procedu-rcna96017",
+   "title": "Russian president signs legislation outlawing gender-affirming procedures",
+   "publisher": "nbcnews.com",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://apnews.com/article/russia-lgbtq-transgender-procedures-banned-21b88f53b9a74a646400d63ce93bde6f",
+   "title": "Russia lgbtq transgender procedures banned 21b88f53b9a74a646400d63ce93bde6f",
+   "publisher": "AP",
+   "test": "blocked"
+  },
+  {
+   "n": 55,
+   "url": "https://www.currenttime.tv/a/32603016.html",
+   "title": "В Самаре трансгендерному мужчине отказались удалять опухоль матки, сославшись на закон о запрете трансперехода",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 56,
+   "url": "https://www.equaldex.com/region/russia",
+   "title": "Equaldex: Russia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 57,
+   "url": "https://www.hrw.org/news/2023/11/30/russia-supreme-court-bans-lgbt-movement-extremist",
+   "title": "Russia supreme court bans lgbt movement extremist",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 58,
+   "url": "https://meduza.io/en/news/2024/01/19/russia-s-internal-affairs-ministry-has-reportedly-begun-calling-transgender-people-in-for-questioning",
+   "title": "Russia's Internal Affairs Ministry has reportedly begun calling transgender people in for questioning",
+   "publisher": "Meduza",
+   "test": "ok"
+  },
+  {
+   "n": 59,
+   "url": "https://www.hrw.org/news/2024/02/15/russia-first-convictions-under-lgbt-extremist-ruling",
+   "title": "Russia: First Convictions Under LGBT ‘Extremist’ Ruling",
+   "publisher": "Human Rights Watch",
+   "test": "ok"
+  },
+  {
+   "n": 60,
+   "url": "https://www.svoboda.org/a/32951407.html",
+   "title": "Почти 44% ЛГБТ-персон в России заявили о насилии из-за идентичности",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 61,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=122",
+   "title": "Annual Review 2025: Russia, p. 122 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 62,
+   "url": "https://www.svoboda.org/a/33008322.html",
+   "title": "Первой в РФ трансгендерной женщине-политику угрожали психбольницей",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 63,
+   "url": "https://www.bbc.co.uk/news/articles/cl7yk2l925xo",
+   "title": "Trans in Russia: Tricked into conversion therapy in Siberia",
+   "publisher": "BBC",
+   "test": "ok"
+  },
+  {
+   "n": 64,
+   "url": "https://www.svoboda.org/a/33150869.html",
+   "title": "Петербург: суд сохранил родительские права матери совершающей транспереход школьницы",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 65,
+   "url": "https://www.euronews.com/health/2024/11/25/russia-bans-child-adoptions-for-citizens-of-countries-that-allow-gender-transition",
+   "title": "Russia bans child adoptions for citizens of countries that allow gender transition",
+   "publisher": "Euronews",
+   "date": "25 November 2024",
+   "test": "ok"
+  },
+  {
+   "n": 66,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=125",
+   "title": "Annual Review 2025: Russia, p. 125 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 67,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=126",
+   "title": "Annual Review 2025: Russia, p. 126 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 68,
+   "url": "https://www.hrw.org/world-report/2025/country-chapters/russia",
+   "title": "World Report 2025: Russia",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2025",
+   "test": "ok"
+  },
+  {
+   "n": 69,
+   "url": "https://www.svoboda.org/a/33327268.html",
+   "title": "Краснодарский суд постановил выдворить из России транс-персону из Узбекистана",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 70,
+   "url": "https://tdor.translivesmatter.info/reports/2025/02/26/arina-nefs-demchuk_murino-leningrad-oblast-russia_1f995492",
+   "title": "Memorial record: Murino, Leningrad Oblast, 2025-02-26",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-02-26",
+   "test": "ok"
+  },
+  {
+   "n": 71,
+   "url": "https://www.svoboda.org/a/33308562.html",
+   "title": "Трансгендерную кассиршу уволили из магазина после доноса \"активистов\"",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 72,
+   "url": "https://www.svoboda.org/a/33347506.html",
+   "title": "Суд по иску Минюста России ликвидировал фонд \"Трансгендер\"",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 73,
+   "url": "https://zmina.info/en/news-en/russian-occupiers-sentenced-in-absentia-the-activist-and-transgender-woman-lilia-khvylka-from-temporarily-occupied-crimea/",
+   "title": "Russian occupiers sentenced in absentia the activist and transgender woman Lilia Khvylka from temporarily occupied Crimea ➜ ZMINA",
+   "publisher": "zmina.info",
+   "test": "ok"
+  },
+  {
+   "n": 74,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Russia.pdf",
+   "title": "Annual Review 2026: Russia",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 75,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/russia",
+   "title": "World Report 2026: Russia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 76,
+   "url": "https://www.currenttime.tv/a/lgbtk-lyudi-v-rossii-v-2025-godu/33759630.html",
+   "title": "От шока – к \"рутине\" репрессий. Главное из доклада правозащитников о жизни ЛГБТК-людей в России в 2025 году",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 77,
+   "url": "https://76crimes.com/2026/01/27/russia-makes-it-a-crime-to-work-with-ilga-world-on-behalf-of-lgbtq-rights/",
+   "title": "Russia makes it a crime to work with ILGA World on behalf of LGBTQ rights",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 78,
+   "url": "https://novayagazeta.eu/articles/2026/02/24/transgendernuiu-devushku-iz-cheliabinska-prigovorili-k-chetyrem-godam-v-muzhskoi-kolonii-news",
+   "title": "Трансгендерную девушку из Челябинска приговорили к четырем годам в мужской колонии",
+   "publisher": "novayagazeta.eu",
+   "test": "ok"
+  },
+  {
+   "n": 79,
+   "url": "https://meduza.io/news/2026/02/24/v-chelyabinske-transgendernuyu-zhenschinu-prigovorili-k-chetyrem-godam-v-muzhskoy-kolonii",
+   "title": "В Челябинске трансгендерную женщину приговорили к четырем годам в мужской колонии — Meduza",
+   "publisher": "meduza.io",
+   "test": "ok"
+  },
+  {
+   "n": 80,
+   "url": "https://www.currenttime.tv/a/v-rossii-transgendernym-lyudyam-zapretyat-byt-donorami-krovi/33904961.html",
+   "title": "V rossii transgendernym lyudyam zapretyat byt donorami krovi",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 81,
+   "url": "https://ru.themoscowtimes.com/2026/11/24/lgbt-lyudyam-rossii-zapretyat-sdavat-krov-a812591",
+   "title": "Lgbt lyudyam rossii zapretyat sdavat krov a812591",
+   "publisher": "ru.themoscowtimes.com",
+   "test": "ok"
+  },
+  {
+   "n": 82,
+   "url": "https://76crimes.com/2026/07/31/centre-t-russia-june-2026/",
+   "title": "Under attack in Russia, trans support group still racks up successes",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 83,
+   "url": "https://www.currenttime.tv/a/33760311.html",
+   "title": "Российский суд признал \"экстремистской\" организацией сибирскую транс-инициативу Т9 NSK",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 84,
+   "url": "https://www.thepinknews.com/2026/05/27/russia-transgender-spectrum-disorder-debunked/",
+   "title": "Russian doctor revives debunked ‘transgender spectrum disorder’ diagnosis at congress",
+   "publisher": "PinkNews",
+   "date": "2026-05-27",
+   "test": "ok"
+  },
+  {
+   "n": 85,
+   "url": "https://www.hrw.org/news/2026/05/28/russia-lgbt-rights-groups-further-criminalized",
+   "title": "Russia: LGBT Rights Groups Further Criminalized",
+   "publisher": "Human Rights Watch",
+   "date": "2026-05-28",
+   "test": "ok"
+  },
+  {
+   "n": 86,
+   "url": "https://www.currenttime.tv/a/33893567.html",
+   "title": "9 ноября. Брутальный конец эпохи",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 87,
+   "url": "https://vz.ru/amp/news/2026/11/25/1480579.html",
+   "title": "Police broke up a closed party for transgender people from Central Asia in Moscow.",
+   "publisher": "Vzglyad (Russia)",
+   "date": "2026-11-26",
+   "test": "ok"
+  },
+  {
+   "n": 88,
+   "url": "https://centralasia.media/news:2574511/",
+   "title": "Trans women from Kyrgyzstan, Tajikistan, and Uzbekistan were detained in Moscow. Video",
+   "publisher": "Central Asia Media",
+   "date": "2026-11-29",
+   "test": "ok"
+  },
+  {
+   "n": 89,
+   "url": "https://www.svoboda.org/a/33531421.html",
+   "title": "Переход запрещен. Как живут транслюди в России",
+   "publisher": "Radio Svoboda",
+   "test": "ok"
+  },
+  {
+   "n": 90,
+   "url": "https://www.currenttime.tv/a/33915817.html",
+   "title": "В Москве задержаны посетители клуба \"Систерс\": предположительно, это трансгендерные мигранты. Им грозит депортация из страны",
+   "publisher": "Current Time",
+   "test": "ok"
+  },
+  {
+   "n": 91,
+   "url": "https://freedomhouse.org/country/russia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

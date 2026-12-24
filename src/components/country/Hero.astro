@@ -1,0 +1,52 @@
+---
+import type { Place } from '../../data/atlas.ts';
+import type { Country } from '../../data/country.ts';
+import { inText } from '../../data/country.ts';
+import { bandOf, LEVELS } from '../../data/levels.ts';
+import { url } from '../../data/url.ts';
+
+interface Props {
+  place: Place;
+  country: Country;
+}
+
+const { place, country } = Astro.props;
+const { code, name, zh, level, overall, law, life, rank } = place;
+const facts = [
+  { name: 'Overall', value: overall.toFixed(1), of: 'of 100', level },
+  { name: 'The law', value: law, of: 'of 100', level: bandOf(law) },
+  { name: 'Daily life', value: life, of: 'of 100', level: bandOf(life) },
+  { name: 'Rank', value: rank, of: 'of 199', level },
+  { name: 'Entries', value: country.entries, of: 'with sources' },
+];
+---
+
+<section class="hero">
+  <div class="head">
+    <div class="head__flag">
+      <img class="flag" src={url(`/flags/${code}.svg`)} alt={`Flag of ${inText(place)}`} />
+    </div>
+    <div class="head__say" data-l={level}>
+      <div>
+        <h1 class:list={{ long: name.length > 7, longer: name.length > 16 }}>{name}</h1>
+        <span class="han" lang="zh-Hant">
+          {zh}
+        </span>
+      </div>
+      <div>
+        <p class="what">{LEVELS[level].name}</p>
+        <p>{LEVELS[level].says}</p>
+      </div>
+    </div>
+  </div>
+  <dl class="facts">
+    {facts.map(({ name, value, of, level }) => (
+      <div data-l={level}>
+        <dt>{name}</dt>
+        <dd>
+          {value} <small>{of}</small>
+        </dd>
+      </div>
+    ))}
+  </dl>
+</section>

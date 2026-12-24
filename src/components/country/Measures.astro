@@ -1,0 +1,119 @@
+---
+import type { Place } from '../../data/atlas.ts';
+import type { Country } from '../../data/country.ts';
+import datasets from '../../data/datasets.json';
+import Icon from '../Icon.astro';
+
+interface Props {
+  place: Place;
+  country: Country;
+}
+
+const { place, country } = Astro.props;
+const { indicators, sources } = country;
+const linkTo = (start: string) =>
+  sources.find(({ url }) => url.includes(start))?.url ??
+  datasets.find(({ url }) => url.includes(start))?.url;
+
+const sentence = (text: string) => text[0].toUpperCase() + text.slice(1);
+const [possible, ...details] = indicators['Change of gender marker']
+  .replace('Possible', (word, at) => (at ? word.toLowerCase() : word))
+  .replace('for nb marker', 'for non-binary marker')
+  .split('. ');
+const conditions = details.map((detail) => detail.split(': ').map(sentence));
+const [freedom, status] = indicators['Freedom in the World 2026'].split(', ');
+const equality = indicators['Equality Index'].match(
+  /^(\d+)\/100 overall, (\d+) legal, (.+?) public opinion$/,
+);
+const accepted = indicators['Global Acceptance Index 2017–2020'].match(/^([\d.]+) out of 10$/);
+const rights = indicators['Trans Rights Index 2026']?.match(/^([\d.]+) of (\d+) indicators$/);
+
+const measures = [
+  {
+    name: 'Changing the gender marker',
+    lines: [possible],
+    conditions,
+    by: 'ILGA World Database',
+    href: linkTo('database.ilga.org'),
+  },
+  {
+    name: 'Freedom in the World 2026',
+    value: status && freedom.split('/')[0],
+    of: '100',
+    lines: status ? undefined : [freedom],
+    more: status,
+    by: 'Freedom House',
+    href: linkTo('freedomhouse.org'),
+  },
+  {
+    name: 'Equality Index',
+    value: equality?.[1],
+    of: '100',
+    lines: equality ? undefined : [indicators['Equality Index']],
+    more:
+      equality &&
+      `${equality[2]} for the law, ${equality[3] === 'no data' ? 'no data on' : `${equality[3]} for`} public opinion`,
+    by: 'Equaldex',
+    href: place.equaldex,
+  },
+  {
+    name: 'Global Acceptance Index 2017 to 2020',
+    value: accepted?.[1],
+    of: '10',
+    lines: accepted ? undefined : [indicators['Global Acceptance Index 2017–2020']],
+    by: 'Williams Institute',
+    href: linkTo('williamsinstitute'),
+  },
+  ...(rights
+    ? [
+        {
+          name: 'Trans Rights Index 2026',
+          value: rights[1],
+          of: rights[2],
+          more: 'indicators met',
+          by: 'TGEU',
+          href: linkTo('transrightsmap.tgeu.org'),
+        },
+      ]
+    : []),
+];
+---
+
+<h3 class="sub">Other measures</h3>
+<dl class="marks">
+  {measures.map(({ name, value, of, lines, conditions, more, by, href }) => (
+    <div>
+      <dt>{name}</dt>
+      {value && (
+        <dd>
+          {value} <small>of {of}</small>
+        </dd>
+      )}
+      {lines && (
+        <dd class="words">
+          {lines.map((line) => (
+            <span>{line}</span>
+          ))}
+        </dd>
+      )}
+      {conditions && conditions.length > 0 && (
+        <dd class="conditions">
+          {conditions.map(([condition, answer]) => (
+            <p>
+              <span>{condition}</span> <b>{answer}</b>
+            </p>
+          ))}
+        </dd>
+      )}
+      <small>
+        {more && <span>{more}</span>}
+        <a class="lnk" href={href} target="_blank" rel="noopener noreferrer">
+          <span class="nb">
+            {by}
+            <Icon name="out" />
+          </span>
+        </a>
+      </small>
+    </div>
+  ))}
+</dl>

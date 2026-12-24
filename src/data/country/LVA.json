@@ -1,0 +1,205 @@
+{
+ "entries": 8,
+ "years": "1991 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "There is no proper recognition procedure. Officials look for a medical certificate and decide case by case. Hate-crime law does not name gender identity, and politicians have discussed criminal penalties for youth transition care.",
+ "life": "Many trans people stay private. Civil unions since 2024 are a sign of change, but attitudes remain among the least positive in the EU.",
+ "events": [
+  {
+   "id": "LVA-001",
+   "date": "21 Aug 1991",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Independence ends Soviet censorship of LGBTQ topics.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LVA-002",
+   "date": "1996",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Gender-affirming care becomes legally available to adults.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LVA-003",
+   "date": "2004",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Authorities refuse a recognition request. The case leads the courts to set basic criteria.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LVA-004",
+   "date": "14 Dec 2012",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The civil status law allows a change of sex with a medical certificate.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "LVA-005",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two Latvian trans women report attempts to traffic them. The traffickers then threaten the group that helps the women.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LVA-006",
+   "date": "1 Jul 2024",
+   "kind": "Gain",
+   "topic": "Wider LGBTI law",
+   "text": "Civil unions become available to all couples.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LVA-007",
+   "date": "30 Oct 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament votes to leave the Istanbul Convention over claims about \"gender\". The decision is later put on hold.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "LVA-008",
+   "date": "27 Dec 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Debate about criminal liability for youth transition makes doctors reluctant to help.",
+   "weak": "headline",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2012. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "No protections",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "47/100 overall, 60 legal, 35 public opinion",
+  "Freedom in the World 2026": "89/100, Free",
+  "Global Acceptance Index 2017–2020": "4.42 out of 10",
+  "Conversion practices": "Not banned",
+  "Trans Rights Index 2026": "7 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     20
+    ],
+    [
+     "rare",
+     43
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/latvia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/latvia",
+   "title": "Equaldex: Latvia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "http://likumi.lv/doc.php?id=253442",
+   "title": "Civilstāvokļa aktu reģistrācijas likums",
+   "publisher": "likumi.lv",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/latvia-lgbti",
+   "title": "ILGA World Database: Latvia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/api/downloader/download/1/LV%20-%20LEG%20-%20Civil%20Status%20Registry%20Act%20(2012)%20-%20OR%20(lv).pdf",
+   "title": "LV   LEG   Civil Status Registry Act (2012)   OR (lv)",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=69",
+   "title": "Annual Review 2020: Latvia, p. 69 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.washingtonblade.com/2024/07/02/out-in-the-world-lgbtq-news-from-europe-and-asia-31/",
+   "title": "Out in the World: LGBTQ news from Europe and Asia",
+   "publisher": "Washington Blade",
+   "date": "2024-07-02",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.idea.int/democracytracker/report/latvia/october-2025",
+   "title": "Latvia - October 2025 | The Global State of Democracy",
+   "publisher": "idea.int",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.liepajniekiem.lv/zinas/sabiedriba/latvija/valsts-policija-kriminalatbildiba-saistiba-ar-nepilngadigo-dzimuma-mainu-var-atturet-arstus-no-palid/",
+   "title": "Criminal liability for minors' gender reassignment may deter doctors from providing help with gender identity issues",
+   "publisher": "Liepajniekiem",
+   "date": "2025-12-27",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://freedomhouse.org/country/latvia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 10,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Latvia",
+   "title": "LGBTQ rights in Latvia",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

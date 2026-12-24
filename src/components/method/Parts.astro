@@ -1,0 +1,48 @@
+---
+import { LAW_PARTS, PARTS } from '../../data/atlas.ts';
+import { bandOf, SCORES } from '../../data/levels.ts';
+import { METHOD } from '../../data/method.ts';
+
+const parts = PARTS.map((part, i) => ({ ...part, ...METHOD[i] }));
+const groups = [
+  { id: 'law', name: SCORES.law.name, parts: parts.slice(0, LAW_PARTS) },
+  { id: 'life', name: SCORES.life.name, parts: parts.slice(LAW_PARTS) },
+];
+---
+
+{groups.map(({ id, name, parts: own }) => (
+  <div class="group" data-group={id}>
+    <h3>
+      {name} <small>100 points</small>
+    </h3>
+    <div class="shares" aria-hidden="true">
+      {own.map((part) => (
+        <span style={`--n: ${part.max}`}>
+          <b>{part.max}</b>
+          {part.name}
+        </span>
+      ))}
+    </div>
+    <div class="parts">
+      {own.map((part) => (
+        <article>
+          <h4>{part.name}</h4>
+          <p class="kind">
+            <b>{part.max} points</b> {part.how}
+          </p>
+          <p>{part.says}</p>
+          {part.steps && (
+            <dl>
+              {part.steps.map(([range, share, says]) => (
+                <div data-l={bandOf(share)}>
+                  <dt>{range}</dt>
+                  <dd>{says}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+        </article>
+      ))}
+    </div>
+  </div>
+))}

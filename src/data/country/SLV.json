@@ -1,0 +1,759 @@
+{
+ "entries": 26,
+ "years": "2010 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (6), government or officials (2), one or two people (1), group or mob (1).",
+ "note": "",
+ "few": "",
+ "law": "The Supreme Court ordered a legal recognition procedure in 2022 and the legislature has ignored the deadline. Since 2024 the Bukele government has removed what it calls gender ideology from schools and cultural institutions, and inclusive language is banned in public schools.",
+ "life": "The murder rate has fallen, but trans people report abuse by police and soldiers under the state of exception. One study counted 922 attacks on LGBTIQ+ people from 2023 to 2025.",
+ "events": [
+  {
+   "id": "SLV-001",
+   "date": "12 May 2010",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Decree 56 bans discrimination by gender identity in public services.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SLV-002",
+   "date": "Jan 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police officers assault trans man and municipal police officer Alex Peña. Five officers are charged in August 2016.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SLV-003",
+   "date": "9 Apr 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A former soldier is charged with the attempted murder of a trans person.",
+   "who": "One or two people",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SLV-004",
+   "date": "May 2016",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The ombudsman's survey of trans people finds that 52% have suffered violence or death threats.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SLV-005",
+   "date": "Feb 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are murdered within days in La Paz department. Officials link the killings to gangs.",
+   "who": "Group or mob",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SLV-006",
+   "date": "31 Jan 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Camila Díaz Córdova, whom the United States had deported, dies after police officers beat her.",
+   "who": "Police or state forces",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "SLV-007",
+   "date": "27 Oct 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Anahy Rivas, 27, is assaulted and dragged behind a car until she dies.",
+   "who": "Not stated",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SLV-008",
+   "date": "Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least seven trans women and two gay men have been murdered since October 2019.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SLV-009",
+   "date": "Jul 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Three police officers are found guilty over the death of Camila Díaz Córdova. It is the first such conviction in El Salvador.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SLV-010",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "People report that police and prosecutors harass trans people who report violence, including with needless strip searches.",
+   "who": "Police or state forces",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "SLV-011",
+   "date": "20 Feb 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Three gang members receive more than 60 years in prison each for the murder of two trans women in 2017.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SLV-012",
+   "date": "28 Feb 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "A trans candidate runs in a national election for the first time.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SLV-013",
+   "date": "25 Apr 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Zashy del Cid, a trans woman, is shot in the back while walking in San Miguel and dies. Six weeks later nobody has been arrested.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SLV-014",
+   "date": "May 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new legislature shelves the gender identity bill.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SLV-015",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court gives lawmakers one year to let trans people change their names. They miss the deadline.",
+   "who": "Court",
+   "sources": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "SLV-016",
+   "date": "26 Apr 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police arrest Kendra and Dayana, two trans women from Metapán, under the state of exception.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SLV-017",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "COMCAVIS Trans receives 20 complaints about security forces under the state of exception, among them illegal detention and beatings.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SLV-018",
+   "date": "Sep 2022",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "A family court approves a trans woman's name and gender change. The head of the registry challenges it on religious grounds.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SLV-019",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans men arrested under the state of exception report that police made them bare their chests.",
+   "who": "Police or state forces",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "SLV-020",
+   "date": "28 Feb 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The education minister says all \"gender ideology\" has been removed from public schools.",
+   "who": "Government or officials",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "SLV-021",
+   "date": "Jun 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The president announces that more than 300 culture ministry staff have been dismissed for promoting an \"LGBT agenda\".",
+   "who": "Government or officials",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SLV-022",
+   "date": "19 Aug 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "José Elías Morales Hernández is sentenced to 25 years for killing his partner, trans woman Alexa Landaverde.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "SLV-023",
+   "date": "Oct 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Inclusive language is banned in public schools and related institutions.",
+   "weak": "reference",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "SLV-024",
+   "date": "8 Sep 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman and street seller Yoisi Villalta is found dead in Ahuachapán eight days after she disappeared. Police have not confirmed a cause of death.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "SLV-025",
+   "date": "25 Sep 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The group ASPIDH counts at least 922 attacks on LGBTI people from 2023 to 2025. Most are discrimination, threats and harassment, usually by state agents.",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "SLV-026",
+   "date": "12 Oct 2026",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "Human Rights First reports that a Salvadoran trans woman remained in US detention after winning protection from return.",
+   "sources": [
+    18
+   ]
+  }
+ ],
+ "killings": {
+  "total": 48,
+  "other": 16,
+  "records": [
+   {
+    "date": "5 May 1998",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/1998/05/05/karla-barrahona_el-salvador_2ed66b10"
+   },
+   {
+    "date": "19 Nov 2000",
+    "place": "San Salvador",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2000/11/19/walquiria-aka-walter_san-salvador-el-salvador_a159300a"
+   },
+   {
+    "date": "11 Jun 2009",
+    "place": "San Salvador",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/11/tanya-ardon_san-salvador-el-salvador_e6197a7d"
+   },
+   {
+    "date": "11 Jun 2009",
+    "place": "San Salvador",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2009/06/11/catherine_san-salvador-el-salvador_331c50f2"
+   },
+   {
+    "date": "18 Jul 2009",
+    "place": "Sonsonate",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/07/18/name-unknown_sonsonate-el-salvador_2da84161"
+   },
+   {
+    "date": "29 Oct 2009",
+    "place": "La Libertad",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/29/name-unknown_la-libertad-el-salvador_e95f50fb"
+   },
+   {
+    "date": "20 May 2011",
+    "place": "Mejicanos, San Salvador",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2011/05/20/monica-elizondo_mejicanos-san-salvador-el-salvador_cf4f4f2d"
+   },
+   {
+    "date": "23 Feb 2012",
+    "place": "San Miguel",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2012/02/23/e-j-vigil-hernandez_san-miguel-el-salvador_42215bd0"
+   },
+   {
+    "date": "31 Mar 2013",
+    "place": "place not known",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2013/03/31/rene-emilio-aguirre_el-salvador_88aaacfa"
+   },
+   {
+    "date": "30 May 2015",
+    "place": "Sonsonate",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2015/05/30/francela-mendez-rodriguez_sonsonate-el-salvador_23f1b756"
+   },
+   {
+    "date": "20 Jul 2015",
+    "place": "San Miguel",
+    "how": "tortured, stabbed and mutilated",
+    "url": "https://tdor.translivesmatter.info/reports/2015/07/20/giovanni-francisco-perez_san-miguel-el-salvador_313a5d32"
+   },
+   {
+    "date": "8 Jan 2016",
+    "place": "San Salvador",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/01/08/vanessa-cortez-pena_san-salvador-el-salvador_b3b8acce"
+   },
+   {
+    "date": "12 Jan 2016",
+    "place": "Usulutan",
+    "how": "decapitated",
+    "url": "https://tdor.translivesmatter.info/reports/2016/01/12/samantha-ortiz-chicas_usulutan-el-salvador_99a0607d"
+   },
+   {
+    "date": "13 Jan 2016",
+    "place": "Olocuilta, La Paz",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/01/13/ashly-carrillo_olocuilta-la-paz-el-salvador_066cb7ef"
+   },
+   {
+    "date": "16 Feb 2016",
+    "place": "Santa Tecla, La Libertad",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/02/16/pepsi-arevalo-gomez_santa-tecla-la-libertad-el-salvador_2c8d8265"
+   },
+   {
+    "date": "8 Mar 2016",
+    "place": "place not known",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2016/03/08/name-unknown_el-salvador_a973cbae"
+   },
+   {
+    "date": "21 May 2016",
+    "place": "San Miguel",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/21/tonita_san-miguel-el-salvador_802f1ef2"
+   },
+   {
+    "date": "30 May 2016",
+    "place": "Colón, La Libertad",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2016/05/30/a-perez-nunez_colon-la-libertad-el-salvador_cc82af14"
+   },
+   {
+    "date": "20 Nov 2016",
+    "place": "San Salvador",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2016/11/20/name-unknown_san-salvador-el-salvador_176f1f2e"
+   },
+   {
+    "date": "17 Jan 2017",
+    "place": "San Salvador",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/01/17/name-unknown_san-salvador-el-salvador_012518a3"
+   },
+   {
+    "date": "18 Feb 2017",
+    "place": "San Luis Talpa, La Paz",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/18/daniela-rodriguez_san-luis-talpa-la-paz-el-salvador_d88bcd0a"
+   },
+   {
+    "date": "18 Feb 2017",
+    "place": "San Luis Talpa, La Paz",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/18/yasuri-orellana_san-luis-talpa-la-paz-el-salvador_4381a3f0"
+   },
+   {
+    "date": "20 Feb 2017",
+    "place": "San Luis Talpa, La Paz",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/02/20/elizabeth-castillo_san-luis-talpa-la-paz-el-salvador_5ded8c10"
+   },
+   {
+    "date": "20 May 2017",
+    "place": "Ilopango, San Salvador",
+    "how": "shot/stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2017/05/20/name-unknown_ilopango-san-salvador-el-salvador_d9d8999e"
+   },
+   {
+    "date": "27 Aug 2017",
+    "place": "Usulután",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2017/08/27/misty_usulutan-el-salvador_efbda2cf"
+   },
+   {
+    "date": "30 Nov 2017",
+    "place": "La Paz",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/30/name-unknown_la-paz-el-salvador_80ff50c2"
+   },
+   {
+    "date": "18 Jan 2018",
+    "place": "Chalchuapa, Santa Ana",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/01/18/name-unknown_chalchuapa-santa-ana-el-salvador_d91fd0da"
+   },
+   {
+    "date": "8 Mar 2018",
+    "place": "Antiguo Cuscatlán, La Libertad",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/08/name-unknown_antiguo-cuscatlan-la-libertad-el-salvador_8a6aa240"
+   },
+   {
+    "date": "21 Mar 2018",
+    "place": "Santa Elena, Usulután",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/21/d-a-p-jimenez_santa-elena-usulutan-el-salvador_5d8ea389"
+   },
+   {
+    "date": "14 Jun 2018",
+    "place": "San Sebastián Salitrillo, Santa Ana",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2018/06/14/j-g-romero-ortiz_san-sebastian-salitrillo-santa-ana-el-salvador_487693ca"
+   },
+   {
+    "date": "25 Aug 2018",
+    "place": "San Salvador",
+    "how": "beaten and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2018/08/25/s-hernandez-sanchez_san-salvador-el-salvador_2eb9b0c4"
+   },
+   {
+    "date": "25 Oct 2018",
+    "place": "Soyapango, San Salvador",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2018/10/25/i-hernandez_soyapango-san-salvador-el-salvador_ecc89b9e"
+   },
+   {
+    "date": "24 Nov 2018",
+    "place": "Ateos, Sacacoyo, La Libertad",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2018/11/24/nahomy-alexandra-lopez-orellana-la-pepita_ateos-sacacoyo-la-libertad-el-salvador_40303ce2"
+   },
+   {
+    "date": "3 Feb 2019",
+    "place": "Soyapango, San Salvador",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/02/03/camila-diaz-cordova-aurora_soyapango-san-salvador-el-salvador_cb28fc3b"
+   },
+   {
+    "date": "8 Feb 2019",
+    "place": "Sonsonate",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/02/08/lolita_sonsonate-el-salvador_b927fae5"
+   },
+   {
+    "date": "26 Oct 2019",
+    "place": "San Salvador",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2019/10/26/anahi-miranda-rivas_san-salvador-el-salvador_5080b8a3"
+   },
+   {
+    "date": "6 Nov 2019",
+    "place": "Rio Torola, Meanguera",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2019/11/06/jade-camila-diaz_rio-torola-meanguera-el-salvador_4f2630a4"
+   },
+   {
+    "date": "16 Nov 2019",
+    "place": "San Francisco Menéndez, Ahuachapán",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2019/11/16/victoria-pineda_san-francisco-menendez-ahuachapan-el-salvador_31739ee3"
+   },
+   {
+    "date": "30 Nov 2019",
+    "place": "Loma Larga, La Unión",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/11/30/rosa-granados_loma-larga-la-union-el-salvador_d178b8b6"
+   },
+   {
+    "date": "19 Dec 2019",
+    "place": "place not known",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2019/12/19/cristi-conde-vasquez_el-salvador_b9cd809f"
+   },
+   {
+    "date": "16 Jan 2020",
+    "place": "San Salvador",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/01/16/briyit-michelle-alas-miranda_san-salvador-el-salvador_5720a950"
+   },
+   {
+    "date": "7 Mar 2020",
+    "place": "La Leona, Intipucá, La Unión",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2020/03/07/tita-andrade-umana_la-leona-intipuca-la-union-el-salvador_50216c7f"
+   },
+   {
+    "date": "3 Sep 2020",
+    "place": "San Salvador, Ilopango",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2020/09/03/katherine-rosmery-duvall_san-salvador-ilopango-el-salvador_6b826676"
+   },
+   {
+    "date": "3 Mar 2021",
+    "place": "Ciudad Delgado, San Salvador",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2021/03/03/name-unknown_ciudad-delgado-san-salvador-el-salvador_491813e0"
+   },
+   {
+    "date": "25 Apr 2021",
+    "place": "San Miguel",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2021/04/25/zashy-zuely-del-cid-velasquez_san-miguel-el-salvador_7e850117"
+   },
+   {
+    "date": "12 Aug 2021",
+    "place": "El Rosario, La Paz",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2021/08/12/fernanda-alvarado_el-rosario-la-paz-el-salvador_71dc2630"
+   },
+   {
+    "date": "28 Jan 2022",
+    "place": "Quezaltepeque, La Libertad",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/28/alexa-valle-landaverde_quezaltepeque-la-libertad-el-salvador_77b0d4ab"
+   },
+   {
+    "date": "4 Sep 2026",
+    "place": "Tacuba, Ahuachapán",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/04/yoisi-villalta_tacuba-ahuachapan-el-salvador_c466b7ac"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "43/100 overall, 50 legal, 35 public opinion",
+  "Freedom in the World 2026": "42/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "5.22 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.pddh.gob.sv/portal/wp-content/uploads/2021/12/Decreto-No.56.pdf",
+   "title": "pddh.gob.sv document",
+   "publisher": "pddh.gob.sv",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/el-salvador/",
+   "title": "2016 Country Report on Human Rights Practices: El Salvador",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/el-salvador/",
+   "title": "2017 Country Report on Human Rights Practices: El Salvador",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/el-salvador/",
+   "title": "2019 Country Report on Human Rights Practices: El Salvador",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/world-report/2020/country-chapters/el-salvador",
+   "title": "World Report 2020: El Salvador",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2020",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/world-report/2021/country-chapters/el-salvador",
+   "title": "World Report 2021: El Salvador",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2021",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2020-country-reports-on-human-rights-practices/el-salvador/",
+   "title": "2020 Country Report on Human Rights Practices: El Salvador",
+   "publisher": "US State Department",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/el-salvador/",
+   "title": "2021 Country Report on Human Rights Practices: El Salvador",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/el-salvador-lgbti",
+   "title": "ILGA World Database: El Salvador",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2022/07/18/el-salvador-trans-rights-supreme-court/",
+   "title": "El Salvador urged to introduce trans rights reforms and act on historic Supreme Court ruling",
+   "publisher": "PinkNews",
+   "date": "2022-07-18",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+   "title": "World Report 2026: El Salvador",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/el-salvador/",
+   "title": "2022 Country Report on Human Rights Practices: El Salvador",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.elpais.hn/ministro-de-educacion-de-el-salvador-hemos-sacado-la-ideologia-de-genero-de-las-escuelas/",
+   "title": "Ministro de educacion de el salvador hemos sacado la ideologia de genero de las escuelas",
+   "publisher": "elpais.hn",
+   "test": "blocked"
+  },
+  {
+   "n": 14,
+   "url": "https://www.elsalvador.com/h-noticias/h-nacional/condenado-asesinato-alexa-landaverde-mujer-trans/1040650/2023/",
+   "title": "Alexa Landaverde's partner was sentenced to 25 years for her murder.",
+   "publisher": "elsalvador.com",
+   "date": "2025-08-19",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.equaldex.com/region/el-salvador",
+   "title": "Equaldex: El Salvador",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.washingtonblade.com/2026/09/08/mujer-trans-salvadorena-se-encuentra-sin-vida/",
+   "title": "Salvadoran trans woman found dead",
+   "publisher": "Washington Blade",
+   "date": "2026-09-08",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://diario.elmundo.sv/nacionales/poblacion-lgtbi-de-el-salvador-sufrio-al-menos-922-agresiones-entre-2023-y-2025",
+   "title": "The LGBTI population of El Salvador suffered at least 922 attacks between 2023 and 2025",
+   "publisher": "Diario El Mundo",
+   "date": "2026-09-25",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.humanrightsfirst.org/library/new-human-rights-first-report-trump-administration-systematically-detaining-and-deporting-people-granted-protection",
+   "title": "New Human Rights First Report: Trump Administration Systematically Detaining and Deporting People Granted Protection by U.S. Immigration Judges",
+   "publisher": "Human Rights First",
+   "date": "2026-10-12",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://freedomhouse.org/country/el-salvador/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 8,
+   "to": 5,
+   "text": "37 recorded killings since 2016 in a population of about 6 million."
+  }
+ ]
+}

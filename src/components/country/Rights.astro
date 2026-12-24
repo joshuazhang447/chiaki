@@ -1,0 +1,55 @@
+---
+import type { Place } from '../../data/atlas.ts';
+import type { Country } from '../../data/country.ts';
+import { inText } from '../../data/country.ts';
+import { QUESTIONS, TOPICS } from '../../data/rights.ts';
+import Icon from '../Icon.astro';
+
+interface Props {
+  place: Place;
+  country: Country;
+}
+
+const { place, country } = Astro.props;
+const answers = QUESTIONS.map(({ topic, ask, key, answers }) => {
+  const [strength, short, more] = answers[country.indicators[key]];
+  return { topic, ask, key, strength, short, more };
+});
+---
+
+<section id="rights">
+  <div class="t">
+    <h2>Your rights in {inText(place)}</h2>
+    <p>Eight questions people really ask. The more of the right you have, the longer the bar.</p>
+  </div>
+  <div class="rights">
+    {TOPICS.map((topic) => (
+      <section>
+        <h3>{topic}</h3>
+        <dl>
+          {answers
+            .filter((answer) => answer.topic === topic)
+            .map(({ ask, key, strength, short, more }) => (
+              <div class="right" data-a={strength ?? 'none'} data-key={key}>
+                <dt>{ask}</dt>
+                <dd>
+                  <b>{short}</b>
+                  {more && <span>{more}</span>}
+                </dd>
+              </div>
+            ))}
+        </dl>
+      </section>
+    ))}
+  </div>
+  <p class="from">
+    Source:{' '}
+    <a class="lnk" href={place.equaldex} target="_blank" rel="noopener noreferrer">
+      <span class="nb">
+        Equaldex
+        <Icon name="out" />
+      </span>
+    </a>
+    , December 2026. Laws change, so check before you act on an answer.
+  </p>
+</section>

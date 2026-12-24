@@ -1,0 +1,882 @@
+{
+ "entries": 42,
+ "years": "2013 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (9), one or two people (3), police or state forces (3), government or officials (2), health service (1), religious leaders (1).",
+ "note": "",
+ "few": "",
+ "law": "Hijras have been recognised as a third gender since 2013, but there is no procedure and other trans people are not covered. Since the government fell in August 2024, religious groups have gained influence and trans topics are being pushed out of schools, universities and panels.",
+ "life": "Killings, mob attacks and extortion are frequent and activists have been murdered. Hijra groups have more visibility than trans men or non-binary people.",
+ "events": [
+  {
+   "id": "BGD-001",
+   "date": "11 Nov 2013",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The cabinet recognises hijras as a separate gender.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BGD-002",
+   "date": "Jun 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Twelve hijras who applied for government jobs are forced through abusive physical examinations at a state hospital.",
+   "who": "Health service",
+   "sources": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "BGD-003",
+   "date": "25 Apr 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Extremists hack to death Xulhaz Mannan, founder of the LGBTI magazine Roopbaan, and his friend Mahbub Tonoy.",
+   "who": "Group or mob",
+   "sources": [
+    6,
+    4
+   ]
+  },
+  {
+   "id": "BGD-004",
+   "date": "19 Jan 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans men tell Human Rights Watch about death threats and stalking. They fear that extremists will kill them if they are found out.",
+   "who": "Group or mob",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BGD-005",
+   "date": "14 Oct 2019",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Sadia Akhter Pinky becomes the first trans woman elected to local office.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BGD-006",
+   "date": "15 Nov 2020",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A religious school for trans Muslims opens in Dhaka.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BGD-007",
+   "date": "Mar 2021",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Tashnuva Anan Shishir becomes the first trans news presenter.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BGD-008",
+   "date": "Jan 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two people lure trans beauty vlogger Saad Mua to a house in Dhaka, hold her there and torture her. Police open a case.",
+   "who": "One or two people",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BGD-009",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A group of hijras attacks trans beautician Monika Akhtar Moni and her mother in Dhaka, demands money and tells her to close her salon. Two rights groups demand an investigation.",
+   "who": "Group or mob",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BGD-010",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The census counts 12,629 hijras. Community groups estimate the real number at 150,000 or more.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-011",
+   "date": "17 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest four trans women who ask for money at a wedding in Dhaka. They are accused of extortion and rioting.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "BGD-012",
+   "date": "Feb 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The curriculum board withdraws new schoolbooks after Islamist groups attack them for a story about a trans child.",
+   "who": "Government or officials",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-013",
+   "date": "12 Aug 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police force eight hijras to strip naked after their arrest in Dhaka.",
+   "who": "Police or state forces",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "BGD-014",
+   "date": "24 Nov 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Organisers cancel a speech by trans activist Ho Chi Minh Islam at a women's career event after protests against her.",
+   "who": "Group or mob",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "BGD-015",
+   "date": "Dec 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Dhaka University drops the word transgender from its admissions quota after protests.",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "BGD-016",
+   "date": "16 Jan 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Islamist groups campaign against a bill to protect trans people. The National Fatwa Board plans leaflets that call them cursed.",
+   "who": "Religious leaders",
+   "sources": [
+    17,
+    5
+   ]
+  },
+  {
+   "id": "BGD-017",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A lecturer tears a page about a trans character from a schoolbook. The ministry removes the story in 2024.",
+   "who": "Government or officials",
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "BGD-018",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The home minister says that the government does not recognise trans people and that their identity is forbidden in Islam.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-019",
+   "date": "11 Mar 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police find the body of Reshma Khatun, a 25-year-old hijra, in a graveyard in Benapole. She was murdered.",
+   "who": "Not stated",
+   "sources": [
+    19
+   ]
+  },
+  {
+   "id": "BGD-020",
+   "date": "2 May 2024",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Hijras open their own mosque after being turned away from others.",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "BGD-021",
+   "date": "31 Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rohingya hijras in refugee camps tell CNN about kidnapping and gang rape.",
+   "who": "Not stated",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "BGD-022",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is murdered in Jashore.",
+   "who": "Not stated",
+   "sources": [
+    22
+   ]
+  },
+  {
+   "id": "BGD-023",
+   "date": "10 Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Activists receive death threats as Islamist groups gain power.",
+   "who": "Not stated",
+   "sources": [
+    23
+   ]
+  },
+  {
+   "id": "BGD-024",
+   "date": "Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob in Cox's Bazar beats a hijra with sticks and forces her to squat in public while others film.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-025",
+   "date": "Sep 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers drive about 40 trans people out of a housing project in Sherpur. They seek shelter at a government office.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-026",
+   "date": "12 Oct 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans woman Ayub Ali, 47, is murdered in Tangail.",
+   "who": "Not stated",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "BGD-027",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least 120 homes of LGBTQ people, most of them hijras, are attacked and looted in Dinajpur and Sherpur.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-028",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rights group records five murders of trans women and assaults on 83 LGBTQ people in one year.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-029",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Five trans women receive three months in prison for standing in front of Dhaka's airport.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-030",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "About 100 trans women work in a pilot job scheme. Many lose their jobs after the schoolbook dispute.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-031",
+   "date": "7 Jan 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rights group asks for an investigation into the death of a hijra known as Mau. Her community accuses her landlady of murder and theft.",
+   "who": "One or two people",
+   "sources": [
+    25
+   ]
+  },
+  {
+   "id": "BGD-032",
+   "date": "Jan 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Dozens of men attack a safe house for hijras, throw stones and break the windows.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-033",
+   "date": "12 Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans activist is murdered, and police suspect extremists.",
+   "who": "Not stated",
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "BGD-034",
+   "date": "5 Aug 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A year after the change of government, mob violence against LGBTQ people has grown.",
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "BGD-035",
+   "date": "28 Aug 2025",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Academics protest after a trans student is expelled.",
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "BGD-036",
+   "date": "10 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "At least twelve hijras are injured in Chattogram when attackers punish them for a police complaint about extortion.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-037",
+   "date": "17 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest twelve hijras near Dhaka while they collect money, their traditional way of earning a living.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BGD-038",
+   "date": "16 Jun 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Writers say queer people were left out of the promises of the 2024 uprising.",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "BGD-039",
+   "date": "5 Sep 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hijra community leader Mousumi is found dead in her home in Chattogram. Police arrest a young man on suspicion of murder.",
+   "who": "One or two people",
+   "sources": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": "BGD-040",
+   "date": "14 Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A think tank removes a trans activist from a diversity panel under pressure.",
+   "sources": [
+    32
+   ]
+  },
+  {
+   "id": "BGD-041",
+   "date": "30 Oct 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The education minister withdraws the word \"transgender\" after criticism.",
+   "sources": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "BGD-042",
+   "date": "3 Dec 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A report to the UN counts 24 arrest incidents involving 84 LGBTQ people in 2025.",
+   "sources": [
+    35
+   ]
+  }
+ ],
+ "killings": {
+  "total": 16,
+  "other": 5,
+  "records": [
+   {
+    "date": "26 Jan 2014",
+    "place": "Jahurpur",
+    "how": "tortured and beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2014/01/26/ador-kha_jahurpur-bangladesh_b00e5ab6"
+   },
+   {
+    "date": "10 Mar 2021",
+    "place": "Cumilla, Chittagong",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2021/03/10/munni_cumilla-chittagong-bangladesh_a5908ed5"
+   },
+   {
+    "date": "8 Jan 2022",
+    "place": "Jashore, Khulna",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/08/lovely_jashore-khulna-bangladesh_2b9dd456"
+   },
+   {
+    "date": "30 Sep 2022",
+    "place": "Dhaka",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/09/30/nila_dhaka-bangladesh_27cd6708"
+   },
+   {
+    "date": "9 Oct 2022",
+    "place": "Chittagong",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2022/10/09/joyeey-akter-nagini_chittagong-bangladesh_9428219e"
+   },
+   {
+    "date": "9 Nov 2022",
+    "place": "Chittagong",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/11/09/nazma-akhtar_chittagong-bangladesh_d5b67d8d"
+   },
+   {
+    "date": "19 Feb 2023",
+    "place": "Gazipur",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/19/name-unknown_gazipur-bangladesh_cbeb3355"
+   },
+   {
+    "date": "30 Jun 2023",
+    "place": "Brahmanbaria, Chittagong",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2023/06/30/dustu_brahmanbaria-chittagong-bangladesh_13dc7faf"
+   },
+   {
+    "date": "4 Sep 2023",
+    "place": "Shariatpur, Dhaka",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/09/04/babul-mridha_shariatpur-dhaka-bangladesh_e66b8fb7"
+   },
+   {
+    "date": "8 Mar 2024",
+    "place": "Benapole, Jashore",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/03/08/reshma-khatun_benapole-jashore-bangladesh_6c97bd19"
+   },
+   {
+    "date": "28 Jun 2024",
+    "place": "Manirampur, Lashore",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2024/06/28/poly_manirampur-lashore-bangladesh_74b95468"
+   },
+   {
+    "date": "12 Oct 2024",
+    "place": "Tangail",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2024/10/12/ayub-ali_tangail-bangladesh_93538252"
+   },
+   {
+    "date": "3 Feb 2025",
+    "place": "Betbunia, Rangamati",
+    "how": "stabbed and throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2025/02/03/shila_betbunia-rangamati-bangladesh_181a2bd6"
+   },
+   {
+    "date": "17 May 2026",
+    "place": "Cumilla, Chittagong",
+    "how": "burned",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/17/mahi_cumilla-chittagong-bangladesh_34039b3f"
+   },
+   {
+    "date": "25 May 2026",
+    "place": "Raipura Upzilla, Narsingdi",
+    "how": "throat cut",
+    "url": "https://tdor.translivesmatter.info/reports/2026/05/25/yasmin_raipura-upzilla-narsingdi-bangladesh_b2d004d7"
+   },
+   {
+    "date": "5 Sep 2026",
+    "place": "Chattogram, Chittagong",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/09/05/mousumi_chattogram-chittagong-bangladesh_4649df83"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal, but banned for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (up to life in prison as punishment)",
+  "Equality Index": "26/100 overall, 18 legal, 33 public opinion",
+  "Freedom in the World 2026": "44/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.69 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Bangladesh",
+   "title": "LGBTQ rights in Bangladesh",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/bangladesh-lgbti",
+   "title": "ILGA World Database: Bangladesh",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hrw.org/world-report/2016/country-chapters/bangladesh",
+   "title": "World Report 2016: Bangladesh",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2016",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/world-report/2017/country-chapters/bangladesh",
+   "title": "World Report 2017: Bangladesh",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2017",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-sexual-orientation-and-gender-identity-bangladesh-september-2023-accessible",
+   "title": "Country note on gender identity: Bangladesh, paragraph 9.2.5",
+   "publisher": "UK Home Office",
+   "date": "April 2026",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.hrw.org/news/2016/04/26/bangladesh-investigate-lgbt-murders",
+   "title": "Bangladesh: Investigate LGBT murders",
+   "publisher": "Human Rights Watch",
+   "date": "2016-04-26",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.hrw.org/news/2018/01/19/bangladesh-transgender-men-fear-their-safety",
+   "title": "Bangladesh: Transgender Men Fear for Their Safety",
+   "publisher": "Human Rights Watch",
+   "date": "2018-01-19",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/bangladesh/",
+   "title": "2019 Country Report on Human Rights Practices: Bangladesh",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thepinknews.com/2020/11/15/bangladesh-transgender-muslim-school-college-dawatul-quran-third-gender-dhaka/",
+   "title": "Bangladesh makes history with first-ever Islamic college for transgender Muslims",
+   "publisher": "PinkNews",
+   "date": "2020-11-15",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.thepinknews.com/2021/03/15/bangladesh-trans-tv-news-anchor-tashnuva-anan-shishir/",
+   "title": "Bangladesh’s first out trans news anchor opens up after emotional TV debut",
+   "publisher": "PinkNews",
+   "date": "2021-03-15",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.tbsnews.net/bangladesh/transgender-beauty-vlogger-held-captive-tortured-dhaka-360727",
+   "title": "Transgender beauty vlogger held captive, tortured in Dhaka",
+   "publisher": "The Business Standard",
+   "date": "2022-01-22",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2022/10/25/bangladesh-human-rights-groups-call-for-investigation-into-attack-on-trans-woman-and-her-mother/",
+   "title": "Bangladesh human rights groups demand probe of attack on trans woman and her mother",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-10-25",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2023/03/06/bangladesh-human-rights-activists-outraged-at-arrests-of-trans-women-for-begging/",
+   "title": "Bangladesh: Human rights activists outraged at arrests of trans women for begging",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-03-06",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/bangladesh",
+   "title": "World Report 2024: Bangladesh",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2024",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://76crimes.com/2023/12/08/anti-trans-cancellation/",
+   "title": "Anti-trans protest leads to cancellation of Bangladesh speech",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-12-08",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://76crimes.com/2023/12/28/transgender-admissions-quota/",
+   "title": "In Bangladesh, Dhaka University cancels transgender admissions quota",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-12-28",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.ucanews.com/news/bangladeshi-islamists-oppose-transgender-protection-law/103845",
+   "title": "Bangladeshi Islamists oppose transgender protection law",
+   "publisher": "ucanews.com",
+   "date": "2024-01-16",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://76crimes.com/2024/07/08/bangladesh-censors-story-trans-character/",
+   "title": "Bangladesh education ministry censors story over trans character",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-07-08",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://76crimes.com/2024/04/11/bangladesh-activists-demand-action-after-trans-person-murdered/",
+   "title": "Bangladesh activists demand action after trans person murdered",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-04-11",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://76crimes.com/2024/05/02/transgender-hijra-community-opens-its-first-mosque-in-bangladesh/",
+   "title": "Transgender hijra community opens its first mosque in Bangladesh",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-05-02",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://www.cnn.com/interactive/asequals/rohingya-hijra-abuse-refugee-camps-bangladesh-as-equals-intl-cmd/",
+   "title": "‘I begged death from God’: Rohingya hijras speak up about rampant sexual abuse in refugee camps",
+   "publisher": "cnn.com",
+   "date": "2024-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://76crimes.com/2024/07/17/trans-woman-brutally-murdered-bangladesh/",
+   "title": "Trans woman brutally murdered in Jashore, Bangladesh",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-07-17",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://76crimes.com/2024/09/10/anti-trans-assault-and-death-threats-as-islamists-gain-clout-in-bangladesh/",
+   "title": "Bangladesh activist threatened with assault and death as Islamists gain clout",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-09-10",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://76crimes.com/2024/10/18/bangladesh-justice-murder-trans-woman/",
+   "title": "Bangladesh activists demand justice for murdered trans woman",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-10-18",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://76crimes.com/2025/01/07/bangladesh-lgbt-investigation-trans-death/",
+   "title": "Bangladesh LGBT advocates demand investigation of trans woman’s death",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-07",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://76crimes.com/2025/02/12/bangladesh-trans-activist-murdered/",
+   "title": "Bangladesh trans activist brutally murdered",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-02-12",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.washingtonblade.com/2025/08/05/lgbtq-bangladeshis-increasingly-vulnerable-a-year-after-government-toppled/",
+   "title": "LGBTQ Bangladeshis increasingly vulnerable a year after government toppled",
+   "publisher": "Washington Blade",
+   "date": "2025-08-05",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://76crimes.com/2025/08/28/expulsion-trans-student-bangladesh/",
+   "title": "Bangladesh academics protest expulsion of transgender student",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-08-28",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://globalvoices.org/2026/06/16/the-rights-left-behind-the-future-of-lgbtqi-organizing-in-post-uprising-bangladesh/",
+   "title": "The rights left behind: The future of LGBTQI+ organizing in post-uprising Bangladesh",
+   "publisher": "Global Voices",
+   "date": "2026-06-16",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.borderlens.com/2026/09/07/bangladesh-transgender-leader-allegedly-killed-by-extremists-community-says/",
+   "title": "Bangladesh transgender leader allegedly killed by extremists, community says",
+   "publisher": "The Borderlens",
+   "date": "2026-09-07",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.dhakatribune.com/bangladesh/crime/419304/youth-arrested-over-killing-of-hijra-leader-in",
+   "title": "Youth arrested over killing of hijra leader Mousumi in Chittagong",
+   "publisher": "Dhaka Tribune",
+   "date": "2026-09-07",
+   "test": "blocked"
+  },
+  {
+   "n": 32,
+   "url": "https://76crimes.com/2026/10/14/bangladesh-transgender-activist-cut/",
+   "title": "Bangladesh think tank excludes trans activist from diversity panel amid pressure",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-10-14",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.ittefaq.com.bd/818165/%E2%80%98%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%B2%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E2%80%99-%E0%A6%AC%E0%A6%B2%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87",
+   "title": "When I said 'third gender', I unintentionally said 'transgender': Education Minister",
+   "publisher": "Ittefaq",
+   "date": "2026-10-30",
+   "test": "blocked"
+  },
+  {
+   "n": 34,
+   "url": "https://dailyinqilab.com/national/article/957045",
+   "title": "Education Minister's statement on transgenders conflicts with religious and social values",
+   "publisher": "Daily Inqilab",
+   "date": "2026-10-30",
+   "test": "blocked"
+  },
+  {
+   "n": 35,
+   "url": "https://76crimes.com/2026/12/03/bangladesh-activists-tell-un-how-lgbtq-people-are-mistreated-in-justice-system/",
+   "title": "Bangladesh activists tell UN how LGBTQ people are mistreated in justice system",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-12-04",
+   "test": "ok"
+  },
+  {
+   "n": 36,
+   "url": "https://www.equaldex.com/region/bangladesh",
+   "title": "Equaldex: Bangladesh",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 37,
+   "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 38,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/bangladesh",
+   "title": "World Report 2026: Bangladesh",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "line": 28
+}

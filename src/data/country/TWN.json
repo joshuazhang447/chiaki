@@ -1,0 +1,231 @@
+{
+ "entries": 11,
+ "years": "2000 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "",
+ "law": "Education and workplace law protect gender identity, and courts have ruled several times since 2021 that compulsory surgery is unconstitutional. The interior ministry's 2008 surgery rule is still formally in force, so most people have to sue. Insurance does not cover care.",
+ "life": "Taiwan has the most open society in East Asia, with the region's largest Pride and a trans former minister. Fear of public toilets and of outing is still common.",
+ "events": [
+  {
+   "id": "TWN-001",
+   "date": "20 Apr 2000",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Yeh Yung-chih, a gender-nonconforming 15-year-old, dies in a school toilet. His death leads to the Gender Equity Education Act.",
+   "who": "Not stated",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "TWN-002",
+   "date": "Jun 2004",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Equity Education Act protects pupils by gender identity and expression.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TWN-003",
+   "date": "2008",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The interior ministry requires two psychiatric reports and removal of reproductive organs.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "TWN-004",
+   "date": "Aug 2016",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Audrey Tang becomes the first trans cabinet minister in Taiwan.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "TWN-005",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A survey of 576 trans people finds that almost nine in ten cannot change their legal gender because the state demands surgery.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "TWN-006",
+   "date": "23 Sep 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Taipei High Administrative Court lets a trans woman, known as Xiao E, change her marker without surgery.",
+   "who": "Court",
+   "sources": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "TWN-007",
+   "date": "2023",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Administrative Court says mandatory surgery violates constitutional rights.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "TWN-008",
+   "date": "May 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court orders recognition of a trans man without surgery and says the 2008 rule is not absolute.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "TWN-009",
+   "date": "2 Dec 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Award-winning author Li Kotomi comes out as trans after being outed online.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "TWN-010",
+   "date": "15 May 2026",
+   "kind": "Mixed",
+   "topic": "Research and data",
+   "text": "International experts reviewing Taiwan's human rights record call for a gender recognition law.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "TWN-011",
+   "date": "Oct 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police raid a Taipei gay bar and question 51 patrons. The city later promises reforms.",
+   "who": "Police or state forces",
+   "sources": [
+    8,
+    9
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2021. Self-declaration: no. Surgery: unclear. Minors: unclear",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Conversion practices": "Banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Equality Index": "60/100 overall, 69 legal, 51 public opinion",
+  "Freedom in the World 2026": "93/100, Free",
+  "Global Acceptance Index 2017–2020": "5.74 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/Yeh_Yung-chih_incident",
+   "title": "Yeh Yung-chih incident",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Taiwan",
+   "title": "LGBTQ rights in Taiwan",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://www.gaystarnews.com/article/taiwan-allow-gender-change-without-surgery-month251214/",
+   "title": "Taiwan to allow gender change without surgery in a month",
+   "publisher": "Gay Star News",
+   "date": "25 December 2014",
+   "archive": "https://web.archive.org/web/20190325101816/https://www.gaystarnews.com/article/taiwan-allow-gender-change-without-surgery-month251214/",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/taiwan-china-lgbti",
+   "title": "ILGA World Database: Taiwan (China)",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://transgender.tapcpr.org/transgender-in-taiwan",
+   "title": "台灣跨性別人權處境 - 伴盟跨性別資訊平台",
+   "publisher": "transgender.tapcpr.org",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.washingtonblade.com/2026/07/31/taiwans-government-has-failed-to-update-process-to-change-gender-markers-on-id-documents/",
+   "title": "Taiwan’s government has failed to update process to change gender markers on ID documents",
+   "publisher": "Washington Blade",
+   "date": "2026-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.thepinknews.com/2024/12/02/taiwanese-writer-li-kotomi-comes-out-as-trans-after-being-outed-by-gender-critical-bullies/",
+   "title": "Taiwanese writer Li Kotomi comes out as trans after being outed by gender-critical ‘bullies’",
+   "publisher": "PinkNews",
+   "date": "2024-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.thepinknews.com/2026/10/06/taiwan-taipei-gay-bar-raid-2026/",
+   "title": "Protests as police raid Taipei gay bar for ‘offences against public morality’",
+   "publisher": "PinkNews",
+   "date": "2026-10-06",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.taiwannews.com.tw/en/news/6468738",
+   "title": "Taipei City Government vows reforms after gay bar raid",
+   "publisher": "Taiwan News",
+   "date": "2026-10-30",
+   "test": "blocked"
+  },
+  {
+   "n": 10,
+   "url": "https://www.equaldex.com/region/taiwan",
+   "title": "Equaldex: Taiwan",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 11,
+   "url": "https://freedomhouse.org/country/taiwan/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

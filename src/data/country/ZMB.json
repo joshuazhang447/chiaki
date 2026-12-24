@@ -1,0 +1,250 @@
+{
+ "entries": 10,
+ "years": "2013 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex relations bring at least 14 years in prison and possibly life. Trans people have been jailed as \"men who have sex with men\" and for \"impersonation\". There is no recognition.",
+ "life": "Public attitudes are among the most hostile in the world. Groups avoid attention.",
+ "events": [
+  {
+   "id": "ZMB-001",
+   "date": "Apr 2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Activist Paul Kasonkomona is arrested after a television interview.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ZMB-002",
+   "date": "Oct 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Mongu arrest a trans woman after a taxi driver complains. She says that he raped her, and she has no lawyer.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "ZMB-003",
+   "date": "5 Nov 2015",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Hairdresser Hatch Bril, a trans woman, is convicted and faces 15 years in prison.",
+   "who": "Court",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "ZMB-004",
+   "date": "Aug 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police strip and question a trans woman at a church to find out her sex.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "ZMB-005",
+   "date": "9 Jul 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman walks naked along a road in protest.",
+   "who": "Not stated",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ZMB-006",
+   "date": "5 Oct 2022",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "An archbishop's anti-LGBTQ+ appeal is criticised from many sides.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "ZMB-007",
+   "date": "5 Jun 2024",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "An activist asks the Constitutional Court to define \"the order of nature\".",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "ZMB-008",
+   "date": "23 Jan 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Church bodies ask the Constitutional Court to dismiss the case against the ban on gay sex.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "ZMB-009",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Constitutional Court dismisses the case against the ban on gay sex.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "ZMB-010",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Human Rights Watch reports threats, extortion and detention.",
+   "sources": [
+    11
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (up to life in prison as punishment)",
+  "Equality Index": "10/100 overall, 12 legal, 8 public opinion",
+  "Freedom in the World 2026": "53/100, Partly Free",
+  "Hate crime law covers": "No protections",
+  "Global Acceptance Index 2017–2020": "2.04 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Zambia",
+   "title": "LGBTQ rights in Zambia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/zambia/",
+   "title": "2016 Country Report on Human Rights Practices: Zambia",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.washingtonblade.com/2015/11/05/transgender-woman-in-zambia-convicted-of-sodomy/",
+   "title": "Transgender woman in Zambia convicted of sodomy",
+   "publisher": "Washington Blade",
+   "date": "2015-11-05",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.mambaonline.com/2015/11/03/zambian-hairdresser-faces-15-years-jail-sodomy/",
+   "title": "Zambian hairdresser faces 15 years in jail for sodomy",
+   "publisher": "MambaOnline",
+   "date": "2015-11-03",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/zambia/",
+   "title": "2018 Country Report on Human Rights Practices: Zambia",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2019/07/09/trans-womans-naked-protest-roils-zambia/",
+   "title": "Trans woman’s naked protest roils Zambia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2019-07-09",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2022/10/05/zambia-archbishops-anti-lgbtq-appeal-comes-under-fire-from-all-sides/",
+   "title": "Zambia: Archbishop’s anti-LGBTQ+  appeal comes under fire from all sides",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-10-05",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://diggers.news/courts/2024/06/04/activist-asks-concourt-to-clarify-the-order-of-nature-in-sexual-practices/",
+   "title": "Activist asks ConCourt to clarify “the order of nature” in sexual practices",
+   "publisher": "News Diggers",
+   "date": "2024-06-05",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://diggers.news/local/2025/01/22/church-mother-bodies-ask-concourt-to-throw-out-sexual-orientation-petition/",
+   "title": "Church mother bodies ask ConCourt to throw out 'sexual orientation' petition – Zambia",
+   "publisher": "News Diggers",
+   "date": "2025-01-23",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/zambia",
+   "title": "World Report 2026: Zambia",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://database.ilga.org/zambia-lgbti",
+   "title": "ILGA World Database: Zambia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 13,
+   "url": "https://www.equaldex.com/region/zambia",
+   "title": "Equaldex: Zambia",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/zambia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 7,
+   "to": 6,
+   "text": "trans women report rape and strip searches."
+  }
+ ]
+}

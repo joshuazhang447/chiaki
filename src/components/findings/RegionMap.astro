@@ -1,0 +1,20 @@
+---
+import { region, type RegionOptions } from '../../data/shapes.js';
+
+type Props = RegionOptions;
+
+const map = region(Astro.props);
+---
+
+<div class="region" style={`aspect-ratio: ${map.width} / ${map.height}`} aria-hidden="true">
+  <svg viewBox={`0 0 ${map.width} ${map.height}`}>
+    <path d={map.others}></path>
+    <path class="on" d={map.shown}></path>
+    {map.dots.map(([x, y]) => (
+      <circle cx={x} cy={y} r="7"></circle>
+    ))}
+  </svg>
+  {map.labels.map(({ name, x, y }) => (
+    <span style={`left: ${x.toFixed(2)}%; top: ${y.toFixed(2)}%`}>{name}</span>
+  ))}
+</div>

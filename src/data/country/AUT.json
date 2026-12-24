@@ -1,0 +1,270 @@
+{
+ "entries": 12,
+ "years": "2006 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1), health service (1).",
+ "note": "",
+ "few": "",
+ "law": "Marker changes need a professional statement but no surgery. In December 2025 the Constitutional Court ruled that anyone, not only intersex people, can have their gender entry removed. Hate-crime law names only sexual orientation.",
+ "life": "Acceptance is good in Vienna and mixed elsewhere. More than 30 groups have called for a national plan against hate crime.",
+ "events": [
+  {
+   "id": "AUT-001",
+   "date": "Jul 2006",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A trans woman stays married to her wife after legal recognition, in effect the country's first same-sex marriage.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "AUT-002",
+   "date": "2009",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The courts end the surgery requirement.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "AUT-003",
+   "date": "May 2019",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Intersex activist Alex Jürgen receives documents with a third gender option.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "AUT-004",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Vienna politician Dominik Nepp mocks trans and intersex people in the city council.",
+   "who": "Government or officials",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "AUT-005",
+   "date": "Jan 2024",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "Police start to record bias against trans people as a category of its own.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AUT-006",
+   "date": "May 2024",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Vienna court orders the health insurance to pay for part of a trans woman's hair removal.",
+   "who": "Court",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "AUT-007",
+   "date": "Jan 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Higher Administrative Court overturns a ruling that let a person delete the gender entry.",
+   "who": "Court",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AUT-008",
+   "date": "May 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The Green Party submits a bill to ban conversion practices.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AUT-009",
+   "date": "Aug 2025",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Austria issues its first gender-neutral passport to a non-binary citizen registered in Germany.",
+   "who": "Government or parliament",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "AUT-010",
+   "date": "18 Dec 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court lets a non-binary person remove their gender marker and says limits to intersex people are discrimination.",
+   "who": "Court",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "AUT-011",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Administrative Court tries to limit registry entries to biological sex.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "AUT-012",
+   "date": "9 Sep 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two hospitals in Linz send away a trans woman who had been raped. Three queer groups demand consequences.",
+   "who": "Health service",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "killings": {
+  "total": 2,
+  "records": [
+   {
+    "date": "19 Jan 2015",
+    "place": "Vienna",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2015/01/19/hande-o_vienna-austria_906d4d4d"
+   },
+   {
+    "date": "25 Jun 2026",
+    "place": "Vienna",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/25/etchika-pollex_vienna-austria_d47c76c1"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2014. Self-declaration: no. Surgery: not required. Minors: available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "74/100 overall, 88 legal, 60 public opinion",
+  "Freedom in the World 2026": "94/100, Free",
+  "Global Acceptance Index 2017–2020": "7.20 out of 10",
+  "Trans Rights Index 2026": "17.5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     48
+    ],
+    [
+     "rare",
+     34
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/austria",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Austria",
+   "title": "LGBTQ rights in Austria",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://database.ilga.org/austria-lgbti",
+   "title": "ILGA World Database: Austria",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.pinknews.co.uk/2019/05/14/austria-third-gender-option-documents/",
+   "title": "Austria recognises third gender option in official documents",
+   "publisher": "PinkNews",
+   "date": "14 May 2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=34",
+   "title": "Annual Review 2024: Austria, p. 34 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Austria.pdf",
+   "title": "Annual Review 2026: Austria",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=35",
+   "title": "Annual Review 2025: Austria, p. 35 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://tgeu.org/major-win-for-non-binary-people-in-austria/",
+   "title": "Major Win for Non-Binary People in Austria",
+   "publisher": "TGEU",
+   "date": "2026-02-23",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.equaldex.com/region/austria",
+   "title": "Equaldex: Austria",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ggg.at/2026/09/07/trans-frau-nach-vergewaltigung-weitergeschickt-vereine-fordern-konsequenzen/",
+   "title": "Trans woman sent away after rape: Associations demand consequences",
+   "publisher": "ggg.at",
+   "date": "2026-09-09",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/austria/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

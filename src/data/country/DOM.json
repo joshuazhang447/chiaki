@@ -1,0 +1,435 @@
+{
+ "entries": 12,
+ "years": "2004 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2), government or officials (1), court (1).",
+ "note": "",
+ "few": "",
+ "law": "Gender markers cannot be changed. Names can, through a slow official process. There is no general law against discrimination by gender identity, although the 2011 HIV law mentions it.",
+ "life": "Trans sex workers have faced repeated killings, and surveys show very low support for trans rights. Trans groups such as TRANSSA are long established.",
+ "events": [
+  {
+   "id": "DOM-001",
+   "date": "2004",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Trans sex workers found their own support organisation.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "DOM-002",
+   "date": "2009",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Official sources record at least 14 murders of trans sex workers between 2006 and 2009.",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "DOM-003",
+   "date": "2011",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "HIV/AIDS Law 135-11 bans discrimination by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "DOM-004",
+   "date": "Jun 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "A presidential decree lets 35 trans people change their legal names, including TV journalist Mia Cepeda.",
+   "who": "Government or parliament",
+   "sources": [
+    5,
+    2
+   ]
+  },
+  {
+   "id": "DOM-005",
+   "date": "Mar 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Amnesty International reports that police rape and abuse trans sex workers.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "DOM-006",
+   "date": "15 Aug 2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "An equality bill that included document changes expires in Congress.",
+   "who": "Government or parliament",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "DOM-007",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Observers report that police harass, abuse and arrest trans women on grounds such as indecency or loitering.",
+   "who": "Police or state forces",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "DOM-008",
+   "date": "Jan 2023",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new civil status law makes name changes more regular but leaves the gender marker fixed.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "DOM-009",
+   "date": "11 Nov 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Queer Haitian migrants face mass deportation.",
+   "who": "Government or officials",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "DOM-010",
+   "date": "Nov 2025",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Constitutional Court ends punishment of police and soldiers for gay sex and bans discrimination by orientation.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "DOM-011",
+   "date": "28 Aug 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Conservative groups and 175 citizens ask the Constitutional Court to reject a case that would add gender identity to the new penal code.",
+   "who": "Court",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "DOM-012",
+   "date": "31 Aug 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "Jayden Resto Holguín, a trans man, and Regina Balaguer, a trans woman, marry legally after officials sent them from office to office and treated them in a transphobic way.",
+   "sources": [
+    13,
+    14
+   ]
+  }
+ ],
+ "killings": {
+  "total": 25,
+  "other": 7,
+  "records": [
+   {
+    "date": "8 Mar 2009",
+    "place": "Santiago",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2009/03/08/kirsi-ubri_santiago-dominican-republic_ee437d09"
+   },
+   {
+    "date": "21 Apr 2009",
+    "place": "Santiago",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2009/04/21/jeva-padilla_santiago-dominican-republic_b43e8228"
+   },
+   {
+    "date": "23 Apr 2009",
+    "place": "Santiago",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2009/04/23/ramon-martinez_santiago-dominican-republic_ffffa975"
+   },
+   {
+    "date": "25 Nov 2009",
+    "place": "Santo Domingo, Distrito Nacional",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/25/kelly-correa-pichardo-alejandro_santo-domingo-distrito-nacional-dominican-republic_4a0d4976"
+   },
+   {
+    "date": "30 Mar 2010",
+    "place": "Santo Domingo, Distrito Nacional",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2010/03/30/monchina-de-jesus-crisostomo-de-leon_santo-domingo-distrito-nacional-dominican-republic_6ac72385"
+   },
+   {
+    "date": "14 May 2010",
+    "place": "San Cristóbal",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2010/05/14/name-unknown_san-cristobal-dominican-republic_1e4e22e2"
+   },
+   {
+    "date": "1 Jul 2010",
+    "place": "Villa Mella, Santo Domingo",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2010/07/01/arenita-corporan-suero_villa-mella-santo-domingo-dominican-republic_4759ee3e"
+   },
+   {
+    "date": "18 Apr 2011",
+    "place": "Bajos de Haina, San Cristóbal",
+    "how": "burnt",
+    "url": "https://tdor.translivesmatter.info/reports/2011/04/18/cristal-sodi-david-reyes_bajos-de-haina-san-cristobal-dominican-republic_58678157"
+   },
+   {
+    "date": "5 May 2011",
+    "place": "El Batey, Sosúa, Puerto Plata",
+    "how": "not reported",
+    "url": "https://tdor.translivesmatter.info/reports/2011/05/05/naomi-leonel-carmona-adames_el-batey-sosua-puerto-plata-dominican-republic_7be66554"
+   },
+   {
+    "date": "4 Oct 2011",
+    "place": "Santo Domingo, Distrito Nacional",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2011/10/04/tierrita-jose-manuel-concepcion_santo-domingo-distrito-nacional-dominican-republic_90a7c21e"
+   },
+   {
+    "date": "18 Aug 2013",
+    "place": "Santo Domingo, Distrito National",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2013/08/18/esmeralda-garcia-retes_santo-domingo-distrito-national-dominican-republic_98c73f2c"
+   },
+   {
+    "date": "1 Nov 2014",
+    "place": "Santo Domingo",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2014/11/01/kimberly-sody-ricardo-reyes_santo-domingo-dominican-republic_fe94b182"
+   },
+   {
+    "date": "10 Sep 2016",
+    "place": "La Romana",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2016/09/10/f-natera-encarnacion_la-romana-dominican-republic_9a6bc201"
+   },
+   {
+    "date": "25 Oct 2016",
+    "place": "Santo Domingo, Distrito Nacional",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2016/10/25/name-unknown_santo-domingo-distrito-nacional-dominican-republic_ec86dd64"
+   },
+   {
+    "date": "4 Jun 2017",
+    "place": "Higüey, La Altagracia",
+    "how": "dismembered",
+    "url": "https://tdor.translivesmatter.info/reports/2017/06/04/jessica-rubi-mori_higuey-la-altagracia-dominican-republic_bd2f0895"
+   },
+   {
+    "date": "22 Jul 2017",
+    "place": "Santo Domingo, Distrito Nacional",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/07/22/carolina-alexis-zapata-carolina-la-mala_santo-domingo-distrito-nacional-dominican-republic_551578a5"
+   },
+   {
+    "date": "6 Nov 2017",
+    "place": "Baitoa, Santiago",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2017/11/06/wander-perez_baitoa-santiago-dominican-republic_c5d0e4ea"
+   },
+   {
+    "date": "27 Jan 2018",
+    "place": "Los Guaricanos, La Vega",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/01/27/blanca_los-guaricanos-la-vega-dominican-republic_7184a5f5"
+   },
+   {
+    "date": "15 Oct 2018",
+    "place": "Punta Cana, Higüey",
+    "how": "stoned",
+    "url": "https://tdor.translivesmatter.info/reports/2018/10/15/marisa-sanchez-haitianita_punta-cana-higuey-dominican-republic_d3472a89"
+   },
+   {
+    "date": "23 Dec 2018",
+    "place": "Verón, Punta Cana, Higüey",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/12/23/jessica-bracamonte_veron-punta-cana-higuey-dominican-republic_0a44ab74"
+   },
+   {
+    "date": "1 Jan 2019",
+    "place": "Maimón, Monseñor Nouel",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/01/01/devora-montolio_maimon-monsenor-nouel-dominican-republic_edf1b584"
+   },
+   {
+    "date": "3 Aug 2019",
+    "place": "Chalona, San Juan de la Maguana",
+    "how": "beaten and stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2019/08/03/rosalinda-perez-beriguete_chalona-san-juan-de-la-maguana-dominican-republic_fe1c923d"
+   },
+   {
+    "date": "20 Sep 2020",
+    "place": "Santo Domingo, Distrito National",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2020/09/20/armando-ventura_santo-domingo-distrito-national-dominican-republic_9a1d1ded"
+   },
+   {
+    "date": "23 Dec 2022",
+    "place": "Santiago",
+    "how": "beaten and drowned",
+    "url": "https://tdor.translivesmatter.info/reports/2022/12/23/brauny-alcantara_santiago-dominican-republic_43de2a4b"
+   },
+   {
+    "date": "23 Jun 2025",
+    "place": "Jarabacoa, La Vega",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2025/06/23/ezra-hulett_jarabacoa-la-vega-dominican-republic_a9092780"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but banned for minors",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "37/100 overall, 42 legal, 33 public opinion",
+  "Freedom in the World 2026": "67/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "4.98 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.radiomitos.cl/magazin/?p=5082",
+   "title": "República Dominicana: dos detenidos por caso de travestis asesinados",
+   "publisher": "Radio Mitos",
+   "date": "29 May 2013",
+   "archive": "https://web.archive.org/web/20150212174934/http://www.radiomitos.cl/magazin/?p=5082",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Dominican_Republic",
+   "title": "LGBTQ rights in the Dominican Republic",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://time.com/5560498/international-transgender-day-of-visibility-2019/",
+   "title": "'I Dream of a Queer Future': A Conversation Between Two Activists on International Transgender Day of Visibility",
+   "publisher": "Time (magazine)",
+   "date": "1 April 2019",
+   "archive": "https://web.archive.org/web/20250215043542/https://time.com/5560498/international-transgender-day-of-visibility-2019/",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "http://www.msp.gob.do/oai/Documentos/Leyes/LEY_135-11_MarcoJuridicoVIHSida_20141008.pdf",
+   "title": "Ley 135-11 VIH/Sida",
+   "publisher": "msp.gob.do",
+   "archive": "https://web.archive.org/web/20180417031157/http://www.msp.gob.do/oai/Documentos/Leyes/LEY_135-11_MarcoJuridicoVIHSida_20141008.pdf",
+   "test": "gone"
+  },
+  {
+   "n": 5,
+   "url": "http://telesistema11.com.do/telenoticias/nacionales/mia-cepeda-promueve-derechos-de-comunidad-lgtb-al-cambiar-de-nombre",
+   "title": "Mía Cepeda promueve derechos de comunidad LGTB al cambiar de nombre",
+   "publisher": "telesistema11.com.do",
+   "archive": "https://web.archive.org/web/20180708191608/http://telesistema11.com.do/telenoticias/nacionales/mia-cepeda-promueve-derechos-de-comunidad-lgtb-al-cambiar-de-nombre",
+   "test": "gone"
+  },
+  {
+   "n": 6,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/dominican-republic/",
+   "title": "2019 Country Report on Human Rights Practices: Dominican Republic",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://database.ilga.org/dominican-republic-lgbti",
+   "title": "ILGA World Database: Dominican Republic",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/dominican-republic/",
+   "title": "2022 Country Report on Human Rights Practices: Dominican Republic",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.equaldex.com/region/dominican-republic",
+   "title": "Equaldex: Dominican Republic",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2025/11/11/queer-haitian-migrants-mass-deportations/",
+   "title": "Queer Haitian migrants need support amid mass deportations",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-11-11",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2026/01/01/2025-lgbtq-rights-update-progress-and-backsliding-in-latin-america-and-caribbean/",
+   "title": "2025 LGBTQ rights update: Latin America and Caribbean",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-01",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://elnuevodiario.com.do/sociedad-civil-y-ciudadanos-se-oponen-a-accion-ante-tc-por-articulo-173-del-codigo-penal/",
+   "title": "Organizations oppose action before the Constitutional Court seeking to introduce gender ideology into the Penal Code",
+   "publisher": "El Nuevo Diario",
+   "date": "2026-08-28",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://dominicantoday.com/trans-couple-legally-marries-in-dominican-republic/",
+   "title": "Trans couple legally marries in Dominican Republic",
+   "publisher": "Dominican Today",
+   "date": "2026-08-31",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://hoy.com.do/el-pais/proposito-pareja-trans-instituciones-divulgar-tus-datos-personales_1100982_amp.html",
+   "title": "Regarding transgender couples: When can institutions disclose your personal data and when can't they?",
+   "publisher": "Hoy (Dominican Republic)",
+   "date": "2026-09-05",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://freedomhouse.org/country/dominican-republic/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

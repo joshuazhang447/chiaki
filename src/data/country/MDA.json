@@ -1,0 +1,320 @@
+{
+ "entries": 15,
+ "years": "2001 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: family (1), one or two people (1), government or officials (1), police or state forces (1).",
+ "note": "",
+ "few": "",
+ "law": "Courts accept a psychiatric diagnosis without surgery. Discrimination law was widened in 2022 and 2023 as part of EU accession. Local bans continue in Gagauzia and in Russian-backed Transnistria.",
+ "life": "Acceptance is among the lowest measured in Europe, yet Chisinau's Pride now runs with full police protection.",
+ "events": [
+  {
+   "id": "MDA-001",
+   "date": "2001",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The civil status law allows changes with a medical certificate.",
+   "who": "Government or parliament",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MDA-002",
+   "date": "2 Nov 2012",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court tells judges that surgery is not needed for new documents.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MDA-003",
+   "date": "2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A national \"propaganda\" ban passes in June and is repealed in October.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MDA-004",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "Three trans people win a new name and gender entry in court, although no clear procedure exists.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MDA-005",
+   "date": "May 2018",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Police use tear gas to protect Pride from protesters.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "MDA-006",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A father beats his 18-year-old trans son and throws him out of the home.",
+   "who": "Family",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "MDA-007",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The state agency for documents refuses to change the papers of trans people, although courts ordered it.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "MDA-008",
+   "date": "Apr 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "People protest at the government building after the death of a trans pupil who was bullied at school.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "MDA-009",
+   "date": "Jun 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A news site publishes the secret location of a camp for trans people.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "MDA-010",
+   "date": "2023",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Law No. 2 adds gender identity to protected grounds.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MDA-011",
+   "date": "Jan 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A passenger and a bus conductor assault a trans man in Chisinau.",
+   "who": "One or two people",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MDA-012",
+   "date": "Jun 2024",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The largest Pride so far brings more than 800 people.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MDA-013",
+   "date": "May 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Chisinau's mayor signs an order restricting LGBTI topics in schools and events.",
+   "who": "Government or officials",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "MDA-014",
+   "date": "10 Sep 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "An Azerbaijani trans activist is harassed at the border.",
+   "who": "Police or state forces",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "MDA-015",
+   "date": "18 Oct 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The European Court of Human Rights rules that Moldova discriminated when it restricted a 2013 march by GENDERDOC-M. It awards the group 4,500 euros.",
+   "who": "Court",
+   "sources": [
+    14,
+    15
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Nominally Possible. Self-declaration: no. Surgery: unclear. Minors: not available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Legal",
+  "Equality Index": "38/100 overall, 68 legal, 8 public opinion",
+  "Freedom in the World 2026": "60/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "1.91 out of 10",
+  "Trans Rights Index 2026": "14 of 32 indicators"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://database.ilga.org/moldova-lgbti",
+   "title": "ILGA World Database: Moldova",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/moldova",
+   "title": "Equaldex: Moldova",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2015.pdf#page=118",
+   "title": "Annual Review 2015: Moldova, p. 118 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2015",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2018/05/22/moldova-pride-2018-anti-lgbt-protests-tear-gas/",
+   "title": "Police in Moldova use tear gas on anti-LGBT protesters trying to disrupt Pride march",
+   "publisher": "PinkNews",
+   "date": "2018-05-22",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=98",
+   "title": "Annual Review 2022: Moldova, p. 98 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/moldova/",
+   "title": "2021 Country Report on Human Rights Practices: Moldova",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/moldova/",
+   "title": "2022 Country Report on Human Rights Practices: Moldova",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=104",
+   "title": "Annual Review 2024: Moldova, p. 104 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/api/downloader/download/1/MD%20-%20LEG%20-%20Law%20No%202%20(2023)%20-%20OR-OFF%20(ro).pdf",
+   "title": "MD   LEG   Law No 2 (2023)   OR OFF (ro)",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=98",
+   "title": "Annual Review 2025: Moldova, p. 98 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://globalvoices.org/2024/06/25/russian-lgbtq-activist-attended-the-pride-march-in-moldova/",
+   "title": "Russian LGBTQ+ activist attended the Pride march in Moldova",
+   "publisher": "Global Voices",
+   "date": "2024-06-25",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Moldova.pdf",
+   "title": "Annual Review 2026: Moldova",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://tgeu.org/azerbaijani-trans-activist-alex-shah-harassed-at-moldovan-border/",
+   "title": "Azerbaijani trans activist Alex Shah harassed at Moldovan border",
+   "publisher": "TGEU",
+   "date": "2025-09-10",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.queer.de/detail.php?article_id=59993",
+   "title": "Moldova condemned for discrimination at LGBTI march",
+   "publisher": "Queer",
+   "date": "2026-10-18",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://point.md/ru/novosti/obschestvo/moldova-vyplatit-genderdoc-m-4500-evro-za-diskriminatsiiu-pri-perenose-lgbt-marshei/",
+   "title": "Moldova to pay Genderdoc-M €4,500 for discrimination in postponing LGBT marches",
+   "publisher": "Point",
+   "date": "2026-10-18",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://freedomhouse.org/country/moldova/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 17,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Moldova",
+   "title": "LGBTQ rights in Moldova",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

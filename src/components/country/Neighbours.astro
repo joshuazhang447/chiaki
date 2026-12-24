@@ -1,0 +1,41 @@
+---
+import { atlas, regions, type Place } from '../../data/atlas.ts';
+import { silhouette } from '../../data/shapes.js';
+import { url } from '../../data/url.ts';
+
+interface Props {
+  place: Place;
+}
+
+const SIZE = 100;
+const TOLERANCE = 0.7;
+const { place } = Astro.props;
+const region = regions[place.region];
+const others = atlas
+  .filter(({ region, code }) => region === place.region && code !== place.code)
+  .map((other) => ({ ...other, shape: silhouette(other.code, SIZE, TOLERANCE) }));
+---
+
+<section class="near">
+  <div class="t">
+    <h2>More in {region.name}</h2>
+    <p>
+      <a class="lnk" href={url('/en/countries/')}>
+        All 199 countries
+      </a>
+    </p>
+  </div>
+  <ul>
+    {others.map(({ name, overall, level, href, shape }) => (
+      <li>
+        <a href={href} data-l={level}>
+          <svg class="mini" viewBox={`0 0 ${shape.width} ${shape.height}`} aria-hidden="true">
+            <path d={shape.path} />
+          </svg>
+          <span>{name}</span>
+          <b>{overall.toFixed(1)}</b>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>

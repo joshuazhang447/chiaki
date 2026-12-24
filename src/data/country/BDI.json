@@ -1,0 +1,186 @@
+{
+ "entries": 8,
+ "years": "2009 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (2).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Homosexuality has been a crime since 2009 with up to two years in prison. According to local groups, a trans person who presents papers can be accused of fraud. In 2023 the president said gay people should be stoned.",
+ "life": "Violence and family rejection are common. Groups have been raided and work in secret.",
+ "events": [
+  {
+   "id": "BDI-001",
+   "date": "22 Apr 2009",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code bans homosexuality for the first time.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "BDI-002",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police and the youth league of the ruling party harass LGBT people, arrest them and demand bribes.",
+   "who": "Police or state forces",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BDI-003",
+   "date": "3 Mar 2020",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A news report recalls that LGBT people in Burundi are tortured and that schools expel queer children.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "BDI-004",
+   "date": "23 Feb 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police arrest 24 people at an HIV seminar in Gitega. They are charged with \"homosexual practices\".",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "BDI-005",
+   "date": "Dec 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "President Ndayishimiye calls for gay people to be stoned in stadiums.",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BDI-006",
+   "date": "29 Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "LGBT refugees face attacks in a camp in Uganda.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BDI-007",
+   "date": "7 Jan 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A country report finds harassment and family rejection at a high level.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BDI-008",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Human Rights Watch confirms that the ban on same-sex relations is still in force.",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Fine as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "11/100 overall, 11 legal, 10 public opinion",
+  "Freedom in the World 2026": "13/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.30 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/burundi",
+   "title": "Equaldex: Burundi",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2026/01/07/spotlight-on-burundi-where-the-president-wants-gays-to-be-stoned/",
+   "title": "Spotlight on Burundi, where the president wants gays to be stoned",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-07",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/burundi/",
+   "title": "2017 Country Report on Human Rights Practices: Burundi",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.thepinknews.com/2020/03/03/margaret-court-church-homophobe-crimes-humanity-torture-burundi-regime-pierre-nkurunziza/",
+   "title": "Award-winning homophobe Margaret Court throws her support behind a regime known for torturing queer people",
+   "publisher": "PinkNews",
+   "date": "2020-03-03",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.africanews.com/2023/03/09/burundis-homosexuality-crackdown-24-people-prosecuted/",
+   "title": "Burundi's homosexuality crackdown: 24 people prosecuted",
+   "publisher": "Africanews",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Burundi",
+   "title": "LGBTQ rights in Burundi",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2025/04/29/refugee-camp-uganda-anti-lgbt-violence/",
+   "title": "Refugee camp in Uganda plagued with anti-LGBT violence",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-04-29",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/burundi",
+   "title": "World Report 2026: Burundi",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://database.ilga.org/burundi-lgbti",
+   "title": "ILGA World Database: Burundi",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 10,
+   "url": "https://freedomhouse.org/country/burundi/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

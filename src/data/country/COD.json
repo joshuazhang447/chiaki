@@ -1,0 +1,412 @@
+{
+ "entries": 20,
+ "years": "2013 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), group or mob (2), armed group (2), government or officials (2), religious leaders (1).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex relations are legal, but \"public decency\" laws are used against people and politicians call for a ban. A former justice minister told prosecutors in 2024 to pursue LGBT people. Trans people were turned away or attacked when they tried to register to vote in 2023.",
+ "life": "In the east, trans women are called sorcerers and are targets for rebel groups. Several were abducted in 2025 in areas held by M23.",
+ "events": [
+  {
+   "id": "COD-001",
+   "date": "22 May 2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Activists are arrested and beaten.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "COD-002",
+   "date": "14 Apr 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A local leader and a group of residents threaten five gay and trans people in Bukavu and force them out of their home.",
+   "who": "Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "COD-003",
+   "date": "30 Jun 2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A young trans activist flees after an attack.",
+   "who": "Not stated",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "COD-004",
+   "date": "Feb 2019 to Jun 2020",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The group Oasis counts 226 violations against LGBT people in Kinshasa. A third are physical violence and 16 per cent are rape.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "COD-005",
+   "date": "2 Sep 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Emily, a 20-year-old trans woman, tells how violence and stigma made her leave Goma for Kenya.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "COD-006",
+   "date": "Dec 2021 to Feb 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans people are beaten and sexually assaulted in Bukavu. Police force six young LGBT people out of their homes.",
+   "who": "Police or state forces",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "COD-007",
+   "date": "19 May 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Cherie, a trans woman who leads an LGBTQ group in the east, flees at night by boat after threats to burn her alive and an attempt by police to arrest her.",
+   "who": "Police or state forces",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "COD-008",
+   "date": "15 Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Traditional chiefs condemn seven trans women to forced labour.",
+   "who": "Religious leaders",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "COD-009",
+   "date": "Aug 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A local group counts 27 \"corrective\" rapes since January, mostly of lesbians and trans women, and four cases of mutilation.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "COD-010",
+   "date": "5 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rights group reports more \"corrective\" rapes of trans women and lesbians.",
+   "who": "Not stated",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "COD-011",
+   "date": "30 Jan 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A rebel group forces trans people from their homes. Camp residents call them sorcerers.",
+   "who": "Armed group",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "COD-012",
+   "date": "Mar 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Trans people are attacked and harassed in centres for voter registration. More than 46 cannot register to vote.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "COD-013",
+   "date": "12 Apr 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Groups report machete attacks, rape and arson.",
+   "who": "Not stated",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "COD-014",
+   "date": "10 May 2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Three suicides shake the community in the east.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "COD-015",
+   "date": "23 Jun 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The media regulator warns broadcasters against content about LGBTQ people.",
+   "who": "Government or officials",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "COD-016",
+   "date": "18 Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Gangs target LGBTQ people in Kamituga.",
+   "who": "Group or mob",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "COD-017",
+   "date": "Sep 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Local groups document new cases of \"corrective\" rape, mostly of lesbian and trans women, from January to September.",
+   "who": "Not stated",
+   "sources": [
+    16
+   ]
+  },
+  {
+   "id": "COD-018",
+   "date": "16 Nov 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Nine trans women from Kamituga are attacked and moved to safety before the elections.",
+   "who": "Not stated",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "COD-019",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The justice minister orders prosecutors to pursue gay people without a legal basis.",
+   "who": "Government or officials",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "id": "COD-020",
+   "date": "17 Jul 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three trans women are abducted and homes are looted in the area held by M23.",
+   "who": "Armed group",
+   "sources": [
+    17
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "22/100 overall, 36 legal, 8 public opinion",
+  "Freedom in the World 2026": "18/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.32 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://76crimes.com/2013/05/22/congo-lgbt-activists-arrested-beaten-released-update/",
+   "title": "Congo: LGBT activists arrested, beaten, released (update)",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2013-05-22",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://76crimes.com/2017/06/23/in-bukavu-anti-lgbti-hate-crimes-are-common-condoned/",
+   "title": "In Bukavu, anti-LGBTI hate crimes are common, condoned",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2017/06/30/congo-trans-victim-of-anti-lgbt-attack-seeks-safety/",
+   "title": "Congo: Trans victim of anti-LGBT attack seeks safety",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2017-06-30",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=458565",
+   "title": "Response to information request COD200957.E: Democratic Republic of the Congo: Treatment of individuals based on their sexual orientation, gender identity and expression,",
+   "publisher": "Immigration and Refugee Board of Canada",
+   "date": "2022-03-22",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://africanfeminism.com/from-goma-to-nairobi-one-trans-woman-refugees-journey-in-search-of-safety/",
+   "title": "From Goma to Nairobi: One Trans Woman Refugee’s Journey in Search of Safety",
+   "publisher": "African Feminism",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2022/05/19/cheries-story-drc-queer-rights-activist-forced-to-go-into-hiding/",
+   "title": "Cherie's story: DRC queer rights activist forced to go into hiding",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2022/08/15/traditional-chiefs-in-dr-congo-condemn-7-trans-women-to-slavery/",
+   "title": "Traditional chiefs in DR Congo condemn 7 trans women to slavery",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-08-15",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/democratic-republic-of-the-congo/",
+   "title": "2022 Country Report on Human Rights Practices: Democratic Republic of the Congo",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2023/01/05/congo-targeted-by-homophobic-attacks-lgbti-defenders-work-to-help-victims/",
+   "title": "Congo: Targeted by homophobic attacks, LGBTI defenders work to help victims",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.washingtonblade.com/2023/01/30/congolese-rebel-group-displaces-transgender-people/",
+   "title": "Congolese rebel group displaces transgender people",
+   "publisher": "Washington Blade",
+   "date": "2023-01-30",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2023/11/22/trans-women-in-the-congo-face-new-dangers-during-election-campaign/",
+   "title": "Trans women in the Congo face new dangers during election campaign",
+   "publisher": "Erasing 76 Crimes",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://76crimes.com/2023/04/12/plea-for-action-against-congo-machete-attack-rapes-arson/",
+   "title": "Plea for action against Congo machete attack, rapes, arson",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-04-12",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2023/05/10/trigger-warning-three-suicides-shake-lgbti-community-in-eastern-congo/",
+   "title": "Trigger warning: Three suicides shake LGBTI+ community in eastern Congo",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2023-05-10",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.washingtonblade.com/2023/06/23/congolese-government-cautions-media-not-to-promote-lgbtq-specific-content/",
+   "title": "Congolese government cautions media not to promote LGBTQ-specific content",
+   "publisher": "Washington Blade",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.washingtonblade.com/2023/09/18/lgbtq-congolese-in-kamituga-under-attack/",
+   "title": "LGBTQ Congolese in Kamituga under attack",
+   "publisher": "Washington Blade",
+   "date": "2023-09-18",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/democratic-republic-of-the-congo/",
+   "title": "2023 Country Report on Human Rights Practices: Democratic Republic of the Congo",
+   "publisher": "US State Department",
+   "date": "2023",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://76crimes.com/2025/07/17/lgbt-rights-under-attack-in-areas-of-congo-controlled-by-m23-rebels/",
+   "title": "LGBT+ lives at risk in areas of Congo controlled by M23 rebels",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-07-17",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://database.ilga.org/democratic-republic-of-congo-lgbti",
+   "title": "ILGA World Database: Democratic Republic of Congo",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 19,
+   "url": "https://www.equaldex.com/region/democratic-republic-of-the-congo",
+   "title": "Equaldex: Democratic Republic of the Congo",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 20,
+   "url": "https://freedomhouse.org/country/democratic-republic-congo/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 21,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_Democratic_Republic_of_the_Congo",
+   "title": "LGBTQ rights in the Democratic Republic of the Congo",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "part": 3,
+   "from": 10,
+   "to": 8,
+   "text": "police forced LGBT people out of their homes and tried to arrest the trans leader of a rights group."
+  },
+  {
+   "part": 7,
+   "from": 3,
+   "to": 2,
+   "text": "\"Corrective\" rapes, mutilation, abduction and arson."
+  }
+ ]
+}

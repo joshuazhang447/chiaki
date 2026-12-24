@@ -1,0 +1,315 @@
+{
+ "entries": 13,
+ "years": "1929 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Denmark was the first country in Europe to adopt self-declaration for adults, in 2014, and the first to stop classing trans identity as a mental disorder. Youth care became more cautious in 2023, and minors still cannot change their legal gender.",
+ "life": "A safe country with strong support. Politicians on the right have begun to target \"woke\" LGBT+ materials.",
+ "events": [
+  {
+   "id": "DNK-001",
+   "date": "1929",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "Denmark passes one of the first laws under which surgery can lead to a change of legal sex.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "DNK-002",
+   "date": "1930",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Lili Elbe has some of the first known gender-affirming operations and later receives a new Danish passport.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "DNK-003",
+   "date": "Feb 2013",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Guatemalan trans woman wins asylum, the first such case in the country.",
+   "who": "Court",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "DNK-004",
+   "date": "1 Sep 2014",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Self-declaration takes effect after a six-month reflection period.",
+   "who": "Government or parliament",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "DNK-005",
+   "date": "2015",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court rules that dismissal of a trans woman can be sex discrimination.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "DNK-006",
+   "date": "1 Jan 2017",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "Trans identity is removed from the national list of mental disorders.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "DNK-007",
+   "date": "Dec 2021",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Hate-crime and discrimination laws name gender identity and expression.",
+   "who": "Government or parliament",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "DNK-008",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Trans people report that services refused them, and that strangers threatened or attacked them.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "DNK-009",
+   "date": "Feb 2022",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The first crisis centre for LGBTQI people from ethnic minorities opens.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "DNK-010",
+   "date": "May 2023",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A high court rules that a trans woman may be held in a men's prison.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "DNK-011",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "New guidance limits medical treatment for young people.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "DNK-012",
+   "date": "2 Mar 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "LGBTQ+ refugees describe Denmark's temporary protection system as a constant threat.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "DNK-013",
+   "date": "24 Oct 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Politicians in the Region of Southern Denmark reject an LGBTQ+ handbook for health staff. Critics call its language \"woke\".",
+   "sources": [
+    13,
+    14
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2005. Self-declaration: yes. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, no restrictions",
+  "Non-binary recognition": "Recognized",
+  "Gender-affirming care": "Legal",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation and gender identity",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "82/100 overall, 94 legal, 69 public opinion",
+  "Freedom in the World 2026": "97/100, Free",
+  "Global Acceptance Index 2017–2020": "8.69 out of 10",
+  "Trans Rights Index 2026": "26 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     39
+    ],
+    [
+     "rare",
+     47
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/denmark",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Denmark",
+   "title": "LGBTQ rights in Denmark",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.upi.com/Top_News/World-News/2013/02/04/Transgender-woman-given-asylum-in-Denmark/45501359986143/",
+   "title": "Transgender woman given asylum in Denmark",
+   "publisher": "upi.com",
+   "test": "blocked"
+  },
+  {
+   "n": 3,
+   "url": "http://www.thenewcivilrightsmovement.com/denmark_s_new_gender_recognition_law",
+   "title": "Denmark s new gender recognition law",
+   "publisher": "thenewcivilrightsmovement.com",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "http://www.lgbt-ep.eu/press-releases/denmark-becomes-europes-leading-country-on-legal-gender-recognition/",
+   "title": "Denmark becomes Europe's leading country on legal gender recognition &#124; The European Parliament Intergroup on LGBTI Rights",
+   "publisher": "lgbt-ep.eu",
+   "date": "2014-06-12",
+   "archive": "https://web.archive.org/web/20150212093918/http://www.lgbt-ep.eu/press-releases/denmark-becomes-europes-leading-country-on-legal-gender-recognition/",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.washingtonblade.com/2017/01/04/denmark-no-longer-considers-transgender-people-mentally-ill/",
+   "title": "Denmark no longer considers transgender people mentally ill",
+   "publisher": "Washington Blade",
+   "date": "4 January 2017",
+   "archive": "https://web.archive.org/web/20260427143324/https://www.washingtonblade.com/2017/01/04/denmark-no-longer-considers-transgender-people-mentally-ill/",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://web.archive.org/web/20130717085454/http://old.ilga.org/Statehomophobia/ILGA_State_Sponsored_Homophobia_2013.pdf",
+   "title": "ILGA State Sponsored Homophobia 2013",
+   "publisher": "Web archive",
+   "date": "17 July 2013",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "http://www.non-discrimination.net/content/main-legislation-17",
+   "title": "Main legislation",
+   "publisher": "non-discrimination.net",
+   "archive": "https://web.archive.org/web/20131212233420/http://www.non-discrimination.net/content/main-legislation-17",
+   "test": "gone"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=52",
+   "title": "Annual Review 2022: Denmark, p. 52 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/denmark/",
+   "title": "2022 Country Report on Human Rights Practices: Denmark",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=59",
+   "title": "Annual Review 2024: Denmark, p. 59 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://ugeskriftet.dk/videnskab/sundhedsfaglige-tilbud-til-born-og-unge-med-konsubehag",
+   "title": "Sundhedsfaglige tilbud til børn og unge med kønsubehag",
+   "publisher": "ugeskriftet.dk",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2026/03/02/temporary-refugee-status-poses-constant-threat-to-lgbtq-asylum-seekers-horribly-inhumane/",
+   "title": "Temporary refugee status poses ‘constant threat’ to LGBTQ+ asylum seekers: ‘Horribly inhumane’",
+   "publisher": "PinkNews",
+   "date": "2026-03-02",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.information.dk/debat/2026/10/hoejrefloejens-koenspolitik-spaender-ben-woke-lgbt-haandbog",
+   "title": "Right-wing gender politics are pushing back against \"woke\" LGBT+ handbook",
+   "publisher": "Information",
+   "date": "2026-10-24",
+   "test": "blocked"
+  },
+  {
+   "n": 14,
+   "url": "https://www.dr.dk/nyheder/indland/er-det-woke-sige-hen-og-findes-der-flere-end-koen-det-skal-stridende-politikere-igen-diskutere",
+   "title": "Is it okay to say woke? And are there more than two genders? That's something that warring politicians will have to discuss again.",
+   "publisher": "dr.dk",
+   "date": "2026-10-25",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://database.ilga.org/denmark-lgbti",
+   "title": "ILGA World Database: Denmark",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 16,
+   "url": "https://www.equaldex.com/region/denmark",
+   "title": "Equaldex: Denmark",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/denmark/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

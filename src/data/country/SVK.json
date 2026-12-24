@@ -1,0 +1,360 @@
+{
+ "entries": 16,
+ "years": "1995 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1), government or officials (1).",
+ "note": "",
+ "few": "",
+ "law": "In September 2025 Slovakia wrote into its constitution that it recognises only two biological sexes. TGEU now counts it among five countries in the region with a practical ban on recognition. Medical standards adopted in 2022 were withdrawn.",
+ "life": "The 2022 murders outside a queer bar in Bratislava still weigh on the community. The prime minister uses trans people as a campaign theme.",
+ "events": [
+  {
+   "id": "SVK-001",
+   "date": "1995",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A change of registered sex becomes possible under unclear rules, in practice after sterilisation.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "SVK-002",
+   "date": "2004",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The anti-discrimination act is adopted. It covers gender identity explicitly in later versions.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SVK-003",
+   "date": "1 Nov 2018",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Universities must issue new diplomas to trans graduates.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "SVK-004",
+   "date": "Sep 2020",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health minister refuses to sign guidelines for trans healthcare. Doctors say that they will not treat patients without them.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "SVK-005",
+   "date": "6 Apr 2022",
+   "kind": "Gain",
+   "topic": "Healthcare",
+   "text": "The health ministry publishes guidelines that no longer require sterilisation. It suspends them on 18 May after a backlash.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "SVK-006",
+   "date": "12 Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A gunman kills two people outside the Tepláreň bar in Bratislava, a queer meeting place.",
+   "who": "One or two people",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "SVK-007",
+   "date": "19 Oct 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Administrative Court overturns a ruling against a trans woman whose registry office demanded proof of surgery. It says that no law makes surgery the only accepted proof.",
+   "who": "Court",
+   "sources": [
+    7,
+    1
+   ]
+  },
+  {
+   "id": "SVK-008",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Almost 270 health workers sign an open letter that calls transition harmful and unethical.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "SVK-009",
+   "date": "3 Mar 2023",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "New health guidance sets rules and limits for care.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SVK-010",
+   "date": "May 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Former prime minister Igor Matovič insults trans activists in public after a protest.",
+   "who": "Government or officials",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "SVK-011",
+   "date": "21 Nov 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new government brings surgical requirements back into practice.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "SVK-012",
+   "date": "2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The health ministry cancels the standards for trans healthcare and gender recognition.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "SVK-013",
+   "date": "16 Jun 2025",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "European groups urge Slovakia not to end legal recognition.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "SVK-014",
+   "date": "26 Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Parliament amends the constitution: only two sexes, and national identity above EU law on \"cultural and ethical\" matters.",
+   "who": "Government or parliament",
+   "sources": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "SVK-015",
+   "date": "Oct 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A draft civil code would end a marriage automatically when one partner changes gender marker.",
+   "who": "Government or parliament",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "SVK-016",
+   "date": "12 May 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "TGEU lists Slovakia as the fifth country in the region with a de facto recognition ban.",
+   "sources": [
+    16
+   ]
+  }
+ ],
+ "killings": {
+  "total": 1,
+  "records": [
+   {
+    "date": "12 Oct 2022",
+    "place": "Bratislava",
+    "how": "shot",
+    "url": "https://tdor.translivesmatter.info/reports/2022/10/12/juraj-vankulic_bratislava-slovakia_3d91a1fd"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Legal, but restricted for minors",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "Sexual orientation only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "46/100 overall, 58 legal, 33 public opinion",
+  "Freedom in the World 2026": "88/100, Free",
+  "Global Acceptance Index 2017–2020": "4.82 out of 10",
+  "Trans Rights Index 2026": "8 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Perceived prevalence of discrimination against transgender people (European Union)",
+   "year": 2019,
+   "answers": [
+    [
+     "widespread",
+     20
+    ],
+    [
+     "rare",
+     51
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/slovakia",
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Slovakia",
+   "title": "LGBTQ rights in Slovakia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.equaldex.com/region/slovakia",
+   "title": "Equaldex: Slovakia",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=88",
+   "title": "Annual Review 2019: Slovakia, p. 88 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=102",
+   "title": "Annual Review 2021: Slovakia, p. 102 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ecoi.net/en/document/2089604.html",
+   "title": "ecoi.net page",
+   "publisher": "ecoi.net",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://domov.sme.sk/c/23032335/strelba-bratislava-teplaren-lgbti-utok-policia.html",
+   "title": "Útočník z Bratislavy je mŕtvy. Pred útokom zverejnil manifest proti Židom a LGBTI ľuďom",
+   "publisher": "domov.sme.sk",
+   "test": "blocked"
+  },
+  {
+   "n": 7,
+   "url": "https://www.nssud.sk/en/the-regional-court-in-banska-bystrica-has-to-rule-again-in-a-case-concerning-gender-reassignment/",
+   "title": "The regional court in banska bystrica has to rule again in a case concerning gender reassignment",
+   "publisher": "nssud.sk",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/slovakia/",
+   "title": "2022 Country Report on Human Rights Practices: Slovakia",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=135",
+   "title": "Annual Review 2024: Slovakia, p. 135 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=130",
+   "title": "Annual Review 2025: Slovakia, p. 130 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2025/06/16/slovakia-trans-amendments-europe/",
+   "title": "Slovakia urged not to stop legal recognition of trans people",
+   "publisher": "PinkNews",
+   "date": "2025-06-16",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.thepinknews.com/2025/09/30/slovakia-passes-law-that-bans-gay-adoption-and-defines-sex-as-binary/",
+   "title": "Slovakia passes law that bans gay adoption and defines sex as binary",
+   "publisher": "PinkNews",
+   "date": "2025-09-30",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.washingtonblade.com/2025/10/03/slovak-lawmakers-approve-anti-lgbtq-constitutional-amendments/",
+   "title": "Slovak lawmakers approve anti-LGBTQ constitutional amendments",
+   "publisher": "Washington Blade",
+   "date": "2025-10-03",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://database.ilga.org/slovakia-lgbti",
+   "title": "ILGA World Database: Slovakia",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.ilga-europe.org/files/uploads/2026/02/Annual-Review-2026-Slovakia.pdf",
+   "title": "Annual Review 2026: Slovakia",
+   "publisher": "ILGA-Europe",
+   "date": "2026-02",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://tgeu.org/trans-rights-index-map-2026/",
+   "title": "Trans Rights Index & Map 2026: Movements and courts hold the line despite political threats and inaction",
+   "publisher": "TGEU",
+   "date": "2026-05-12",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://freedomhouse.org/country/slovakia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}

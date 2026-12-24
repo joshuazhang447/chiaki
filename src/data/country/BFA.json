@@ -1,0 +1,343 @@
+{
+ "entries": 13,
+ "years": "2019 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (3), police or state forces (1), one or two people (1), in state custody (1).",
+ "note": "",
+ "few": "",
+ "law": "In September 2025 the unelected parliament voted for prison terms of two to five years for homosexuality and for behaviour that \"promotes\" it. Foreign offenders can be deported. Trans people risk arrest for identity fraud because documents cannot be changed.",
+ "life": "Community groups have closed or work in secret. Self-medication is the only way to get hormones.",
+ "events": [
+  {
+   "id": "BFA-001",
+   "date": "2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Police sometimes arrest and humiliate gay men and trans people, local groups report. Clinics often refuse to treat trans patients.",
+   "who": "Police or state forces",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "BFA-002",
+   "date": "2 Mar 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Hooded men stab a non-binary artist to death in Ouagadougou shortly before the first show of their play.",
+   "who": "Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "BFA-003",
+   "date": "Jul 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The military government announces plans to ban homosexuality.",
+   "who": "Government or parliament",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "BFA-004",
+   "date": "1 Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The transitional parliament bans homosexuality without a single vote against.",
+   "who": "Government or parliament",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "BFA-005",
+   "date": "25 Sep 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The new family code, which bans homosexuality, takes effect.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "BFA-006",
+   "date": "20 Nov 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A man lures a 26-year-old trans woman to the edge of Koudougou, where she is tied up, beaten and killed.",
+   "who": "One or two people",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "BFA-007",
+   "date": "20 Dec 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 35-year-old trans woman dies in a police station in Ouagadougou after an arrest at her home. The cause is not published.",
+   "who": "In state custody",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "BFA-008",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The country leaves regional bodies and plans to leave the International Criminal Court, which removes legal safeguards.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "BFA-009",
+   "date": "5 Jan 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "A foreign national becomes the first person convicted under the new ban on homosexuality: 24 months in prison, a fine and expulsion.",
+   "who": "Court",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "BFA-010",
+   "date": "15 Mar 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A 30-year-old trans woman is lured into an ambush in Ouagadougou, tortured and murdered.",
+   "who": "Group or mob",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "BFA-011",
+   "date": "15 Jun 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two men torture a trans woman to death in Ouagadougou after a meeting arranged through a dating app.",
+   "who": "Group or mob",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "BFA-012",
+   "date": "22 Jun 2026",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A review counts Burkina Faso among states with new anti-gay laws.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "BFA-013",
+   "date": "2026",
+   "kind": "Status",
+   "topic": "Research and data",
+   "text": "Freedom House scores the country 20 out of 100.",
+   "weak": "reference",
+   "sources": [
+    14
+   ]
+  }
+ ],
+ "killings": {
+  "total": 6,
+  "other": 1,
+  "records": [
+   {
+    "date": "2 Mar 2022",
+    "place": "Ouagadougou, Kadiogo",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/03/02/name-withheld_ouagadougou-kadiogo-burkina-faso_d589437d"
+   },
+   {
+    "date": "30 Sep 2024",
+    "place": "Ouagadougou, Kadiogo",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2024/09/30/name-unknown_ouagadougou-kadiogo-burkina-faso_012bdd4f"
+   },
+   {
+    "date": "20 Nov 2025",
+    "place": "Koudougou, Boulkiemdé",
+    "how": "tortured",
+    "url": "https://tdor.translivesmatter.info/reports/2025/11/20/clarisse_koudougou-boulkiemde-burkina-faso_55732f4f"
+   },
+   {
+    "date": "20 Dec 2025",
+    "place": "Ouagadougou, Kadiogo",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2025/12/20/aicha_ouagadougou-kadiogo-burkina-faso_228351f3"
+   },
+   {
+    "date": "15 Mar 2026",
+    "place": "Ouagadougou, Kadiogo",
+    "how": "tortured and murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2026/03/15/jeanne_ouagadougou-kadiogo-burkina-faso_a33e3262"
+   },
+   {
+    "date": "15 Jun 2026",
+    "place": "Ouagadougou, Kadiogo",
+    "how": "torture",
+    "url": "https://tdor.translivesmatter.info/reports/2026/06/15/apoutchou_ouagadougou-kadiogo-burkina-faso_1395b07a"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "10/100 overall, 10 legal, 10 public opinion",
+  "Freedom in the World 2026": "20/100, Not Free",
+  "Global Acceptance Index 2017–2020": "2.96 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/burkina-faso/",
+   "title": "2019 Country Report on Human Rights Practices: Burkina Faso",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://tdor.translivesmatter.info/reports/2022/03/02/name-withheld_ouagadougou-kadiogo-burkina-faso_d589437d",
+   "title": "Memorial record: Ouagadougou, Kadiogo, 2022-03-02",
+   "publisher": "Remembering Our Dead",
+   "date": "2022-03-02",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2024/07/11/burkina-faso-junta-takes-a-step-toward-criminalizing-homosexuality/",
+   "title": "Burkina Faso junta takes a step toward criminalizing homosexuality",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-07-11",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Burkina_Faso",
+   "title": "LGBTQ rights in Burkina Faso",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://outragemag.com/burkina-fasos-unelected-transitional-parliament-passes-bill-banning-same-sex-sexual-acts/",
+   "title": "Burkina Faso's unelected transitional parliament passes bill banning same-sex sexual acts",
+   "publisher": "Outrage Magazine",
+   "date": "2025-09-12",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.equaldex.com/region/burkina-faso",
+   "title": "Equaldex: Burkina Faso",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://tdor.translivesmatter.info/reports/2025/11/20/clarisse_koudougou-boulkiemde-burkina-faso_55732f4f",
+   "title": "Memorial record: Koudougou, Boulkiemdé, 2025-11-20",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-11-20",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://tdor.translivesmatter.info/reports/2025/12/20/aicha_ouagadougou-kadiogo-burkina-faso_228351f3",
+   "title": "Memorial record: Ouagadougou, Kadiogo, 2025-12-20",
+   "publisher": "Remembering Our Dead",
+   "date": "2025-12-20",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.gaysonoma.com/2026/01/burkina-faso-issues-first-sentence-for-homosexuality-and-related-practices/",
+   "title": "Burkina Faso issues first sentence for 'homosexuality and related practices'",
+   "publisher": "Gay Sonoma",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://tdor.translivesmatter.info/reports/2026/03/15/jeanne_ouagadougou-kadiogo-burkina-faso_a33e3262",
+   "title": "Memorial record: Ouagadougou, Kadiogo, 2026-03-15",
+   "publisher": "Remembering Our Dead",
+   "date": "2026-03-15",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://tdor.translivesmatter.info/reports/2026/06/15/apoutchou_ouagadougou-kadiogo-burkina-faso_1395b07a",
+   "title": "Memorial record: Ouagadougou, Kadiogo, 2026-06-15",
+   "publisher": "Remembering Our Dead",
+   "date": "2026-06-15",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://76crimes.com/2026/06/22/muslim-nations-add-anti-gay-laws-as-christian-nations-repeal-them/",
+   "title": "Muslim nations add anti-gay laws as Christian nations repeal them",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-06-22",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://freedomhouse.org/country/burkina-faso/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://database.ilga.org/burkina-faso-lgbti",
+   "title": "ILGA World Database: Burkina Faso",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 16,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/burkina-faso",
+   "title": "World Report 2026: Burkina Faso",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 7,
+   "to": 3,
+   "text": "6 recorded killings since 2016 in a population of about 23 million."
+  }
+ ]
+}

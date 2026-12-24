@@ -1,0 +1,1543 @@
+{
+ "entries": 61,
+ "years": "2004 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (3), in state custody (2), group or mob (2).",
+ "note": "",
+ "few": "",
+ "law": "The Supreme Court ruled in April 2025 that \"sex\" in the Equality Act means birth sex, and since August 2026 official guidance tells services to exclude trans people from single-sex spaces that match their gender. Puberty blockers are banned outside a trial, adult clinics have waits measured in decades, and Wales has stopped surgery referrals. A government under Andy Burnham has promised a conversion practices ban that covers trans people.",
+ "life": "Trans people have large networks, unions and cultural presence, but press coverage is relentlessly hostile. In a 2025 poll, 84% of trans respondents said they felt unsafe.",
+ "events": [
+  {
+   "id": "GBR-001",
+   "date": "2004",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Gender Recognition Act creates a legal route to change gender, after the European Court of Human Rights ruled against the UK in the Goodwin case.",
+   "who": "Government or parliament",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "GBR-002",
+   "date": "Sep 2012",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A study of 889 trans and intersex people in the UK finds that one in five has been physically assaulted and 14% have been sexually assaulted.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "GBR-003",
+   "date": "Mar 2013",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "A trans schoolteacher takes her own life after a Daily Mail column outed her.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "GBR-004",
+   "date": "3 Oct 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A pipe bomb is used to attack the home of a trans woman in Derry, Northern Ireland.",
+   "who": "Not stated",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "GBR-005",
+   "date": "2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Two trans women take their own lives while held in men's prisons in England.",
+   "who": "In state custody",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "GBR-006",
+   "date": "14 Jan 2016",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "A parliamentary committee publishes the UK's first inquiry into trans equality.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "GBR-007",
+   "date": "Jan 2018",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "The Court of Appeal reopens the case of a trans woman who was refused direct contact with her five children.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "GBR-008",
+   "date": "14 Sep 2019",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "About 1,500 people join London's first Trans Pride march.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "GBR-009",
+   "date": "29 Apr 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The Court of Appeal rules that a trans man who gave birth cannot be registered as his child's father.",
+   "who": "Court",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "GBR-010",
+   "date": "21 May 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The Ministry of Justice reports that eleven trans prisoners were sexually assaulted in men's prisons in England and Wales in one year.",
+   "who": "In state custody",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "GBR-011",
+   "date": "22 Sep 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government drops its plan for self-declared gender recognition in England and Wales.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "GBR-012",
+   "date": "Sep 2020",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A tribunal rules in Taylor v. Jaguar Land Rover that the Equality Act protects non-binary people.",
+   "who": "Court",
+   "sources": [
+    11,
+    15
+   ]
+  },
+  {
+   "id": "GBR-013",
+   "date": "1 Dec 2020",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The High Court rules in the Bell case that under-16s are unlikely to be able to consent to puberty blockers. Referrals stop at once.",
+   "who": "Court",
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "GBR-014",
+   "date": "17 Sep 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Court of Appeal overturns the Bell ruling.",
+   "who": "Court",
+   "sources": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "GBR-015",
+   "date": "Sep 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman is seriously injured in a stabbing in Birmingham.",
+   "who": "Not stated",
+   "sources": [
+    20
+   ]
+  },
+  {
+   "id": "GBR-016",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "TransActual reports that family doctors have refused care to one in seven trans people because they are trans.",
+   "sources": [
+    21
+   ]
+  },
+  {
+   "id": "GBR-017",
+   "date": "3 Jan 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A group of 25 girls' schools in England says it will not admit trans girls.",
+   "sources": [
+    22,
+    23
+   ]
+  },
+  {
+   "id": "GBR-018",
+   "date": "10 Feb 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Leaked guidance shows that the equality watchdog planned to keep most trans people out of single-sex spaces.",
+   "who": "Government or parliament",
+   "sources": [
+    24
+   ]
+  },
+  {
+   "id": "GBR-019",
+   "date": "30 Mar 2022",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "Jamie Wallis becomes the first openly trans member of the UK Parliament. The MP says they were blackmailed and raped.",
+   "sources": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "GBR-020",
+   "date": "1 Apr 2022",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The government says its conversion therapy ban will not cover trans people.",
+   "who": "Government or parliament",
+   "sources": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "GBR-021",
+   "date": "28 Jul 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The NHS decides to close the Tavistock clinic, the only gender clinic for children in England.",
+   "sources": [
+    29
+   ]
+  },
+  {
+   "id": "GBR-022",
+   "date": "29 Jul 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Both rugby codes in England ban trans women from women's teams.",
+   "sources": [
+    30
+   ]
+  },
+  {
+   "id": "GBR-023",
+   "date": "6 Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police record a 56% rise in hate crimes against trans people in one year.",
+   "sources": [
+    31
+   ]
+  },
+  {
+   "id": "GBR-024",
+   "date": "22 Dec 2022",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Scottish Parliament passes self-declared gender recognition for people from the age of 16.",
+   "who": "Government or parliament",
+   "sources": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "GBR-025",
+   "date": "16 Jan 2023",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The UK government blocks Scotland's gender recognition law. It is the first use of this power against a Scottish law.",
+   "who": "Government or parliament",
+   "sources": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "GBR-026",
+   "date": "11 Feb 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Brianna Ghey, a 16-year-old trans girl, is murdered in Warrington. Two teenagers are later jailed for life.",
+   "who": "Group or mob",
+   "sources": [
+    36
+   ]
+  },
+  {
+   "id": "GBR-027",
+   "date": "31 Mar 2023",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "UK Athletics bans trans women from women's events. British Cycling follows in May.",
+   "sources": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "GBR-028",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The health secretary announces plans to ban trans women from women's hospital wards in England.",
+   "sources": [
+    39
+   ]
+  },
+  {
+   "id": "GBR-029",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The UN expert on gender identity warns of a toxic and hostile climate for trans people in the UK and points to politicians and the media.",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "GBR-030",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in England and Wales record 4,732 hate crimes against trans people, the highest number since 2012.",
+   "sources": [
+    40
+   ]
+  },
+  {
+   "id": "GBR-031",
+   "date": "10 Feb 2024",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Attackers stab an 18-year-old trans woman 14 times after transphobic abuse. A group of teenagers is charged with attempted murder.",
+   "who": "Group or mob",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "GBR-032",
+   "date": "Mar 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "NHS England stops routine prescription of puberty blockers to under-18s. The Cass Review follows in April and the government later makes the ban indefinite.",
+   "sources": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "GBR-033",
+   "date": "Oct 2024",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "TransActual reports that family doctors refused hormone therapy to more than 200 trans people in one year.",
+   "sources": [
+    41
+   ]
+  },
+  {
+   "id": "GBR-034",
+   "date": "16 Apr 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "For Women Scotland v. Scottish Ministers: the Supreme Court says a gender recognition certificate does not change a person's sex under the Equality Act.",
+   "who": "Court",
+   "sources": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "GBR-035",
+   "date": "22 Apr 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The equalities minister says trans women should use toilets that match their \"biological sex\".",
+   "who": "Government or officials",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "id": "GBR-036",
+   "date": "May 2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "English and Scottish football and English cricket ban trans women from women's teams.",
+   "who": "Government or parliament",
+   "sources": [
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "id": "GBR-037",
+   "date": "26 Jul 2025",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "London Trans+ Pride draws tens of thousands of people, the largest so far.",
+   "sources": [
+    51
+   ]
+  },
+  {
+   "id": "GBR-038",
+   "date": "2 Aug 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Trans pool player Harriet Haynes loses a discrimination case against a ban from women's events. The High Court upholds the ban in December 2026.",
+   "who": "Court",
+   "sources": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "GBR-039",
+   "date": "9 Oct 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "A coroner rules that the suicide of a 17-year-old trans girl could have been prevented if gender clinic waits were shorter.",
+   "sources": [
+    54
+   ]
+  },
+  {
+   "id": "GBR-040",
+   "date": "Oct 2025",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A YouGov poll for the Good Law Project finds 84% of trans people feel unsafe in the UK.",
+   "sources": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "GBR-041",
+   "date": "Oct 2025",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Reporting shows waits of up to 25 years for a first adult clinic appointment at current rates.",
+   "sources": [
+    57
+   ]
+  },
+  {
+   "id": "GBR-042",
+   "date": "6 Nov 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The broadcasting regulator dismisses more than 21,000 complaints about anti-trans comments on TalkTV.",
+   "who": "Government or officials",
+   "sources": [
+    58
+   ]
+  },
+  {
+   "id": "GBR-043",
+   "date": "25 Nov 2025",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Writer Graham Linehan is found guilty of damaging a trans teenager's phone and cleared of harassing her.",
+   "who": "Court",
+   "sources": [
+    59
+   ]
+  },
+  {
+   "id": "GBR-044",
+   "date": "17 Feb 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The government proposes to treat anti-trans hate crime as an aggravated offence, like racist crime.",
+   "who": "Government or parliament",
+   "sources": [
+    60
+   ]
+  },
+  {
+   "id": "GBR-045",
+   "date": "27 Feb 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans woman is removed from her local amateur cricket club because of the national rules.",
+   "sources": [
+    61
+   ]
+  },
+  {
+   "id": "GBR-046",
+   "date": "9 Mar 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "NHS England pauses new prescriptions of cross-sex hormones for 16 and 17-year-olds.",
+   "sources": [
+    62
+   ]
+  },
+  {
+   "id": "GBR-047",
+   "date": "24 Mar 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "Girlguiding gives trans girls until September to leave.",
+   "sources": [
+    63
+   ]
+  },
+  {
+   "id": "GBR-048",
+   "date": "23 Jun 2026",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "Scotland moves trans women out of women's prisons after losing a court case.",
+   "who": "Court",
+   "sources": [
+    64
+   ]
+  },
+  {
+   "id": "GBR-049",
+   "date": "25 Jul 2026",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "An estimated 150,000 people march in London for trans rights and against the new rules on single-sex spaces.",
+   "sources": [
+    65
+   ]
+  },
+  {
+   "id": "GBR-050",
+   "date": "31 Jul 2026",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "The High Court allows the PATHWAYS puberty blocker trial to go ahead.",
+   "sources": [
+    66
+   ]
+  },
+  {
+   "id": "GBR-051",
+   "date": "5 Aug 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Equality and Human Rights Commission's code takes effect. Toilets, changing rooms and refuges are to be organised by birth sex in England, Scotland and Wales.",
+   "who": "Government or parliament",
+   "sources": [
+    67
+   ]
+  },
+  {
+   "id": "GBR-052",
+   "date": "7 Aug 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "British tennis bans trans women from all competitive women's matches.",
+   "sources": [
+    68
+   ]
+  },
+  {
+   "id": "GBR-053",
+   "date": "12 Aug 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The High Court backs a Scottish police policy that lets trans detainees ask to be searched by an officer of their own gender.",
+   "who": "Court",
+   "sources": [
+    69
+   ]
+  },
+  {
+   "id": "GBR-054",
+   "date": "17 Aug 2026",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The Co-op ends a policy that let trans staff use the toilets where they feel safest.",
+   "sources": [
+    70
+   ]
+  },
+  {
+   "id": "GBR-055",
+   "date": "28 Aug 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "The NHS in Wales stops transition surgery referrals.",
+   "weak": "reference",
+   "sources": [
+    71
+   ]
+  },
+  {
+   "id": "GBR-056",
+   "date": "1 Sep 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "New school rules in England tell teachers not to present gender identity as fact.",
+   "sources": [
+    71,
+    72
+   ]
+  },
+  {
+   "id": "GBR-057",
+   "date": "22 Sep 2026",
+   "kind": "Mixed",
+   "topic": "Politics and culture",
+   "text": "The Liberal Democrats vote to scrap the EHRC guidance. More than 100 MPs had earlier tried to block it.",
+   "sources": [
+    73,
+    74
+   ]
+  },
+  {
+   "id": "GBR-058",
+   "date": "15 Oct 2026",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "New NHS England rules place trans women on men's hospital wards. An internal assessment warns of delayed care and discrimination.",
+   "sources": [
+    75,
+    76
+   ]
+  },
+  {
+   "id": "GBR-059",
+   "date": "2 Dec 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Ministry of Defence says trans troops will be housed by birth sex in shared barracks.",
+   "who": "Government or parliament",
+   "sources": [
+    77
+   ]
+  },
+  {
+   "id": "GBR-060",
+   "date": "18 Dec 2026",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Kent County Council votes to restrict children's access to 53 library books about gender transition.",
+   "who": "Government or officials",
+   "sources": [
+    78
+   ]
+  },
+  {
+   "id": "GBR-061",
+   "date": "Dec 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "Prime Minister Andy Burnham promises a trans-inclusive conversion practices ban. The equalities minister refuses to exempt parents.",
+   "who": "Government or parliament",
+   "sources": [
+    79,
+    80
+   ]
+  }
+ ],
+ "killings": {
+  "total": 16,
+  "other": 92,
+  "records": [
+   {
+    "date": "30 Jul 1999",
+    "place": "Pitsmoor, Sheffield, South Yorkshire",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/1999/07/30/carol-wright_pitsmoor-sheffield-south-yorkshire-united-kingdom_3bd7cede"
+   },
+   {
+    "date": "2 Mar 2000",
+    "place": "Lowestoft, Suffolk",
+    "how": "beaten",
+    "url": "https://tdor.translivesmatter.info/reports/2000/03/02/christine-chappel_lowestoft-suffolk-united-kingdom_ea95b28e"
+   },
+   {
+    "date": "19 Dec 2004",
+    "place": "Sheffield, South Yorkshire",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2004/12/19/penny-port_sheffield-south-yorkshire-united-kingdom_17bfd8b0"
+   },
+   {
+    "date": "21 Nov 2007",
+    "place": "Thornton Heath, Croydon, Greater London",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2007/11/21/kellie-telesford_thornton-heath-croydon-greater-london-united-kingdom_2af5de41"
+   },
+   {
+    "date": "15 Oct 2009",
+    "place": "Brighton, Sussex",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2009/10/15/andrea-waddell_brighton-sussex-united-kingdom_f805b9a1"
+   },
+   {
+    "date": "10 Nov 2009",
+    "place": "Leighton, London",
+    "how": "strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2009/11/10/destiny-lauren_leighton-london-united-kingdom_3513a2ae"
+   },
+   {
+    "date": "25 Oct 2010",
+    "place": "Kings Cross, London",
+    "how": "run over",
+    "url": "https://tdor.translivesmatter.info/reports/2010/10/25/sonia-burgess_kings-cross-london-united-kingdom_49e6bebf"
+   },
+   {
+    "date": "30 Apr 2012",
+    "place": "Finsbury Park, London",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2012/04/30/chrissie-azzopardi_finsbury-park-london-united-kingdom_2a2544fd"
+   },
+   {
+    "date": "28 Mar 2015",
+    "place": "Fulham, London",
+    "how": "beaten and strangled",
+    "url": "https://tdor.translivesmatter.info/reports/2015/03/28/vanessa-santillan_fulham-london-united-kingdom_d77aafb5"
+   },
+   {
+    "date": "13 Nov 2015",
+    "place": "Armley, Leeds, West Yorkshire",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2015/11/13/vikki-thompson_armley-leeds-west-yorkshire-united-kingdom_f3ca40b6"
+   },
+   {
+    "date": "30 Dec 2016",
+    "place": "Doncaster, South Yorkshire",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2016/12/30/jenny-swift_doncaster-south-yorkshire-united-kingdom_545c8556"
+   },
+   {
+    "date": "18 Mar 2018",
+    "place": "Hounslow, Greater London",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2018/03/18/naomi-hersi_hounslow-greater-london-united-kingdom_b3938714"
+   },
+   {
+    "date": "14 Jan 2019",
+    "place": "Droitwich, Worcestershire",
+    "how": "murdered",
+    "url": "https://tdor.translivesmatter.info/reports/2019/01/14/amy-griffiths_droitwich-worcestershire-united-kingdom_e780467d"
+   },
+   {
+    "date": "3 Jan 2022",
+    "place": "Downpatrick, County Down, Northern Ireland",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2022/01/03/zen-black_downpatrick-county-down-northern-ireland-united-kingdom_29ec035e"
+   },
+   {
+    "date": "11 Feb 2023",
+    "place": "Warrington, Cheshire",
+    "how": "stabbed",
+    "url": "https://tdor.translivesmatter.info/reports/2023/02/11/brianna-ghey_warrington-cheshire-united-kingdom_180f660f"
+   },
+   {
+    "date": "28 Jul 2025",
+    "place": "Ashford, Surrey",
+    "how": "died in custody",
+    "url": "https://tdor.translivesmatter.info/reports/2025/07/28/toni-asik_ashford-surrey-united-kingdom_122580ce"
+   }
+  ]
+ },
+ "indicators": {
+  "Change of gender marker": "Possible since 2005. Self-declaration: no. Surgery: not required. Minors: not available",
+  "Change of legal gender": "Legal, but requires medical diagnosis",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Varies by Region",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Legal",
+  "Equality Index": "64/100 overall, 75 legal, 54 public opinion",
+  "Freedom in the World 2026": "92/100, Free",
+  "Hate crime law covers": "Varies by Region",
+  "Conversion practices": "Not banned",
+  "Global Acceptance Index 2017–2020": "8.34 out of 10",
+  "Trans Rights Index 2026": "12.5 of 32 indicators"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     38
+    ],
+    [
+     "support",
+     44
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     43
+    ],
+    [
+     "support",
+     38
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     39
+    ],
+    [
+     "support",
+     43
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/united-kingdom",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.equalityhumanrights.com/your-rights/equal-rights/transgender/transgender-what-the-law-says",
+   "title": "Transgender: what the law says",
+   "publisher": "Equality and Human Rights Commission",
+   "archive": "https://web.archive.org/web/20150318072658/http://www.equalityhumanrights.com/your-rights/equal-rights/transgender/transgender-what-the-law-says",
+   "test": "blocked"
+  },
+  {
+   "n": 2,
+   "url": "https://www.juscorpus.com/wp-content/uploads/2021/11/101.-Ayushi-Singh.pdf",
+   "title": "Case Comment: Corbett vs Corbett",
+   "publisher": "juscorpus.com",
+   "date": "2021",
+   "archive": "https://web.archive.org/web/20250210104449/https://www.juscorpus.com/wp-content/uploads/2021/11/101.-Ayushi-Singh.pdf",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2013.pdf#page=230",
+   "title": "Annual Review 2013: United Kingdom, p. 230 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2013",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2014.pdf#page=172",
+   "title": "Annual Review 2014: United Kingdom, p. 172 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2014",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=172",
+   "title": "Annual Review 2016: United Kingdom, p. 172 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2016.pdf#page=174",
+   "title": "Annual Review 2016: United Kingdom, p. 174 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://2017-2021.state.gov/reports/2016-country-reports-on-human-rights-practices/united-kingdom/",
+   "title": "2016 Country Report on Human Rights Practices: United Kingdom",
+   "publisher": "US State Department",
+   "date": "2016",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2017.pdf#page=248",
+   "title": "Annual Review 2017: United Kingdom, p. 248 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2019.pdf#page=104",
+   "title": "Annual Review 2019: United Kingdom, p. 104 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.ilga-europe.org/sites/default/files/Annual%20Review%202020.pdf#page=117",
+   "title": "Annual Review 2020: United Kingdom, p. 117 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2020",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2021.pdf#page=120",
+   "title": "Annual Review 2021: United Kingdom, p. 120 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.bbc.com/news/uk-52748117",
+   "title": "Eleven transgender inmates sexually assaulted in male prisons last year",
+   "publisher": "BBC",
+   "date": "21 May 2020",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.bbc.co.uk/news/uk-politics-54246686",
+   "title": "Changes to gender recognition laws ruled out",
+   "publisher": "BBC",
+   "date": "22 September 2020",
+   "archive": "https://web.archive.org/web/20201006013129/https://www.bbc.co.uk/news/uk-politics-54246686",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "http://www.theguardian.com/society/2020/sep/22/uk-government-drops-gender-self-identification-plan-for-trans-people",
+   "title": "UK government drops gender self-identification plan for trans people",
+   "publisher": "The Guardian",
+   "date": "22 September 2020",
+   "archive": "https://web.archive.org/web/20220302162417/https://www.theguardian.com/society/2020/sep/22/uk-government-drops-gender-self-identification-plan-for-trans-people",
+   "test": "blocked"
+  },
+  {
+   "n": 15,
+   "url": "https://www.forbes.com/sites/jamiewareham/2020/09/16/non-binary-people-protected-by-equality-act-in-landmark-ruling-against-jaguar-land-rover/",
+   "title": "Non-Binary People Protected By U.K. Equality Act, Says Landmark Ruling Against Jaguar Land Rover",
+   "publisher": "Forbes",
+   "archive": "https://web.archive.org/web/20210530151837/https://www.forbes.com/sites/jamiewareham/2020/09/16/non-binary-people-protected-by-equality-act-in-landmark-ruling-against-jaguar-land-rover/",
+   "test": "blocked"
+  },
+  {
+   "n": 16,
+   "url": "https://www.pinknews.co.uk/2020/12/01/puberty-blockers-keira-bell-high-court-transgender-teenagers-gids/",
+   "title": "Trans kids must understand risks of hormone therapy to receive life-saving puberty blockers, judge rules in landmark case",
+   "publisher": "PinkNews",
+   "date": "2020-12-01",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.pinknews.co.uk/2020/12/02/puberty-blockers-tavistock-portman-referrals-gids-high-court-ruling-keira-bell/",
+   "title": "Trans kids will not be referred for puberty blockers following High Court ruling, UK's only youth gender clinic confirms",
+   "publisher": "PinkNews",
+   "date": "2 December 2020",
+   "archive": "https://web.archive.org/web/20210424212907/https://www.pinknews.co.uk/2020/12/02/puberty-blockers-tavistock-portman-referrals-gids-high-court-ruling-keira-bell/",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://www.theguardian.com/society/2021/sep/17/appeal-court-overturns-uk-puberty-blockers-ruling-for-under-16s-tavistock-keira-bell",
+   "title": "Appeal court overturns UK puberty blockers ruling for under-16s 17 September 2021",
+   "publisher": "The Guardian",
+   "date": "17 September 2021",
+   "archive": "https://web.archive.org/web/20250722052754/https://www.theguardian.com/society/2021/sep/17/appeal-court-overturns-uk-puberty-blockers-ruling-for-under-16s-tavistock-keira-bell",
+   "test": "ok"
+  },
+  {
+   "n": 19,
+   "url": "https://www.bbc.co.uk/news/uk-58598186",
+   "title": "Ruling limiting under-16s puberty blockers overturned",
+   "publisher": "BBC",
+   "date": "17 September 2021",
+   "archive": "https://web.archive.org/web/20250729035206/https://www.bbc.co.uk/news/uk-58598186",
+   "test": "ok"
+  },
+  {
+   "n": 20,
+   "url": "https://www.ilga-europe.org/files/uploads/2022/04/annual-review-2022.pdf#page=149",
+   "title": "Annual Review 2022: United Kingdom, p. 149 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 21,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/united-kingdom/",
+   "title": "2021 Country Report on Human Rights Practices: United Kingdom",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 22,
+   "url": "https://www.independent.co.uk/news/education/girls-school-transgender-admission-policy-b1986029.html",
+   "title": "Leading group of girls' schools to refuse to admit transgender pupils",
+   "publisher": "The Independent",
+   "date": "2022-01-03",
+   "test": "ok"
+  },
+  {
+   "n": 23,
+   "url": "https://www.pinknews.co.uk/2022/01/03/trans-girls-day-school-trust-gdst/",
+   "title": "Leading group of private schools introduces 'unwise' ban on trans girls",
+   "publisher": "PinkNews",
+   "date": "3 January 2022",
+   "archive": "https://web.archive.org/web/20220125182753/https://www.pinknews.co.uk/2022/01/03/trans-girls-day-school-trust-gdst/",
+   "test": "ok"
+  },
+  {
+   "n": 24,
+   "url": "https://www.vice.com/en/article/3ab5my/leaked-ehrc-guidance-trans-people-gender-recognition-certificates",
+   "title": "Leaked EHRC Guidance Reveals Plans to Exclude Most Trans People From Bathrooms",
+   "publisher": "Vice (magazine)",
+   "date": "10 February 2022",
+   "archive": "https://web.archive.org/web/20230309114441/https://www.vice.com/en/article/3ab5my/leaked-ehrc-guidance-trans-people-gender-recognition-certificates",
+   "test": "ok"
+  },
+  {
+   "n": 25,
+   "url": "https://www.theguardian.com/politics/2022/mar/30/tory-mp-jamie-wallis-trans-reveals-rape-ordeal",
+   "title": "Jamie Wallis comes out as UK's first openly transgender MP",
+   "publisher": "The Guardian",
+   "date": "2022-03-30",
+   "test": "ok"
+  },
+  {
+   "n": 26,
+   "url": "https://www.bbc.co.uk/news/uk-wales-politics-60925885",
+   "title": "Jamie Wallis MP comes out as trans and speaks of rape ordeal",
+   "publisher": "BBC",
+   "date": "30 March 2022",
+   "test": "ok"
+  },
+  {
+   "n": 27,
+   "url": "https://www.bbc.co.uk/news/uk-60947028",
+   "title": "Conversion therapy: Ban to go ahead but not cover trans people",
+   "publisher": "BBC",
+   "date": "1 April 2022",
+   "archive": "https://web.archive.org/web/20220401005326/https://www.bbc.co.uk/news/uk-60947028",
+   "test": "ok"
+  },
+  {
+   "n": 28,
+   "url": "https://www.pinknews.co.uk/2022/04/01/conversion-therapy-trans-u-turn-boris-johnson/",
+   "title": "Boris Johnson U-turns on conversion therapy after Tory backlash – but ban won't cover trans people",
+   "publisher": "PinkNews",
+   "date": "1 April 2022",
+   "archive": "https://web.archive.org/web/20220401093300/https://www.pinknews.co.uk/2022/04/01/conversion-therapy-trans-u-turn-boris-johnson/",
+   "test": "ok"
+  },
+  {
+   "n": 29,
+   "url": "https://www.bbc.com/news/uk-62335665.amp",
+   "title": "NHS to close Tavistock child gender identity clinic",
+   "publisher": "BBC",
+   "date": "28 July 2022",
+   "archive": "https://web.archive.org/web/20220728144821/https://www.bbc.com/news/uk-62335665.amp",
+   "test": "ok"
+  },
+  {
+   "n": 30,
+   "url": "https://www.bbc.com/sport/62349297",
+   "title": "RFL and RFU ban transgender women from competing in female-only forms of their games",
+   "publisher": "BBC",
+   "date": "29 July 2022",
+   "archive": "https://web.archive.org/web/20220730145011/https://www.bbc.com/sport/62349297.amp",
+   "test": "ok"
+  },
+  {
+   "n": 31,
+   "url": "https://www.independent.co.uk/news/uk/crime/hate-crime-transgender-uk-figures-b2196759.html",
+   "title": "Hate crimes reach record high as offences against transgender people double",
+   "publisher": "The Independent",
+   "date": "6 October 2022",
+   "archive": "https://web.archive.org/web/20221006145305/https://www.independent.co.uk/news/uk/crime/hate-crime-transgender-uk-figures-b2196759.html",
+   "test": "ok"
+  },
+  {
+   "n": 32,
+   "url": "https://www.thepinknews.com/2022/12/22/scotland-gender-recognition-reform-bill-passes/",
+   "title": "Scotland passes sweeping gender recognition reform in 'tremendous step forward'",
+   "publisher": "PinkNews",
+   "date": "22 December 2022",
+   "archive": "https://web.archive.org/web/20221225024920/https://www.thepinknews.com/2022/12/22/scotland-gender-recognition-reform-bill-passes/",
+   "test": "ok"
+  },
+  {
+   "n": 33,
+   "url": "https://www.gov.scot/news/gender-recognition-reform-bill-passed/",
+   "title": "Gender Recognition Reform Bill passed",
+   "publisher": "Scottish Government",
+   "date": "22 December 2022",
+   "archive": "https://web.archive.org/web/20221225025332/https://www.gov.scot/news/gender-recognition-reform-bill-passed/",
+   "test": "ok"
+  },
+  {
+   "n": 34,
+   "url": "https://www.theguardian.com/world/2023/jan/16/rishi-sunak-blocks-scotlands-gender-recognition-legislation",
+   "title": "Rishi Sunak blocks Scotland's gender recognition legislation",
+   "publisher": "The Guardian",
+   "date": "16 January 2023",
+   "archive": "https://web.archive.org/web/20230116183419/https://www.theguardian.com/world/2023/jan/16/rishi-sunak-blocks-scotlands-gender-recognition-legislation",
+   "test": "ok"
+  },
+  {
+   "n": 35,
+   "url": "https://news.sky.com/story/government-insists-it-respects-devolution-as-it-blocks-scottish-gender-reform-bill-12788694",
+   "title": "Government insists it 'respects' devolution as it blocks Scottish gender reform bill",
+   "publisher": "Sky News",
+   "date": "17 January 2023",
+   "archive": "https://web.archive.org/web/20230117192844/https://news.sky.com/story/government-insists-it-respects-devolution-as-it-blocks-scottish-gender-reform-bill-12788694",
+   "test": "blocked"
+  },
+  {
+   "n": 36,
+   "url": "https://www.thepinknews.com/2026/02/11/brianna-ghey-esther-ghey-anniversary-murder/",
+   "title": "Esther Ghey shares heartfelt message to Brianna on the third anniversary of her murder",
+   "publisher": "PinkNews",
+   "date": "2026-02-11",
+   "test": "ok"
+  },
+  {
+   "n": 37,
+   "url": "https://www.theguardian.com/sport/2023/mar/31/uk-athletics-bans-transgender-athletes-from-female-competition",
+   "title": "UK Athletics bans transgender athletes from female competition",
+   "publisher": "The Guardian",
+   "date": "31 March 2023",
+   "archive": "https://web.archive.org/web/20250401010319/https://www.theguardian.com/sport/2023/mar/31/uk-athletics-bans-transgender-athletes-from-female-competition",
+   "test": "ok"
+  },
+  {
+   "n": 38,
+   "url": "https://www.theguardian.com/sport/2023/may/26/british-cycling-bars-transgender-women-from-competing-female-category",
+   "title": "British Cycling bars transgender women from competing in female category",
+   "publisher": "The Guardian",
+   "date": "26 May 2023",
+   "archive": "https://web.archive.org/web/20250505104349/https://www.theguardian.com/sport/2023/may/26/british-cycling-bars-transgender-women-from-competing-female-category",
+   "test": "ok"
+  },
+  {
+   "n": 39,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=163",
+   "title": "Annual Review 2024: United Kingdom, p. 163 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 40,
+   "url": "https://www.ilga-europe.org/files/uploads/2024/02/2024_full_annual_review.pdf#page=161",
+   "title": "Annual Review 2024: United Kingdom, p. 161 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2024",
+   "test": "ok"
+  },
+  {
+   "n": 41,
+   "url": "https://www.ilga-europe.org/files/uploads/2025/02/ILGA-Europe-Annual-Review-2025.pdf#page=158",
+   "title": "Annual Review 2025: United Kingdom, p. 158 of the PDF",
+   "publisher": "ILGA-Europe",
+   "date": "2025",
+   "test": "ok"
+  },
+  {
+   "n": 42,
+   "url": "https://www.theguardian.com/society/2024/mar/12/children-to-stop-getting-puberty-blockers-at-gender-identity-clinics-says-nhs-england",
+   "title": "Children to stop getting puberty blockers at gender identity clinics, says NHS England",
+   "publisher": "The Guardian",
+   "date": "12 Mar 2024",
+   "test": "ok"
+  },
+  {
+   "n": 43,
+   "url": "https://www.gaytimes.co.uk/life/what-is-the-cass-review-final-recommendations/",
+   "title": "How LGBTQIA+ charities are responding to the Cass review",
+   "publisher": "Gay Times",
+   "date": "11 April 2024",
+   "archive": "https://web.archive.org/web/20240411182500/https://www.gaytimes.co.uk/life/what-is-the-cass-review-final-recommendations/",
+   "test": "blocked"
+  },
+  {
+   "n": 44,
+   "url": "https://www.bbc.co.uk/news/articles/cvg7pqzk47zo",
+   "title": "Supreme Court backs 'biological' definition of woman",
+   "publisher": "BBC",
+   "date": "16 April 2025",
+   "archive": "https://web.archive.org/web/20250828123258/https://www.bbc.co.uk/news/articles/cvg7pqzk47zo",
+   "test": "ok"
+  },
+  {
+   "n": 45,
+   "url": "https://www.bbc.co.uk/news/live/cvgq9ejql39t",
+   "title": "UK Supreme Court rules legal definition of a woman is based on biological sex",
+   "publisher": "BBC",
+   "date": "16 April 2025",
+   "archive": "https://web.archive.org/web/20250828203615/https://www.bbc.co.uk/news/live/cvgq9ejql39t",
+   "test": "ok"
+  },
+  {
+   "n": 46,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/united-kingdom",
+   "title": "World Report 2026: United Kingdom",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 47,
+   "url": "https://www.bbc.com/news/articles/c5y42zzwylvo",
+   "title": "Trans women should use toilets based on biological sex, Phillipson says",
+   "publisher": "BBC",
+   "date": "22 April 2025",
+   "archive": "https://web.archive.org/web/20250818132049/https://www.bbc.com/news/articles/c5y42zzwylvo",
+   "test": "ok"
+  },
+  {
+   "n": 48,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cz01z4rdx4no",
+   "title": "FA bars transgender women from women's football",
+   "publisher": "BBC",
+   "date": "1 May 2025",
+   "archive": "https://web.archive.org/web/20250726013744/https://www.bbc.com/sport/football/articles/cz01z4rdx4no",
+   "test": "ok"
+  },
+  {
+   "n": 49,
+   "url": "https://www.bbc.co.uk/news/articles/cj3xg4l7774o",
+   "title": "SFA bans trans women competing in women's football",
+   "publisher": "BBC",
+   "date": "29 April 2025",
+   "archive": "https://web.archive.org/web/20250722041832/https://www.bbc.com/news/articles/cj3xg4l7774o",
+   "test": "ok"
+  },
+  {
+   "n": 50,
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c0l0rje87y5o",
+   "title": "ECB bans transgender women from women's cricket",
+   "publisher": "BBC",
+   "date": "2 May 2025",
+   "archive": "https://web.archive.org/web/20250724150628/https://www.bbc.co.uk/sport/cricket/articles/c0l0rje87y5o",
+   "test": "ok"
+  },
+  {
+   "n": 51,
+   "url": "https://www.theguardian.com/society/2025/jul/26/tens-of-thousands-of-people-take-to-streets-for-london-trans-pride-2025",
+   "title": "Tens of thousands of people take to streets for London Trans+ Pride 2025",
+   "publisher": "The Guardian",
+   "date": "26 July 2025",
+   "archive": "https://web.archive.org/web/20250728200403/https://www.theguardian.com/society/2025/jul/26/tens-of-thousands-of-people-take-to-streets-for-london-trans-pride-2025",
+   "test": "ok"
+  },
+  {
+   "n": 52,
+   "url": "https://www.bbc.co.uk/sport/articles/cgqn04g8ep7o",
+   "title": "Transgender pool player loses discrimination case",
+   "publisher": "BBC",
+   "date": "2 August 2025",
+   "archive": "https://web.archive.org/web/20250825213243/https://www.bbc.com/sport/articles/cgqn04g8ep7o",
+   "test": "ok"
+  },
+  {
+   "n": 53,
+   "url": "https://www.thepinknews.com/2026/12/09/harriet-haynes-pool-ban-2026/",
+   "title": "High Court upholds ban on trans pool champion competing in women’s tournaments",
+   "publisher": "PinkNews",
+   "date": "2026-12-09",
+   "test": "ok"
+  },
+  {
+   "n": 54,
+   "url": "https://www.thepinknews.com/2025/10/09/nhs-wait-times-trans-girl-suicide/",
+   "title": "17-year-old trans girl's suicide over NHS wait times was preventable says coroner",
+   "publisher": "PinkNews",
+   "date": "9 October 2025",
+   "archive": "https://web.archive.org/web/20251011175616/https://www.thepinknews.com/2025/10/09/nhs-wait-times-trans-girl-suicide/",
+   "test": "ok"
+  },
+  {
+   "n": 55,
+   "url": "https://www.thepinknews.com/2025/10/27/trans-poll-uk-yougov-goodlaw-project/",
+   "title": "Overwhelming majority of trans people feel unsafe in UK, poll reveals",
+   "publisher": "PinkNews",
+   "date": "2025-10-27",
+   "test": "ok"
+  },
+  {
+   "n": 56,
+   "url": "https://goodlawproject.org/abject-terror-survey-shows-84-of-trans-people-feel-britain-is-unsafe/",
+   "title": "'Abject terror': survey shows 84% of trans people feel Britain is unsafe",
+   "publisher": "Good Law Project",
+   "date": "27 October 2025",
+   "archive": "https://web.archive.org/web/20251030201205/https://goodlawproject.org/abject-terror-survey-shows-84-of-trans-people-feel-britain-is-unsafe/",
+   "test": "blocked"
+  },
+  {
+   "n": 57,
+   "url": "https://www.thepinknews.com/2025/10/06/gender-clinic-wait-times-scotland-glasgow/",
+   "title": "Trans adults in the UK are waiting a third of their life for an NHS gender-clinic appointment",
+   "publisher": "PinkNews",
+   "date": "6 October 2025",
+   "archive": "https://web.archive.org/web/20251008053815/https://www.thepinknews.com/2025/10/06/gender-clinic-wait-times-scotland-glasgow/",
+   "test": "ok"
+  },
+  {
+   "n": 58,
+   "url": "https://www.thepinknews.com/2025/11/06/talktv-trans-ofcom-refuses-to-investigate/",
+   "title": "Ofcom dismiss more than 21,000 complaints about anti-trans comments on TalkTV",
+   "publisher": "PinkNews",
+   "date": "2025-11-06",
+   "test": "ok"
+  },
+  {
+   "n": 59,
+   "url": "https://www.thepinknews.com/2025/11/25/graham-linehan-criminal-damage-guilty-harassment-cleared-trans/",
+   "title": "Graham linehan criminal damage guilty harassment cleared trans",
+   "publisher": "PinkNews",
+   "test": "ok"
+  },
+  {
+   "n": 60,
+   "url": "https://www.thepinknews.com/2026/02/17/lgbtq-disability-hate-crime-uk/",
+   "title": "LGBTQ+ and disability hate crimes to become aggravated offences in new UK law",
+   "publisher": "PinkNews",
+   "date": "2026-02-17",
+   "test": "ok"
+  },
+  {
+   "n": 61,
+   "url": "https://www.thepinknews.com/2026/02/27/cricket-trans-crickiter-barred-amateur-club/",
+   "title": "Trans woman told she's not allowed to play cricket for fun",
+   "publisher": "PinkNews",
+   "date": "27 February 2026",
+   "test": "ok"
+  },
+  {
+   "n": 62,
+   "url": "https://www.bbc.co.uk/news/articles/cly0ppdzj2yo",
+   "title": "NHS England pauses new prescriptions of cross-sex hormones for under-18s",
+   "publisher": "BBC",
+   "date": "9 March 2026",
+   "test": "ok"
+  },
+  {
+   "n": 63,
+   "url": "https://www.thepinknews.com/2026/03/24/girlguiding-sets-september-deadline-for-trans-girls-to-leave-after-ban/",
+   "title": "Girlguiding sets September deadline for trans girls to leave after ban",
+   "publisher": "PinkNews",
+   "date": "2026-03-24",
+   "test": "ok"
+  },
+  {
+   "n": 64,
+   "url": "https://www.thepinknews.com/2026/06/23/scotland-transgender-prisoners-female-jails-appeal/",
+   "title": "Trans woman prisoners in Scotland to be removed from female jails",
+   "publisher": "PinkNews",
+   "date": "2026-06-23",
+   "test": "ok"
+  },
+  {
+   "n": 65,
+   "url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-london-keir-starmer-protesters-b3021554.html",
+   "title": "150,000 march through London in world's largest trans pride, organisers say",
+   "publisher": "The Independent",
+   "date": "25 July 2026",
+   "test": "ok"
+  },
+  {
+   "n": 66,
+   "url": "https://www.thepinknews.com/2026/07/31/pathways-puberty-blockers-trial-high-court/",
+   "title": "Puberty blockers trial can go ahead as court throws out challenge",
+   "publisher": "PinkNews",
+   "date": "2026-07-31",
+   "test": "ok"
+  },
+  {
+   "n": 67,
+   "url": "https://www.thepinknews.com/2026/08/05/ehrcs-single-sex-spaces-guidance-now-in-place-in-england-scotland-and-wales/",
+   "title": "EHRC’s single-sex spaces guidance now in place in England, Scotland and Wales",
+   "publisher": "PinkNews",
+   "date": "2026-08-05",
+   "test": "ok"
+  },
+  {
+   "n": 68,
+   "url": "https://www.thepinknews.com/2026/08/10/british-tennis-ban-trans-women-female-matches/",
+   "title": "British tennis bans trans women from all competitive female matches",
+   "publisher": "PinkNews",
+   "date": "10 August 2026",
+   "test": "ok"
+  },
+  {
+   "n": 69,
+   "url": "https://www.thepinknews.com/2026/08/12/police-scotland-transgender-strip-search-policy-high-court/",
+   "title": "Police Scotland’s trans strip-search policy backed by High Court",
+   "publisher": "PinkNews",
+   "date": "2026-08-12",
+   "test": "ok"
+  },
+  {
+   "n": 70,
+   "url": "https://www.thepinknews.com/2026/08/17/co-operative-group-trans-toilet-policy/",
+   "title": "Co-op scraps policy allowing trans staff to use toilets they ‘feel safest’",
+   "publisher": "PinkNews",
+   "date": "2026-08-17",
+   "test": "ok"
+  },
+  {
+   "n": 71,
+   "url": "https://www.equaldex.com/region/united-kingdom",
+   "title": "Equaldex: United Kingdom",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 72,
+   "url": "https://tgeu.org/uk-governments-final-keeping-children-safe-in-education-guidance-fails-to-protect-trans-non-binary-and-intersex-children-and-young-people/",
+   "title": "UK Government’s final Keeping Children Safe in Education guidance fails to protect trans, non-binary and intersex children and young people",
+   "publisher": "TGEU",
+   "date": "2026-07-20",
+   "test": "ok"
+  },
+  {
+   "n": 73,
+   "url": "https://www.thepinknews.com/2026/09/22/lib-dem-ehrc-guidance-2026/",
+   "title": "Lib Dems vote to scrap EHRC trans guidance as party brands it ‘discriminatory and unworkable’",
+   "publisher": "PinkNews",
+   "date": "2026-09-22",
+   "test": "ok"
+  },
+  {
+   "n": 74,
+   "url": "https://www.thepinknews.com/2026/06/10/ehrc-single-sex-code-2026/",
+   "title": "More than 100 MPs sign bid to disapprove EHRC single-sex spaces code",
+   "publisher": "PinkNews",
+   "date": "2026-06-10",
+   "test": "ok"
+  },
+  {
+   "n": 75,
+   "url": "https://www.theguardian.com/society/2026/oct/15/trans-women-no-longer-to-be-placed-on-female-only-wards-under-new-nhs-england-guidance",
+   "title": "Trans women no longer to be placed on female-only wards under new NHS England guidance",
+   "publisher": "The Guardian",
+   "date": "15 October 2026",
+   "test": "ok"
+  },
+  {
+   "n": 76,
+   "url": "https://www.theguardian.com/society/2026/oct/18/nhs-england-guidance-single-sex-wards-trans-people-adverse-impacts-report",
+   "title": "NHS England policy for trans people could have 'a number of adverse impacts', report finds",
+   "publisher": "The Guardian",
+   "date": "18 October 2026",
+   "test": "ok"
+  },
+  {
+   "n": 77,
+   "url": "https://www.thepinknews.com/2026/12/02/mod-trans-troops-barracks-policy-2026/",
+   "title": "MoD says trans troops in shared barracks will be housed by ‘biological sex’",
+   "publisher": "PinkNews",
+   "date": "2026-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 78,
+   "url": "https://www.thepinknews.com/2026/12/18/kent-trans-books-2026/",
+   "title": "Reform-run council votes to restrict children’s access to trans-related library books",
+   "publisher": "PinkNews",
+   "date": "2026-12-18",
+   "test": "ok"
+  },
+  {
+   "n": 79,
+   "url": "https://www.thepinknews.com/2026/12/02/burnham-conversion-therapy-ban-2026/",
+   "title": "Andy Burnham promises trans-inclusive conversion therapy ban",
+   "publisher": "PinkNews",
+   "date": "2026-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 80,
+   "url": "https://www.thepinknews.com/2026/12/15/conversion-therapy-ban-uk/",
+   "title": "Bridget Phillipson refuses to exempt parents from conversion practices ban",
+   "publisher": "PinkNews",
+   "date": "2026-12-15",
+   "test": "ok"
+  },
+  {
+   "n": 81,
+   "url": "https://database.ilga.org/united-kingdom-lgbti",
+   "title": "ILGA World Database: United Kingdom",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 82,
+   "url": "https://freedomhouse.org/country/united-kingdom/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 83,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_the_United_Kingdom",
+   "title": "LGBTQ rights in the United Kingdom",
+   "publisher": "Wikipedia"
+  },
+  {
+   "n": 84,
+   "url": "https://en.wikipedia.org/wiki/Transgender_rights_in_the_United_Kingdom",
+   "title": "Transgender rights in the United Kingdom",
+   "publisher": "Wikipedia"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "A",
+     10
+    ]
+   ],
+   "text": "Certificate still exists but no longer counts as sex under the Equality Act."
+  }
+ ]
+}

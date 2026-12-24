@@ -1,0 +1,49 @@
+---
+const paths = {
+  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20.5 20.5"/>',
+  globe:
+    '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17c-5-5-5-12 0-17z"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  arrow: '<path d="M4 12h15M13 5.5l6.5 6.5-6.5 6.5"/>',
+  out: '<path d="M7 17L17.5 6.5M8.5 6h9.5v9.5"/>',
+  plus: '<path d="M12 4v16M4 12h16"/>',
+  minus: '<path d="M4 12h16"/>',
+  down: '<path d="M5 9l7 7 7-7"/>',
+  care: '<path d="M12 20.5C5.5 16 3 12.5 3 9a4.5 4.5 0 019-1.5A4.5 4.5 0 0121 9c0 3.5-2.5 7-9 11.5z"/>',
+  info: '<path d="M12 11v7M12 6v.01"/>',
+};
+
+const marks = {
+  Gain: 'M7 1L13.5 12.5H.5z',
+  Setback: 'M7 13L.5 1.5h13z',
+  Mixed: 'M7 .5L13.5 7 7 13.5.5 7z',
+  Status: 'M1.5 1.5h11v11h-11z',
+};
+
+interface Props {
+  name: keyof typeof paths | keyof typeof marks;
+  class?: string;
+}
+
+const { name, class: className } = Astro.props;
+const mark = name in marks ? marks[name as keyof typeof marks] : null;
+---
+
+{mark ? (
+  <svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" class={className}>
+    <path d={mark} />
+  </svg>
+) : (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+    class={className}
+    set:html={paths[name as keyof typeof paths]}
+  />
+)}

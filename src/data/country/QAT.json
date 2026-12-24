@@ -1,0 +1,234 @@
+{
+ "entries": 10,
+ "years": "2002 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), government or officials (2).",
+ "note": "",
+ "few": "",
+ "law": "A community protection law lets police hold people for up to six months without charge, and trans women have been detained and forced into \"behavioural\" sessions for how they look. There is no recognition.",
+ "life": "The 2022 World Cup brought global attention but no legal change.",
+ "events": [
+  {
+   "id": "QAT-001",
+   "date": "2002",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Community Protection Law allows detention without trial for up to six months.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "QAT-002",
+   "date": "2004",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A new penal code keeps prison terms for same-sex relations.",
+   "who": "Government or parliament",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "QAT-003",
+   "date": "12 Jan 2016",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "The film The Danish Girl is banned.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "QAT-004",
+   "date": "24 Oct 2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "Human Rights Watch documents beatings and harassment of LGBT people in detention. Trans women were made to attend therapy as a condition of release.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "QAT-005",
+   "date": "24 Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman says Preventive Security officers beat her until she bled. Others report that officers shaved their hair and used make-up wipes as evidence.",
+   "who": "Police or state forces",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "QAT-006",
+   "date": "24 Oct 2022",
+   "kind": "Setback",
+   "topic": "Healthcare",
+   "text": "Trans women are ordered to attend \"conversion\" sessions at a government-funded centre before they are released.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "QAT-007",
+   "date": "Nov 2022",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Officials seize rainbow items from fans at the World Cup.",
+   "who": "Government or officials",
+   "sources": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "QAT-008",
+   "date": "2023",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Qatar deports a foreign airline worker who carried tinted moisturiser.",
+   "who": "Government or officials",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "QAT-009",
+   "date": "Feb 2024",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Manuel Guerrero, a British-Mexican man with HIV, is detained after a police sting.",
+   "who": "Police or state forces",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "QAT-010",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Human Rights Watch says arbitrary arrests under vague morality laws continue.",
+   "who": "Police or state forces",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Imprisonment as punishment",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "7/100 overall, 6 legal, 9 public opinion",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "25/100, Not Free",
+  "Global Acceptance Index 2017–2020": "3.54 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/qatar",
+   "title": "Equaldex: Qatar",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/qatar",
+   "title": "World Report 2026: Qatar",
+   "publisher": "Human Rights Watch",
+   "date": "2026-01",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://www.mambaonline.com/2016/01/12/trans-film-danish-girl-banned-qatar/",
+   "title": "Trans film The Danish Girl banned in Qatar",
+   "publisher": "MambaOnline",
+   "date": "2016-01-12",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://76crimes.com/2022/10/24/commentary-qatar-abuses-lgbt-citizens-vows-to-welcome-lgbt-fans/",
+   "title": "Commentary: Qatar abuses LGBT citizens, vows to welcome LGBT fans",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-10-24",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/news/2022/10/24/qatar-security-forces-arrest-abuse-lgbt-people",
+   "title": "Qatar: Security Forces Arrest, Abuse LGBT People",
+   "publisher": "Human Rights Watch",
+   "date": "2022-10-24",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.washingtonblade.com/2022/04/06/qatar-police-may-seize-pride-flags-to-protect-lgbtq-world-cup-fans/",
+   "title": "Qatar police may seize Pride flags ‘to protect’ LGBTQ World Cup fans",
+   "publisher": "Washington Blade",
+   "date": "2022-04-06",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://76crimes.com/2022/11/17/pressure-builds-on-qatar-over-lgbtq-rights-as-world-cup-nears/",
+   "title": "Pressure builds on Qatar over LGBTQ+ rights as World Cup nears",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2022-11-17",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://76crimes.com/2024/01/02/2023-world-same-sex-marriage-and-lgbt-rights-progress-part-3-asia/",
+   "title": "2023 LGBT rights progress: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-01-02",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.washingtonblade.com/2024/03/04/out-in-the-world-lgbtq-news-from-europe-and-asia-16/",
+   "title": "Out in the World: LGBTQ news from Europe and Asia",
+   "publisher": "Washington Blade",
+   "date": "2024-03-04",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2025/01/11/global-update-the-struggle-for-lgbtq-rights-continues-in-asia/",
+   "title": "2024 LGBTQ rights update: Asia",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-01-11",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://database.ilga.org/qatar-lgbti",
+   "title": "ILGA World Database: Qatar",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/qatar/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 13,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Qatar",
+   "title": "LGBTQ rights in Qatar",
+   "publisher": "Wikipedia"
+  }
+ ]
+}

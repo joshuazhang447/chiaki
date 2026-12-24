@@ -1,0 +1,145 @@
+{
+ "entries": 6,
+ "years": "1951 to 2023",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Gaza still has a colonial-era law against sex between men, while the West Bank does not. Neither area offers recognition or protection, and the Palestinian Authority banned the queer group alQaws from organising in 2019. Israeli law does not reliably protect trans Palestinians who flee there.",
+ "life": "War has destroyed Gaza's health system and killed tens of thousands of people. Trans Palestinians face family violence, blackmail and occupation at the same time.",
+ "events": [
+  {
+   "id": "PSE-001",
+   "date": "1951",
+   "kind": "Mixed",
+   "topic": "Wider LGBTI law",
+   "text": "Jordan's law ends criminalisation in the West Bank. Gaza keeps the British-era ban.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PSE-002",
+   "date": "2002",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Aswat starts as an anonymous mailing list for queer Palestinian women and grows into an organisation.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "PSE-003",
+   "date": "18 Sep 2014",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "A gay man from Gaza says that his own people almost killed him, and that Israel offered him a stay only if he became an informer.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "PSE-004",
+   "date": "Aug 2019",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Palestinian police ban alQaws events in the West Bank and ask residents to report members.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "PSE-005",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Ahmad Abu Marhia, a gay Palestinian who had sought asylum in Israel, is murdered in Hebron.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "PSE-006",
+   "date": "Oct 2023",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "War begins in Gaza. Medical care, shelter and escape routes collapse for everyone, including trans people.",
+   "who": "Not stated",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "N/A",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "Varies by Region",
+  "Same-sex relations": "Varies by Region",
+  "Equality Index": "18/100 overall, 28 legal, 8 public opinion",
+  "Freedom in the World 2026": "Not scored in the dataset used",
+  "Global Acceptance Index 2017–2020": "3.20 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.equaldex.com/region/palestine",
+   "title": "Equaldex: Palestine",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Palestine",
+   "title": "LGBTQ rights in Palestine",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://76crimes.com/2014/09/18/2-lgbt-views-of-israel-palestine-hostilities/",
+   "title": "2 LGBT views of Israel-Palestine hostilities",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2014-09-18",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://database.ilga.org/palestine-lgbti",
+   "title": "ILGA World Database: Palestine",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/israel-and-palestine",
+   "title": "World Report 2026: Palestine",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "E",
+     5
+    ]
+   ],
+   "text": "No index covers this place."
+  },
+  {
+   "text": "War is the main reason for this level in Gaza. The West Bank differs, but support there is also very limited."
+  }
+ ]
+}

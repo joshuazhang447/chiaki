@@ -1,0 +1,123 @@
+{
+ "entries": 5,
+ "years": "2015 to 2026",
+ "who": "",
+ "note": "",
+ "few": "Little is published about trans people here. Few entries do not mean few incidents.",
+ "law": "Macau has never allowed a change of gender on ID. The identification bureau received eight written requests between 2004 and February 2026 and refused all of them. In 2026 officials said recognition still needs \"prudent study\".",
+ "life": "Street crime is low, but trans residents have no local care and little community space.",
+ "events": [
+  {
+   "id": "MAC-001",
+   "date": "Feb 2015",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A trans woman describes abuse and bullying at school and asks the city to allow document changes.",
+   "who": "Not stated",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "MAC-002",
+   "date": "2017",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "The government sets up a group to study gender recognition. No proposal follows.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MAC-003",
+   "date": "2020",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The UN Human Rights Committee asks what steps Macau has taken to recognise trans people.",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MAC-004",
+   "date": "28 Feb 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "Official figures show that all eight requests since 2004 were refused.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MAC-005",
+   "date": "Apr 2026",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The Legal Affairs Bureau says recognition raises questions of \"core values\" and family law.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "No data",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Unknown",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Sexual orientation only",
+  "Hate crime law covers": "Unknown",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "Not covered",
+  "Freedom in the World 2026": "Not scored in the dataset used",
+  "Global Acceptance Index 2017–2020": "4.01 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://macaudailytimes.com.mo/group-supports-transgender-people-requesting-id-gender-change.html",
+   "title": "GROUP SUPPORTS TRANSGENDER PEOPLE REQUESTING ID GENDER CHANGE",
+   "publisher": "Macau Daily Times",
+   "date": "22 February 2015",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Macau",
+   "title": "LGBTQ rights in Macau",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://database.ilga.org/macao-china-lgbti",
+   "title": "ILGA World Database: Macao (China)",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 4,
+   "url": "https://www.equaldex.com/region/macau",
+   "title": "Equaldex: Macau",
+   "publisher": "Equaldex"
+  }
+ ],
+ "notes": [
+  {
+   "hand": [
+    [
+     "E",
+     6
+    ]
+   ],
+   "text": "No separate index score; civic space has narrowed."
+  }
+ ]
+}

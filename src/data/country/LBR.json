@@ -1,0 +1,248 @@
+{
+ "entries": 11,
+ "years": "2014 to 2025",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: group or mob (4), partner or former partner (1).",
+ "note": "",
+ "few": "",
+ "law": "\"Voluntary sodomy\" is a minor offence with up to one year in prison. The 2015 Decent Work Act protects gender identity at work. There is no legal recognition or transition care.",
+ "life": "The Trans Network of Liberia has existed since 2014. Mobs attack events and victims avoid the police.",
+ "events": [
+  {
+   "id": "LBR-001",
+   "date": "2014",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "A trans woman founds the Trans Network of Liberia.",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LBR-002",
+   "date": "2015",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Decent Work Act protects workers by gender identity.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LBR-003",
+   "date": "Nov 2016",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A crowd attacks an event for a trans pageant in Monrovia.",
+   "who": "Group or mob",
+   "weak": "reference",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "LBR-004",
+   "date": "2017",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Five men rob, beat and rape a trans woman in her home, and one threatens to kill all trans people in the country. She does not go to the police.",
+   "who": "Group or mob",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "LBR-005",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A husband beats his wife and refuses her medical care after he learns that she is trans. She fears going to the police.",
+   "who": "Partner or former partner",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "LBR-006",
+   "date": "12 Nov 2019",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A mob attacks a party of the community.",
+   "who": "Group or mob",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "LBR-007",
+   "date": "2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Three people in Karloken are attacked because others think they are trans. The suspected attackers are held for trial.",
+   "who": "Group or mob",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "LBR-008",
+   "date": "16 Oct 2024",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A lawmaker looks for support for a harsh bill.",
+   "who": "Government or parliament",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "LBR-009",
+   "date": "1 Feb 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "The new US president's speech on gender leads to attacks on trans people in Monrovia.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "LBR-010",
+   "date": "13 Sep 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "A video shows a teenager in Maryland County stripped naked on suspicion of being gay. Police play it down.",
+   "who": "Not stated",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "LBR-011",
+   "date": "2025",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "A lawmaker tries to introduce an anti-LGBT bill and is removed from the session.",
+   "who": "Government or parliament",
+   "sources": [
+    9
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Illegal",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Equality Index": "17/100 overall, 25 legal, 9 public opinion",
+  "Work discrimination law covers": "Sexual orientation and gender identity",
+  "Hate crime law covers": "No protections",
+  "Freedom in the World 2026": "65/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "2.65 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Liberia",
+   "title": "LGBTQ rights in Liberia",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 2,
+   "url": "https://2017-2021.state.gov/reports/2017-country-reports-on-human-rights-practices/liberia/",
+   "title": "2017 Country Report on Human Rights Practices: Liberia",
+   "publisher": "US State Department",
+   "date": "2017",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2018-country-reports-on-human-rights-practices/liberia/",
+   "title": "2018 Country Report on Human Rights Practices: Liberia",
+   "publisher": "US State Department",
+   "date": "2018",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.mambaonline.com/2019/11/12/mob-attack-on-lgbt-community-in-liberia/",
+   "title": "Mob attack on LGBT community in Liberia",
+   "publisher": "MambaOnline",
+   "date": "2019-11-12",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://2021-2025.state.gov/reports/2021-country-reports-on-human-rights-practices/liberia/",
+   "title": "2021 Country Report on Human Rights Practices: Liberia",
+   "publisher": "US State Department",
+   "date": "2021",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://76crimes.com/2024/10/16/liberia-legislator-seeks-supporters-for-his-harsh-anti-homosexuality-bill/",
+   "title": "Liberia: Legislator seeks supporters for his harsh anti-homosexuality bill",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2024-10-16",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://journalrage.org/trumps-inaugural-speech-sparks-transphobic-attacks-in-liberia/",
+   "title": "Trump's Inaugural Speech Sparks Transphobic Attacks in Liberia",
+   "publisher": "Journal Rage Liberia",
+   "date": "2025-02-01",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://allafrica.com/stories/202509120212.html",
+   "title": "Liberia: Police Downplay Viral Video of Naked 'Gay Teenager'",
+   "publisher": "All Africa",
+   "date": "2025-09-13",
+   "test": "blocked"
+  },
+  {
+   "n": 9,
+   "url": "https://76crimes.com/2026/01/05/2025-lgbtq-rights-update-african-activists-resist-growing-repression/",
+   "title": "2025 LGBTQ rights update: African activists resist growing repression",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2026-01-05",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://database.ilga.org/liberia-lgbti",
+   "title": "ILGA World Database: Liberia",
+   "publisher": "ILGA World Database"
+  },
+  {
+   "n": 11,
+   "url": "https://www.equaldex.com/region/liberia",
+   "title": "Equaldex: Liberia",
+   "publisher": "Equaldex"
+  },
+  {
+   "n": 12,
+   "url": "https://freedomhouse.org/country/liberia/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ],
+ "notes": [
+  {
+   "part": 7,
+   "from": 8,
+   "to": 7,
+   "text": "mob attacks and beatings of people thought to be trans."
+  }
+ ],
+ "line": 28
+}

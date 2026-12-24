@@ -1,0 +1,43 @@
+---
+import legal from '../../data/legal.json';
+import { world } from '../../data/shapes.js';
+
+const answers = [
+  { id: 'yes', name: 'Yes', says: 'without medical conditions', a: 2 },
+  {
+    id: 'depends',
+    name: 'It depends',
+    says: 'on surgery, a diagnosis or the region, or it is unclear',
+    a: 1,
+  },
+  { id: 'no', name: 'No', says: 'it cannot be changed at all', a: 0 },
+];
+const GROUPS: Record<string, string> = { No: 'no', 'Yes, no restrictions': 'yes' };
+const status = legal as Record<string, { gender: string }>;
+const groupOf = (code: string) => status[code] && (GROUPS[status[code].gender] ?? 'depends');
+const all = Object.keys(status).map(groupOf);
+const map = world(groupOf);
+const answerOf = (group: string) => answers.find(({ id }) => id === group)?.a;
+---
+
+<svg class="world-map" viewBox={`0 0 ${map.width} ${map.height}`} aria-hidden="true">
+  {map.groups.map(({ group, path }) => (
+    <path data-a={answerOf(group)} d={path}></path>
+  ))}
+  {map.dots.map(({ group, x, y }) => (
+    <circle data-a={answerOf(group)} cx={x} cy={y} r="3.6"></circle>
+  ))}
+</svg>
+<dl class="answers">
+  {answers.map(({ id, name, says, a }) => {
+    const count = all.filter((group) => group === id).length;
+    return (
+      <div data-a={a} style={`--n: ${count}`}>
+        <dt>
+          <b>{name}</b> {says}
+        </dt>
+        <dd>{count}</dd>
+      </div>
+    );
+  })}
+</dl>

@@ -1,0 +1,32 @@
+---
+interface Props {
+  value: number;
+  max: number;
+}
+
+const { value, max } = Astro.props;
+const WIDEST = 35;
+const WIDTH = 12.5;
+const HEIGHT = 40;
+const STEP = WIDTH + 3;
+const CORNER = 10;
+const GROUP = 5;
+const left = (i: number) => i * STEP + Math.floor(i / GROUP) * 7;
+const slats = Array.from({ length: max }, (_, i) => {
+  const closes = i % GROUP === GROUP - 1;
+  const low = HEIGHT - (closes ? CORNER : 0);
+  const curve = closes ? `a${CORNER} ${CORNER} 0 0 1-${CORNER} ${CORNER}` : '';
+  return { on: i < value, d: `M${left(i)} 0h${WIDTH}V${low}${curve}H${left(i)}z` };
+});
+---
+
+<svg
+  class="slats"
+  viewBox={`0 0 ${left(WIDEST - 1) + WIDTH} ${HEIGHT}`}
+  role="img"
+  aria-label={`${value} of ${max}`}
+>
+  {slats.map(({ on, d }) => (
+    <path class={on ? 'on' : undefined} d={d} />
+  ))}
+</svg>

@@ -1,0 +1,393 @@
+{
+ "entries": 16,
+ "years": "2001 to 2026",
+ "who": "",
+ "note": "",
+ "few": "",
+ "law": "Courts decide each case under guidelines that became optional in 2020, so results depend on the judge. There is no national discrimination law, but in December 2026 the Justice Ministry backed one for the first time. Trans women are still excluded from military service.",
+ "life": "The death of soldier Byun Hui-su in 2021 changed public awareness, and a foundation in her name was approved in 2026. Conservative Christian campaigns are loud and work and family pressure is intense.",
+ "events": [
+  {
+   "id": "KOR-001",
+   "date": "2001",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "Harisu becomes a national star and in 2002 changes her legal gender.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "KOR-002",
+   "date": "22 Jun 2006",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court allows people who have had surgery to change their registered sex.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KOR-003",
+   "date": "Mar 2013",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A Seoul court accepts five trans men without genital surgery.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "KOR-004",
+   "date": "Jan 2020",
+   "kind": "Setback",
+   "topic": "Law and policy",
+   "text": "The army discharges staff sergeant Byun Hui-su after her transition.",
+   "who": "Government or parliament",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KOR-005",
+   "date": "Feb 2020",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "A trans woman gives up her place at Sookmyung Women's University after protests.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "KOR-006",
+   "date": "16 Mar 2020",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Supreme Court turns the strict requirements into optional reference points.",
+   "who": "Court",
+   "sources": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "KOR-007",
+   "date": "3 Mar 2021",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Byun Hui-su is found dead. A court later rules her discharge unlawful.",
+   "who": "Not stated",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "id": "KOR-008",
+   "date": "Oct 2021",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court rules that the army discriminated against Byun Hui-su when it discharged her.",
+   "who": "Court",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "id": "KOR-009",
+   "date": "23 Dec 2021",
+   "kind": "Gain",
+   "topic": "Speech and state action",
+   "text": "The human rights commission tells the government to count trans people in official statistics and to stop listing them as mentally ill.",
+   "sources": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "KOR-010",
+   "date": "24 Nov 2022",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "The Supreme Court says having minor children is not an automatic bar to recognition.",
+   "who": "Court",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "KOR-011",
+   "date": "Dec 2022",
+   "kind": "Setback",
+   "topic": "Politics and culture",
+   "text": "The army refuses to recognise her death as related to duty. It reverses this in 2024.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "KOR-012",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Research and data",
+   "text": "The US State Department records that schools sort trans pupils by registered sex for classes, toilets and uniforms and that bullying follows.",
+   "sources": [
+    12
+   ]
+  },
+  {
+   "id": "KOR-013",
+   "date": "5 Mar 2026",
+   "kind": "Gain",
+   "topic": "Politics and culture",
+   "text": "The Byun Huisu Foundation is approved after two years of delay by the human rights commission.",
+   "sources": [
+    13
+   ]
+  },
+  {
+   "id": "KOR-014",
+   "date": "3 Dec 2026",
+   "kind": "Mixed",
+   "topic": "Court",
+   "text": "Judges still differ on cases without surgery, and lawyers ask the Supreme Court for one standard.",
+   "who": "Court",
+   "sources": [
+    14
+   ]
+  },
+  {
+   "id": "KOR-015",
+   "date": "3 Dec 2026",
+   "kind": "Gain",
+   "topic": "Research and data",
+   "text": "The National Human Rights Commission tells the defence ministry that being trans is not a mental disorder.",
+   "sources": [
+    15
+   ]
+  },
+  {
+   "id": "KOR-016",
+   "date": "21 Dec 2026",
+   "kind": "Gain",
+   "topic": "Law and policy",
+   "text": "The Justice Ministry says it supports a law against discrimination by gender identity.",
+   "who": "Government or parliament",
+   "sources": [
+    16,
+    17
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Possible since 2006. Self-declaration: no. Surgery: required. Minors: not available",
+  "Change of legal gender": "Legal, but requires surgery",
+  "Non-binary recognition": "Not legally recognized",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "Varies by Region",
+  "Hate crime law covers": "No protections",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "No censorship",
+  "Same-sex relations": "Legal",
+  "Equality Index": "43/100 overall, 48 legal, 38 public opinion",
+  "Freedom in the World 2026": "83/100, Free",
+  "Global Acceptance Index 2017–2020": "4.53 out of 10"
+ },
+ "polls": [
+  {
+   "asked": "Support for teens' access to gender-affirming care",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     30
+    ],
+    [
+     "support",
+     57
+    ]
+   ]
+  },
+  {
+   "asked": "Support for access to facilities matching gender identity",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     42
+    ],
+    [
+     "support",
+     44
+    ]
+   ]
+  },
+  {
+   "asked": "Support for other-gender option on official documents",
+   "year": 2024,
+   "answers": [
+    [
+     "oppose",
+     38
+    ],
+    [
+     "support",
+     47
+    ]
+   ]
+  }
+ ],
+ "pollSource": "https://www.equaldex.com/region/south-korea",
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www.gaynz.com/articles/publish/32/article_5801.php",
+   "title": "Being gay in South Korea",
+   "publisher": "gaynz.com",
+   "archive": "https://web.archive.org/web/20110807015346/http://www.gaynz.com/articles/publish/32/article_5801.php",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_South_Korea",
+   "title": "LGBTQ rights in South Korea",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "http://english.hani.co.kr/arti/english_edition/e_national/578323.html",
+   "title": "Landmark legal ruling for South Korean transgenders",
+   "publisher": "The Hankyoreh",
+   "date": "2013-03-16",
+   "archive": "https://web.archive.org/web/20150223223323/http://english.hani.co.kr/arti/english_edition/e_national/578323.html",
+   "test": "blocked"
+  },
+  {
+   "n": 4,
+   "url": "https://www.koreaherald.com/article/2223854",
+   "title": "Transgender student withdraws after getting accepted to Sookmyung Women’s University",
+   "publisher": "koreaherald.com",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.equaldex.com/region/south-korea",
+   "title": "Equaldex: South Korea",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://database.ilga.org/south-korea-lgbti",
+   "title": "ILGA World Database: South Korea",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.nbcnews.com/news/world/south-korean-court-orders-posthumous-reinstatement-transgender-soldier-n1280990",
+   "title": "Transgender soldier in South Korea wins posthumous court victory",
+   "publisher": "NBC News",
+   "date": "7 October 2021",
+   "archive": "https://web.archive.org/web/20230126173315/https://www.nbcnews.com/news/world/south-korean-court-orders-posthumous-reinstatement-transgender-soldier-n1280990",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://www.hrw.org/world-report/2022/country-chapters/south-korea",
+   "title": "World Report 2022: South Korea",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2022",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://www.hani.co.kr/arti/society/society_general/1024784.html",
+   "title": "인권위 “각종 통계·실태조사에 트랜스젠더 포함시켜라” 정부에 권고",
+   "publisher": "hani.co.kr",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://www.khan.co.kr/article/202112262050005",
+   "title": "인권위 “트랜스젠더 실태 파악” 총리에 권고",
+   "publisher": "khan.co.kr",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://www.thepinknews.com/2022/12/02/byun-hee-soo-death-not-recognised-as-on-duty/",
+   "title": "South Korean army ignores family’s urgent plea to recognise trans soldier’s death as ‘on-duty’",
+   "publisher": "PinkNews",
+   "date": "2022-12-02",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/south-korea/",
+   "title": "2022 Country Report on Human Rights Practices: South Korea",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://www.thepinknews.com/2026/03/05/south-korea-trans-foundation/",
+   "title": "South Korea approves creating a trans rights foundation after two-year row",
+   "publisher": "PinkNews",
+   "date": "2026-03-05",
+   "test": "ok"
+  },
+  {
+   "n": 14,
+   "url": "https://www.khan.co.kr/article/202612021722001",
+   "title": "Court Decisions on 'Gender Reassignment Without Gender Confirmation Surgery' Vary... Calls to Supreme Court to 'Standardize' Based on International Human Rights Standards",
+   "publisher": "Kyunghyang Shinmun",
+   "date": "2026-12-03",
+   "test": "ok"
+  },
+  {
+   "n": 15,
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02870006645674584&mediaCodeNo=257",
+   "title": "\"Transgender is not a mental disorder\"… National Human Rights Commission expresses opinion to Ministry of National Defense",
+   "publisher": "EDaily",
+   "date": "2026-12-03",
+   "test": "ok"
+  },
+  {
+   "n": 16,
+   "url": "https://www.thepinknews.com/2026/12/21/south-korea-discrimination-law-2026/",
+   "title": "South Korea’s Justice Ministry backs LGBTQ+ anti-discrimination law in major shift",
+   "publisher": "PinkNews",
+   "date": "2026-12-21",
+   "test": "ok"
+  },
+  {
+   "n": 17,
+   "url": "https://www.washingtonblade.com/2026/12/21/south-korean-government-backs-lgbtq-inclusive-nondiscrimination-bill/",
+   "title": "South Korean government backs LGBTQ-inclusive nondiscrimination bill",
+   "publisher": "Washington Blade",
+   "date": "2026-12-21",
+   "test": "ok"
+  },
+  {
+   "n": 18,
+   "url": "https://freedomhouse.org/country/south-korea/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  },
+  {
+   "n": 19,
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/south-korea",
+   "title": "World Report 2026: South Korea",
+   "publisher": "Human Rights Watch",
+   "date": "Jan 2026"
+  }
+ ]
+}

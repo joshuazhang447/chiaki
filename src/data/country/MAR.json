@@ -1,0 +1,252 @@
+{
+ "entries": 11,
+ "years": "1956 to 2026",
+ "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (3), group or mob (2), family (1).",
+ "note": "",
+ "few": "",
+ "law": "Same-sex acts can bring up to three years in prison. Recognition is limited to intersex people. A penal code reform has been debated for years without including this issue.",
+ "life": "Casablanca was a world centre for transition surgery in the 1950s and 60s. Today trans women face mob violence and online outing, and small groups work with caution.",
+ "events": [
+  {
+   "id": "MAR-001",
+   "date": "1956",
+   "kind": "Mixed",
+   "topic": "Healthcare",
+   "text": "Dr Georges Burou begins performing transition surgery in Casablanca for patients from Europe.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "MAR-002",
+   "date": "31 Dec 2018",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police expose a trans woman to a crowd in Marrakech after a car accident. Video of her arrest spreads and she later finds asylum abroad.",
+   "who": "Police or state forces",
+   "weak": "reference",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "MAR-003",
+   "date": "2018",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The state prosecutes 170 people for same-sex relations.",
+   "who": "Court",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "MAR-004",
+   "date": "Apr 2020",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "People use fake dating accounts to unmask gay and bisexual men and trans people across the country, after an influencer based abroad calls for it. Some are thrown out of their homes, and at least one man dies by suicide.",
+   "who": "Group or mob",
+   "sources": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "MAR-005",
+   "date": "29 Jun 2021",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A civil status law allows intersex people to correct their sex.",
+   "who": "Government or parliament",
+   "sources": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "MAR-006",
+   "date": "Oct 2022",
+   "kind": "Setback",
+   "topic": "Court",
+   "text": "The state has prosecuted 283 people for same-sex relations since January.",
+   "who": "Court",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MAR-007",
+   "date": "12 Nov 2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Police in Tangier arrest four people, three of them minors, after a video shows them beating a trans woman.",
+   "who": "Group or mob",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MAR-008",
+   "date": "2022",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Rights groups report that police press the parents of LGBTQ people to make them change or hide.",
+   "who": "Police or state forces",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "id": "MAR-009",
+   "date": "15 Apr 2025",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "An influencer who gave up a trans identity spreads hate speech.",
+   "who": "Not stated",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "id": "MAR-010",
+   "date": "Aug 2025",
+   "kind": "Setback",
+   "topic": "Speech and state action",
+   "text": "Activist Ibtissame Lachgar is arrested. After 100 days in prison a coalition calls for her release.",
+   "who": "Police or state forces",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "id": "MAR-011",
+   "date": "13 Dec 2026",
+   "kind": "Setback",
+   "topic": "Violence",
+   "text": "Trans women who reached Ceuta say relatives searched for them, even across the border, to kill them.",
+   "who": "Family",
+   "sources": [
+    12
+   ]
+  }
+ ],
+ "indicators": {
+  "Change of gender marker": "Not Possible",
+  "Change of legal gender": "Ambiguous",
+  "Non-binary recognition": "Intersex only",
+  "Conversion practices": "Not banned",
+  "Limits on LGBTI topics": "State-enforced",
+  "Same-sex relations": "Illegal (imprisonment as punishment)",
+  "Gender-affirming care": "Restricted",
+  "Work discrimination law covers": "No protections",
+  "Hate crime law covers": "No protections",
+  "Equality Index": "13/100 overall, 12 legal, 15 public opinion",
+  "Freedom in the World 2026": "37/100, Partly Free",
+  "Global Acceptance Index 2017–2020": "3.39 out of 10"
+ },
+ "sources": [
+  {
+   "n": 1,
+   "url": "http://www2.hu-berlin.de/sexology/IES/index.html",
+   "title": "Morocco",
+   "publisher": "Continuum",
+   "archive": "https://web.archive.org/web/20071010100542/http://www2.hu-berlin.de/sexology/IES/index.html",
+   "test": "gone"
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+   "title": "LGBTQ rights in Morocco",
+   "publisher": "Wikipedia",
+   "test": "ok"
+  },
+  {
+   "n": 3,
+   "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/morocco/",
+   "title": "2019 Country Report on Human Rights Practices: Morocco",
+   "publisher": "US State Department",
+   "date": "2019",
+   "test": "ok"
+  },
+  {
+   "n": 4,
+   "url": "https://www.hrw.org/news/2020/04/27/morocco-online-attacks-over-same-sex-relations",
+   "title": "Morocco: Online Attacks Over Same-Sex Relations",
+   "publisher": "Human Rights Watch",
+   "date": "2020-04-27",
+   "test": "ok"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hrw.org/news/2020/07/22/where-justice-moroccan-transgender-women",
+   "title": "‘Where is the Justice’ for Moroccan Transgender Women?",
+   "publisher": "Human Rights Watch",
+   "date": "2020-07-22",
+   "archive": "https://web.archive.org/web/20260926234837/https://www.hrw.org/news/2020/07/22/where-justice-moroccan-transgender-women",
+   "test": "ok"
+  },
+  {
+   "n": 6,
+   "url": "https://www.thepinknews.com/2020/04/27/gay-morocco-man-death-suicide-outed-trans-influencer-sofia-talouni-grindr-facebook/",
+   "title": "A gay man has tragically died by suicide after being hunted down and outed thanks to a trans influencer",
+   "publisher": "PinkNews",
+   "date": "2020-04-27",
+   "test": "ok"
+  },
+  {
+   "n": 7,
+   "url": "https://www.equaldex.com/region/morocco",
+   "title": "Equaldex: Morocco",
+   "publisher": "Equaldex",
+   "test": "ok"
+  },
+  {
+   "n": 8,
+   "url": "https://database.ilga.org/morocco-lgbti",
+   "title": "ILGA World Database: Morocco",
+   "publisher": "ILGA World Database",
+   "test": "ok"
+  },
+  {
+   "n": 9,
+   "url": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/morocco/",
+   "title": "2022 Country Report on Human Rights Practices: Morocco",
+   "publisher": "US State Department",
+   "date": "2022",
+   "test": "ok"
+  },
+  {
+   "n": 10,
+   "url": "https://76crimes.com/2025/04/15/moroccan-former-trans-woman-influencer-says-detransition-made-her-a-straight-man/",
+   "title": "Influencer says ‘detransition’ made her straight, male and anti-gay",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-04-15",
+   "test": "ok"
+  },
+  {
+   "n": 11,
+   "url": "https://76crimes.com/2025/11/25/coalition-release-morocco-lgbt-activist/",
+   "title": "Coalition demands release of Morocco LGBT activist after 100 days in prison",
+   "publisher": "Erasing 76 Crimes",
+   "date": "2025-11-25",
+   "test": "ok"
+  },
+  {
+   "n": 12,
+   "url": "https://www.elespanol.com/mundo/20261213/jamila-malika-oto-horror-trans-marruecos-familia-busco-ceuta-matarme-honor/1003744481129_0.html",
+   "title": "Jamila, Malika, Oto and the horror of being 'trans' in Morocco: \"My family searched for me even in Ceuta to kill me for honor\"",
+   "publisher": "El Español",
+   "date": "2026-12-13",
+   "test": "ok"
+  },
+  {
+   "n": 13,
+   "url": "https://freedomhouse.org/country/morocco/freedom-world/2026",
+   "title": "Freedom in the World 2026",
+   "publisher": "Freedom House"
+  }
+ ]
+}
