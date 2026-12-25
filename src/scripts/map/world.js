@@ -913,7 +913,7 @@ export function createWorld({
   function frame(t) {
     if (dead) return;
     const gap = t - last,
-      dt = Math.min(0.05, gap / 1000 || 0.016);
+      dt = clamp(gap / 1000 || 0.016, 0, 0.05);
     last = t;
     const k = calm ? 1 : 1 - Math.exp(-dt * 9),
       a = performance.now();
