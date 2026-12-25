@@ -5,7 +5,7 @@ import { url } from '../data/url.ts';
 import { $, $$, escapeHtml } from './dom.js';
 import { ARABIC, matchRank } from './search.js';
 
-const SUGGESTED = new Set(['CHN', 'JPN', 'RUS', 'USA']);
+const SUGGESTED = new Set(['CHN', 'FRA', 'RUS', 'GBR', 'USA']);
 const MOST_RESULTS = 5;
 
 const site = $('.topbar .site');
@@ -32,8 +32,9 @@ function toggleSearch(open) {
   openers.forEach((button) => button.setAttribute('aria-expanded', String(open)));
   if (!open) return;
   closeMenu();
+  input.value = '';
+  runSearch();
   input.focus();
-  input.select();
 }
 
 menu.addEventListener('click', () => {
@@ -64,7 +65,7 @@ document.addEventListener('pointerdown', (event) => {
 });
 
 let hits = [];
-let selected = 0;
+let selected = -1;
 
 const levelMark = (level) => {
   const bars = LEVELS.map((_, i) => `<i${i === level ? ' class="on"' : ''}></i>`).join('');
@@ -82,8 +83,7 @@ function drawResults() {
           : `<span lang="zh-Hant">${country.zh}</span>`;
         return `<li data-l="${country.level}"><button type="button" value="${country.code}"${i === selected ? ' class="hit"' : ''}><span>${flag}</span><b>${escapeHtml(country.name)}${other}</b><span>${levelMark(country.level)}</span></button></li>`;
       })
-      .join('') ||
-    '<li class="nil">No country matches. Check the spelling, or try its Arabic, Chinese or Japanese name.</li>';
+      .join('') || '<li class="nil">No country matches. Check the spelling.</li>';
 }
 
 function runSearch() {
@@ -96,7 +96,7 @@ function runSearch() {
         .map(([country]) => country)
     : countries.filter((country) => SUGGESTED.has(country.code));
   hits = hits.slice(0, MOST_RESULTS);
-  selected = 0;
+  selected = typed ? 0 : -1;
   drawResults();
 }
 
@@ -104,8 +104,8 @@ input.addEventListener('input', runSearch);
 input.addEventListener('keydown', (event) => {
   if (/^Arrow(Up|Down)$/.test(event.key) && hits.length) {
     event.preventDefault();
-    const step = event.key === 'ArrowDown' ? 1 : -1;
-    selected = (selected + step + hits.length) % hits.length;
+    if (event.key === 'ArrowDown') selected = (selected + 1) % hits.length;
+    else selected = (selected > 0 ? selected : hits.length) - 1;
     drawResults();
   }
   if (event.key === 'Enter') {

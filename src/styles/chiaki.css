@@ -1008,7 +1008,7 @@ svg {
 .find li :is(a, button) {
   width: 100%;
   display: grid;
-  grid-template-columns: 88px minmax(0, 1fr) 19rem;
+  grid-template-columns: 88px minmax(0, 1fr) 19.5rem;
   gap: var(--gap);
   padding: 0;
   background: none;
@@ -1032,11 +1032,12 @@ svg {
   border-end-end-radius: 30px;
 }
 .find li b {
+  flex-wrap: wrap;
+  column-gap: 0.5rem;
   font: 700 1.5rem/1.2 var(--show);
 }
 .find li b span {
   font-weight: 500;
-  margin-inline-start: 0.5rem;
 }
 .find .nil {
   background: var(--soft);
@@ -1054,6 +1055,7 @@ svg {
   border-radius: var(--stem);
   border-end-end-radius: 30px;
   outline: 3px solid var(--ink);
+  outline-offset: -3px;
 }
 .flag {
   max-width: 100%;
