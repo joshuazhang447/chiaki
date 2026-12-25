@@ -1,11 +1,11 @@
 {
  "entries": 60,
  "years": "1871 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), group or mob (3), one or two people (3), family (2), government or officials (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (5), group or mob (3), one or two people (3), family (2), government or officials (1).",
  "note": "",
  "few": "",
- "law": "India went from one of Asia's best court records to a sharp reversal. An amendment in force since 31 March 2026 removes self-identification, limits who counts as transgender and requires a medical board. It also creates very heavy penalties for \"alluring\" someone into a trans identity, which frightens families, doctors and organisers. The Supreme Court is hearing challenges and in December 2026 protected doctors who give consensual care.",
- "life": "Hijra and kinnar communities have a recognised religious and social role, and trans people hold public office. At the same time most face family rejection, police harassment and a labour market that leaves begging and sex work. Conditions differ greatly between states: Kerala, Tamil Nadu and Karnataka have stronger welfare policies.",
+ "law": "India had one of Asia's best court records on trans rights, but that has sharply reversed. An amendment in force since 31 March 2026 removes self-identification, limits who counts as transgender and requires a medical board. It also creates very heavy penalties for \"alluring\" someone into a trans identity, which frightens families, doctors and organisers. The Supreme Court is hearing challenges, and in December 2026 it protected doctors who treat trans patients with their consent.",
+ "life": "Hijra and kinnar communities have a recognised religious and social role, and trans people hold public office. At the same time, most face family rejection, police harassment and a job market that leaves them few options besides begging and sex work. Conditions differ greatly between states: Kerala, Tamil Nadu and Karnataka have stronger welfare policies.",
  "events": [
   {
    "id": "IND-001",
@@ -1373,7 +1373,7 @@
    "part": 7,
    "from": 14,
    "to": 13,
-   "text": "101 recorded killings since 2016 in a population of about 1430 million."
+   "text": "101 recorded killings since 2016 in a population of about 1.43 billion."
   },
   {
    "hand": [
@@ -1382,7 +1382,7 @@
      6
     ]
    ],
-   "text": "Self-identification removed by the 2026 amendment, after the ILGA data was collected."
+   "text": "The 2026 amendment removed self-identification after the ILGA data was collected."
   },
   {
    "text": "India protected trans rights in law until 2026. The level reflects the direction of travel as well as daily life."

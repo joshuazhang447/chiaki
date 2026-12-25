@@ -1,11 +1,11 @@
 {
  "entries": 15,
  "years": "1974 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1), one or two people (1), group or mob (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (1), one or two people (1), group or mob (1).",
  "note": "",
  "few": "",
- "law": "The High Court ended the ban on gay sex in June 2024. People who have had surgery can change documents under an old South African law. Parliament reacted to court wins with a law against same-sex marriage and there is no discrimination cover.",
- "life": "Trans leaders are visible but not safe. The killers of Sexy Fredricks were jailed in December 2026, and the judge spoke of hate.",
+ "law": "The High Court ended the ban on gay sex in June 2024. People who have had surgery can change documents under an old South African law. Parliament reacted to court wins with a law against same-sex marriage, and there is no legal protection from discrimination.",
+ "life": "Trans leaders are visible but not safe. The killers of Sexy Fredricks were jailed in December 2026, and the judge said they killed her because of her perceived sexual orientation.",
  "events": [
   {
    "id": "NAM-001",
@@ -347,7 +347,7 @@
    "part": 3,
    "from": 15,
    "to": 14,
-   "text": "police beat a trans woman, a court found."
+   "text": "a court found that police beat a trans woman."
   },
   {
    "part": 7,

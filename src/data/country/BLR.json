@@ -1,11 +1,11 @@
 {
  "entries": 18,
  "years": "1990 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), government or officials (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (5), government or officials (1).",
  "note": "",
  "few": "",
- "law": "A law signed in April 2026 punishes \"propaganda\" of gender transition next to paedophilia. TGEU reports that legal recognition has stopped. Earlier rules had allowed changes, though 80% of requests were refused in 2023.",
- "life": "Activists have been jailed or forced abroad. Security services use outing and humiliating \"confession\" videos.",
+ "law": "A law signed in April 2026 punishes \"propaganda\" of gender transition next to paedophilia. The trans rights group TGEU reports that legal gender recognition has stopped. Earlier rules had allowed changes, though 80% of requests were refused in 2023.",
+ "life": "Activists have been jailed or forced abroad. Security services out people and force them into humiliating \"confession\" videos.",
  "events": [
   {
    "id": "BLR-001",
@@ -353,7 +353,7 @@
      3
     ]
    ],
-   "text": "TGEU reports recognition halted and medical requirements restored."
+   "text": "The trans rights group TGEU reports that legal gender recognition has stopped and that medical requirements are back."
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "entries": 51,
  "years": "1983 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), employer or business (4), government or officials (3), family (2), one or two people (1), in state custody (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (5), employer or business (4), government or officials (3), family (2), one or two people (1), in state custody (1).",
  "note": "",
  "few": "",
- "law": "Trans people are not criminalised and can change their ID card and household register, but only after surgery. In practice, trans medical care requires family consent regardless of age, alongside police clearance for surgery. Online sale of hormones has been banned since December 2022. Free speech on trans topics is closing: accounts, films, events and support centres have been shut since 2021. A leaked Supreme People's Court letter in May 2026 said discrimination by gender identity is unlawful, but posts about it were removed.",
- "life": "Polls show more openness than officials do, especially among young urban people. Family is the weak point: many trans people are cut off, and some are forced into psychiatric \"correction\". Work depends heavily on ID matching appearance.",
+ "law": "Trans people are not criminalised and can change their ID card and household register, but only after surgery. In practice, trans medical care requires family consent regardless of age, alongside police clearance for surgery. Online sale of hormones has been banned since December 2022. Free speech on trans topics is closing: accounts, films, events and support centres have been shut since 2021. A leaked Supreme People's Court letter in May 2026 said discrimination based on gender identity is unlawful, but posts about it were removed.",
+ "life": "Polls show that the public is more open than officials are, especially young people in cities. Family is often the hardest part: many trans people are cut off by their relatives, and some are forced into psychiatric \"correction\". Getting a job depends heavily on whether your ID matches how you look.",
  "events": [
   {
    "id": "CHN-001",
@@ -1043,7 +1043,7 @@
      17
     ]
    ],
-   "text": "One unverified court letter and scattered case law, no statute."
+   "text": "There is only one unverified court letter and a few scattered court rulings, but no law."
   },
   {
    "text": "Care, documents, free speech and community are all under pressure, which is why both scores are low."

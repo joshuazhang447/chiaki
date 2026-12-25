@@ -1,10 +1,10 @@
 {
- "entries": 14,
+ "entries": 15,
  "years": "1998 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: one or two people (1), partner or former partner (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: one or two people (1), partner or former partner (1).",
  "note": "",
  "few": "",
- "law": "Documents can be changed after a committee decision without surgery, public insurance covers care, and trans people serve in the army. The outgoing government cut LGBTQ service budgets by 37% and coalition members proposed blocking changes of registered sex. An election was held in October 2026.",
+ "law": "Documents can be changed after a committee decision without surgery, public insurance covers gender-affirming care, and trans people serve in the army. The previous government cut LGBTQ service budgets by 37% and coalition members proposed blocking changes of registered sex. Following the October 2026 election, a new centrist-led coalition replaced Netanyahu's far-right government, though a coalition deal with ultra-Orthodox party UTJ includes a proposed religious-exemption bill that could allow businesses to refuse service to LGBTQ+ people.",
  "life": "Tel Aviv has one of the region's few open trans communities. Trans Palestinians and trans people from religious families face far greater danger, and war affects everyone's safety.",
  "events": [
   {
@@ -162,6 +162,18 @@
    "sources": [
     9
    ]
+  },
+  {
+   "id": "ISR-015",
+   "date": "10 Dec 2026",
+   "kind": "Mixed",
+   "topic": "Law and policy",
+   "text": "A new coalition under Gadi Eisenkot replaces the Netanyahu government. Its deal with the ultra-Orthodox party UTJ would let businesses refuse some services on religious grounds, while its deal with the Democrats promises civil unions for same-sex couples.",
+   "who": "Government or parliament",
+   "sources": [
+    13,
+    14
+   ]
   }
  ],
  "killings": {
@@ -278,6 +290,20 @@
    "title": "World Report 2026: Israel",
    "publisher": "Human Rights Watch",
    "date": "Jan 2026"
+  },
+  {
+   "n": 13,
+   "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331",
+   "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+   "publisher": "NBC News",
+   "date": "2026-12-10"
+  },
+  {
+   "n": 14,
+   "url": "https://www.jpost.com/israel-news/article-917707",
+   "title": "Eisenkot's coalition deals reveal conflicting pledges, sweeping haredi veto",
+   "publisher": "The Jerusalem Post",
+   "date": "2026-12-10"
   }
  ]
 }

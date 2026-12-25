@@ -1,11 +1,11 @@
 {
  "entries": 5,
  "years": "1873 to 2022",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (1).",
  "note": "",
  "few": "Little is published about trans people here. Few entries do not mean few incidents.",
- "law": "Criminalisation ended with a court ruling in August 2022. There is no procedure for legal gender recognition and care is very restricted.",
- "life": "Trans-specific information is very limited.",
+ "law": "A court ruling in August 2022 made same-sex relations legal. There is no process for legal gender recognition, and gender-affirming care is very restricted.",
+ "life": "There is very little information about what daily life is like for trans people.",
  "events": [
   {
    "id": "KNA-001",
@@ -154,7 +154,7 @@
    "part": 7,
    "from": 14,
    "to": 12,
-   "text": "observers report physical and verbal abuse of trans people, and a police officer accused of assault."
+   "text": "observers report physical and verbal abuse of trans people, and a police officer has been accused of assault."
   },
   {
    "hand": [
@@ -163,7 +163,7 @@
      3
     ]
    ],
-   "text": "Cover comes from domestic-violence law only."
+   "text": "The only protection comes from the domestic violence law."
   }
  ]
 }

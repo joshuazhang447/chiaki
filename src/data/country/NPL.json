@@ -1,11 +1,11 @@
 {
  "entries": 18,
  "years": "2005 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (5), group or mob (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (5), group or mob (1).",
  "note": "",
  "few": "",
- "law": "Nepal's Supreme Court ordered recognition by self-identification in 2007, and the constitution protects gender minorities. In practice, officials demand surgery for \"M\" or \"F\" and in 2026 they stopped processing applications. The first trans MP took her seat in March 2026.",
- "life": "Pride is public and surveys show fairly high acceptance, but police have beaten and arrested trans sex workers. Family pressure to marry, school bullying and poverty push many abroad.",
+ "law": "Nepal's Supreme Court ordered recognition by self-identification in 2007, and the constitution protects gender minorities. In practice, officials demand surgery for an \"M\" or \"F\" marker, and in 2026 they stopped processing applications. The first trans MP took her seat in March 2026.",
+ "life": "Pride is public, and surveys show fairly high acceptance, but police have beaten and arrested trans sex workers. Family pressure to marry, school bullying and poverty push many abroad.",
  "events": [
   {
    "id": "NPL-001",
@@ -423,7 +423,7 @@
    "part": 3,
    "from": 16,
    "to": 12,
-   "text": "police attacks on trans sex workers, and a stop of gender recognition in 2026."
+   "text": "police attacked trans sex workers, and gender recognition was halted in 2026."
   },
   {
    "part": 7,

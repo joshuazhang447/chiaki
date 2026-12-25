@@ -1,11 +1,11 @@
 {
  "entries": 14,
  "years": "1951 to 2025",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (3), police or state forces (2).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: government or officials (3), police or state forces (2).",
  "note": "",
  "few": "",
- "law": "Same-sex intimacy is not a crime, but a 2018 law bans \"sex change\" surgery with up to ten years in prison for doctors. Intelligence services have interrogated activists and closed LGBT groups since 2023.",
- "life": "Family violence is the main threat. The online magazine My.Kali gives rare public visibility but works from outside the mainstream.",
+ "law": "Same-sex intimacy is not a crime, but a 2018 law bans \"sex change\" surgery, and doctors who perform it face up to ten years in prison. Intelligence services have interrogated activists and closed LGBT groups since 2023.",
+ "life": "Family violence is the main threat. The online magazine My.Kali gives rare public visibility to LGBTQ+ issues and people in Jordan, though it operates outside the mainstream.",
  "events": [
   {
    "id": "JOR-001",
@@ -314,7 +314,7 @@
    "part": 7,
    "from": 9,
    "to": 7,
-   "text": "families threaten people whom police return to them."
+   "text": "families threaten people after police hand them back."
   }
  ]
 }

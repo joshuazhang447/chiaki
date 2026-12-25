@@ -1,11 +1,11 @@
 {
  "entries": 20,
  "years": "2012 to 2027",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: government or officials (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: government or officials (1).",
  "note": "",
  "few": "",
- "law": "Federal law is among the strongest anywhere: gender identity and expression are protected grounds, conversion practices are a crime, and passports use self-identification with an X option. The weak point is the provinces. Alberta and Saskatchewan have used the notwithstanding clause to shield anti-trans laws from Charter challenges, and British Columbia elected a government in October 2026 that has promised to scrap SOGI school resources.",
- "life": "Most Canadians support trans people's safety and equal treatment, communities are large and visible in the big cities, and lethal violence is rare. Acceptance has slipped in recent surveys, and organised campaigns against trans youth and schools are louder than five years ago.",
+ "law": "Federal law is among the strongest anywhere: gender identity and expression are protected grounds, conversion practices are a crime, and passports use self-identification with an X option. The problem is at the provincial level. Alberta and Saskatchewan have used the notwithstanding clause to shield anti-trans laws from Charter challenges, and British Columbia elected a government in October 2026 that has promised to scrap SOGI school resources.",
+ "life": "Most Canadians think trans people should be safe and treated equally, communities are large and visible in the big cities, and lethal violence is rare. Acceptance has slipped in recent surveys, and organised campaigns against trans youth and schools are louder than they were five years ago.",
  "events": [
   {
    "id": "CAN-001",
@@ -689,7 +689,7 @@
      16
     ]
    ],
-   "text": "Self-ID and X on federal documents; seven jurisdictions still ask for a professional's letter."
+   "text": "Federal documents allow self-identification and an X marker, but seven provinces and territories still ask for a professional's letter."
   },
   {
    "text": "Where you live matters: Ontario, Quebec, the Atlantic provinces and the territories have no care ban, while Alberta does."

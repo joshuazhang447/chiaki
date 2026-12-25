@@ -1,11 +1,11 @@
 {
  "entries": 10,
  "years": "2015 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: armed group (2), police or state forces (1), government or parliament (1), family (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: armed group (2), police or state forces (1), government or parliament (1), family (1).",
  "note": "",
  "few": "",
  "law": "Sex between men is punishable by up to three years in prison. The fall of the Assad government in December 2024 did not bring legal protection, and armed groups enforce their own moral rules.",
- "life": "Trans women describe hiding completely. War, displacement and revenge violence leave almost no support inside the country.",
+ "life": "Trans women say they have to hide who they are completely. Because of war, displacement and revenge attacks, there is almost no support inside the country.",
  "events": [
   {
    "id": "SYR-001",
@@ -270,7 +270,7 @@
      6
     ]
    ],
-   "text": "The index score of 5.22 predates the current situation and is not plausible as a guide."
+   "text": "The index score of 5.22 is from before the current situation, so it is not a reliable guide."
   }
  ]
 }

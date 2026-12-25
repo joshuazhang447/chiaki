@@ -1,7 +1,7 @@
 {
- "entries": 14,
+ "entries": 15,
  "years": "1997 to 2026",
- "who": "Who acted in the attacks, arrests and bans below, where a source says so: police or state forces (1).",
+ "who": "Who was behind the attacks, arrests and bans below, when a source names them: police or state forces (1).",
  "note": "",
  "few": "",
  "law": "There is no way to change a gender marker, and no national law protects trans people from discrimination or hate crime. A name change through a court has been possible since 2016. In 2022 Congress passed a law that banned lessons about LGBT people. It was shelved only after the president threatened a veto.",
@@ -162,6 +162,18 @@
    "who": "Court",
    "sources": [
     19
+   ]
+  },
+  {
+   "id": "GTM-015",
+   "date": "21 Oct 2026",
+   "kind": "Gain",
+   "topic": "Court",
+   "text": "A court convicts seven former police officers over the killing of Eldin Choc and Milton Santamaría in 2024. Three get 30 to 60 years in prison for the killing, and four get shorter sentences for lesser crimes.",
+   "who": "Court",
+   "sources": [
+    22,
+    23
    ]
   }
  ],
@@ -837,6 +849,20 @@
    "url": "https://freedomhouse.org/country/guatemala/freedom-world/2026",
    "title": "Freedom in the World 2026",
    "publisher": "Freedom House"
+  },
+  {
+   "n": 22,
+   "url": "https://prensacomunitaria.org/2026/10/una-sentencia-flores-y-velas-siete-expolicias-condenados-por-el-crimen-contra-eldin-choc-y-milton-santamaria/",
+   "title": "Una sentencia, flores y velas: siete expolicías condenados por el crimen contra Eldin Choc y Milton Santamaría",
+   "publisher": "Prensa Comunitaria",
+   "date": "2026-10-23"
+  },
+  {
+   "n": 23,
+   "url": "https://plazapublica.com.gt/justicia/articulo/que-reconocio-que-olvido-y-que-dejo-pendiente-la-sentencia-del-caso-eldin-y-milton/",
+   "title": "Qué reconoció, qué olvidó y qué dejó pendiente la sentencia del caso Eldin y Milton",
+   "publisher": "Plaza Pública",
+   "date": "2026-10-30"
   }
  ],
  "notes": [
@@ -844,7 +870,7 @@
    "part": 3,
    "from": 13,
    "to": 10,
-   "text": "seven police officers face judgment for torture and killing."
+   "text": "in October 2026, seven former police officers were convicted over the killing of a gay couple, with sentences of up to 60 years in prison."
   }
  ]
 }

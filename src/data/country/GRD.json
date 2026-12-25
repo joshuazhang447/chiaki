@@ -4,8 +4,8 @@
  "who": "",
  "note": "",
  "few": "Little is published about trans people here. Few entries do not mean few incidents.",
- "law": "The criminal code still punishes \"unnatural connexion\" between men with up to ten years. There is no legal gender recognition and no transition care on the island.",
- "life": "Trans issues are rarely reported. Resources are limited.",
+ "law": "The criminal code still punishes \"unnatural connexion\" between men with up to ten years in prison. There is no legal gender recognition and no gender-affirming care on the island.",
+ "life": "The news rarely covers trans issues, and there is little support for trans people.",
  "events": [
   {
    "id": "GRD-001",
@@ -142,7 +142,7 @@
      2
     ]
    ],
-   "text": "Cover comes from domestic-violence law only."
+   "text": "The only protection comes from the domestic violence law."
   }
  ]
 }

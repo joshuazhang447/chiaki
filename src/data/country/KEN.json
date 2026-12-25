@@ -4,8 +4,8 @@
  "who": "",
  "note": "",
  "few": "",
- "law": "Kenya's High Court has become the most active defender of trans rights in East Africa. In August 2025 it told the state to draft a trans rights law, and in May 2026 it ruled that requests to change gender markers must be considered. Sex between men is still punished with up to 14 years in prison, and some lawmakers want stricter use of the law.",
- "life": "Nairobi has strong trans organisations and visible leaders. Evictions, extortion and mob attacks continue, and refugees in Kakuma camp are in special danger.",
+ "law": "Kenya's High Court has become the most active defender of trans rights in East Africa. In August 2025 it told the state to draft a trans rights law, and in May 2026 it ruled that requests to change gender markers must be considered. Sex between men is still punishable by up to 14 years in prison, and some lawmakers want the law to be enforced more strictly.",
+ "life": "Nairobi has strong trans organisations and visible leaders. Evictions, extortion and mob attacks continue, and refugees in Kakuma camp are in particular danger.",
  "events": [
   {
    "id": "KEN-001",
@@ -359,7 +359,7 @@
      5
     ]
    ],
-   "text": "May 2026 ruling opens case-by-case marker changes; constitutional protection confirmed in two High Court rulings."
+   "text": "A May 2026 ruling allows gender marker changes case by case. Two High Court rulings confirmed constitutional protection."
   }
  ]
 }
