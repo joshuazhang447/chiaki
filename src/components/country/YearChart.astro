@@ -1,6 +1,7 @@
 ---
 import type { Event, Kind } from '../../data/country.ts';
 import { yearOf } from '../../data/country.ts';
+import { siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
 
 interface Props {
@@ -8,6 +9,7 @@ interface Props {
 }
 
 const { events } = Astro.props;
+const { t } = siteIn(Astro.currentLocale);
 const OLDEST_SHOWN = 2016;
 const NOW = 2026;
 const CHART_HEIGHT = 340;
@@ -35,16 +37,12 @@ const most = Math.max(mostGains, mostSetbacks);
 const unit = Math.min(TALLEST_UNIT, Math.round(CHART_HEIGHT / (mostGains + mostSetbacks)));
 const count = (kind: Kind) => events.filter((event) => event.kind === kind).length;
 const isThin = (value: number) => value * unit < 36 || value / most < 0.2;
-const plural = (value: number, word: string) =>
-  value ? `${value} ${word}${value > 1 ? 's' : ''}` : '';
+const inWords = (value: number, kind: Kind) =>
+  value ? t(`words.kinds.${kind}.count`, { count: value }) : '';
 const tipOf = ({ Gain, Setback, others }: (typeof columns)[number]) =>
-  [
-    plural(Gain, 'gain'),
-    plural(Setback, 'setback'),
-    ...others.map((kind) => `1 ${kind.toLowerCase()}`),
-  ]
+  [inWords(Gain, 'Gain'), inWords(Setback, 'Setback'), ...others.map((kind) => inWords(1, kind))]
     .filter(Boolean)
-    .join(', ') || 'no entries';
+    .join(', ') || t('country.evidence.noEntries');
 const style = `--n: ${columns.length}; --mu: ${mostGains}; --md: ${mostSetbacks}; --mx: ${most}; --u: ${unit}px`;
 ---
 
@@ -53,7 +51,7 @@ const style = `--n: ${columns.length}; --mu: ${mostGains}; --md: ${mostSetbacks}
     <p class="tot up" data-k="Gain">
       <span>
         <Icon name="Gain" />
-        Gains
+        {t('words.kinds.Gain.many')}
       </span>
       <b>{count('Gain')}</b>
     </p>
@@ -61,7 +59,7 @@ const style = `--n: ${columns.length}; --mu: ${mostGains}; --md: ${mostSetbacks}
       {(['Mixed', 'Status'] as const).filter(count).map((kind) => (
         <span>
           <Icon name={kind} />
-          {count(kind)} {kind.toLowerCase()}
+          {inWords(count(kind), kind)}
         </span>
       ))}
     </p>
@@ -69,14 +67,14 @@ const style = `--n: ${columns.length}; --mu: ${mostGains}; --md: ${mostSetbacks}
       <b>{count('Setback')}</b>
       <span>
         <Icon name="Setback" />
-        Setbacks
+        {t('words.kinds.Setback.many')}
       </span>
     </p>
   </div>
   <ol>
     {columns.map((column, i) => {
       const { year, Gain, Setback, others } = column;
-      const label = i || oldest >= first ? year : 'Earlier';
+      const label = i || oldest >= first ? year : t('country.evidence.earlier');
       return (
         <li title={`${label}: ${tipOf(column)}`}>
           {Gain > 0 && (

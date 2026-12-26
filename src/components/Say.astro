@@ -1,0 +1,13 @@
+---
+interface Props {
+  text: string;
+}
+
+const pieces = await Promise.all(
+  Astro.props.text
+    .split(/\{(\w+)\}/)
+    .map((piece, i) => (i % 2 ? Astro.slots.render(piece) : piece)),
+);
+---
+
+{pieces.map((piece, i) => (i % 2 ? <Fragment set:html={piece} /> : piece))}

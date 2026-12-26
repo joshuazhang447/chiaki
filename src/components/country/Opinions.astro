@@ -1,6 +1,8 @@
 ---
 import type { Country } from '../../data/country.ts';
+import { siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
+import Say from '../Say.astro';
 
 interface Props {
   polls: NonNullable<Country['polls']>;
@@ -9,41 +11,52 @@ interface Props {
 
 const { polls, source } = Astro.props;
 
-const TITLES: Record<string, string> = {
-  "Support for teens' access to gender-affirming care": 'Teenagers getting gender-affirming care',
-  'Support for teens’ access to gender-affirming care': 'Teenagers getting gender-affirming care',
-  'Support for access to facilities matching gender identity':
-    'Using facilities that match your gender identity',
-  'Support for other-gender option on official documents':
-    'An option other than male and female on official documents',
-  'Attitude toward transgender people': 'Attitude toward transgender people',
-  'Attitude toward gender reassignment surgery': 'Attitude toward gender reassignment surgery',
-  'Allowing transgender people to adopt': 'Allowing transgender people to adopt',
-  'Support for transgender discrimination protection':
-    'Protecting transgender people from discrimination',
-  'Perceived prevalence of transgender discrimination':
-    'How much discrimination against transgender people there is',
+const { t } = siteIn(Astro.currentLocale);
+const ASKED: Record<string, string> = {
+  "Support for teens' access to gender-affirming care": 'teens',
+  'Support for teens’ access to gender-affirming care': 'teens',
+  'Support for access to facilities matching gender identity': 'facilities',
+  'Support for other-gender option on official documents': 'documents',
+  'Attitude toward transgender people': 'attitude',
+  'Attitude toward gender reassignment surgery': 'surgery',
+  'Allowing transgender people to adopt': 'adoption',
+  'Support for transgender discrimination protection': 'protection',
+  'Perceived prevalence of transgender discrimination': 'discrimination',
   'Perceived prevalence of discrimination against transgender people (European Union)':
-    'How common discrimination against transgender people is, asked in the European Union',
+    'discrimination-eu',
+};
+const ANSWERS: Record<string, string> = {
+  'not much/not at all': 'little',
+  'a great deal/fair amount': 'much',
 };
 const GOOD = new Set(['support', 'agree', 'rare', 'not much/not at all']);
+const inWords = ([answer, share]: [string, number]): [string, number] => [
+  t(`country.opinions.answers.${ANSWERS[answer] ?? answer}`),
+  share,
+];
 const rows = polls.map(({ asked, year, answers }) => {
   const [good, bad] = [...answers].sort(([a], [b]) => Number(GOOD.has(b)) - Number(GOOD.has(a)));
   const others = 100 - good[1] - bad[1];
-  return { title: TITLES[asked], year, good, bad, others };
+  return {
+    title: t(`country.opinions.asked.${ASKED[asked]}`),
+    year,
+    good: inWords(good),
+    bad: inWords(bad),
+    others,
+  };
 });
 ---
 
-<h3 class="sub">What people there think</h3>
+<h3 class="sub">{t('country.opinions.title')}</h3>
 <p>
-  Opinion surveys, collected by{' '}
-  <a class="lnk" href={source} target="_blank" rel="noopener noreferrer">
-    <span class="nb">
-      Equaldex
-      <Icon name="out" />
-    </span>
-  </a>
-  . Each bar is everyone who was asked.
+  <Say text={t('country.opinions.intro')}>
+    <a slot="equaldex" class="lnk" href={source} target="_blank" rel="noopener noreferrer">
+      <span class="nb">
+        Equaldex
+        <Icon name="out" />
+      </span>
+    </a>
+  </Say>
 </p>
 <div class="polls">
   {rows.map(({ title, year, good, bad, others }) => (
@@ -54,7 +67,7 @@ const rows = polls.map(({ asked, year, answers }) => {
       <p class="legend">
         <span data-a="2">{good[0]}</span>
         <span data-a="0">{bad[0]}</span>
-        {others > 0 && <span>other or no answer</span>}
+        {others > 0 && <span>{t('country.opinions.other')}</span>}
       </p>
       <div class="ask">
         <span data-a="2" style={`flex: ${good[1]}`}>
@@ -68,7 +81,7 @@ const rows = polls.map(({ asked, year, answers }) => {
         {others > 0 && (
           <span style={`flex: ${others}`}>
             <b>{others}%</b>
-            <small>other or no answer</small>
+            <small>{t('country.opinions.other')}</small>
           </span>
         )}
       </div>

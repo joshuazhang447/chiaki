@@ -1,17 +1,19 @@
-import countries from '../../data/countries.json';
-import { bandOf, LEVELS, SCORES } from '../../data/levels.ts';
-import { pages } from '../../data/pages.ts';
+import { BANDS, bandOf, LEVELS } from '../../data/levels.ts';
+import { pagesIn } from '../../data/pages.ts';
 import { url } from '../../data/url.ts';
 import { $, $$, toast } from '../dom.js';
+import { countries, decimal, language, t } from '../words.js';
 import { loadLand, loadModel, loadWorld } from './data.js';
 import { createFlatMap } from './flat.js';
 
 const WORLD_WIDTH = 2 * Math.PI * 330;
 const NO_LEAF = new Set(['PSE', 'UKR', 'SYR', 'LBN', 'SDN']);
-const NOTES = { USA: 'Depends on your state' };
+const NOTES = { USA: 'front.map.state' };
 const WAIT_FOR_3D = 6000;
 const LEAF_TIME = 760;
 
+const pages = pagesIn(language);
+const levelName = (level) => t(`scores.levels.${LEVELS[level].id}.name`);
 const box = $('#map');
 const card = $('#place');
 const key = $('#key');
@@ -78,7 +80,9 @@ function drawKey() {
   const band = bandIn(name);
   $$('button', key).forEach((button, level) => {
     $('b', button).textContent = countries.filter(({ code }) => band(code) === level).length;
-    $('span', button).textContent = SCORES[name].bands?.[level].title ?? LEVELS[level].name;
+    $('span', button).textContent = BANDS[name]
+      ? t(`scores.scores.${name}.bands.${BANDS[name][level]}.title`)
+      : levelName(level);
     button.setAttribute('aria-pressed', String(level === only));
   });
   $$('[data-means]').forEach((text) => (text.hidden = text.dataset.means !== name));
@@ -93,13 +97,7 @@ function paint(nextOnly = null) {
 function onslow(lost) {
   if (kind !== '3d') return;
   if (lost) world = null;
-  show('flat', true).then(() =>
-    toast(
-      lost
-        ? 'The 3D map stopped. Here is the flat one.'
-        : 'The 3D map is slow on this device. Here is the flat one.',
-    ),
-  );
+  show('flat', true).then(() => toast(t(lost ? 'front.map.stopped' : 'front.map.slow')));
 }
 
 async function openWorld(view) {
@@ -147,7 +145,7 @@ async function show(next, quiet) {
   } catch (error) {
     if (next === 'flat') throw error;
     console.error(error);
-    if (!quiet) toast('This device can’t show the 3D map. Here is the flat one.');
+    if (!quiet) toast(t('front.map.no3d'));
     return show('flat', true);
   } finally {
     box.classList.remove('loading');
@@ -207,16 +205,18 @@ function countryAt(px, py) {
 }
 
 function fillCard(code) {
-  const { name, zh, level, overall, law, life } = places[code];
+  const { name, english, zh, level, overall, law, life } = places[code];
   const flag = $('.flag', card);
   flag.hidden = false;
   flag.src = url(`/flags/${code}.svg`);
   $('[data-name]', card).textContent = name;
-  $('[data-zh]', card).textContent = zh;
+  const second = $('[data-zh]', card);
+  second.textContent = language === 'en' ? zh : english;
+  second.lang = language === 'en' ? 'zh-Hant' : 'en';
   $('.mark', card).dataset.l = level;
-  $('[data-level]', card).textContent = LEVELS[level].name;
-  $('[data-note]', card).textContent = NOTES[code] ?? '';
-  $('[data-overall]', card).textContent = overall.toFixed(1);
+  $('[data-level]', card).textContent = levelName(level);
+  $('[data-note]', card).textContent = NOTES[code] ? t(NOTES[code]) : '';
+  $('[data-overall]', card).textContent = decimal(overall);
   for (const [part, value] of Object.entries({ law, life })) {
     const element = $(`[data-part="${part}"]`, card);
     element.dataset.l = bandOf(value);
@@ -456,7 +456,7 @@ try {
   else if (places[wanted]) choose(wanted);
 } catch (error) {
   console.error(error);
-  toast('The map could not be loaded. Please try again.');
+  toast(t('front.map.failed'));
 } finally {
   clearTimeout(tooLate);
   box.classList.remove('wait');

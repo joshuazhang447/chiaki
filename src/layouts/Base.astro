@@ -1,6 +1,9 @@
 ---
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import { browserWords } from '../data/browser.ts';
+import { navIn } from '../data/nav.ts';
+import { siteIn } from '../data/site.ts';
 import { url } from '../data/url.ts';
 import transition from '../scripts/transition.js?raw';
 import '../styles/chiaki.css';
@@ -13,24 +16,20 @@ import fonts from '../styles/fonts.css?url';
 interface Props {
   title: string;
   description: string;
-  nav: { href: string; label: string }[];
   current?: string;
   section?: string;
   scripts?: string[];
-  lang?: string;
-  dir?: 'ltr' | 'rtl';
+  untranslated?: boolean;
 }
 
-const {
-  title,
-  description,
-  nav,
-  current,
-  section,
-  scripts = [],
-  lang = 'en',
-  dir = 'ltr',
-} = Astro.props;
+const { title, description, current, section, scripts = [], untranslated } = Astro.props;
+const site = siteIn(Astro.currentLocale);
+const { t, link, lang, direction, complete } = site;
+const address = (path?: string) => path && link(path);
+const partly = lang !== 'en' && (untranslated || !complete);
+const inEnglish = Astro.url.pathname.replace(link('/'), siteIn('en').link('/'));
+const letters: Record<string, string> = { ar: 'arabic', ru: 'cyrillic' };
+const fontNames = new Set([...scripts, ...(letters[lang] ? [letters[lang]] : [])]);
 const more: Record<string, string> = {
   arabic,
   cyrillic,
@@ -39,7 +38,7 @@ const more: Record<string, string> = {
 ---
 
 <!doctype html>
-<html lang={lang} dir={dir}>
+<html lang={lang} dir={direction}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -53,15 +52,24 @@ const more: Record<string, string> = {
   </head>
   <body>
     <a class="btn skip" href="#main">
-      <span>Skip to the page</span>
+      <span>{t('menu.page.skip')}</span>
     </a>
-    <Header nav={nav} current={current} section={section} />
+    <Header nav={navIn(site)} current={address(current)} section={address(section)} />
+    {partly && (
+      <p class="partly">
+        {t('menu.page.untranslated')}{' '}
+        <a class="lnk" href={inEnglish}>
+          {t('menu.page.english')}
+        </a>
+      </p>
+    )}
     <main id="main">
       <slot />
     </main>
     <Footer />
+    <script is:inline type="application/json" id="browser-words" set:html={browserWords(site)} />
     <link rel="stylesheet" href={fonts} />
-    {scripts.map((script) => (
+    {[...fontNames].map((script) => (
       <link rel="stylesheet" href={more[script]} />
     ))}
   </body>

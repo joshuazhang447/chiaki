@@ -1,0 +1,83 @@
+page:
+  title: "All countries"
+  description: "{places} countries and territories, ranked by how trans people are treated there. A One Among Us project."
+  intro: "{places} countries and territories, from the highest score to the lowest."
+
+jumps:
+  all: "Full list"
+  regions: "Regions"
+  apart: "Law and daily life"
+
+ends:
+  highest: "Ten highest"
+  lowest: "Ten lowest"
+
+apart:
+  title: "Where the law and daily life disagree"
+  intro: "Places where the two scores are 20 points or more apart, out of 100."
+  laws: "Better laws than daily life"
+  life: "Kinder than their laws"
+
+regions:
+  title: "By region"
+  intro: "Every place in the colour of its level. The two numbers are averages."
+  places:
+    one: "{count} place"
+    other: "{count} places"
+
+list:
+  title: "All {places}"
+  intro: "The lower of the two scores carries more weight."
+  show: "What to show"
+  rank: "Ranking"
+  parts: "Ten parts"
+  laws: "Laws"
+  find: "Find a country"
+  region: "Region"
+  allRegions: "All regions"
+  column: "Show"
+  level: "Show only"
+  allLevels: "All"
+  place: "Country or territory"
+  source: "Source"
+  none: "No country fits. Try another name, region or level."
+  more: "Show all {count}"
+  byHand: "A dotted underline marks a value we set ourselves, because the index was out of date or did not cover the place."
+  whatParts: "What the ten parts mean"
+  equaldex: "The answers are from Equaldex, December 2026. Laws change, so check before you act on an answer."
+
+lawNames:
+  gender: "Changing legal gender"
+  care: "Gender-affirming care"
+  work: "Protection at work"
+  limits: "Speaking about it"
+  relations: "Same-sex relations"
+
+answers:
+  yes-no-restrictions: "Yes, no restrictions"
+  after-surgery: "Only after surgery"
+  with-diagnosis: "Only with a diagnosis"
+  no: "No"
+  legal: "Legal"
+  restricted-for-minors: "Legal, restricted for minors"
+  banned-for-minors: "Legal, banned for minors"
+  restricted: "Restricted"
+  banned: "Banned"
+  not-known: "Not known"
+  identity-and-orientation: "Gender identity and orientation"
+  identity-only: "Only gender identity"
+  orientation-only: "Orientation, not gender identity"
+  no-protection: "No protection"
+  no-censorship: "No censorship"
+  state-censorship: "State censorship"
+  fine: "Punished with a fine"
+  prison: "Punished with prison"
+  death: "Punished with death"
+  punished: "Punished"
+  illegal-prison: "Illegal, prison"
+  illegal-life: "Illegal, up to life in prison"
+  illegal-death: "Illegal, death penalty"
+  illegal-for-men: "Illegal for men, legal for women"
+  unclear-for-women: "Illegal for men, unclear for women"
+  region: "Depends on the region"
+  unclear: "Unclear"

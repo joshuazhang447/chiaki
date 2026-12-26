@@ -1,0 +1,65 @@
+---
+import Apart from '../../components/countries/Apart.astro';
+import Ends from '../../components/countries/Ends.astro';
+import FullList from '../../components/countries/FullList.astro';
+import Regions from '../../components/countries/Regions.astro';
+import MiniShapes from '../../components/MiniShapes.astro';
+import { siteIn } from '../../data/site.ts';
+import { languagePaths } from '../../data/translations.ts';
+import Base from '../../layouts/Base.astro';
+import '../../styles/countries.css';
+
+export const getStaticPaths = () => languagePaths;
+
+const { t, link } = siteIn(Astro.currentLocale);
+---
+
+<Base
+  title={t('menu.page.title', { page: t('countries.page.title') })}
+  description={t('countries.page.description')}
+  current="/countries/"
+>
+  <MiniShapes />
+  <section class="open">
+    <div class="t">
+      <h1>{t('countries.page.title')}</h1>
+      <div>
+        <p>
+          {t('countries.page.intro')} {t('words.research')}.
+        </p>
+        <nav class="strip strip--wrap" aria-label={t('menu.page.list')}>
+          <a href="#all">{t('countries.jumps.all')}</a>
+          <a href="#regions">{t('countries.jumps.regions')}</a>
+          <a href="#apart">{t('countries.jumps.apart')}</a>
+        </nav>
+      </div>
+    </div>
+    <Ends />
+  </section>
+  <section class="band" id="apart">
+    <div class="t">
+      <h2>{t('countries.apart.title')}</h2>
+      <p>{t('countries.apart.intro')}</p>
+    </div>
+    <Apart />
+  </section>
+  <section id="regions">
+    <div class="t">
+      <h2>{t('countries.regions.title')}</h2>
+      <p>{t('countries.regions.intro')}</p>
+    </div>
+    <Regions />
+  </section>
+  <section id="all">
+    <div class="t">
+      <h2>{t('countries.list.title')}</h2>
+      <p>
+        {t('countries.list.intro')}{' '}
+        <a class="lnk" href={link('/how-we-score/')}>
+          {t('menu.nav.method')}
+        </a>
+      </p>
+    </div>
+    <FullList />
+  </section>
+</Base>

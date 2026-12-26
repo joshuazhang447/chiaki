@@ -1,8 +1,8 @@
 ---
 import type { Place } from '../../data/atlas.ts';
 import type { Country } from '../../data/country.ts';
-import { inText } from '../../data/country.ts';
-import { bandOf, LEVELS } from '../../data/levels.ts';
+import { bandOf, levelsIn } from '../../data/levels.ts';
+import { PLACES, siteIn } from '../../data/site.ts';
 import { url } from '../../data/url.ts';
 
 interface Props {
@@ -11,31 +11,40 @@ interface Props {
 }
 
 const { place, country } = Astro.props;
-const { code, name, zh, level, overall, law, life, rank } = place;
+const { code, name, english, zh, level, overall, law, life, rank } = place;
+const site = siteIn(Astro.currentLocale);
+const { t, decimal, inText, lang } = site;
+const { name: levelName, says } = levelsIn(site)[level];
+const second = lang === 'en' ? { lang: 'zh-Hant', name: zh } : { lang: 'en', name: english };
+const ofHundred = t('words.of', { max: 100 });
 const facts = [
-  { name: 'Overall', value: overall.toFixed(1), of: 'of 100', level },
-  { name: 'The law', value: law, of: 'of 100', level: bandOf(law) },
-  { name: 'Daily life', value: life, of: 'of 100', level: bandOf(life) },
-  { name: 'Rank', value: rank, of: 'of 199', level },
-  { name: 'Entries', value: country.entries, of: 'with sources' },
+  { name: t('scores.scores.overall.name'), value: decimal(overall), of: ofHundred, level },
+  { name: t('scores.scores.law.name'), value: law, of: ofHundred, level: bandOf(law) },
+  { name: t('scores.scores.life.name'), value: life, of: ofHundred, level: bandOf(life) },
+  { name: t('country.facts.rank'), value: rank, of: t('words.of', { max: PLACES }), level },
+  { name: t('country.facts.entries'), value: country.entries, of: t('country.facts.withSources') },
 ];
 ---
 
 <section class="hero">
   <div class="head">
     <div class="head__flag">
-      <img class="flag" src={url(`/flags/${code}.svg`)} alt={`Flag of ${inText(place)}`} />
+      <img
+        class="flag"
+        src={url(`/flags/${code}.svg`)}
+        alt={t('country.page.flag', { country: inText(code) })}
+      />
     </div>
     <div class="head__say" data-l={level}>
       <div>
         <h1 class:list={{ long: name.length > 7, longer: name.length > 16 }}>{name}</h1>
-        <span class="han" lang="zh-Hant">
-          {zh}
+        <span class="han" lang={second.lang}>
+          {second.name}
         </span>
       </div>
       <div>
-        <p class="what">{LEVELS[level].name}</p>
-        <p>{LEVELS[level].says}</p>
+        <p class="what">{levelName}</p>
+        <p>{says}</p>
       </div>
     </div>
   </div>

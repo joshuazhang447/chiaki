@@ -1,6 +1,10 @@
 ---
-import { regions } from '../../data/atlas.ts';
+import { atlasIn } from '../../data/atlas.ts';
+import { siteIn } from '../../data/site.ts';
 import Mini from '../Mini.astro';
+
+const { t, decimal, lang } = siteIn(Astro.currentLocale);
+const { regions } = atlasIn(lang);
 ---
 
 <ul class="regions">
@@ -10,7 +14,7 @@ import Mini from '../Mini.astro';
         <a href="#list" data-region={i}>
           {name}
         </a>
-        <small>{places.length} places</small>
+        <small>{t('countries.regions.places', { count: places.length })}</small>
       </h3>
       <div class="tiles">
         {places.map((place) => (
@@ -18,22 +22,22 @@ import Mini from '../Mini.astro';
             class="tile"
             data-l={place.level}
             href={place.href}
-            aria-label={`${place.name}, ${place.overall.toFixed(1)}`}
+            aria-label={`${place.name}, ${decimal(place.overall)}`}
           >
             <Mini code={place.code} />
             <span aria-hidden="true">
-              {place.name} <b>{place.overall.toFixed(1)}</b>
+              {place.name} <b>{decimal(place.overall)}</b>
             </span>
           </a>
         ))}
       </div>
       <dl>
         <div>
-          <dt>The law</dt>
+          <dt>{t('scores.scores.law.name')}</dt>
           <dd>{law}</dd>
         </div>
         <div>
-          <dt>Daily life</dt>
+          <dt>{t('scores.scores.life.name')}</dt>
           <dd>{life}</dd>
         </div>
       </dl>

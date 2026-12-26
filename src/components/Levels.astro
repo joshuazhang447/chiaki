@@ -1,21 +1,20 @@
 ---
 import countries from '../data/countries.json';
-import { LEVELS, SCORES } from '../data/levels.ts';
-import { url } from '../data/url.ts';
+import { bandsIn, levelsIn } from '../data/levels.ts';
+import { siteIn } from '../data/site.ts';
 
+const site = siteIn(Astro.currentLocale);
+const { t, link } = site;
+const levels = levelsIn(site);
 const scales = [
-  { score: 'overall', bands: LEVELS.map(({ name, says }) => ({ title: name, says })) },
-  { score: 'law', bands: SCORES.law.bands },
-  { score: 'life', bands: SCORES.life.bands },
+  { score: 'overall', bands: levels.map(({ name, says }) => ({ title: name, says })) },
+  { score: 'law', bands: bandsIn(site, 'law') },
+  { score: 'life', bands: bandsIn(site, 'life') },
 ];
 ---
 
-<div
-  id="key"
-  role="group"
-  aria-label="The four levels. Press one to see only these places on the flat map."
->
-  {LEVELS.map(({ name }, level) => (
+<div id="key" role="group" aria-label={t('front.levels.label')}>
+  {levels.map(({ name }, level) => (
     <button type="button" data-l={level} aria-pressed="false">
       <b>{countries.filter((country) => country.level === level).length}</b>
       <span>{name}</span>
@@ -29,23 +28,23 @@ const scales = [
         <div data-l={level}>
           <dt>
             <span>{title}</span>
-            {LEVELS[level].range}
+            {levels[level].range}
           </dt>
           <dd>{says}</dd>
         </div>
       ))}
     </dl>
   ))}
-  {[SCORES.law, SCORES.life].map(({ name, says }, i) => (
-    <p data-means={i ? 'life' : 'law'} hidden>
-      <b>{name}</b> {says} A high score here does not mean that a place is safe.
+  {['law', 'life'].map((score) => (
+    <p data-means={score} hidden>
+      <b>{t(`scores.scores.${score}.name`)}</b> {t(`scores.scores.${score}.says`)}{' '}
+      {t('front.levels.notSafe')}
     </p>
   ))}
   <p class="from">
-    Borders come from Natural Earth and do not express a position on any dispute. Overseas
-    territories are not scored separately.{' '}
-    <a class="lnk" href={url('/en/how-we-score/')}>
-      How we score
+    {t('front.levels.borders')}{' '}
+    <a class="lnk" href={link('/how-we-score/')}>
+      {t('menu.nav.method')}
     </a>
   </p>
 </div>

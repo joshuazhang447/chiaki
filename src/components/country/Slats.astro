@@ -1,10 +1,13 @@
 ---
+import { siteIn } from '../../data/site.ts';
+
 interface Props {
   value: number;
   max: number;
 }
 
 const { value, max } = Astro.props;
+const { t } = siteIn(Astro.currentLocale);
 const WIDEST = 35;
 const WIDTH = 12.5;
 const HEIGHT = 40;
@@ -24,7 +27,7 @@ const slats = Array.from({ length: max }, (_, i) => {
   class="slats"
   viewBox={`0 0 ${left(WIDEST - 1) + WIDTH} ${HEIGHT}`}
   role="img"
-  aria-label={`${value} of ${max}`}
+  aria-label={t('country.scores.slats', { value, max })}
 >
   {slats.map(({ on, d }) => (
     <path class={on ? 'on' : undefined} d={d} />

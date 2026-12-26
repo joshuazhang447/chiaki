@@ -1,11 +1,14 @@
 ---
-import { betterLaws, kinderThanLaws } from '../../data/atlas.ts';
+import { atlasIn } from '../../data/atlas.ts';
 import { bandOf } from '../../data/levels.ts';
+import { siteIn } from '../../data/site.ts';
 import Mini from '../Mini.astro';
 
+const { t, lang } = siteIn(Astro.currentLocale);
+const { betterLaws, kinderThanLaws } = atlasIn(lang);
 const sides = [
-  { title: 'Better laws than daily life', places: betterLaws },
-  { title: 'Kinder than their laws', places: kinderThanLaws },
+  { title: t('countries.apart.laws'), places: betterLaws },
+  { title: t('countries.apart.life'), places: kinderThanLaws },
 ];
 ---
 
@@ -24,8 +27,8 @@ const sides = [
             </h4>
             <dl>
               {[
-                { label: 'The law', value: law },
-                { label: 'Daily life', value: life },
+                { label: t('scores.scores.law.name'), value: law },
+                { label: t('scores.scores.life.name'), value: life },
               ].map(({ label, value }) => (
                 <div data-l={bandOf(value)}>
                   <dt>{label}</dt>

@@ -1,31 +1,30 @@
 ---
-import { SCORES } from '../data/levels.ts';
-import { url } from '../data/url.ts';
+import { siteIn } from '../data/site.ts';
 import Icon from './Icon.astro';
+
+const { t, link } = siteIn(Astro.currentLocale);
+const scores = ['overall', 'law', 'life'].map((value) => ({
+  value,
+  name: t(`scores.scores.${value}.name`),
+}));
 ---
 
-<div
-  id="map"
-  class="wait"
-  tabindex="0"
-  role="application"
-  aria-label="Map of the world. Drag or use the arrow keys to move, plus and minus to zoom, Enter to choose the country in the middle. You can also search for a country above."
->
+<div id="map" class="wait" tabindex="0" role="application" aria-label={t('front.map.label')}>
   <div class="names" id="names3" aria-hidden="true"></div>
   <div class="names" id="names2" aria-hidden="true"></div>
   <div class="switches">
-    <div class="strip" id="kind" role="radiogroup" aria-label="Kind of map">
+    <div class="strip" id="kind" role="radiogroup" aria-label={t('front.map.kind')}>
       <label>
         <input type="radio" name="kind" value="3d" />
-        3D map
+        {t('front.map.3d')}
       </label>
       <label>
         <input type="radio" name="kind" value="flat" />
-        Flat map
+        {t('front.map.flat')}
       </label>
     </div>
-    <div class="strip" id="score" role="radiogroup" aria-label="Score on the flat map">
-      {Object.entries(SCORES).map(([value, { name }]) => (
+    <div class="strip" id="score" role="radiogroup" aria-label={t('front.map.score')}>
+      {scores.map(({ value, name }) => (
         <label>
           <input type="radio" name="score" value={value} />
           {name}
@@ -34,10 +33,10 @@ import Icon from './Icon.astro';
     </div>
   </div>
   <div class="zoom">
-    <button type="button" id="in" aria-label="Zoom in">
+    <button type="button" id="in" aria-label={t('front.map.zoomIn')}>
       <Icon name="plus" />
     </button>
-    <button type="button" id="out" aria-label="Zoom out">
+    <button type="button" id="out" aria-label={t('front.map.zoomOut')}>
       <Icon name="minus" />
     </button>
   </div>
@@ -48,7 +47,7 @@ import Icon from './Icon.astro';
         <span data-name></span>
         <span data-zh lang="zh-Hant"></span>
       </h2>
-      <button type="button" id="gone" aria-label="Close">
+      <button type="button" id="gone" aria-label={t('front.map.close')}>
         <Icon name="close" />
       </button>
     </div>
@@ -61,21 +60,21 @@ import Icon from './Icon.astro';
     </div>
     <dl class="parts">
       <div data-part="law">
-        <dt>{SCORES.law.name}</dt>
+        <dt>{t('scores.scores.law.name')}</dt>
         <dd></dd>
       </div>
       <div data-part="life">
-        <dt>{SCORES.life.name}</dt>
+        <dt>{t('scores.scores.life.name')}</dt>
         <dd></dd>
       </div>
     </dl>
-    <a class="btn" id="open" href={url('/en/')} hidden>
-      <span>Open the page</span>
+    <a class="btn" id="open" href={link('/')} hidden>
+      <span>{t('front.map.open')}</span>
       <span class="tip">
         <Icon name="arrow" />
       </span>
     </a>
-    <p class="soon">This country’s page is not ready yet</p>
+    <p class="soon">{t('front.map.notReady')}</p>
   </section>
 </div>
 

@@ -1,59 +1,63 @@
 ---
-import { atlas, LAW_PARTS, LAWS, PARTS, regions } from '../../data/atlas.ts';
-import { bandOf, LEVELS } from '../../data/levels.ts';
-import { url } from '../../data/url.ts';
+import { atlasIn, LAW_PARTS } from '../../data/atlas.ts';
+import { bandOf, levelsIn } from '../../data/levels.ts';
+import { siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
 import Mini from '../Mini.astro';
 import Picker from '../Picker.astro';
 
+const site = siteIn(Astro.currentLocale);
+const { t, link, decimal, lang } = site;
+const { atlas, parts, laws, regions } = atlasIn(lang);
+const levels = levelsIn(site);
+const law = t('scores.scores.law.name');
+const life = t('scores.scores.life.name');
+const of = (max: number) => t('words.of', { max });
+
 const FIRST = 30;
-const views = [
-  { id: 'rank', name: 'Ranking' },
-  { id: 'parts', name: 'Ten parts' },
-  { id: 'laws', name: 'Laws' },
-];
-const lawParts = PARTS.slice(0, LAW_PARTS);
-const lifeParts = PARTS.slice(LAW_PARTS);
+const views = ['rank', 'parts', 'laws'].map((id) => ({ id, name: t(`countries.list.${id}`) }));
+const lawParts = parts.slice(0, LAW_PARTS);
+const lifeParts = parts.slice(LAW_PARTS);
 const BY_PLACE = [
-  'Western & Northern Europe',
-  'Southern Europe',
-  'Central & Eastern Europe',
-  'North America',
-  'Central America',
-  'Caribbean',
-  'South America',
-  'Oceania',
-  'East Asia',
-  'Southeast Asia',
-  'South Asia',
-  'Caucasus & Central Asia',
-  'Middle East & North Africa',
-  'West Africa',
-  'Central Africa',
-  'East Africa',
-  'Southern Africa',
+  'western-northern-europe',
+  'southern-europe',
+  'central-eastern-europe',
+  'north-america',
+  'central-america',
+  'caribbean',
+  'south-america',
+  'oceania',
+  'east-asia',
+  'southeast-asia',
+  'south-asia',
+  'caucasus-central-asia',
+  'middle-east-north-africa',
+  'west-africa',
+  'central-africa',
+  'east-africa',
+  'southern-africa',
 ];
 const regionOptions = [
-  { value: '', name: 'All regions', note: String(atlas.length) },
-  ...BY_PLACE.map((name) => {
-    const i = regions.findIndex((region) => region.name === name);
-    return { value: String(i), name, note: String(regions[i].places.length) };
+  { value: '', name: t('countries.list.allRegions'), note: String(atlas.length) },
+  ...BY_PLACE.map((key) => {
+    const i = regions.findIndex((region) => region.key === key);
+    return { value: String(i), name: regions[i].name, note: String(regions[i].places.length) };
   }),
 ];
 const columnOptions = [
-  ...PARTS.map(({ letter, name, max }) => ({
+  ...parts.map(({ letter, name, max }) => ({
     value: letter,
     name,
-    note: `of ${max}`,
+    note: of(max),
     group: 'parts',
   })),
-  ...LAWS.map(({ key, name }) => ({ value: key, name, group: 'laws' })),
+  ...laws.map(({ key, name }) => ({ value: key, name, group: 'laws' })),
 ];
 const count = (level: number) => atlas.filter((place) => place.level === level).length;
 ---
 
 <div class="tools">
-  <div class="strip views" id="views" role="group" aria-label="What to show">
+  <div class="strip views" id="views" role="group" aria-label={t('countries.list.show')}>
     {views.map(({ id, name }, i) => (
       <button type="button" value={id} aria-pressed={i ? 'false' : 'true'}>
         {name}
@@ -62,17 +66,23 @@ const count = (level: number) => atlas.filter((place) => place.level === level).
   </div>
   <label class="box seek">
     <Icon name="search" />
-    <span class="sr">Find a country</span>
-    <input id="seek" type="search" placeholder="Find a country" autocomplete="off" />
+    <span class="sr">{t('countries.list.find')}</span>
+    <input id="seek" type="search" placeholder={t('countries.list.find')} autocomplete="off" />
   </label>
-  <Picker id="region" label="Region" options={regionOptions} />
-  <Picker id="column" label="Show" options={columnOptions} class="column" hidden />
+  <Picker id="region" label={t('countries.list.region')} options={regionOptions} />
+  <Picker
+    id="column"
+    label={t('countries.list.column')}
+    options={columnOptions}
+    class="column"
+    hidden
+  />
 </div>
-<div class="strip sift strip--wrap" id="levels" role="group" aria-label="Show only">
+<div class="strip sift strip--wrap" id="levels" role="group" aria-label={t('countries.list.level')}>
   <button type="button" value="" aria-pressed="true">
-    All <small>{atlas.length}</small>
+    {t('countries.list.allLevels')} <small>{atlas.length}</small>
   </button>
-  {LEVELS.map(({ name }, level) => (
+  {levels.map(({ name }, level) => (
     <button type="button" value={level} data-l={level} aria-pressed="false">
       <i></i>
       {name} <small>{count(level)}</small>
@@ -84,48 +94,48 @@ const count = (level: number) => atlas.filter((place) => place.level === level).
   <thead>
     <tr>
       <th scope="col" data-sort="rank" aria-sort="ascending">
-        <button type="button">Country or territory</button>
+        <button type="button">{t('countries.list.place')}</button>
       </th>
       <th scope="col" class="v-rank" data-sort="law">
-        <button type="button">The law</button>
+        <button type="button">{law}</button>
       </th>
       <th scope="col" class="v-rank" data-sort="life">
-        <button type="button">Daily life</button>
+        <button type="button">{life}</button>
       </th>
       <th scope="col" class="v-rank" data-sort="overall">
-        <button type="button">Overall</button>
+        <button type="button">{t('scores.scores.overall.name')}</button>
       </th>
       {lawParts.map(({ letter, name, max }) => (
         <th scope="col" class="v-parts" data-sort={letter} data-c={letter}>
           <button type="button">
-            {name} <small>of {max}</small>
+            {name} <small>{of(max)}</small>
           </button>
         </th>
       ))}
       <th scope="col" class="v-parts sum" data-sort="law">
         <button type="button">
-          The law <small>of 100</small>
+          {law} <small>{of(100)}</small>
         </button>
       </th>
       {lifeParts.map(({ letter, name, max }) => (
         <th scope="col" class="v-parts" data-sort={letter} data-c={letter}>
           <button type="button">
-            {name} <small>of {max}</small>
+            {name} <small>{of(max)}</small>
           </button>
         </th>
       ))}
       <th scope="col" class="v-parts sum" data-sort="life">
         <button type="button">
-          Daily life <small>of 100</small>
+          {life} <small>{of(100)}</small>
         </button>
       </th>
-      {LAWS.map(({ key, name }) => (
+      {laws.map(({ key, name }) => (
         <th scope="col" class="v-laws" data-sort={key} data-c={key}>
           <button type="button">{name}</button>
         </th>
       ))}
       <th scope="col" class="v-laws">
-        <span>Source</span>
+        <span>{t('countries.list.source')}</span>
       </th>
     </tr>
   </thead>
@@ -154,12 +164,12 @@ const count = (level: number) => atlas.filter((place) => place.level === level).
         ))}
         <td class="v-rank whole" data-s="overall" data-l={place.level}>
           <div>
-            <b>{place.overall.toFixed(1)}</b>
-            <span>{LEVELS[place.level].name}</span>
+            <b>{decimal(place.overall)}</b>
+            <span>{levels[place.level].name}</span>
           </div>
         </td>
         {place.parts.slice(0, LAW_PARTS).map(({ value, level, byHand }, part) => (
-          <td class="v-parts part" data-s={PARTS[part].letter} data-l={level}>
+          <td class="v-parts part" data-s={parts[part].letter} data-l={level}>
             {byHand ? <u>{value}</u> : value}
           </td>
         ))}
@@ -167,7 +177,7 @@ const count = (level: number) => atlas.filter((place) => place.level === level).
           {place.law}
         </td>
         {place.parts.slice(LAW_PARTS).map(({ value, level, byHand }, part) => (
-          <td class="v-parts part" data-s={PARTS[part + LAW_PARTS].letter} data-l={level}>
+          <td class="v-parts part" data-s={parts[part + LAW_PARTS].letter} data-l={level}>
             {byHand ? <u>{value}</u> : value}
           </td>
         ))}
@@ -175,7 +185,7 @@ const count = (level: number) => atlas.filter((place) => place.level === level).
           {place.life}
         </td>
         {place.laws.map(({ text, a }, law) => (
-          <td class="v-laws law" data-s={LAWS[law].key} data-a={a ?? undefined}>
+          <td class="v-laws law" data-s={laws[law].key} data-a={a ?? undefined}>
             {text}
           </td>
         ))}
@@ -198,21 +208,20 @@ const count = (level: number) => atlas.filter((place) => place.level === level).
   </tbody>
 </table>
 <p class="nil" id="nil" hidden>
-  No country fits. Try another name, region or level.
+  {t('countries.list.none')}
 </p>
 <button class="btn" id="more" type="button">
-  <span>Show all {atlas.length}</span>
+  <span>{t('countries.list.more', { count: atlas.length })}</span>
 </button>
 <div class="under">
   <p data-under="parts" hidden>
-    <u>12</u> A dotted underline marks a value we set ourselves, because the index was out of date
-    or did not cover the place.{' '}
-    <a class="lnk" href={url('/en/how-we-score/#parts')}>
-      What the ten parts mean
+    <u>12</u> {t('countries.list.byHand')}{' '}
+    <a class="lnk" href={link('/how-we-score/#parts')}>
+      {t('countries.list.whatParts')}
     </a>
   </p>
   <p data-under="laws" hidden>
-    The answers are from Equaldex, December 2026. Laws change, so check before you act on an answer.
+    {t('countries.list.equaldex')}
   </p>
 </div>
 

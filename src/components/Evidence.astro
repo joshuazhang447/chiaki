@@ -1,22 +1,24 @@
 ---
 import type { ComponentProps } from 'astro/types';
+import { siteIn } from '../data/site.ts';
 import Icon from './Icon.astro';
 import Sources from './Sources.astro';
 
 type Props = ComponentProps<typeof Sources> & { copy?: boolean };
 
 const { sources, copy = true } = Astro.props;
+const { t } = siteIn(Astro.currentLocale);
 ---
 
 <details class="proof">
   <summary>
-    {sources.length === 1 ? '1 source' : `${sources.length} sources`}
+    {t('words.sources.count', { count: sources.length })}
     <Icon name="down" />
   </summary>
   <div>
     {copy && (
       <button class="btn btn--small btn--soft" type="button" data-copy>
-        <span>Copy with sources</span>
+        <span>{t('words.copy.button')}</span>
       </button>
     )}
     <Sources sources={sources} />

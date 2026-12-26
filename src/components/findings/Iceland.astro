@@ -1,8 +1,11 @@
 ---
+import { siteIn } from '../../data/site.ts';
+
+const { t, names } = siteIn(Astro.currentLocale);
 const OUT_OF = 32;
 const places: [string, number][] = [
-  ['Iceland', 30],
-  ['Malta', 28],
+  [names.ISL, 30],
+  [names.MLT, 28],
 ];
 ---
 
@@ -11,7 +14,7 @@ const places: [string, number][] = [
     <div>
       <dt>{name}</dt>
       <dd>
-        <b>{met}</b> of {OUT_OF}
+        <b>{met}</b> {t('words.of', { max: OUT_OF })}
       </dd>
       <span aria-hidden="true">
         {Array.from({ length: OUT_OF }, (_, i) => (

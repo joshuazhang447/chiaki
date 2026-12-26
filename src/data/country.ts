@@ -1,4 +1,7 @@
-import { atlas, type Place } from './atlas.ts';
+import { atlasIn } from './atlas.ts';
+import { slugOf } from './pages.ts';
+import { keyOf, perLanguage, type Site } from './site.ts';
+import { countryTextIn } from './translations.ts';
 
 export type Kind = 'Gain' | 'Setback' | 'Mixed' | 'Status';
 
@@ -11,6 +14,8 @@ export interface Event {
   who?: string;
   weak?: 'reference' | 'headline';
   upcoming?: boolean;
+  spoken?: string;
+  own?: boolean;
   sources: number[];
 }
 
@@ -66,6 +71,7 @@ export interface Country {
   decided?: string;
   line?: number;
   states?: State[];
+  inEnglish?: string[];
 }
 
 const files = import.meta.glob<{ default: Country }>('./country/*.json', { eager: true });
@@ -73,53 +79,50 @@ const byCode = Object.fromEntries(
   Object.entries(files).map(([path, file]) => [path.slice(-8, -5), file.default]),
 );
 
-export const countries = atlas.map((place) => ({ place, country: byCode[place.code] }));
+function translate(lang: string, slug: string, country: Country): Country {
+  if (lang === 'en') return country;
+  const inEnglish: string[] = [];
+  const own = (key: string, english: string) => {
+    const text = countryTextIn(lang, slug, key);
+    if (!text) inEnglish.push(key);
+    return text ?? english;
+  };
+  return {
+    ...country,
+    inEnglish,
+    note: own('note', country.note),
+    law: own('law', country.law),
+    life: own('life', country.life),
+    decided: country.decided && own('decided', country.decided),
+    events: country.events.map((event) => {
+      const text = countryTextIn(lang, slug, `events.${event.id}`);
+      return text ? { ...event, text, own: true } : { ...event, spoken: 'en' };
+    }),
+    notes: country.notes?.map((note, i) => ({ ...note, text: own(`notes.${i + 1}`, note.text) })),
+  };
+}
 
-const WITH_ARTICLE = new Set([
-  'Bahamas',
-  'Central African Republic',
-  'Comoros',
-  'Czech Republic',
-  'Democratic Republic of the Congo',
-  'Dominican Republic',
-  'Federated States of Micronesia',
-  'Gambia',
-  'Maldives',
-  'Marshall Islands',
-  'Netherlands',
-  'Philippines',
-  'Republic of the Congo',
-  'Solomon Islands',
-  'United Arab Emirates',
-  'United Kingdom',
-  'United States',
-]);
-export const inText = ({ name }: Place) => (WITH_ARTICLE.has(name) ? `the ${name}` : name);
+export const countriesIn = perLanguage((lang) =>
+  atlasIn(lang).atlas.map((place) => ({
+    place,
+    country: translate(lang, slugOf(place.english), byCode[place.code]),
+  })),
+);
 
-const ACTORS: Record<string, string> = {
-  'Armed group': 'an armed group',
-  Court: 'a court',
-  'Employer or business': 'an employer or business',
-  Family: 'family',
-  'Government or officials': 'the government or officials',
-  'Government or parliament': 'the government or parliament',
-  'Group or mob': 'a group or mob',
-  'Health service': 'a health service',
-  'One or two people': 'one or two people',
-  'Partner or former partner': 'a partner or former partner',
-  'Police or state forces': 'police or state forces',
-  'Religious leaders': 'religious leaders',
-  'School or university': 'a school or university',
-};
-
-export function actor(who = '') {
+export function actor({ t }: Site, who = '') {
   if (!who) return '';
-  if (who === 'Not stated') return 'who acted is not stated';
-  if (who === 'In state custody') return 'in state custody';
-  return `by ${who
-    .split(', ')
-    .map((one) => ACTORS[one])
-    .join(', ')}`;
+  if (who === 'Not stated') return t('words.notStated');
+  if (who === 'In state custody') return t('words.inCustody');
+  const actors = who.split(', ').map((one) => t(`words.actors.${keyOf(one)}`));
+  return t('words.by', { who: actors.join(', ') });
+}
+
+export function actorsLine({ t }: Site, who: string) {
+  const listed = [...who.replace(/^[^:]*: /, '').matchAll(/([^,(]+) \((\d+)\)/g)];
+  const actors = listed.map(
+    ([, name, count]) => `${t(`words.actorsInList.${keyOf(name)}`)} (${count})`,
+  );
+  return t('country.evidence.actors', { actors: actors.join(', ') });
 }
 
 export const yearOf = ({ date }: Event) => Number(date.match(/\d{4}/)?.[0]);

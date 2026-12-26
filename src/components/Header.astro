@@ -1,6 +1,9 @@
 ---
+import { siteIn } from '../data/site.ts';
+import { languages } from '../data/translations.ts';
 import { url } from '../data/url.ts';
 import Icon from './Icon.astro';
+import Picker from './Picker.astro';
 
 interface Props {
   nav: { href: string; label: string }[];
@@ -9,18 +12,26 @@ interface Props {
 }
 
 const { nav, current, section } = Astro.props;
+const { t, link, lang } = siteIn(Astro.currentLocale);
+const languageOptions = languages.map(({ code, name, state, ready }) => ({
+  value: code,
+  lang: code,
+  name,
+  note: ready ? undefined : t(`menu.header.${state}`),
+  disabled: !ready,
+}));
 const here = (href: string) => (href === current ? 'page' : href === section ? 'true' : undefined);
 ---
 
 <div class="topbar">
   <div class="site">
-    <a class="logo" href={url('/en/')}>
+    <a class="logo" href={link('/')}>
       <img src={url('/logo/mark-color.svg')} alt="" />
       <img src={url('/logo/lettering.svg')} alt="知秋, Chiaki" />
     </a>
-    <nav aria-label="Main">
+    <nav aria-label={t('menu.header.main')}>
       {nav.map(({ href, label }) => (
-        <a href={url(href)} aria-current={here(href)}>
+        <a href={href} aria-current={here(href)}>
           {label}
         </a>
       ))}
@@ -28,35 +39,29 @@ const here = (href: string) => (href === current ? 'page' : href === section ? '
     <button
       class="seg look"
       type="button"
-      aria-label="Search 199 countries"
+      aria-label={t('menu.search.open')}
       data-find
       aria-expanded="false"
       aria-controls="search"
     >
       <Icon name="search" />
-      <span>Search 199 countries</span>
+      <span>{t('menu.search.open')}</span>
     </button>
-    <button class="seg menu" type="button" aria-expanded="false" aria-label="Menu">
+    <button class="seg menu" type="button" aria-expanded="false" aria-label={t('menu.header.menu')}>
       <Icon name="menu" />
       <Icon name="close" class="x" />
     </button>
-    <label class="seg tongue">
-      <Icon name="globe" />
-      <select aria-label="Language">
-        <option selected>English</option>
-        <option disabled lang="ar">
-          العربية (soon)
-        </option>
-        <option disabled lang="zh-Hant">
-          繁體中文 (soon)
-        </option>
-        <option disabled lang="ja">
-          日本語 (soon)
-        </option>
-      </select>
-    </label>
+    <Picker
+      id="tongue"
+      label={t('menu.header.language')}
+      options={languageOptions}
+      selected={lang}
+      icon="globe"
+      class="tongue"
+      buttonClass="seg"
+    />
     <a class="seg leave" href="https://www.google.com/" rel="noreferrer">
-      Leave site
+      {t('menu.header.leave')}
     </a>
   </div>
 </div>
@@ -66,14 +71,14 @@ const here = (href: string) => (href === current ? 'page' : href === section ? '
     <span class="eye">
       <Icon name="search" />
     </span>
-    <span class="sr">Country name</span>
-    <input id="q" type="text" autocomplete="off" placeholder="Which country?" />
+    <span class="sr">{t('menu.search.name')}</span>
+    <input id="q" type="text" autocomplete="off" placeholder={t('menu.search.placeholder')} />
   </label>
   <ul id="res"></ul>
   <div class="row">
-    <span>Search available in: English</span>
+    <span>{t('menu.search.languages')}</span>
     <button class="btn btn--small btn--soft" id="shut" type="button">
-      <span>Close</span>
+      <span>{t('menu.search.close')}</span>
     </button>
   </div>
 </div>

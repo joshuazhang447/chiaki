@@ -1,0 +1,96 @@
+page:
+  title: "How we score"
+  description: "How the scores of {places} countries and territories are made, what they cannot show, and which datasets are behind them."
+  intro: "Each country or territory receives two scores from 0 to 100: one for the law and one for daily life. Together they form the overall score, which determines the level."
+
+example:
+  title: "The lower score carries more weight"
+  text: "The lower of the two scores counts for 60% of the overall score, and the higher one for 40%. Good laws offer little protection where daily life is dangerous, and a friendly society cannot replace missing documents."
+  lower: "lower score"
+  higher: "higher score"
+  share: "{percent}% of {value}"
+  total: "total"
+
+levels:
+  title: "Four levels"
+  intro: "The overall score, from 0 to 100, determines the level."
+  rule: "Danger rule"
+  ruleSays: "A place is always rated “Leave as soon as possible” if it scores 3 or lower for freedom from targeting, or below 20 for the law. At present, every place that meets this rule also has an overall score below 28, so the rule does not change any level."
+
+parts:
+  title: "The ten parts"
+  intro: "Computed parts are calculated from public databases. Assessed parts are rated against the evidence we have documented."
+  hundred: "100 points"
+  points: "{count} points"
+  Computed: "Computed"
+  Assessed: "Assessed"
+  A: "Based on the ILGA World Database and Equaldex: whether legal gender can be changed, whether surgery or a diagnosis is required, whether self-declaration is accepted, and whether minors have access."
+  B: "Access to gender-affirming care in practice."
+  C: "Based on Equaldex: whether discrimination law and hate crime law cover gender identity."
+  D: "The extent to which the state targets trans people."
+  E: "Based on Freedom in the World 2026, ILGA data on freedom of speech and Equaldex data on censorship."
+  F: "The overall trend since 2023."
+  G: "Based on the Global Acceptance Index 2017 to 2020 of the Williams Institute and the Equaldex index of opinion surveys. Where no survey exists, the regional average is used."
+  H: "Based on murder monitoring, police violence and reported attacks."
+  I: "Based on evidence about work, school, housing and family life."
+  J: "Based on organisations, Pride events, public figures and safe spaces."
+
+average:
+  title: "A national average does not show individual risk"
+  text: "A score describes a country’s laws, institutions, public opinion and typical conditions. Risk is not evenly distributed. Sex workers, migrants, prisoners, and people whose documents do not match their appearance face more violence and more police attention than the average suggests."
+  # A large number stands above each of the next three lines.
+  murders: "murders recorded by TGEU in the year to September 2026"
+  women: "of the victims were trans women or transfeminine people"
+  race: "of the victims were Black or Brown"
+
+checks:
+  title: "Review and corrections"
+  lowered: "values lowered after review"
+  loweredSays: "We compared the values for freedom from targeting and physical safety with new events and recorded killings. In these cases, the evidence showed more danger than the first edition reflected."
+  byHand: "values set manually"
+  # {list} is a link with the text below.
+  byHandSays: "Where an index was out of date, or did not cover a place, we set the value ourselves. These values have a dotted underline in the {list}."
+  list: "full list"
+  places: "countries and territories"
+  placesSay: "We cover all {members} member states of the United Nations and the six places shown here. For some of them, such as North Korea, very little information is available."
+
+limits:
+  title: "Limitations"
+  few: "Few entries do not mean few incidents"
+  fewSays: "A short list usually means that incidents could not be reported."
+  # A large number stands above this line.
+  weak: "of {events} events still need a stronger source"
+  weakSays: "{reference} rely only on a reference work, such as Wikipedia or Equaldex. For {headline}, only the headline of the article could be read."
+  dated: "Some survey data is dated"
+  datedSays: "The Global Acceptance Index covers 2017 to 2020. Where newer polls exist, they are listed with the country."
+  volunteers: "Equaldex and Wikipedia are edited by volunteers"
+  volunteersSay: "We use them as an index to laws and sources. Visitor votes on Equaldex are not used."
+  links: "All {sources} source links were tested"
+  # A number stands in front of the next three lines.
+  opened: "opened correctly"
+  silent: "could not be tested, because the site blocks automated visits or did not respond in time"
+  gone: "are no longer online"
+  archived: "{count} links have an archived copy so far."
+
+datasets:
+  title: "Main datasets"
+  intro: "The scores and the evidence draw on these {count} databases, reports and news sites."
+  # What each database holds.
+  holds:
+    ilga-world-database: "Legal gender recognition, criminalisation and limits on expression, by country"
+    equaldex: "Legal status by topic with dates and original sources, Equality Index, index of opinion surveys"
+    tgeu-trans-rights-index-and-map-2026: "32 indicators for Europe and Central Asia"
+    tgeu-trans-murder-monitoring-2026: "Global count of killings"
+    freedom-in-the-world-2026: "Political rights and civil liberties"
+    global-acceptance-index-williams-institute: "Social acceptance of LGBTI people, 175 places"
+    world-report-2026-human-rights-watch: "Country chapters"
+    ilga-europe-annual-reviews: "Events in Europe and Central Asia, year by year"
+    us-state-department-human-rights-reports: "Reports for 2016 to 2023 on every country except the United States"
+    uk-home-office-country-notes: "Evidence on sexual orientation and gender identity in 17 countries"
+    remembering-our-dead: "Records of killings and other deaths of trans people"
+    movement-advancement-project: "US state policy tallies"
+    erin-in-the-morning: "US state risk map"
+    erasing-76-crimes: "News from countries that criminalise"
+    global-voices: "Local reporting in many languages"
+    washington-blade: "International LGBTQ news"
+    pinknews: "LGBTQ news"

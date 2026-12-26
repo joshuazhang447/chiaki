@@ -1,13 +1,16 @@
 ---
-import { atlas } from '../../data/atlas.ts';
-import { bandOf, LEVELS } from '../../data/levels.ts';
+import { atlasIn } from '../../data/atlas.ts';
+import { bandOf, levelsIn } from '../../data/levels.ts';
+import { siteIn } from '../../data/site.ts';
 import Shape from '../Shape.astro';
 
 const LOWER = 0.6;
-const brazil = atlas.find(({ code }) => code === 'BRA')!;
+const site = siteIn(Astro.currentLocale);
+const { t, decimal, lang } = site;
+const brazil = atlasIn(lang).atlas.find(({ code }) => code === 'BRA')!;
 const sides = [
-  { name: 'The law', value: brazil.law },
-  { name: 'Daily life', value: brazil.life },
+  { name: t('scores.scores.law.name'), value: brazil.law },
+  { name: t('scores.scores.life.name'), value: brazil.life },
 ].map((side) => {
   const lower = side.value === Math.min(brazil.law, brazil.life);
   const weight = lower ? LOWER : 1 - LOWER;
@@ -20,43 +23,37 @@ const sides = [
     <Shape code={brazil.code} />
     <span>
       {brazil.name}
-      <b>{brazil.overall.toFixed(1)}</b>
-      {LEVELS[brazil.level].name}
+      <b>{decimal(brazil.overall)}</b>
+      {levelsIn(site)[brazil.level].name}
     </span>
   </a>
   <div class="sum">
-    <h2>The lower score carries more weight</h2>
-    <p>
-      The lower of the two scores counts for 60% of the overall score, and the higher one for 40%.
-      Good laws offer little protection where daily life is dangerous, and a friendly society cannot
-      replace missing documents.
-    </p>
+    <h2>{t('method.example.title')}</h2>
+    <p>{t('method.example.text')}</p>
     <dl>
       {sides.map(({ name, value, lower, percent, points }) => (
         <div data-l={bandOf(value)}>
           <dt>
             {name}
-            <small>{lower ? 'lower score' : 'higher score'}</small>
+            <small>{t(`method.example.${lower ? 'lower' : 'higher'}`)}</small>
           </dt>
           <dd class="bar" style={`--v: ${value}`}>
             {value}
           </dd>
+          <dd>{t('method.example.share', { percent, value })}</dd>
           <dd>
-            {percent}% of {value}
-          </dd>
-          <dd>
-            <b>{points.toFixed(1)}</b>
+            <b>{decimal(points)}</b>
           </dd>
         </div>
       ))}
       <div data-l={brazil.level}>
-        <dt>Overall</dt>
+        <dt>{t('scores.scores.overall.name')}</dt>
         <dd class="bar" style={`--v: ${brazil.overall}`}>
-          {brazil.overall.toFixed(1)}
+          {decimal(brazil.overall)}
         </dd>
-        <dd>total</dd>
+        <dd>{t('method.example.total')}</dd>
         <dd>
-          <b>{brazil.overall.toFixed(1)}</b>
+          <b>{decimal(brazil.overall)}</b>
         </dd>
       </div>
     </dl>

@@ -1,5 +1,6 @@
 ---
 import { languageOf } from '../data/languages.ts';
+import { siteIn } from '../data/site.ts';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -11,6 +12,7 @@ interface Props {
 }
 
 const { url, title, publisher, date, archive } = Astro.props;
+const { t, date: dateIn } = siteIn(Astro.currentLocale);
 const MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 
 function readable(text: string) {
@@ -47,13 +49,13 @@ const address = addressOf(url);
 </a>
 <span class="pub">
   <bdi>{publisher}</bdi>
-  {date && `, ${readable(date)}`}
+  {date && `, ${dateIn(readable(date))}`}
 </span>
 <bdi class="url" dir="ltr" lang={languageOf(address)}>
   {address}
 </bdi>
 {archive && (
   <a class="lnk arch" href={archive} target="_blank" rel="noopener noreferrer">
-    Archived copy
+    {t('words.sources.archived')}
   </a>
 )}

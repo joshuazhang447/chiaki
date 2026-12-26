@@ -1,0 +1,203 @@
+---
+import Evidence from '../../components/Evidence.astro';
+import Example from '../../components/method/Example.astro';
+import Parts from '../../components/method/Parts.astro';
+import Say from '../../components/Say.astro';
+import Shape from '../../components/Shape.astro';
+import Sources from '../../components/Sources.astro';
+import { atlasIn } from '../../data/atlas.ts';
+import datasets from '../../data/datasets.json';
+import findings from '../../data/findings.json';
+import { levelsIn } from '../../data/levels.ts';
+import { BY_HAND, LINKS, LOWERED, MEMBERS, OTHERS, WEAK } from '../../data/method.ts';
+import { keyOf, siteIn, TOTALS } from '../../data/site.ts';
+import { languagePaths } from '../../data/translations.ts';
+import Base from '../../layouts/Base.astro';
+import '../../styles/method.css';
+
+export const getStaticPaths = () => languagePaths;
+
+const site = siteIn(Astro.currentLocale);
+const { t, link, number, lang } = site;
+const { atlas } = atlasIn(lang);
+const levels = levelsIn(site);
+const scale = levels
+  .map((level, i) => ({
+    ...level,
+    level: i,
+    width: (levels[i - 1]?.from ?? 100) - level.from,
+  }))
+  .toReversed();
+const others = OTHERS.map((code) => atlas.find((place) => place.code === code)!);
+const murder = findings.find(({ id }) => id === 'murder')!;
+const sources = datasets.map(({ name, url }) => ({
+  url,
+  title: name,
+  publisher: t(`method.datasets.holds.${keyOf(name)}`),
+  date: '',
+  archive: '',
+}));
+const links = [
+  { count: LINKS.opened, says: t('method.limits.opened') },
+  { count: LINKS.silent, says: t('method.limits.silent') },
+  { count: LINKS.gone, says: t('method.limits.gone') },
+];
+---
+
+<Base
+  title={t('menu.page.title', { page: t('method.page.title') })}
+  description={t('method.page.description')}
+  current="/how-we-score/"
+>
+  <section class="open">
+    <div class="t">
+      <h1>{t('method.page.title')}</h1>
+      <p>{t('method.page.intro')}</p>
+    </div>
+    <Example />
+  </section>
+
+  <section id="levels">
+    <div class="t">
+      <h2>{t('method.levels.title')}</h2>
+      <p>{t('method.levels.intro')}</p>
+    </div>
+    <ol class="ladder">
+      {scale.map(({ name, range, says, level, width }) => (
+        <li data-l={level} style={`--n: ${width}`}>
+          <b>{range}</b>
+          <h3>{name}</h3>
+          <p>{says}</p>
+        </li>
+      ))}
+    </ol>
+    <div class="rule">
+      <h3>{t('method.levels.rule')}</h3>
+      <p>{t('method.levels.ruleSays')}</p>
+    </div>
+  </section>
+
+  <section class="band" id="parts">
+    <div class="t">
+      <h2>{t('method.parts.title')}</h2>
+      <p>{t('method.parts.intro')}</p>
+    </div>
+    <Parts />
+  </section>
+
+  <section id="average">
+    <article class="average">
+      <div>
+        <h2>{t('method.average.title')}</h2>
+        <p>{t('method.average.text')}</p>
+        <Evidence sources={murder.sources} copy={false} />
+      </div>
+      <div class="figures">
+        <p>
+          <b>273</b>
+          {t('method.average.murders')}
+        </p>
+        <p>
+          <b>95%</b>
+          {t('method.average.women')}
+        </p>
+        <p>
+          <b>75%</b>
+          {t('method.average.race')}
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section id="checks">
+    <div class="t">
+      <h2>{t('method.checks.title')}</h2>
+    </div>
+    <div class="checks">
+      <article class="down">
+        <b>{LOWERED}</b>
+        <h3>{t('method.checks.lowered')}</h3>
+        <p>{t('method.checks.loweredSays')}</p>
+      </article>
+      <article class="hand">
+        <b>{BY_HAND}</b>
+        <h3>{t('method.checks.byHand')}</h3>
+        <p>
+          <Say text={t('method.checks.byHandSays')}>
+            <a slot="list" class="lnk" href={link('/countries/#all')}>
+              {t('method.checks.list')}
+            </a>
+          </Say>
+        </p>
+      </article>
+      <article class="cover">
+        <div>
+          <b>{atlas.length}</b>
+          <h3>{t('method.checks.places')}</h3>
+          <p>{t('method.checks.placesSay', { members: MEMBERS })}</p>
+        </div>
+        <ul>
+          {others.map(({ code, name, level, href }) => (
+            <li>
+              <a href={href}>
+                <span data-l={level}>
+                  <Shape code={code} />
+                </span>
+                {name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="limits">
+    <div class="t">
+      <h2>{t('method.limits.title')}</h2>
+    </div>
+    <div class="limits">
+      <article class="few">
+        <h3>{t('method.limits.few')}</h3>
+        <p>{t('method.limits.fewSays')}</p>
+      </article>
+      <article class="weak">
+        <b>{WEAK.reference + WEAK.headline}</b>
+        <h3>{t('method.limits.weak', { events: number(TOTALS.events) })}</h3>
+        <p>{t('method.limits.weakSays', WEAK)}</p>
+      </article>
+      <article>
+        <h3>{t('method.limits.dated')}</h3>
+        <p>{t('method.limits.datedSays')}</p>
+      </article>
+      <article>
+        <h3>{t('method.limits.volunteers')}</h3>
+        <p>{t('method.limits.volunteersSay')}</p>
+      </article>
+      <article class="opened">
+        <h3>{t('method.limits.links', { sources: number(TOTALS.sources) })}</h3>
+        <div class="line" aria-hidden="true">
+          {links.map(({ count }) => (
+            <span style={`--n: ${count}`}></span>
+          ))}
+        </div>
+        <ul>
+          {links.map(({ count, says }) => (
+            <li>
+              <b>{number(count)}</b> {says}
+            </li>
+          ))}
+        </ul>
+        <p>{t('method.limits.archived', { count: LINKS.archived })}</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="datasets">
+    <div class="t">
+      <h2>{t('method.datasets.title')}</h2>
+      <p>{t('method.datasets.intro', { count: datasets.length })}</p>
+    </div>
+    <Sources sources={sources} />
+  </section>
+</Base>

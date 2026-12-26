@@ -1,48 +1,53 @@
 ---
 import Icon from '../../components/Icon.astro';
 import StoryCard from '../../components/StoryCard.astro';
-import { nav } from '../../data/nav.ts';
-import { RESEARCH } from '../../data/site.ts';
-import { gains, setbacks, stories } from '../../data/stories.ts';
+import { siteIn } from '../../data/site.ts';
+import { GAINS, SETBACKS, storiesIn, STORIES } from '../../data/stories.ts';
+import { languagePaths } from '../../data/translations.ts';
 import Base from '../../layouts/Base.astro';
 import { sizesFor } from '../../scripts/news-sizes.js';
 import '../../styles/news.css';
 
+export const getStaticPaths = () => languagePaths;
+
+const { t, lang } = siteIn(Astro.currentLocale);
+const stories = storiesIn(lang);
 const TOP = 3;
 const sizes = sizesFor(stories.map(({ year }) => year));
 const thisYear = stories[0].year;
 const startsYear = (i: number) => i === TOP || (i > TOP && stories[i].year !== stories[i - 1].year);
-const headingFor = (year: number) => (year === thisYear ? `Earlier in ${year}` : year);
+const headingFor = (year: number) => (year === thisYear ? t('news.earlier', { year }) : year);
 ---
 
 <Base
-  title="News, Chiaki by One Among Us"
-  description="The biggest changes for trans people in 2025 and 2026, with sources. A One Among Us project."
-  nav={nav}
-  current="/en/news/"
+  title={t('menu.page.title', { page: t('news.page.title') })}
+  description={t('news.page.description')}
+  current="/news/"
 >
   <section class="news">
     <div class="t">
-      <h1>News</h1>
+      <h1>{t('news.page.title')}</h1>
       <div>
-        <p>The biggest changes of 2025 and 2026. {RESEARCH}.</p>
-        <div class="strip sift strip--wrap" id="sift" role="group" aria-label="Show only">
+        <p>
+          {t('news.page.intro')} {t('words.research')}.
+        </p>
+        <div class="strip sift strip--wrap" id="sift" role="group" aria-label={t('news.show')}>
           <button type="button" value="" aria-pressed="true">
-            All <small>{stories.length}</small>
+            {t('news.all')} <small>{STORIES}</small>
           </button>
           <button type="button" data-k="Gain" value="Gain" aria-pressed="false">
             <Icon name="Gain" />
-            Gains <small>{gains}</small>
+            {t('words.kinds.Gain.many')} <small>{GAINS}</small>
           </button>
           <button type="button" data-k="Setback" value="Setback" aria-pressed="false">
             <Icon name="Setback" />
-            Setbacks <small>{setbacks}</small>
+            {t('words.kinds.Setback.many')} <small>{SETBACKS}</small>
           </button>
         </div>
       </div>
     </div>
     <div class="stories" id="stories">
-      <h2 class="sr">Newest</h2>
+      <h2 class="sr">{t('news.newest')}</h2>
       {stories.map((story, i) => (
         <>
           {startsYear(i) && <h2 data-from={story.year}>{headingFor(story.year)}</h2>}

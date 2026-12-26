@@ -1,27 +1,28 @@
 ---
-import { gains, setbacks, stories } from '../data/stories.ts';
-import { url } from '../data/url.ts';
+import { siteIn } from '../data/site.ts';
+import { GAINS, SETBACKS, storiesIn, STORIES } from '../data/stories.ts';
 import Icon from './Icon.astro';
 import StoryCard from './StoryCard.astro';
 import '../styles/news.css';
 
 const NEWEST = 3;
+const { t, link, lang } = siteIn(Astro.currentLocale);
 ---
 
 <section class="news" id="news">
   <div class="t">
-    <h2>News</h2>
-    <p>
-      {gains} gains and {setbacks} setbacks in 2025 and 2026, newest first.
-    </p>
+    <h2>{t('front.news.title')}</h2>
+    <p>{t('front.news.intro', { gains: GAINS, setbacks: SETBACKS })}</p>
   </div>
   <div class="stories">
-    {stories.slice(0, NEWEST).map((story) => (
-      <StoryCard story={story} />
-    ))}
+    {storiesIn(lang)
+      .slice(0, NEWEST)
+      .map((story) => (
+        <StoryCard story={story} />
+      ))}
   </div>
-  <a class="btn" href={url('/en/news/')}>
-    <span>All {stories.length} stories</span>
+  <a class="btn" href={link('/news/')}>
+    <span>{t('front.news.all', { count: STORIES })}</span>
     <span class="tip">
       <Icon name="arrow" />
     </span>

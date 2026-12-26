@@ -1,3 +1,20 @@
+export const SITE_LANGUAGES = [
+  { code: 'en', name: 'English' },
+  { code: 'fr', name: 'Français', state: 'soon' },
+  { code: 'zh-Hant', name: '繁體中文', state: 'soon' },
+  { code: 'es', name: 'Español', state: 'planned' },
+  { code: 'ru', name: 'Русский', state: 'planned' },
+  { code: 'ja', name: '日本語', state: 'planned' },
+  { code: 'ar', name: 'العربية', state: 'planned' },
+];
+
+const RIGHT_TO_LEFT = new Set(['ar']);
+const LOCALES: Record<string, string> = { en: 'en-US', ar: 'ar-u-nu-latn' };
+
+export const pathOf = (code: string) => code.toLowerCase();
+export const directionOf = (code: string) => (RIGHT_TO_LEFT.has(code) ? 'rtl' : 'ltr');
+export const localeOf = (code: string) => LOCALES[code] ?? code;
+
 const SCRIPTS: [RegExp, string][] = [
   [/[\u3040-\u30ff]/, 'ja'],
   [/[\uac00-\ud7af]/, 'ko'],

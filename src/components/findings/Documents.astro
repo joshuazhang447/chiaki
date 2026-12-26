@@ -1,17 +1,19 @@
 ---
 import legal from '../../data/legal.json';
 import { world } from '../../data/shapes.js';
+import { siteIn } from '../../data/site.ts';
+
+const { t } = siteIn(Astro.currentLocale);
 
 const answers = [
-  { id: 'yes', name: 'Yes', says: 'without medical conditions', a: 2 },
-  {
-    id: 'depends',
-    name: 'It depends',
-    says: 'on surgery, a diagnosis or the region, or it is unclear',
-    a: 1,
-  },
-  { id: 'no', name: 'No', says: 'it cannot be changed at all', a: 0 },
-];
+  { id: 'yes', a: 2 },
+  { id: 'depends', a: 1 },
+  { id: 'no', a: 0 },
+].map((answer) => ({
+  ...answer,
+  name: t(`front.documents.${answer.id}`),
+  says: t(`front.documents.${answer.id}Says`),
+}));
 const GROUPS: Record<string, string> = { No: 'no', 'Yes, no restrictions': 'yes' };
 const status = legal as Record<string, { gender: string }>;
 const groupOf = (code: string) => status[code] && (GROUPS[status[code].gender] ?? 'depends');

@@ -35,7 +35,9 @@ export function matchRank(country, typed) {
     return plain(country.ar).includes(wanted) ? 1 : null;
   }
   const name = plain(country.name);
-  const { names, parts } = others.get(country.code) ?? NO_OTHERS;
+  const known = others.get(country.code) ?? NO_OTHERS;
+  const names = [...known.names, plain(country.english)];
+  const { parts } = known;
   const starts = (text) => text.startsWith(wanted);
   if (name === wanted) return 0;
   if (names.includes(wanted)) return 1;

@@ -1,4 +1,5 @@
 ---
+import { siteIn } from '../data/site.ts';
 import type { Story } from '../data/stories.ts';
 import Evidence from './Evidence.astro';
 import Icon from './Icon.astro';
@@ -10,7 +11,9 @@ interface Props {
 }
 
 const { story, size = 'third' } = Astro.props;
-const { entry, code, href, date, kind, text, sources, land, headline, rest, year } = story;
+const { entry, code, href, date, kind, text, spoken, sources, land, headline, rest, year } = story;
+const { t } = siteIn(Astro.currentLocale);
+const kindName = t(`words.kinds.${kind}.one`);
 ---
 
 <article
@@ -19,7 +22,7 @@ const { entry, code, href, date, kind, text, sources, land, headline, rest, year
   data-size={size}
   data-year={year}
   data-k={kind}
-  data-title={`${land}, ${date} (${entry}). ${kind}`}
+  data-title={`${land}, ${date} (${entry}). ${kindName}`}
   data-text={text}
 >
   <div class="picture">
@@ -31,16 +34,16 @@ const { entry, code, href, date, kind, text, sources, land, headline, rest, year
     </b>
     <span>
       <Icon name={kind} />
-      {kind}
+      {kindName}
     </span>
   </p>
   <div class="say">
     <time>{date}</time>
     <h3>
       <span class="sr">{land}:</span>
-      {headline}
+      {spoken ? <span lang={spoken}>{headline}</span> : headline}
     </h3>
-    {rest && <p>{rest}</p>}
+    {rest && <p lang={spoken}>{rest}</p>}
   </div>
   <Evidence sources={sources} />
 </article>

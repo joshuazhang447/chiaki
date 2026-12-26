@@ -1,13 +1,22 @@
 ---
-import { LAW_PARTS, PARTS, type Place } from '../../data/atlas.ts';
+import { atlasIn, LAW_PARTS, type Place } from '../../data/atlas.ts';
 import type { Country } from '../../data/country.ts';
-import { inText, typeset } from '../../data/country.ts';
-import { LEVELS } from '../../data/levels.ts';
-import { url } from '../../data/url.ts';
+import { typeset } from '../../data/country.ts';
+import { LEVELS, levelsIn } from '../../data/levels.ts';
+import { siteIn } from '../../data/site.ts';
 import { inWords } from '../../data/words.ts';
 import Measures from './Measures.astro';
 import Opinions from './Opinions.astro';
 import Slats from './Slats.astro';
+
+interface ScoreNote {
+  title: string;
+  value: string;
+  text: string;
+  lang?: string;
+  byHand?: boolean;
+  before?: number;
+}
 
 interface Props {
   place: Place;
@@ -15,32 +24,54 @@ interface Props {
 }
 
 const { place, country } = Astro.props;
-const parts = place.parts.map((part, i) => ({ ...part, ...PARTS[i] }));
+const site = siteIn(Astro.currentLocale);
+const { t, link, decimal, lang } = site;
+const name = site.inText(place.code);
+const levels = levelsIn(site);
+const allParts = atlasIn(lang).parts;
+const parts = place.parts.map((part, i) => ({ ...part, ...allParts[i] }));
 const sides = [
-  { name: 'The law', total: place.law, parts: parts.slice(0, LAW_PARTS) },
-  { name: 'Daily life', total: place.life, parts: parts.slice(LAW_PARTS) },
+  { name: t('scores.scores.law.name'), total: place.law, parts: parts.slice(0, LAW_PARTS) },
+  { name: t('scores.scores.life.name'), total: place.life, parts: parts.slice(LAW_PARTS) },
 ];
 
+const spoken = (key: string) => (country.inEnglish?.includes(key) ? 'en' : undefined);
 const upper = (text: string) => typeset(text[0].toUpperCase() + text.slice(1));
-const nameOf = (letter: string) => PARTS.find((part) => part.letter === letter)?.name;
+const nameOf = (letter: string) => allParts.find((part) => part.letter === letter)?.name;
 const above = LEVELS.findIndex(({ from }) => from === country.line);
-const notes = [
+const notes: ScoreNote[] = [
   ...(country.line
     ? [
         {
-          title: 'Close to another level',
-          value: place.overall.toFixed(1),
-          text: `The line between “${LEVELS[above].name}” and “${LEVELS[above + 1].name}” is at ${country.line}. A small change in one judgement would move ${inText(place)} to the other level.`,
+          title: t('country.scores.close'),
+          value: decimal(place.overall),
+          text: t('country.scores.closeSays', {
+            above: levels[above].name,
+            below: levels[above + 1].name,
+            line: country.line,
+            country: name,
+          }),
         },
       ]
     : []),
-  ...(country.decided ? [{ title: 'Level', value: '', text: typeset(country.decided) }] : []),
-  ...(country.notes ?? []).map(({ part, from, to, hand, text }) => {
+  ...(country.decided
+    ? [
+        {
+          title: t('country.scores.level'),
+          value: '',
+          text: typeset(country.decided),
+          lang: spoken('decided'),
+        },
+      ]
+    : []),
+  ...(country.notes ?? []).map(({ part, from, to, hand, text }, i) => {
+    const lang = spoken(`notes.${i + 1}`);
     if (part !== undefined)
       return {
-        title: PARTS[part].name,
+        title: allParts[part].name,
         value: String(to),
         text: upper(text),
+        lang,
         before: from,
       };
     if (hand)
@@ -48,21 +79,21 @@ const notes = [
         title: hand.map(([letter]) => nameOf(letter)).join(', '),
         value: hand.map(([, value]) => value).join(', '),
         text: upper(text),
+        lang,
         byHand: true,
       };
-    return { title: 'Note', value: '', text: upper(text) };
+    return { title: t('country.scores.note'), value: '', text: upper(text), lang };
   }),
 ];
 ---
 
 <section class="band" id="scores">
   <div class="t">
-    <h2>Scores</h2>
+    <h2>{t('country.scores.title')}</h2>
     <p>
-      One slat is one point. Coloured slats are points {inText(place)} has, and pale ones are
-      missing.{' '}
-      <a class="lnk" href={url('/en/how-we-score/')}>
-        How we score
+      {t('country.scores.intro', { country: name })}{' '}
+      <a class="lnk" href={link('/how-we-score/')}>
+        {t('menu.nav.method')}
       </a>
     </p>
   </div>
@@ -72,17 +103,17 @@ const notes = [
         <header>
           <h3>{name}</h3>
           <b>
-            {total} <small>of 100</small>
+            {total} <small>{t('words.of', { max: 100 })}</small>
           </b>
         </header>
         <ul>
           {parts.map(({ letter, name, value, max, level }) => (
             <li data-l={level}>
               <span class="pts">
-                <b>{value}</b> <small>of {max}</small>
+                <b>{value}</b> <small>{t('words.of', { max })}</small>
               </span>
               <span>{name}</span>
-              <span class="means">{inWords(letter, value)}</span>
+              <span class="means">{inWords(site, letter, value)}</span>
               <Slats value={value} max={max} />
             </li>
           ))}
@@ -92,18 +123,18 @@ const notes = [
   </div>
   {notes.length > 0 && (
     <>
-      <h3 class="sub">Notes on these scores</h3>
+      <h3 class="sub">{t('country.scores.notes')}</h3>
       <dl class="why">
-        {notes.map(({ title, value, text, byHand, before }) => (
+        {notes.map(({ title, value, text, lang, byHand, before }) => (
           <div>
             <dt>
               {title}
               {value && <b>{value}</b>}
             </dt>
-            {before && <dd class="before">Lowered from {before}</dd>}
+            {before && <dd class="before">{t('country.scores.lowered', { before })}</dd>}
             <dd>
-              {byHand && 'Set by us, not by the index. '}
-              {text}
+              {byHand && `${t('country.scores.byHand')} `}
+              {lang ? <span lang={lang}>{text}</span> : text}
             </dd>
           </div>
         ))}

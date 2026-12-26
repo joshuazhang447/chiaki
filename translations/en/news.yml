@@ -1,0 +1,9 @@
+page:
+  title: "News"
+  description: "The biggest changes for trans people in 2025 and 2026, with sources. A One Among Us project."
+  intro: "The biggest changes of 2025 and 2026."
+
+show: "Show only"
+all: "All"
+newest: "Newest"
+earlier: "Earlier in {year}"

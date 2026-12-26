@@ -1,0 +1,115 @@
+# The date up to which we did research.
+research: "Research up to 22 December 2026"
+# From one number, year or date to another.
+range: "{from} to {to}"
+# After a number, as in "57 of 100".
+of: "of {max}"
+
+kinds:
+  Gain:
+    one: "Gain"
+    many: "Gains"
+    count:
+      one: "{count} gain"
+      other: "{count} gains"
+  Setback:
+    one: "Setback"
+    many: "Setbacks"
+    count:
+      one: "{count} setback"
+      other: "{count} setbacks"
+  Mixed:
+    one: "Mixed"
+    many: "Mixed"
+    count:
+      one: "{count} mixed"
+      other: "{count} mixed"
+  Status:
+    one: "Status"
+    many: "Status"
+    count:
+      one: "{count} status"
+      other: "{count} status"
+
+topics:
+  court: "Court"
+  healthcare: "Healthcare"
+  law-and-policy: "Law and policy"
+  politics-and-culture: "Politics and culture"
+  research-and-data: "Research and data"
+  speech-and-state-action: "Speech and state action"
+  violence: "Violence"
+  wider-lgbti-law: "Wider LGBTI law"
+
+# Who acted, as in "by a court". {who} is one or more of the names below.
+by: "by {who}"
+notStated: "who acted is not stated"
+inCustody: "in state custody"
+actors:
+  armed-group: "an armed group"
+  court: "a court"
+  employer-or-business: "an employer or business"
+  family: "family"
+  government-or-officials: "the government or officials"
+  government-or-parliament: "the government or parliament"
+  group-or-mob: "a group or mob"
+  health-service: "a health service"
+  one-or-two-people: "one or two people"
+  partner-or-former-partner: "a partner or former partner"
+  police-or-state-forces: "police or state forces"
+  religious-leaders: "religious leaders"
+  school-or-university: "a school or university"
+
+# The same names in a list with numbers, as in "court (3)".
+actorsInList:
+  armed-group: "armed group"
+  court: "court"
+  employer-or-business: "employer or business"
+  family: "family"
+  government-or-officials: "government or officials"
+  government-or-parliament: "government or parliament"
+  group-or-mob: "group or mob"
+  health-service: "health service"
+  in-state-custody: "in state custody"
+  one-or-two-people: "one or two people"
+  partner-or-former-partner: "partner or former partner"
+  police-or-state-forces: "police or state forces"
+  religious-leaders: "religious leaders"
+  school-or-university: "school or university"
+
+regions:
+  caribbean: "Caribbean"
+  caucasus-central-asia: "Caucasus & Central Asia"
+  central-africa: "Central Africa"
+  central-america: "Central America"
+  central-eastern-europe: "Central & Eastern Europe"
+  east-africa: "East Africa"
+  east-asia: "East Asia"
+  middle-east-north-africa: "Middle East & North Africa"
+  north-america: "North America"
+  oceania: "Oceania"
+  south-america: "South America"
+  south-asia: "South Asia"
+  southeast-asia: "Southeast Asia"
+  southern-africa: "Southern Africa"
+  southern-europe: "Southern Europe"
+  west-africa: "West Africa"
+  western-northern-europe: "Western & Northern Europe"
+
+sources:
+  count:
+    one: "{count} source"
+    other: "{count} sources"
+  inList: "See this source in the full list"
+  archived: "Archived copy"
+
+copy:
+  button: "Copy with sources"
+  done: "Copied"
+  failed: "Could not copy"
+  sources: "Sources"
+  archived: "Archived copy: {address}"
+  # {entries} is a list of entry numbers, as in "Used in JPN-004, JPN-007."
+  usedIn: "Used in {entries}."
+  usedForAll: "Used for the whole country."
+  from: "From Chiaki, a One Among Us project. {research}."

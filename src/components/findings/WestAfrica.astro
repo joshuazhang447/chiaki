@@ -1,5 +1,8 @@
 ---
+import { siteIn } from '../../data/site.ts';
 import RegionMap from './RegionMap.astro';
+
+const { names } = siteIn(Astro.currentLocale);
 
 const REGION = 'BEN BFA CIV CPV GHA GIN GMB GNB LBR MLI MRT NER NGA SEN SLE TGO'.split(' ');
 ---
@@ -12,10 +15,10 @@ const REGION = 'BEN BFA CIV CPV GHA GIN GMB GNB LBR MLI MRT NER NGA SEN SLE TGO'
   ratio={1.4}
   shown={['MLI', 'BFA', 'SEN', 'NER', 'GHA']}
   labels={[
-    { name: 'Mali', at: [-2.4, 18.2] },
-    { name: 'Burkina Faso', at: 'BFA' },
-    { name: 'Senegal', at: [-18.2, 17] },
-    { name: 'Niger', at: 'NER' },
-    { name: 'Ghana', at: 'GHA' },
+    { name: names.MLI, at: [-2.4, 18.2] },
+    { name: names.BFA, at: 'BFA' },
+    { name: names.SEN, at: [-18.2, 17] },
+    { name: names.NER, at: 'NER' },
+    { name: names.GHA, at: 'GHA' },
   ]}
 />

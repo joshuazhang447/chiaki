@@ -1,7 +1,7 @@
-import countries from '../data/countries.json';
 import { $, $$ } from './dom.js';
 import { createPicker } from './picker.js';
 import { matchRank } from './search.js';
+import { countries, t } from './words.js';
 
 const FIRST = 30;
 const table = $('#list');
@@ -63,7 +63,7 @@ function show() {
   const shown = new Set(state.all || narrowed ? matching : matching.slice(0, FIRST));
   rows.forEach((entry) => (entry.row.hidden = !shown.has(entry)));
   more.hidden = shown.size === matching.length;
-  $('span', more).textContent = `Show all ${matching.length}`;
+  $('span', more).textContent = t('countries.list.more', { count: matching.length });
   $('#nil').hidden = matching.length > 0;
   table.hidden = !matching.length;
 }

@@ -1,37 +1,52 @@
 ---
+import type { ComponentProps } from 'astro/types';
 import Icon from './Icon.astro';
 
 interface Props {
   id: string;
   label: string;
-  options: { value: string; name: string; note?: string; group?: string }[];
+  options: {
+    value: string;
+    name: string;
+    note?: string;
+    group?: string;
+    lang?: string;
+    disabled?: boolean;
+  }[];
+  selected?: string;
+  icon?: ComponentProps<typeof Icon>['name'];
+  buttonClass?: string;
   class?: string;
   hidden?: boolean;
 }
 
-const { id, label, options, class: className, hidden } = Astro.props;
+const { id, label, options, selected, icon, buttonClass, class: className, hidden } = Astro.props;
+const chosen = options.find(({ value }) => value === selected) ?? options[0];
 ---
 
 <div class:list={['picker', className]} id={id} data-label={label} hidden={hidden}>
   <button
     type="button"
+    class={buttonClass}
     aria-haspopup="listbox"
     aria-expanded="false"
-    aria-label={`${label}: ${options[0].name}`}
+    aria-label={`${label}: ${chosen.name}`}
   >
-    <span>{options[0].name}</span>
+    {icon && <Icon name={icon} />}
+    <span>{chosen.name}</span>
     <Icon name="down" />
   </button>
   <ul role="listbox" aria-label={label} hidden>
-    {options.map(({ value, name, note, group }, i) => (
+    {options.map(({ value, name, note, group, lang, disabled }) => (
       <li
         role="option"
         tabindex="-1"
-        aria-selected={i ? 'false' : 'true'}
+        aria-selected={value === chosen.value ? 'true' : 'false'}
+        aria-disabled={disabled ? 'true' : undefined}
         data-value={value}
         data-group={group}
       >
-        <span>{name}</span>
+        <span lang={lang}>{name}</span>
         {note && <small>{note}</small>}
       </li>
     ))}

@@ -1,4 +1,5 @@
 import countries from './countries.json';
+import { pathOf } from './languages.ts';
 import { url } from './url.ts';
 
 export const slugOf = (name: string) =>
@@ -8,6 +9,7 @@ export const slugOf = (name: string) =>
     .toLowerCase()
     .replace(/[^a-z]+/g, '-');
 
-export const pages: Record<string, string> = Object.fromEntries(
-  countries.map(({ code, name }) => [code, url(`/en/countries/${slugOf(name)}/`)]),
-);
+export const pagesIn = (lang: string): Record<string, string> =>
+  Object.fromEntries(
+    countries.map(({ code, name }) => [code, url(`/${pathOf(lang)}/countries/${slugOf(name)}/`)]),
+  );

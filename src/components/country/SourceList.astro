@@ -1,5 +1,6 @@
 ---
 import type { Country } from '../../data/country.ts';
+import { siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
 import SourceText from '../SourceText.astro';
 
@@ -10,10 +11,11 @@ interface Props {
 
 const { country, name } = Astro.props;
 const { events, sources } = country;
+const { t } = siteIn(Astro.currentLocale);
 const STATE = {
-  ok: 'Page opened on 22 December 2026',
-  blocked: 'Blocks automatic visits, so we could not test it',
-  gone: 'No longer online',
+  ok: t('country.sources.opened'),
+  blocked: t('country.sources.blocked'),
+  gone: t('country.sources.gone'),
 };
 const rows = sources.map((source) => ({
   ...source,
@@ -21,36 +23,35 @@ const rows = sources.map((source) => ({
 }));
 const inEntries = rows.filter(({ usedIn }) => usedIn.length).length;
 const general = rows.length - inEntries;
-const subject = encodeURIComponent(`Chiaki correction: ${name}`);
+const subject = encodeURIComponent(t('country.sources.subject', { country: name }));
 ---
 
 <section id="sources">
   <div class="t">
-    <h2>{rows.length === 1 ? '1 source' : `All ${rows.length} sources`}</h2>
+    <h2>{t('country.sources.title', { count: rows.length })}</h2>
     <p>
-      {inEntries} belong to the entries above and keep the same numbers.
-      {general > 0 &&
-        ` ${general === 1 ? 'One is' : `${general} are`} about the country as a whole.`}{' '}
-      Check a source yourself before you use it.
+      {t('country.sources.intro', { count: inEntries })}
+      {general > 0 && ` ${t('country.sources.general', { count: general })}`}{' '}
+      {t('country.sources.check')}
     </p>
   </div>
   <div class="srctools">
     <label class="box seek">
       <Icon name="search" />
-      <span class="sr">Search the sources</span>
+      <span class="sr">{t('country.sources.search')}</span>
       <input
         id="find-source"
         type="search"
-        placeholder="Search by title, publisher or address"
+        placeholder={t('country.sources.searchHint')}
         autocomplete="off"
       />
     </label>
     <button class="btn" type="button" data-copy="all">
-      <span>Copy all {rows.length}</span>
+      <span>{t('country.sources.copyAll', { count: rows.length })}</span>
     </button>
   </div>
   <p class="count" id="source-count" aria-live="polite"></p>
-  <ol class="sl" data-title={`${name}: ${rows.length} sources`}>
+  <ol class="sl" data-title={t('country.sources.copyTitle', { country: name, count: rows.length })}>
     {rows.map(({ n, usedIn, test, ...source }) => (
       <li value={n} id={`source-${n}`}>
         <span class="no">{n}</span>
@@ -59,32 +60,32 @@ const subject = encodeURIComponent(`Chiaki correction: ${name}`);
           {test && <span class:list={['state', { gone: test === 'gone' }]}>{STATE[test]}</span>}
         </div>
         <div class="use">
-          <span>{usedIn.length ? 'Used in' : 'Used for'}</span>
+          <span>{t(usedIn.length ? 'country.sources.usedIn' : 'country.sources.usedFor')}</span>
           {usedIn.length ? (
             usedIn.map((id) => <a href={`#${id}`}>{id}</a>)
           ) : (
-            <b>The whole country</b>
+            <b>{t('country.sources.whole')}</b>
           )}
         </div>
         <button type="button" data-copy="source">
-          <span>Copy</span>
+          <span>{t('country.sources.copy')}</span>
         </button>
       </li>
     ))}
   </ol>
   <button class="btn btn--soft more" id="more-sources" type="button" hidden>
-    <span>Show all {rows.length} sources</span>
+    <span>{t('country.sources.more', { count: rows.length })}</span>
   </button>
   <div class="msg report">
     <span>
       <Icon name="info" />
     </span>
     <div>
-      <b>Is something wrong or missing?</b>
-      <p>Send us the entry number and a link to a source. You do not need to say who you are.</p>
+      <b>{t('country.sources.wrong')}</b>
+      <p>{t('country.sources.wrongSays')}</p>
       <div class="row">
         <a class="btn btn--small" href={`mailto:info@oneamongus.ca?subject=${subject}`}>
-          <span>Write to One Among Us</span>
+          <span>{t('country.sources.write')}</span>
         </a>
       </div>
     </div>

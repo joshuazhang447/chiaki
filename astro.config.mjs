@@ -5,7 +5,7 @@ export default defineConfig({
   devToolbar: { enabled: false },
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', { path: 'zh-hant', codes: ['zh-Hant'] }, 'ja', 'ar'],
+    locales: ['en', 'fr', { path: 'zh-hant', codes: ['zh-Hant'] }, 'es', 'ru', 'ja', 'ar'],
     routing: {
       prefixDefaultLocale: true,
       redirectToDefaultLocale: false,

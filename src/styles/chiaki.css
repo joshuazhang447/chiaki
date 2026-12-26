@@ -267,24 +267,19 @@ svg {
 .site .look svg {
   color: var(--ink);
 }
-.site .tongue {
-  position: relative;
+.site .tongue ul {
+  width: 17rem;
+  max-height: calc(100dvh - 100px);
 }
-.site .tongue select {
-  appearance: none;
-  field-sizing: content;
-  border: 0;
-  background: none;
-  font-weight: 700;
-  padding: 0;
-  cursor: pointer;
+.site .tongue li:last-child {
+  padding-inline-end: 1rem;
 }
-.site .tongue:has(:focus-visible) {
-  outline: 3px solid var(--ink);
-  outline-offset: 3px;
+.site .tongue [lang] {
+  font-family: var(--read);
 }
-.site .tongue select:focus-visible {
-  outline: 0;
+.site .tongue svg:last-child {
+  width: 16px;
+  height: 16px;
 }
 .site .menu {
   display: none;
@@ -1847,11 +1842,23 @@ svg {
   .site .look span {
     display: none;
   }
-  .site .tongue select {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    opacity: 0;
+  .site .tongue {
+    position: static;
+  }
+  .site .tongue :is(button span, svg:last-child) {
+    display: none;
+  }
+  .site .tongue button[aria-expanded='true'] {
+    color: var(--ink);
+  }
+  .site .tongue ul {
+    top: calc(100% + 10px);
+    inset-inline: var(--side);
+    width: auto;
+    max-height: calc(100dvh - 90px);
+  }
+  .site .tongue li {
+    min-height: 52px;
   }
   .site .leave {
     min-height: 60px;
@@ -2403,7 +2410,7 @@ svg {
       [aria-pressed='true'],
       :has(:checked)
     ):hover,
-  .site :is(nav a:not([aria-current]), .seg:not(.leave)):hover,
+  .site :is(nav a:not([aria-current]), .seg:not(.leave, .tongue [aria-expanded='true'])):hover,
   .sl button:hover,
   .btn--soft:hover,
   .btn--white:hover,

@@ -1,34 +1,43 @@
 ---
-import { LAW_PARTS, PARTS } from '../../data/atlas.ts';
-import { bandOf, LEVELS, SCORES } from '../../data/levels.ts';
-import { METHOD } from '../../data/method.ts';
+import { atlasIn, LAW_PARTS } from '../../data/atlas.ts';
+import { bandOf, bandsIn, levelsIn } from '../../data/levels.ts';
+import { HOW } from '../../data/method.ts';
+import { siteIn } from '../../data/site.ts';
 import { stepsOf } from '../../data/words.ts';
 
-const parts = PARTS.map((part, i) => ({
+const site = siteIn(Astro.currentLocale);
+const { t, lang } = site;
+const levels = levelsIn(site);
+const parts = atlasIn(lang).parts.map((part) => ({
   ...part,
-  ...METHOD[i],
-  steps: stepsOf(part.letter, part.max).map(({ from, to, says }) => ({
-    range: from === to ? from : `${from} to ${to}`,
+  how: t(`method.parts.${HOW[part.letter]}`),
+  says: t(`method.parts.${part.letter}`),
+  steps: stepsOf(site, part.letter, part.max).map(({ from, to, says }) => ({
+    range: from === to ? from : t('words.range', { from, to }),
     level: bandOf((Math.ceil((from + to) / 2) / part.max) * 100),
     says,
   })),
 }));
 const groups = [
-  { id: 'law', ...SCORES.law, parts: parts.slice(0, LAW_PARTS) },
-  { id: 'life', ...SCORES.life, parts: parts.slice(LAW_PARTS) },
-];
+  { id: 'law', parts: parts.slice(0, LAW_PARTS) },
+  { id: 'life', parts: parts.slice(LAW_PARTS) },
+].map((group) => ({
+  ...group,
+  name: t(`scores.scores.${group.id}.name`),
+  bands: bandsIn(site, group.id),
+}));
 ---
 
 {groups.map(({ id, name, bands, parts: own }) => (
   <div class="group" data-group={id}>
     <h3>
-      {name} <small>100 points</small>
+      {name} <small>{t('method.parts.hundred')}</small>
     </h3>
     <dl class="bands">
       {bands.map(({ title, says }, level) => (
         <div data-l={level}>
           <dt>
-            <b>{title}</b> {LEVELS[level].range}
+            <b>{title}</b> {levels[level].range}
           </dt>
           <dd>{says}</dd>
         </div>
@@ -47,7 +56,7 @@ const groups = [
         <article>
           <h4>{part.name}</h4>
           <p class="kind">
-            <b>{part.max} points</b> {part.how}
+            <b>{t('method.parts.points', { count: part.max })}</b> {part.how}
           </p>
           <p>{part.says}</p>
           <dl>

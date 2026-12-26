@@ -1,22 +1,27 @@
 ---
 import type { State } from '../../data/country.ts';
 import datasets from '../../data/datasets.json';
-import { LEVELS } from '../../data/levels.ts';
+import { levelsIn } from '../../data/levels.ts';
+import { keyOf, siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
 import Picker from '../Picker.astro';
+import Say from '../Say.astro';
 
 interface Props {
   states: State[];
 }
 
 const { states } = Astro.props;
+const site = siteIn(Astro.currentLocale);
+const { t } = site;
+const names = levelsIn(site).map(({ name }) => name);
 const byName = states.toSorted((a, b) => a.name.localeCompare(b.name));
 const levels = [1, 2, 3].map((level) => ({
   level,
   states: byName.filter((state) => state.level === level),
 }));
 const options = [
-  { value: '', name: 'All states', note: String(states.length) },
+  { value: '', name: t('country.states.all'), note: String(states.length) },
   ...byName.map(({ name }) => ({ value: name, name })),
 ];
 const linkTo = (start: string) => datasets.find(({ url }) => url.includes(start))!.url;
@@ -25,29 +30,26 @@ const signed = (score: number) => String(score).replace('-', '−');
 
 <section id="states">
   <div class="t">
-    <h2>Find your state</h2>
-    <p>
-      Most answers above depend on the state. Federal rules on passports, the armed forces and
-      healthcare funding apply everywhere, so no state is shown as generally safe.
-    </p>
+    <h2>{t('country.states.title')}</h2>
+    <p>{t('country.states.intro')}</p>
   </div>
   <div class="mine">
-    <Picker id="mine" label="Your state" options={options} />
+    <Picker id="mine" label={t('country.states.yours')} options={options} />
   </div>
   <div class="states">
     {levels.map(({ level, states }) => (
       <div data-l={level}>
         <header>
           <b>{states.length}</b>
-          <h3>{LEVELS[level].name}</h3>
+          <h3>{names[level]}</h3>
         </header>
         <ul>
           {states.map(({ name, risk, policy, score }) => (
             <li data-state={name}>
               <b>{name}</b>
-              <span>{risk}</span>
+              <span>{t(`country.states.risk.${keyOf(risk)}`)}</span>
               <span>
-                {policy}, {signed(score)}
+                {t(`country.states.policy.${keyOf(policy)}`)}, {signed(score)}
               </span>
             </li>
           ))}
@@ -56,20 +58,25 @@ const signed = (score: number) => String(score).replace('-', '−');
     ))}
   </div>
   <p class="from">
-    The first line is the risk for adults on the{' '}
-    <a class="lnk" href={linkTo('erininthemorning')} target="_blank" rel="noopener noreferrer">
-      <span class="nb">
-        Erin in the Morning
-        <Icon name="out" />
-      </span>
-    </a>{' '}
-    legal risk map, July 2026. The second is the policy group and score of the{' '}
-    <a class="lnk" href={linkTo('lgbtmap')} target="_blank" rel="noopener noreferrer">
-      <span class="nb">
-        Movement Advancement Project
-        <Icon name="out" />
-      </span>
-    </a>{' '}
-    for gender identity, December 2026. The best possible score is 25, and it can fall below zero.
+    <Say text={t('country.states.source')}>
+      <a
+        slot="erin"
+        class="lnk"
+        href={linkTo('erininthemorning')}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="nb">
+          Erin in the Morning
+          <Icon name="out" />
+        </span>
+      </a>
+      <a slot="map" class="lnk" href={linkTo('lgbtmap')} target="_blank" rel="noopener noreferrer">
+        <span class="nb">
+          Movement Advancement Project
+          <Icon name="out" />
+        </span>
+      </a>
+    </Say>
   </p>
 </section>

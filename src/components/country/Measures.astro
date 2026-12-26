@@ -2,6 +2,7 @@
 import type { Place } from '../../data/atlas.ts';
 import type { Country } from '../../data/country.ts';
 import datasets from '../../data/datasets.json';
+import { siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
 
 interface Props {
@@ -15,12 +16,41 @@ const linkTo = (start: string) =>
   sources.find(({ url }) => url.includes(start))?.url ??
   datasets.find(({ url }) => url.includes(start))?.url;
 
-const sentence = (text: string) => text[0].toUpperCase() + text.slice(1);
-const [possible, ...details] = indicators['Change of gender marker']
-  .replace('Possible', (word, at) => (at ? word.toLowerCase() : word))
-  .replace('for nb marker', 'for non-binary marker')
-  .split('. ');
-const conditions = details.map((detail) => detail.split(': ').map(sentence));
+const { t } = siteIn(Astro.currentLocale);
+const say = (key: string, values?: Record<string, string>) => t(`country.measures.${key}`, values);
+
+const POSSIBLE: Record<string, string> = {
+  Possible: 'possible',
+  'Nominally Possible': 'nominallyPossible',
+  'Not Possible': 'notPossible',
+  'Not Possible (exceptions documented)': 'notPossibleExcept',
+  Unclear: 'unclear',
+  Varies: 'varies',
+  'No data': 'noData',
+};
+const CONDITIONS: Record<string, string> = {
+  'Self-declaration': 'selfDeclaration',
+  Surgery: 'surgery',
+  Minors: 'minors',
+  yes: 'yes',
+  'yes (for nb marker only)': 'yesNonBinary',
+  no: 'no',
+  required: 'required',
+  'not required': 'notRequired',
+  available: 'available',
+  'not available': 'notAvailable',
+  unclear: 'unclear',
+  varies: 'varies',
+};
+const FREEDOM: Record<string, string> = {
+  Free: 'free',
+  'Partly Free': 'partlyFree',
+  'Not Free': 'notFree',
+};
+
+const [possible, ...details] = indicators['Change of gender marker'].split('. ');
+const since = possible.match(/^Possible since (\d{4})$/)?.[1];
+const conditions = details.map((detail) => detail.split(': ').map((one) => say(CONDITIONS[one])));
 const [freedom, status] = indicators['Freedom in the World 2026'].split(', ');
 const equality = indicators['Equality Index'].match(
   /^(\d+)\/100 overall, (\d+) legal, (.+?) public opinion$/,
@@ -30,47 +60,49 @@ const rights = indicators['Trans Rights Index 2026']?.match(/^([\d.]+) of (\d+) 
 
 const measures = [
   {
-    name: 'Changing the gender marker',
-    lines: [possible],
+    name: say('marker'),
+    lines: [since ? say('possibleSince', { year: since }) : say(POSSIBLE[possible])],
     conditions,
     by: 'ILGA World Database',
     href: linkTo('database.ilga.org'),
   },
   {
-    name: 'Freedom in the World 2026',
+    name: say('freedom'),
     value: status && freedom.split('/')[0],
     of: '100',
-    lines: status ? undefined : [freedom],
-    more: status,
+    lines: status ? undefined : [say('notScored')],
+    more: status && say(FREEDOM[status]),
     by: 'Freedom House',
     href: linkTo('freedomhouse.org'),
   },
   {
-    name: 'Equality Index',
+    name: say('equality'),
     value: equality?.[1],
     of: '100',
-    lines: equality ? undefined : [indicators['Equality Index']],
+    lines: equality ? undefined : [say('notCovered')],
     more:
       equality &&
-      `${equality[2]} for the law, ${equality[3] === 'no data' ? 'no data on' : `${equality[3]} for`} public opinion`,
+      (equality[3] === 'no data'
+        ? say('equalityLaw', { law: equality[2] })
+        : say('equalityBoth', { law: equality[2], opinion: equality[3] })),
     by: 'Equaldex',
     href: place.equaldex,
   },
   {
-    name: 'Global Acceptance Index 2017 to 2020',
+    name: say('acceptance'),
     value: accepted?.[1],
     of: '10',
-    lines: accepted ? undefined : [indicators['Global Acceptance Index 2017–2020']],
+    lines: accepted ? undefined : [say('notCovered')],
     by: 'Williams Institute',
     href: linkTo('williamsinstitute'),
   },
   ...(rights
     ? [
         {
-          name: 'Trans Rights Index 2026',
+          name: say('trans'),
           value: rights[1],
           of: rights[2],
-          more: 'indicators met',
+          more: say('met'),
           by: 'TGEU',
           href: linkTo('transrightsmap.tgeu.org'),
         },
@@ -79,14 +111,14 @@ const measures = [
 ];
 ---
 
-<h3 class="sub">Other measures</h3>
+<h3 class="sub">{say('title')}</h3>
 <dl class="marks">
   {measures.map(({ name, value, of, lines, conditions, more, by, href }) => (
     <div>
       <dt>{name}</dt>
       {value && (
         <dd>
-          {value} <small>of {of}</small>
+          {value} <small>{t('words.of', { max: of })}</small>
         </dd>
       )}
       {lines && (

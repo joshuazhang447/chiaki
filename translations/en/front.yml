@@ -1,0 +1,80 @@
+page:
+  title: "Chiaki by One Among Us"
+  description: "How trans people are treated in {places} countries and territories, on a map. A One Among Us project."
+  heading: "How trans people are treated, in {places} countries and territories"
+
+map:
+  # Read aloud to people who cannot see the map.
+  label: "Map of the world. Drag or use the arrow keys to move, plus and minus to zoom, Enter to choose the country in the middle. You can also search for a country above."
+  kind: "Kind of map"
+  "3d": "3D map"
+  flat: "Flat map"
+  score: "Score on the flat map"
+  zoomIn: "Zoom in"
+  zoomOut: "Zoom out"
+  close: "Close"
+  open: "Open the page"
+  notReady: "This country’s page is not ready yet"
+  state: "Depends on your state"
+  no3d: "This device can’t show the 3D map. Here is the flat one."
+  stopped: "The 3D map stopped. Here is the flat one."
+  slow: "The 3D map is slow on this device. Here is the flat one."
+  failed: "The map could not be loaded. Please try again."
+
+levels:
+  label: "The four levels. Press one to see only these places on the flat map."
+  notSafe: "A high score here does not mean that a place is safe."
+  borders: "Borders come from Natural Earth and do not express a position on any dispute. Overseas territories are not scored separately."
+
+findings:
+  title: "What stands out"
+  events: "events"
+  killings: "recorded killings"
+  sources: "sources"
+  documents:
+    title: "Documents are the great divide"
+    text: "Equaldex records that legal gender cannot be changed at all in 105 of the 199 places. In 31 it can be changed without medical conditions."
+  leaders:
+    title: "Countries once seen as leaders can turn quickly"
+    text: "The United States, the United Kingdom, India and Argentina have all lost rights since 2025."
+  crime:
+    # {countries} is the text below, shown in large type.
+    title: "Same-sex relations are still a crime in {countries}"
+    # The number goes between the two asterisks.
+    countries: "*65* countries"
+    text: "Police often use these laws against trans women, even where no law mentions trans people."
+  courts:
+    title: "Courts are moving faster than parliaments"
+    text: "The EU’s top court ruled in March 2026 that member states must provide documents in a person’s lived gender. Courts in Kenya, Bulgaria, Japan and Hong Kong also opened doors that lawmakers had kept closed."
+  west-africa:
+    title: "New criminal laws are spreading across West Africa"
+    text: "Mali, Burkina Faso, Senegal and Niger passed new laws between late 2024 and 2026, and Ghana’s parliament approved its bill on 14 December 2026. Senegal’s and Niger’s texts name trans people."
+  murder:
+    title: "Good laws do not stop murder"
+    text: "TGEU counted 273 killings of trans and gender-diverse people between 1 October 2025 and 30 September 2026, one every 32 hours. Brazil, which has strong court protection, accounts for 32%."
+  iceland:
+    title: "In Europe, Iceland leads"
+    text: "It meets 30 of 32 indicators in TGEU’s 2026 index, followed by Malta with 28."
+
+documents:
+  yes: "Yes"
+  yesSays: "without medical conditions"
+  depends: "It depends"
+  dependsSays: "on surgery, a diagnosis or the region, or it is unclear"
+  no: "No"
+  noSays: "it cannot be changed at all"
+
+courts:
+  union: "European Union"
+
+murder:
+  # The number is shown above each line in large type.
+  killings: "killings of trans and gender-diverse people, counted by TGEU between 1 October 2025 and 30 September 2026"
+  hours: "32 hours"
+  hoursSays: "from one killing to the next, on average"
+  brazil: "of them in Brazil, which has strong court protection"
+
+news:
+  title: "News"
+  intro: "{gains} gains and {setbacks} setbacks in 2025 and 2026, newest first."
+  all: "All {count} stories"

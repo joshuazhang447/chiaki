@@ -1,56 +1,50 @@
 ---
-import { RESEARCH } from '../data/site.ts';
+import { siteIn } from '../data/site.ts';
 import { url } from '../data/url.ts';
+import Say from './Say.astro';
 
+const { t, link } = siteIn(Astro.currentLocale);
 const columns = [
   {
     title: 'Chiaki',
     links: [
-      ['/en/', 'Map'],
-      ['/en/#findings', 'What stands out'],
-      ['/en/news/', 'News'],
-      ['/en/countries/', 'All countries'],
-      ['/en/how-we-score/', 'How we score'],
+      [link('/'), t('menu.nav.map')],
+      [link('/#findings'), t('menu.nav.findings')],
+      [link('/news/'), t('menu.nav.news')],
+      [link('/countries/'), t('menu.nav.countries')],
+      [link('/how-we-score/'), t('menu.nav.method')],
     ],
   },
   {
     title: 'One Among Us',
     links: [
-      ['https://oneamongus.ca/about', 'About us'],
-      ['https://oneamongus.ca/people', 'People'],
-      ['https://oneamongus.ca/events', 'Events'],
-      ['https://oneamongus.ca/docs', 'Docs and resources'],
-      ['https://oneamongus.ca/posts', 'Announcements'],
+      ['https://oneamongus.ca/about', t('menu.footer.aboutUs')],
+      ['https://oneamongus.ca/people', t('menu.footer.people')],
+      ['https://oneamongus.ca/events', t('menu.footer.events')],
+      ['https://oneamongus.ca/docs', t('menu.footer.docs')],
+      ['https://oneamongus.ca/posts', t('menu.footer.posts')],
     ],
   },
   {
-    title: 'Our other sites',
+    title: t('menu.footer.others'),
     wide: true,
     links: [
-      ['https://one-among.us/', 'one-among.us', 'Our memorial for trans people who have died'],
-      ['https://rle.oau.app/', 'RLE.wiki', 'Resources for living as a trans person'],
-      [
-        'https://lavenderbook-about.oau.app/',
-        'LavenderBook',
-        'LGBTQ+ friendly places, reviewed by the community',
-      ],
-      [
-        'https://oneamongus.ca/docs/community',
-        'Local services',
-        'Support groups, mainly in Greater Toronto',
-      ],
+      ['https://one-among.us/', 'one-among.us', t('menu.footer.memorial')],
+      ['https://rle.oau.app/', 'RLE.wiki', t('menu.footer.rle')],
+      ['https://lavenderbook-about.oau.app/', 'LavenderBook', t('menu.footer.lavender')],
+      ['https://oneamongus.ca/docs/community', t('menu.footer.local'), t('menu.footer.localAbout')],
     ],
   },
   {
-    title: 'Contact',
+    title: t('menu.footer.contact'),
     links: [
       ['mailto:info@oneamongus.ca', 'info@oneamongus.ca'],
       ['tel:+18555275628', '+1 (855) 527-5628'],
-      ['https://oneamongus.ca/contact', 'All contacts'],
+      ['https://oneamongus.ca/contact', t('menu.footer.allContacts')],
     ],
   },
   {
-    title: 'Follow us',
+    title: t('menu.footer.follow'),
     links: [
       ['https://instagram.com/oneamongus_ca', 'Instagram'],
       ['https://bsky.app/profile/oneamongus.bsky.social', 'Bluesky'],
@@ -65,12 +59,12 @@ const columns = [
 
 <footer class="foot">
   <div class="foot__pair">
-    <a href={url('/en/')}>
+    <a href={link('/')}>
       <img class="pic" src={url('/logo/mark-color-on-dark.svg')} alt="" />
       <span>
         <img class="word" src={url('/logo/lettering-white.svg')} alt="知秋" />
         <b>Chiaki</b>
-        <span class="line">How trans people are treated, in 199 countries and territories</span>
+        <span class="line">{t('menu.footer.about')}</span>
       </span>
     </a>
     <a class="oau" href="https://oneamongus.ca/">
@@ -79,27 +73,27 @@ const columns = [
         <b>
           <span class="nb">One Among Us</span>
         </b>
-        <span class="line">Support and community for East Asian trans people</span>
-        <small>Registered not-for-profit in Toronto, Canada</small>
+        <span class="line">{t('menu.footer.oau')}</span>
+        <small>{t('menu.footer.registered')}</small>
       </span>
     </a>
   </div>
   <div class="foot__say">
     <h2>
-      Chiaki is a <span class="nb">One Among Us</span> project. We made it, and we maintain it.
+      <Say text={t('menu.footer.title')}>
+        <span slot="oau" class="nb">
+          One Among Us
+        </span>
+      </Say>
     </h2>
     <div>
-      <p>
-        One Among Us began in 2021 as a memorial for trans friends who had died. Today we are an
-        East Asian transgender support organization, with local groups, shared resources, art and
-        open-source projects. The memorial is still at the heart of it.
-      </p>
+      <p>{t('menu.footer.story')}</p>
       <div class="row">
         <a class="btn btn--white" href="https://oneamongus.ca/contact#support">
-          <span>Support our work</span>
+          <span>{t('menu.footer.support')}</span>
         </a>
         <a class="btn btn--dim" href="https://oneamongus.ca/about">
-          <span>About us</span>
+          <span>{t('menu.footer.aboutUs')}</span>
         </a>
       </div>
     </div>
@@ -111,7 +105,7 @@ const columns = [
         <ul>
           {links.map(([href, label, about]) => (
             <li>
-              <a href={url(href)}>
+              <a href={href}>
                 <span>{label}</span>
                 {about && <small>{about}</small>}
               </a>
@@ -122,7 +116,9 @@ const columns = [
     ))}
   </div>
   <div class="foot__base">
-    <span>© 2026 One Among Us, Toronto, Ontario, Canada</span>
-    <span>{RESEARCH}. This is information, not legal advice.</span>
+    <span>{t('menu.footer.address')}</span>
+    <span>
+      {t('words.research')}. {t('menu.footer.advice')}
+    </span>
   </div>
 </footer>

@@ -1,9 +1,10 @@
 ---
 import type { Place } from '../../data/atlas.ts';
 import type { Killings } from '../../data/country.ts';
-import { inText } from '../../data/country.ts';
+import { siteIn } from '../../data/site.ts';
 import { url } from '../../data/url.ts';
 import Icon from '../Icon.astro';
+import Say from '../Say.astro';
 
 interface Props {
   place: Place;
@@ -12,40 +13,41 @@ interface Props {
 
 const { place, killings } = Astro.props;
 const { total, since, byYear, other, records } = killings;
+const { t, number, date: dateIn, inText } = siteIn(Astro.currentLocale);
+const country = inText(place.code);
 const FIRST = 12;
 const FEW = 16;
-const WORDS = 'One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve'.split(' ');
-const number = (value: number) => value.toLocaleString('en-US');
-const people = `${WORDS[total - 1] ?? number(total)} ${total === 1 ? 'person is' : 'people are'}`;
+const UNKNOWN = 'place not known';
+const IN_WORDS = 12;
+const people = total > IN_WORDS ? number(total) : t(`country.remembering.numbers.${total}`);
 const size = total < 30 ? 22 : total < 700 ? 11 : 7;
 const most = Math.max(...(byYear ?? []).map(([, count]) => count));
 ---
 
 <section class="mourn" id="remembering">
   <div class="t">
-    <h2>
-      {people} remembered in {inText(place)}
-    </h2>
+    <h2>{t('country.remembering.title', { count: total, number: people, country })}</h2>
     <p>
-      One light for each person. These are the killings and deaths in custody that{' '}
-      <a
-        class="lnk"
-        href="https://tdor.translivesmatter.info/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <span class="nb">
-          Remembering Our Dead
-          <Icon name="out" />
-        </span>
-      </a>{' '}
-      has recorded. Many are never reported, so the true number is higher.
+      <Say text={t('country.remembering.intro')}>
+        <a
+          slot="list"
+          class="lnk"
+          href="https://tdor.translivesmatter.info/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="nb">
+            Remembering Our Dead
+            <Icon name="out" />
+          </span>
+        </a>
+      </Say>
     </p>
   </div>
   <div
     class="lights"
     role="img"
-    aria-label={`${number(total)} lights, one for each person`}
+    aria-label={t('country.remembering.lights', { number: number(total) })}
     style={`--s: ${size}px`}
   >
     {Array.from({ length: total }, () => (
@@ -53,15 +55,11 @@ const most = Math.max(...(byYear ?? []).map(([, count]) => count));
     ))}
   </div>
   {other && (
-    <p class="others">
-      {other === 1
-        ? 'It also lists one other death, from suicide, a medical cause or an unclear cause.'
-        : `It also lists ${number(other)} other deaths: suicides, medical deaths and deaths of unclear cause.`}
-    </p>
+    <p class="others">{t('country.remembering.others', { count: other, number: number(other) })}</p>
   )}
   {byYear && (
     <>
-      <h3>Records by year</h3>
+      <h3>{t('country.remembering.byYear')}</h3>
       <ol class="peryear">
         {byYear.map(([year, count]) => (
           <li style={`--v: ${(count / most) * 100}`}>
@@ -72,37 +70,38 @@ const most = Math.max(...(byYear ?? []).map(([, count]) => count));
       </ol>
     </>
   )}
-  <h3>{since ? `The ${records.length} people since ${since}` : 'Their records'}</h3>
-  <p class="names">The names are in the linked records.</p>
+  <h3>
+    {since
+      ? t('country.remembering.since', { count: records.length, date: dateIn(since) })
+      : t('country.remembering.records')}
+  </h3>
+  <p class="names">{t('country.remembering.names')}</p>
   <ul>
     {records.map(({ date, place: where, how, url }, i) => (
       <li hidden={records.length > FEW && i >= FIRST}>
         <span>
-          <b>{where}</b>
+          <b>{where === UNKNOWN ? t('country.remembering.unknownPlace') : where}</b>
           <span>
-            {date}, {how}
+            {dateIn(date)}, {t(`causes.causes.${how}`)}
           </span>
         </span>
         <a href={url} target="_blank" rel="noopener noreferrer">
-          Record
+          {t('country.remembering.record')}
         </a>
       </li>
     ))}
   </ul>
   {records.length > FEW && (
     <button class="btn btn--dim" id="everyone" type="button">
-      <span>Show all {records.length}</span>
+      <span>{t('country.remembering.more', { count: records.length })}</span>
     </button>
   )}
   <div class="own">
     <img src={url('/logo/oneamongus.png')} alt="" />
     <div>
-      <p>
-        One Among Us began as a memorial, and we still keep it. It holds the names of friends and
-        allies who have died.
-      </p>
+      <p>{t('country.remembering.memorial')}</p>
       <a class="btn btn--white" href="https://one-among.us/">
-        <span>Visit our memorial</span>
+        <span>{t('country.remembering.visit')}</span>
         <span class="tip">
           <Icon name="arrow" />
         </span>

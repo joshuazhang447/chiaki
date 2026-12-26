@@ -1,123 +1,123 @@
-type Answer = [strength: 0 | 1 | 2 | null, short: string, more: string];
+type Answer = [strength: 0 | 1 | 2 | null, short: string, more?: string];
 
 interface Question {
+  id: string;
   topic: string;
-  ask: string;
   key: string;
   answers: Record<string, Answer>;
 }
 
-const REGION: Answer = [1, 'It depends', 'on the region'];
-const UNCLEAR: Answer = [1, 'Unclear', 'The law is ambiguous'];
-const UNKNOWN: Answer = [null, 'Not known', 'No data'];
+const REGION: Answer = [1, 'depends', 'region'];
+const UNCLEAR: Answer = [1, 'unclear', 'ambiguous'];
+const UNKNOWN: Answer = [null, 'unknown', 'no-data'];
 
 export const QUESTIONS: Question[] = [
   {
-    topic: 'My documents',
-    ask: 'Can I change my legal gender?',
+    id: 'gender',
+    topic: 'documents',
     key: 'Change of legal gender',
     answers: {
-      'Legal, no restrictions': [2, 'Yes', 'No restrictions'],
-      'Legal, but requires surgery': [1, 'Only after surgery', ''],
-      'Legal, but requires medical diagnosis': [1, 'Only with a diagnosis', ''],
+      'Legal, no restrictions': [2, 'yes', 'no-restrictions'],
+      'Legal, but requires surgery': [1, 'after-surgery'],
+      'Legal, but requires medical diagnosis': [1, 'with-diagnosis'],
       'Varies by Region': REGION,
       Ambiguous: UNCLEAR,
-      Illegal: [0, 'No', 'It is illegal'],
+      Illegal: [0, 'no', 'illegal'],
     },
   },
   {
-    topic: 'My documents',
-    ask: 'Is there a third gender option?',
+    id: 'third',
+    topic: 'documents',
     key: 'Non-binary recognition',
     answers: {
-      Recognized: [2, 'Yes', 'In law'],
-      'Intersex only': [1, 'Only for intersex people', ''],
+      Recognized: [2, 'yes', 'in-law'],
+      'Intersex only': [1, 'intersex'],
       'Varies by Region': REGION,
       Ambiguous: UNCLEAR,
-      'Not legally recognized': [0, 'No', 'Not in law'],
+      'Not legally recognized': [0, 'no', 'not-in-law'],
       Unknown: UNKNOWN,
     },
   },
   {
-    topic: 'My health',
-    ask: 'Can I get gender-affirming care?',
+    id: 'care',
+    topic: 'health',
     key: 'Gender-affirming care',
     answers: {
-      Legal: [2, 'Yes', 'It is legal'],
-      'Legal, but restricted for minors': [1, 'Yes, for adults', 'Restricted for minors'],
-      'Legal, but banned for minors': [1, 'Yes, for adults', 'Banned for minors'],
-      Restricted: [1, 'Restricted', ''],
+      Legal: [2, 'yes', 'legal'],
+      'Legal, but restricted for minors': [1, 'adults', 'minors-restricted'],
+      'Legal, but banned for minors': [1, 'adults', 'minors-banned'],
+      Restricted: [1, 'restricted'],
       'Varies by Region': REGION,
       Ambiguous: UNCLEAR,
-      Banned: [0, 'No', 'It is banned'],
+      Banned: [0, 'no', 'care-banned'],
       'N/A': UNKNOWN,
     },
   },
   {
-    topic: 'My health',
-    ask: 'Are conversion practices banned?',
+    id: 'conversion',
+    topic: 'health',
     key: 'Conversion practices',
     answers: {
-      Banned: [2, 'Yes', 'They are banned'],
-      'Sexual orientation only': [1, 'In part', 'Only for sexual orientation'],
+      Banned: [2, 'yes', 'practices-banned'],
+      'Sexual orientation only': [1, 'in-part', 'orientation'],
       'Varies by Region': REGION,
       Ambiguous: UNCLEAR,
-      'Not banned': [0, 'No', 'Still allowed'],
+      'Not banned': [0, 'no', 'allowed'],
     },
   },
   {
-    topic: 'My protection',
-    ask: 'Does the law protect me at work?',
+    id: 'work',
+    topic: 'protection',
     key: 'Work discrimination law covers',
     answers: {
-      'Sexual orientation and gender identity': [2, 'Yes', 'Gender identity and orientation'],
-      'Gender identity only': [2, 'Yes', 'Only gender identity'],
+      'Sexual orientation and gender identity': [2, 'yes', 'identity-and-orientation'],
+      'Gender identity only': [2, 'yes', 'identity-only'],
       'Varies by Region': REGION,
-      'Sexual orientation only': [0, 'No', 'Only sexual orientation'],
-      'No protections': [0, 'No', 'No protection'],
+      'Sexual orientation only': [0, 'no', 'orientation-only'],
+      'No protections': [0, 'no', 'no-protection'],
     },
   },
   {
-    topic: 'My protection',
-    ask: 'Does hate crime law cover me?',
+    id: 'hate',
+    topic: 'protection',
     key: 'Hate crime law covers',
     answers: {
-      'Sexual orientation and gender identity': [2, 'Yes', 'Gender identity and orientation'],
-      'Protected in some contexts': [1, 'In some cases', ''],
+      'Sexual orientation and gender identity': [2, 'yes', 'identity-and-orientation'],
+      'Protected in some contexts': [1, 'some-cases'],
       'Varies by Region': REGION,
       Ambiguous: UNCLEAR,
-      'Sexual orientation only': [0, 'No', 'Only sexual orientation'],
-      'No protections': [0, 'No', 'No protection'],
+      'Sexual orientation only': [0, 'no', 'orientation-only'],
+      'No protections': [0, 'no', 'no-protection'],
       Unknown: UNKNOWN,
     },
   },
   {
-    topic: 'My freedom',
-    ask: 'Can people speak openly about it?',
+    id: 'speech',
+    topic: 'freedom',
     key: 'Limits on LGBTI topics',
     answers: {
-      'No censorship': [2, 'Yes', 'No censorship'],
+      'No censorship': [2, 'yes', 'no-censorship'],
       'Varies by Region': REGION,
-      'State-enforced': [0, 'No', 'State censorship'],
-      'Fine as punishment': [0, 'No', 'It can mean a fine'],
-      'Other punishment': [0, 'No', 'It can be punished'],
-      'Imprisonment as punishment': [0, 'No', 'It can mean prison'],
-      'Death penalty as punishment': [0, 'No', 'It can mean the death penalty'],
+      'State-enforced': [0, 'no', 'state-censorship'],
+      'Fine as punishment': [0, 'no', 'fine'],
+      'Other punishment': [0, 'no', 'punished'],
+      'Imprisonment as punishment': [0, 'no', 'prison'],
+      'Death penalty as punishment': [0, 'no', 'death'],
     },
   },
   {
-    topic: 'My freedom',
-    ask: 'Are same-sex relations legal?',
+    id: 'relations',
+    topic: 'freedom',
     key: 'Same-sex relations',
     answers: {
-      Legal: [2, 'Yes', 'They are legal'],
+      Legal: [2, 'yes', 'relations-legal'],
       'Varies by Region': REGION,
       Ambiguous: UNCLEAR,
-      'Male illegal, female legal': [0, 'Only for women', 'Illegal for men'],
-      'Male illegal, female uncertain': [0, 'No', 'Illegal for men, unclear for women'],
-      'Illegal (imprisonment as punishment)': [0, 'No', 'It can mean prison'],
-      'Illegal (up to life in prison as punishment)': [0, 'No', 'It can mean life in prison'],
-      'Illegal (death penalty as punishment)': [0, 'No', 'It can mean the death penalty'],
+      'Male illegal, female legal': [0, 'women', 'men'],
+      'Male illegal, female uncertain': [0, 'no', 'men-unclear'],
+      'Illegal (imprisonment as punishment)': [0, 'no', 'prison'],
+      'Illegal (up to life in prison as punishment)': [0, 'no', 'life'],
+      'Illegal (death penalty as punishment)': [0, 'no', 'death'],
     },
   },
 ];

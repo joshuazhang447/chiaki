@@ -1,19 +1,16 @@
 ---
+import { siteIn } from '../../data/site.ts';
 import Shape from '../Shape.astro';
 
-const places = [
-  ['USA', 'United States'],
-  ['GBR', 'United Kingdom'],
-  ['IND', 'India'],
-  ['ARG', 'Argentina'],
-];
+const { names } = siteIn(Astro.currentLocale);
+const places = ['USA', 'GBR', 'IND', 'ARG'];
 ---
 
 <ul class="shapes" aria-hidden="true">
-  {places.map(([code, name]) => (
+  {places.map((code) => (
     <li>
       <Shape code={code} />
-      <span>{name}</span>
+      <span>{names[code]}</span>
     </li>
   ))}
 </ul>

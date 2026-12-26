@@ -1,12 +1,15 @@
 ---
-import { atlas } from '../../data/atlas.ts';
+import { atlasIn } from '../../data/atlas.ts';
+import { siteIn } from '../../data/site.ts';
 import Mini from '../Mini.astro';
 import Shape from '../Shape.astro';
 
 const TEN = 10;
+const { t, decimal, lang } = siteIn(Astro.currentLocale);
+const { atlas } = atlasIn(lang);
 const ends = [
-  { title: 'Ten highest', level: 0, places: atlas.slice(0, TEN) },
-  { title: 'Ten lowest', level: 3, places: atlas.slice(-TEN).reverse() },
+  { title: t('countries.ends.highest'), level: 0, places: atlas.slice(0, TEN) },
+  { title: t('countries.ends.lowest'), level: 3, places: atlas.slice(-TEN).reverse() },
 ];
 ---
 
@@ -17,7 +20,7 @@ const ends = [
       <a class="first" href={first.href}>
         <Shape code={first.code} />
         <span>
-          <b>{first.overall.toFixed(1)}</b>
+          <b>{decimal(first.overall)}</b>
           {first.name}
         </span>
       </a>
@@ -28,7 +31,7 @@ const ends = [
               <span>{rank}</span>
               <Mini code={code} />
               <span>{name}</span>
-              <b>{overall.toFixed(1)}</b>
+              <b>{decimal(overall)}</b>
             </a>
           </li>
         ))}

@@ -1,5 +1,6 @@
 import { $, $$ } from './dom.js';
 import { createPicker } from './picker.js';
+import { t } from './words.js';
 
 const FIRST = 8;
 const STEP = 20;
@@ -24,11 +25,11 @@ function setUpEvidence() {
   let limit = FIRST;
 
   const fits = ({ element, text }) => {
-    const { k, t } = element.dataset;
+    const { k, t: about } = element.dataset;
     const typed = words.value.trim().toLowerCase();
     if (kind && k !== kind) return false;
-    if (topic.value && t !== topic.value) return false;
-    if (calm && t === VIOLENCE) return false;
+    if (topic.value && about !== topic.value) return false;
+    if (calm && about === VIOLENCE) return false;
     return !typed || text.includes(typed);
   };
 
@@ -38,13 +39,18 @@ function setUpEvidence() {
     entries.forEach((entry) => (entry.element.hidden = !shown.includes(entry)));
     const some = matching.length < entries.length;
     $('#count').textContent = matching.length
-      ? `Showing ${shown.length} of ${matching.length}${some ? ` that match, out of ${entries.length}` : ''}`
+      ? t(some ? 'country.evidence.showingSome' : 'country.evidence.showing', {
+          shown: shown.length,
+          count: matching.length,
+          entries: entries.length,
+        })
       : '';
     $('#none').hidden = matching.length > 0;
     more.hidden = shown.length === matching.length;
-    setLabel(more, `Show ${Math.min(STEP, matching.length - shown.length)} more`);
+    const next = Math.min(STEP, matching.length - shown.length);
+    setLabel(more, t('country.evidence.moreCount', { count: next }));
     kinds.forEach((button) => button.setAttribute('aria-pressed', String(button.value === kind)));
-    if (care) setLabel(care, calm ? 'Show again' : hideLabel);
+    if (care) setLabel(care, calm ? t('country.evidence.showAgain') : hideLabel);
   }
 
   function start() {
@@ -115,8 +121,8 @@ function setUpSources() {
     rows.forEach((row) => (row.element.hidden = !shown.includes(row)));
     more.hidden = shown.length === matching.length;
     $('#source-count').textContent = typed
-      ? `${matching.length} of ${rows.length} sources match`
-      : `Showing ${shown.length} of ${rows.length} sources`;
+      ? t('country.sources.match', { shown: matching.length, count: rows.length })
+      : t('country.sources.showing', { shown: shown.length, count: rows.length });
   }
 
   function openLinked() {

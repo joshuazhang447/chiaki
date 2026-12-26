@@ -30,10 +30,11 @@ export function createPicker(root, onpick) {
   }
 
   function pick(option) {
+    if (option.getAttribute('aria-disabled') === 'true') return;
     select(option.dataset.value);
     toggle(false);
     button.focus();
-    onpick(option.dataset.value);
+    onpick?.(option.dataset.value);
   }
 
   function jump(letter) {

@@ -1,99 +1,100 @@
 import countries from './countries.json';
 import legal from './legal.json';
 import { bandOf } from './levels.ts';
-import { pages } from './pages.ts';
+import { pagesIn } from './pages.ts';
 import places from './places.json';
 import averages from './regions.json';
+import { keyOf, perLanguage, siteIn } from './site.ts';
 
-type Answer = { text: string; a: 0 | 1 | 2 | null };
+type Answer = [key: string, a: 0 | 1 | 2 | null];
 
-export const PARTS = [
-  { letter: 'A', name: 'Legal recognition', max: 20 },
-  { letter: 'B', name: 'Healthcare', max: 20 },
-  { letter: 'C', name: 'Protection law', max: 15 },
-  { letter: 'D', name: 'Freedom from targeting', max: 20 },
-  { letter: 'E', name: 'Free expression', max: 15 },
-  { letter: 'F', name: 'Direction since 2023', max: 10 },
-  { letter: 'G', name: 'Public attitudes', max: 35 },
-  { letter: 'H', name: 'Physical safety', max: 30 },
-  { letter: 'I', name: 'Daily life', max: 20 },
-  { letter: 'J', name: 'Community and visibility', max: 15 },
-];
+const PART_SIZES = { A: 20, B: 20, C: 15, D: 20, E: 15, F: 10, G: 35, H: 30, I: 20, J: 15 };
 export const LAW_PARTS = 6;
 
-export const LAWS = [
-  { key: 'gender', name: 'Changing legal gender' },
-  { key: 'care', name: 'Gender-affirming care' },
-  { key: 'work', name: 'Protection at work' },
-  { key: 'limits', name: 'Speaking about it' },
-  { key: 'relations', name: 'Same-sex relations' },
-] as const;
+const LAWS = ['gender', 'care', 'work', 'limits', 'relations'] as const;
 
 const ANSWERS: Record<string, Answer> = {
-  'Yes, no restrictions': { text: 'Yes, no restrictions', a: 2 },
-  'Yes, after surgery': { text: 'Only after surgery', a: 1 },
-  'Yes, with diagnosis': { text: 'Only with a diagnosis', a: 1 },
-  No: { text: 'No', a: 0 },
-  Legal: { text: 'Legal', a: 2 },
-  'Legal, but restricted for minors': { text: 'Legal, restricted for minors', a: 1 },
-  'Legal, but banned for minors': { text: 'Legal, banned for minors', a: 1 },
-  Restricted: { text: 'Restricted', a: 1 },
-  Banned: { text: 'Banned', a: 0 },
-  'N/A': { text: 'Not known', a: null },
-  'Gender identity and orientation': { text: 'Gender identity and orientation', a: 2 },
-  'Gender identity only': { text: 'Only gender identity', a: 2 },
-  'Orientation only': { text: 'Orientation, not gender identity', a: 0 },
-  'No protections': { text: 'No protection', a: 0 },
-  'No censorship': { text: 'No censorship', a: 2 },
-  'State-enforced': { text: 'State censorship', a: 0 },
-  'Fine as punishment': { text: 'Punished with a fine', a: 0 },
-  'Imprisonment as punishment': { text: 'Punished with prison', a: 0 },
-  'Death penalty as punishment': { text: 'Punished with death', a: 0 },
-  'Other punishment': { text: 'Punished', a: 0 },
-  'Illegal (imprisonment as punishment)': { text: 'Illegal, prison', a: 0 },
-  'Illegal (up to life in prison as punishment)': { text: 'Illegal, up to life in prison', a: 0 },
-  'Illegal (death penalty as punishment)': { text: 'Illegal, death penalty', a: 0 },
-  'Male illegal, female legal': { text: 'Illegal for men, legal for women', a: 0 },
-  'Male illegal, female uncertain': { text: 'Illegal for men, unclear for women', a: 0 },
-  'Varies by Region': { text: 'Depends on the region', a: 1 },
-  Ambiguous: { text: 'Unclear', a: 1 },
+  'Yes, no restrictions': ['yes-no-restrictions', 2],
+  'Yes, after surgery': ['after-surgery', 1],
+  'Yes, with diagnosis': ['with-diagnosis', 1],
+  No: ['no', 0],
+  Legal: ['legal', 2],
+  'Legal, but restricted for minors': ['restricted-for-minors', 1],
+  'Legal, but banned for minors': ['banned-for-minors', 1],
+  Restricted: ['restricted', 1],
+  Banned: ['banned', 0],
+  'N/A': ['not-known', null],
+  'Gender identity and orientation': ['identity-and-orientation', 2],
+  'Gender identity only': ['identity-only', 2],
+  'Orientation only': ['orientation-only', 0],
+  'No protections': ['no-protection', 0],
+  'No censorship': ['no-censorship', 2],
+  'State-enforced': ['state-censorship', 0],
+  'Fine as punishment': ['fine', 0],
+  'Imprisonment as punishment': ['prison', 0],
+  'Death penalty as punishment': ['death', 0],
+  'Other punishment': ['punished', 0],
+  'Illegal (imprisonment as punishment)': ['illegal-prison', 0],
+  'Illegal (up to life in prison as punishment)': ['illegal-life', 0],
+  'Illegal (death penalty as punishment)': ['illegal-death', 0],
+  'Male illegal, female legal': ['illegal-for-men', 0],
+  'Male illegal, female uncertain': ['unclear-for-women', 0],
+  'Varies by Region': ['region', 1],
+  Ambiguous: ['unclear', 1],
 };
 
 type Details = { rank: number; region: number; parts: number[]; byHand?: number[] };
 const details = places as Record<string, Details>;
-const laws = legal as Record<string, Record<(typeof LAWS)[number]['key'] | 'equaldex', string>>;
+const laws = legal as Record<string, Record<(typeof LAWS)[number] | 'equaldex', string>>;
 
 const ranked = countries.toSorted((a, b) => details[a.code].rank - details[b.code].rank);
+const APART = 20;
 
-export const atlas = ranked.map((country) => {
-  const { rank, region, parts, byHand = [] } = details[country.code];
+export const atlasIn = perLanguage((lang) => {
+  const { t, names } = siteIn(lang);
+  const pages = pagesIn(lang);
+  const parts = Object.entries(PART_SIZES).map(([letter, max]) => ({
+    letter,
+    max,
+    name: t(`scores.parts.${letter}`),
+  }));
+
+  const atlas = ranked.map((country) => {
+    const { rank, region, parts: values, byHand = [] } = details[country.code];
+    return {
+      ...country,
+      english: country.name,
+      name: names[country.code],
+      rank,
+      region,
+      href: pages[country.code],
+      parts: values.map((value, part) => ({
+        value,
+        level: bandOf((value / parts[part].max) * 100),
+        byHand: byHand.includes(part),
+      })),
+      laws: LAWS.map((key) => {
+        const [answer, a] = ANSWERS[laws[country.code][key]];
+        return { text: t(`countries.answers.${answer}`), a };
+      }),
+      equaldex: `https://www.equaldex.com/region/${laws[country.code].equaldex}`,
+    };
+  });
+
+  const gap = ({ law, life }: (typeof atlas)[number]) => law - life;
   return {
-    ...country,
-    rank,
-    region,
-    href: pages[country.code],
-    parts: parts.map((value, part) => ({
-      value,
-      level: bandOf((value / PARTS[part].max) * 100),
-      byHand: byHand.includes(part),
+    atlas,
+    parts,
+    laws: LAWS.map((key) => ({ key, name: t(`countries.lawNames.${key}`) })),
+    regions: averages.map((region, i) => ({
+      ...region,
+      key: keyOf(region.name),
+      name: t(`words.regions.${keyOf(region.name)}`),
+      places: atlas.filter((place) => place.region === i),
     })),
-    laws: LAWS.map(({ key }) => ANSWERS[laws[country.code][key]]),
-    equaldex: `https://www.equaldex.com/region/${laws[country.code].equaldex}`,
+    betterLaws: atlas.filter((place) => gap(place) >= APART).sort((a, b) => gap(b) - gap(a)),
+    kinderThanLaws: atlas.filter((place) => gap(place) <= -APART).sort((a, b) => gap(a) - gap(b)),
   };
 });
 
-export type Place = (typeof atlas)[number];
-
-export const regions = averages.map((region, i) => ({
-  ...region,
-  places: atlas.filter((place) => place.region === i),
-}));
-
-const APART = 20;
-const gap = ({ law, life }: Place) => law - life;
-export const betterLaws = atlas
-  .filter((place) => gap(place) >= APART)
-  .sort((a, b) => gap(b) - gap(a));
-export const kinderThanLaws = atlas
-  .filter((place) => gap(place) <= -APART)
-  .sort((a, b) => gap(a) - gap(b));
+export type Place = ReturnType<typeof atlasIn>['atlas'][number];

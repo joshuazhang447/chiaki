@@ -1,0 +1,55 @@
+page:
+  # The browser tab. {page} is the name of the page.
+  title: "{page}, Chiaki by One Among Us"
+  skip: "Skip to the page"
+  list: "On this page"
+  untranslated: "Some of this page has not been translated yet."
+  english: "Read it in English"
+
+header:
+  main: "Main"
+  menu: "Menu"
+  language: "Language"
+  leave: "Leave site"
+  soon: "Soon"
+  planned: "Planned"
+
+nav:
+  map: "Map"
+  findings: "What stands out"
+  news: "News"
+  countries: "All countries"
+  method: "How we score"
+
+search:
+  open: "Search {places} countries"
+  name: "Country name"
+  placeholder: "Which country?"
+  languages: "Search available in: English"
+  close: "Close"
+  none: "No country matches. Check the spelling."
+
+footer:
+  about: "How trans people are treated, in {places} countries and territories"
+  oau: "Support and community for East Asian trans people"
+  registered: "Registered not-for-profit in Toronto, Canada"
+  # {oau} is the name One Among Us.
+  title: "Chiaki is a {oau} project. We made it, and we maintain it."
+  story: "One Among Us began in 2021 as a memorial for trans friends who had died. Today we are an East Asian transgender support organization, with local groups, shared resources, art and open-source projects. The memorial is still at the heart of it."
+  support: "Support our work"
+  aboutUs: "About us"
+  people: "People"
+  events: "Events"
+  docs: "Docs and resources"
+  posts: "Announcements"
+  others: "Our other sites"
+  memorial: "Our memorial for trans people who have died"
+  rle: "Resources for living as a trans person"
+  lavender: "LGBTQ+ friendly places, reviewed by the community"
+  local: "Local services"
+  localAbout: "Support groups, mainly in Greater Toronto"
+  contact: "Contact"
+  allContacts: "All contacts"
+  follow: "Follow us"
+  address: "© 2026 One Among Us, Toronto, Ontario, Canada"
+  advice: "This is information, not legal advice."

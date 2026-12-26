@@ -1,6 +1,7 @@
 ---
 import type { Country, Kind } from '../../data/country.ts';
-import { actor, typeset } from '../../data/country.ts';
+import { actor, actorsLine, typeset } from '../../data/country.ts';
+import { keyOf, siteIn } from '../../data/site.ts';
 import Icon from '../Icon.astro';
 import Picker from '../Picker.astro';
 import Sources from '../Sources.astro';
@@ -13,40 +14,38 @@ interface Props {
 
 const { country, name } = Astro.props;
 const { events, sources, entries, years, who } = country;
+const site = siteIn(Astro.currentLocale);
+const { t, date: dateIn, lang } = site;
 const FIRST = 8;
-const KINDS: [Kind, string][] = [
-  ['Gain', 'Gains'],
-  ['Setback', 'Setbacks'],
-  ['Mixed', 'Mixed'],
-  ['Status', 'Status'],
-];
+const KINDS: Kind[] = ['Gain', 'Setback', 'Mixed', 'Status'];
+const topicName = (topic: string) => t(`words.topics.${keyOf(topic)}`);
 const warning = ({ weak, sources }: Country['events'][number]) => {
-  if (weak === 'headline') return 'Only the headline of the article could be read.';
+  if (weak === 'headline') return t('country.evidence.headline');
   if (weak !== 'reference') return undefined;
-  return sources.length > 1
-    ? 'The only sources are reference works.'
-    : 'The only source is a reference work.';
+  return t('country.evidence.reference', { count: sources.length });
 };
 
 const newest = events.toReversed();
 const count = (key: 'kind' | 'topic', value: string) =>
   events.filter((event) => event[key] === value).length;
 const violence = count('topic', 'Violence');
-const topics = [...new Set(events.map(({ topic }) => topic))].sort();
+const topics = [...new Set(events.map(({ topic }) => topic))].sort((a, b) =>
+  topicName(a).localeCompare(topicName(b), lang),
+);
 const topicOptions = [
-  { value: '', name: 'All topics', note: String(entries) },
-  ...topics.map((topic) => ({ value: topic, name: topic, note: String(count('topic', topic)) })),
+  { value: '', name: t('country.evidence.allTopics'), note: String(entries) },
+  ...topics.map((topic) => ({
+    value: topic,
+    name: topicName(topic),
+    note: String(count('topic', topic)),
+  })),
 ];
-const intro = `${entries} entries, ${years}.`;
 ---
 
 <section id="evidence">
   <div class="t">
-    <h2>Evidence</h2>
-    <p>
-      {intro} Every entry shows who reported it, when, and the full web address, so you can check it
-      and copy it.
-    </p>
+    <h2>{t('country.evidence.title')}</h2>
+    <p>{t('country.evidence.intro', { count: entries, years: dateIn(years) })}</p>
   </div>
   {violence > 0 && (
     <div class="msg msg--care" id="care">
@@ -54,75 +53,88 @@ const intro = `${entries} entries, ${years}.`;
         <Icon name="care" />
       </span>
       <div>
-        <b>Some entries describe violence</b>
-        <p>
-          {violence} of the {entries} entries {violence === 1 ? 'is' : 'are'} about violence. You
-          can leave {violence === 1 ? 'it' : 'them'} out.
-        </p>
+        <b>{t('country.evidence.careTitle')}</b>
+        <p>{t('country.evidence.care', { count: violence, entries })}</p>
         <div class="row">
           <button class="btn btn--small btn--white" type="button">
-            <span>{violence === 1 ? 'Hide that entry' : 'Hide those entries'}</span>
+            <span>{t('country.evidence.hide', { count: violence })}</span>
           </button>
         </div>
       </div>
     </div>
   )}
-  <h3 class="sr">Entries by year</h3>
+  <h3 class="sr">{t('country.evidence.byYear')}</h3>
   <YearChart events={events} />
-  {who && <p class="acted">{who}</p>}
-  <h3 class="sub">All entries</h3>
-  <div class="strip sift strip--wrap" id="sift" role="group" aria-label="Show only">
+  {who && <p class="acted">{actorsLine(site, who)}</p>}
+  <h3 class="sub">{t('country.evidence.allEntries')}</h3>
+  <div
+    class="strip sift strip--wrap"
+    id="sift"
+    role="group"
+    aria-label={t('country.evidence.show')}
+  >
     <button type="button" value="" aria-pressed="true">
-      All <small>{entries}</small>
+      {t('country.evidence.all')} <small>{entries}</small>
     </button>
-    {KINDS.filter(([kind]) => count('kind', kind)).map(([kind, plural]) => (
+    {KINDS.filter((kind) => count('kind', kind)).map((kind) => (
       <button type="button" data-k={kind} value={kind} aria-pressed="false">
         <Icon name={kind} />
-        {plural} <small>{count('kind', kind)}</small>
+        {t(`words.kinds.${kind}.many`)} <small>{count('kind', kind)}</small>
       </button>
     ))}
   </div>
   <div class="tools">
     <label class="box seek">
       <Icon name="search" />
-      <span class="sr">Search these entries</span>
-      <input id="words" type="search" placeholder="Search these entries" autocomplete="off" />
+      <span class="sr">{t('country.evidence.search')}</span>
+      <input
+        id="words"
+        type="search"
+        placeholder={t('country.evidence.search')}
+        autocomplete="off"
+      />
     </label>
-    <Picker id="topic" label="Topic" options={topicOptions} />
+    <Picker id="topic" label={t('country.evidence.topic')} options={topicOptions} />
   </div>
   <p class="count" id="count" aria-live="polite"></p>
   <ol class="log" id="log">
     {newest.map((event, i) => {
-      const { id, date, kind, topic, text, who, upcoming, sources: numbers } = event;
+      const { id, kind, topic, text, who, upcoming, own, spoken, sources: numbers } = event;
+      const date = dateIn(event.date);
+      const kindName = t(`words.kinds.${kind}.one`);
       const note = warning(event);
-      const about = [topic, who === topic ? '' : actor(who)].filter(Boolean).join(', ');
+      const about = [topicName(topic), who === topic ? '' : actor(site, who)]
+        .filter(Boolean)
+        .join(', ');
       return (
         <li
           id={id}
           data-k={kind}
           data-t={topic}
-          data-title={`${name}, ${date} (${id}). ${kind}. ${about}`}
-          data-text={note ? `${text}\nNote: ${note}` : text}
+          data-title={`${name}, ${date} (${id}). ${kindName}. ${about}`}
+          data-text={note ? `${text}\n${t('country.evidence.noteInCopy', { note })}` : text}
           hidden={i >= FIRST}
         >
           <div class="stem">
             <time>{date}</time>
             <span>
               <Icon name={kind} />
-              {kind}
+              {kindName}
             </span>
           </div>
           <div class="body">
             <p class="meta">{about}</p>
-            <p class="txt">{typeset(text)}</p>
-            {upcoming && <p class="weak">Upcoming</p>}
+            <p class="txt" lang={spoken}>
+              {own ? text : typeset(text)}
+            </p>
+            {upcoming && <p class="weak">{t('country.evidence.upcoming')}</p>}
             {note && <p class="weak">{note}</p>}
             <p class="tools-e">
-              <a class="id" href={`#${id}`} title="Link to this entry">
+              <a class="id" href={`#${id}`} title={t('country.evidence.link')}>
                 {id}
               </a>
               <button class="btn btn--small btn--soft" type="button" data-copy>
-                <span>Copy with sources</span>
+                <span>{t('words.copy.button')}</span>
               </button>
             </p>
             <Sources sources={numbers.map((n) => sources[n - 1])} />
@@ -132,14 +144,14 @@ const intro = `${entries} entries, ${years}.`;
     })}
   </ol>
   <div class="none" id="none" hidden>
-    <p>No entry matches.</p>
+    <p>{t('country.evidence.none')}</p>
     <div class="row">
       <button class="btn btn--small" type="button" id="reset">
-        <span>Clear filters</span>
+        <span>{t('country.evidence.clear')}</span>
       </button>
     </div>
   </div>
   <button class="btn btn--soft more" id="more" type="button" hidden>
-    <span>Show more</span>
+    <span>{t('country.evidence.more')}</span>
   </button>
 </section>

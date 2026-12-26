@@ -1,7 +1,7 @@
 ---
-import { atlas, regions, type Place } from '../../data/atlas.ts';
+import { atlasIn, type Place } from '../../data/atlas.ts';
 import { silhouette } from '../../data/shapes.js';
-import { url } from '../../data/url.ts';
+import { siteIn } from '../../data/site.ts';
 
 interface Props {
   place: Place;
@@ -10,6 +10,8 @@ interface Props {
 const SIZE = 100;
 const TOLERANCE = 0.7;
 const { place } = Astro.props;
+const { t, link, decimal, lang } = siteIn(Astro.currentLocale);
+const { atlas, regions } = atlasIn(lang);
 const region = regions[place.region];
 const others = atlas
   .filter(({ region, code }) => region === place.region && code !== place.code)
@@ -18,10 +20,10 @@ const others = atlas
 
 <section class="near">
   <div class="t">
-    <h2>More in {region.name}</h2>
+    <h2>{t('country.neighbours.title', { region: region.name })}</h2>
     <p>
-      <a class="lnk" href={url('/en/countries/')}>
-        All 199 countries
+      <a class="lnk" href={link('/countries/')}>
+        {t('country.neighbours.all')}
       </a>
     </p>
   </div>
@@ -33,7 +35,7 @@ const others = atlas
             <path d={shape.path} />
           </svg>
           <span>{name}</span>
-          <b>{overall.toFixed(1)}</b>
+          <b>{decimal(overall)}</b>
         </a>
       </li>
     ))}
