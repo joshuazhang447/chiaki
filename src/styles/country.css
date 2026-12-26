@@ -108,6 +108,12 @@ main > .short {
   margin-top: 0.3rem;
   text-wrap: pretty;
 }
+.why .before {
+  color: var(--ink-2);
+}
+.why .before + dd {
+  margin-top: 0;
+}
 
 .polls .ask small {
   white-space: nowrap;

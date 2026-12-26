@@ -537,13 +537,17 @@ svg {
   line-height: 1.3;
 }
 .scores .pts {
-  grid-row: 1 / 3;
+  grid-row: 1 / 4;
   align-self: end;
   line-height: 1.15;
 }
 .scores .pts b {
   display: block;
   font: 700 2.75rem/0.95 var(--show);
+}
+.scores .means {
+  font-weight: 500;
+  color: var(--ink-2);
 }
 .slats {
   width: 100%;
@@ -1941,6 +1945,10 @@ svg {
   .scores .pts b {
     display: inline;
     font-size: 1.75rem;
+  }
+  .scores .means {
+    grid-column: 1 / -1;
+    margin-top: -0.45rem;
   }
   .scores .slats {
     grid-column: 1 / -1;

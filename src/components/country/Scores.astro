@@ -4,6 +4,7 @@ import type { Country } from '../../data/country.ts';
 import { inText, typeset } from '../../data/country.ts';
 import { LEVELS } from '../../data/levels.ts';
 import { url } from '../../data/url.ts';
+import { inWords } from '../../data/words.ts';
 import Measures from './Measures.astro';
 import Opinions from './Opinions.astro';
 import Slats from './Slats.astro';
@@ -36,7 +37,12 @@ const notes = [
   ...(country.decided ? [{ title: 'Level', value: '', text: typeset(country.decided) }] : []),
   ...(country.notes ?? []).map(({ part, from, to, hand, text }) => {
     if (part !== undefined)
-      return { title: PARTS[part].name, value: `${from} to ${to}`, text: upper(text) };
+      return {
+        title: PARTS[part].name,
+        value: String(to),
+        text: upper(text),
+        before: from,
+      };
     if (hand)
       return {
         title: hand.map(([letter]) => nameOf(letter)).join(', '),
@@ -70,12 +76,13 @@ const notes = [
           </b>
         </header>
         <ul>
-          {parts.map(({ name, value, max, level }) => (
+          {parts.map(({ letter, name, value, max, level }) => (
             <li data-l={level}>
               <span class="pts">
                 <b>{value}</b> <small>of {max}</small>
               </span>
               <span>{name}</span>
+              <span class="means">{inWords(letter, value)}</span>
               <Slats value={value} max={max} />
             </li>
           ))}
@@ -87,12 +94,13 @@ const notes = [
     <>
       <h3 class="sub">Notes on these scores</h3>
       <dl class="why">
-        {notes.map(({ title, value, text, byHand }) => (
+        {notes.map(({ title, value, text, byHand, before }) => (
           <div>
             <dt>
               {title}
               {value && <b>{value}</b>}
             </dt>
+            {before && <dd class="before">Lowered from {before}</dd>}
             <dd>
               {byHand && 'Set by us, not by the index. '}
               {text}

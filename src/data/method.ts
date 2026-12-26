@@ -1,10 +1,7 @@
-type Step = [range: string, share: number, says: string];
-
 interface Part {
   letter: string;
   how: 'Computed' | 'Assessed';
   says: string;
-  steps?: Step[];
 }
 
 export const METHOD: Part[] = [
@@ -17,14 +14,6 @@ export const METHOD: Part[] = [
     letter: 'B',
     how: 'Assessed',
     says: 'Access to gender-affirming care in practice.',
-    steps: [
-      ['18 to 20', 95, 'Public and accessible'],
-      ['14 to 17', 78, 'Public, with long waits or gatekeeping'],
-      ['9 to 13', 55, 'Legal, but not available everywhere'],
-      ['5 to 8', 33, 'Rarely available'],
-      ['1 to 4', 13, 'Almost unavailable'],
-      ['0', 0, 'Banned'],
-    ],
   },
   {
     letter: 'C',
@@ -35,13 +24,6 @@ export const METHOD: Part[] = [
     letter: 'D',
     how: 'Assessed',
     says: 'The extent to which the state targets trans people.',
-    steps: [
-      ['20', 100, 'No targeting'],
-      ['15', 75, 'Not a crime, but hostile rules'],
-      ['10', 50, 'Targeted policies or police harassment'],
-      ['5', 25, 'Widespread arrests'],
-      ['0 to 3', 8, 'Being trans is a crime or is persecuted'],
-    ],
   },
   {
     letter: 'E',
@@ -52,11 +34,6 @@ export const METHOD: Part[] = [
     letter: 'F',
     how: 'Assessed',
     says: 'The overall trend since 2023.',
-    steps: [
-      ['10', 100, 'Strong progress'],
-      ['5', 50, 'No change'],
-      ['0', 0, 'Rapid decline'],
-    ],
   },
   {
     letter: 'G',

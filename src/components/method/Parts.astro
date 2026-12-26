@@ -2,8 +2,17 @@
 import { LAW_PARTS, PARTS } from '../../data/atlas.ts';
 import { bandOf, SCORES } from '../../data/levels.ts';
 import { METHOD } from '../../data/method.ts';
+import { stepsOf } from '../../data/words.ts';
 
-const parts = PARTS.map((part, i) => ({ ...part, ...METHOD[i] }));
+const parts = PARTS.map((part, i) => ({
+  ...part,
+  ...METHOD[i],
+  steps: stepsOf(part.letter, part.max).map(({ from, to, says }) => ({
+    range: from === to ? from : `${from} to ${to}`,
+    level: bandOf((Math.ceil((from + to) / 2) / part.max) * 100),
+    says,
+  })),
+}));
 const groups = [
   { id: 'law', name: SCORES.law.name, parts: parts.slice(0, LAW_PARTS) },
   { id: 'life', name: SCORES.life.name, parts: parts.slice(LAW_PARTS) },
@@ -31,16 +40,14 @@ const groups = [
             <b>{part.max} points</b> {part.how}
           </p>
           <p>{part.says}</p>
-          {part.steps && (
-            <dl>
-              {part.steps.map(([range, share, says]) => (
-                <div data-l={bandOf(share)}>
-                  <dt>{range}</dt>
-                  <dd>{says}</dd>
-                </div>
-              ))}
-            </dl>
-          )}
+          <dl>
+            {part.steps.map(({ range, level, says }) => (
+              <div data-l={level}>
+                <dt>{range}</dt>
+                <dd>{says}</dd>
+              </div>
+            ))}
+          </dl>
         </article>
       ))}
     </div>
