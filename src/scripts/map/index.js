@@ -1,5 +1,5 @@
 import countries from '../../data/countries.json';
-import { bandOf, LEVELS } from '../../data/levels.ts';
+import { bandOf, LEVELS, SCORES } from '../../data/levels.ts';
 import { pages } from '../../data/pages.ts';
 import { url } from '../../data/url.ts';
 import { $, $$, toast } from '../dom.js';
@@ -78,7 +78,7 @@ function drawKey() {
   const band = bandIn(name);
   $$('button', key).forEach((button, level) => {
     $('b', button).textContent = countries.filter(({ code }) => band(code) === level).length;
-    $('span', button).textContent = name === 'overall' ? LEVELS[level].name : LEVELS[level].range;
+    $('span', button).textContent = SCORES[name].bands?.[level].title ?? LEVELS[level].name;
     button.setAttribute('aria-pressed', String(level === only));
   });
   $$('[data-means]').forEach((text) => (text.hidden = text.dataset.means !== name));

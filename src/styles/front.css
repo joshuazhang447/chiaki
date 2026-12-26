@@ -708,8 +708,10 @@ main {
   }
   #key button {
     min-height: 94px;
-    padding: 0.4rem 0.5rem 0.5rem;
-    font-size: 0.8125rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0.4rem 0.4rem 0.5rem;
+    font-size: clamp(0.75rem, 3.5vw, 0.8125rem);
     line-height: 1.2;
   }
   #key b {

@@ -1,6 +1,6 @@
 ---
 import { LAW_PARTS, PARTS } from '../../data/atlas.ts';
-import { bandOf, SCORES } from '../../data/levels.ts';
+import { bandOf, LEVELS, SCORES } from '../../data/levels.ts';
 import { METHOD } from '../../data/method.ts';
 import { stepsOf } from '../../data/words.ts';
 
@@ -14,16 +14,26 @@ const parts = PARTS.map((part, i) => ({
   })),
 }));
 const groups = [
-  { id: 'law', name: SCORES.law.name, parts: parts.slice(0, LAW_PARTS) },
-  { id: 'life', name: SCORES.life.name, parts: parts.slice(LAW_PARTS) },
+  { id: 'law', ...SCORES.law, parts: parts.slice(0, LAW_PARTS) },
+  { id: 'life', ...SCORES.life, parts: parts.slice(LAW_PARTS) },
 ];
 ---
 
-{groups.map(({ id, name, parts: own }) => (
+{groups.map(({ id, name, bands, parts: own }) => (
   <div class="group" data-group={id}>
     <h3>
       {name} <small>100 points</small>
     </h3>
+    <dl class="bands">
+      {bands.map(({ title, says }, level) => (
+        <div data-l={level}>
+          <dt>
+            <b>{title}</b> {LEVELS[level].range}
+          </dt>
+          <dd>{says}</dd>
+        </div>
+      ))}
+    </dl>
     <div class="shares" aria-hidden="true">
       {own.map((part) => (
         <span style={`--n: ${part.max}`}>

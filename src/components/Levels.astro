@@ -2,6 +2,12 @@
 import countries from '../data/countries.json';
 import { LEVELS, SCORES } from '../data/levels.ts';
 import { url } from '../data/url.ts';
+
+const scales = [
+  { score: 'overall', bands: LEVELS.map(({ name, says }) => ({ title: name, says })) },
+  { score: 'law', bands: SCORES.law.bands },
+  { score: 'life', bands: SCORES.life.bands },
+];
 ---
 
 <div
@@ -17,17 +23,19 @@ import { url } from '../data/url.ts';
   ))}
 </div>
 <div class="means">
-  <dl data-means="overall">
-    {LEVELS.map(({ name, range, says }, level) => (
-      <div data-l={level}>
-        <dt>
-          <span>{name}</span>
-          {range}
-        </dt>
-        <dd>{says}</dd>
-      </div>
-    ))}
-  </dl>
+  {scales.map(({ score, bands }) => (
+    <dl data-means={score} hidden={score !== 'overall'}>
+      {bands.map(({ title, says }, level) => (
+        <div data-l={level}>
+          <dt>
+            <span>{title}</span>
+            {LEVELS[level].range}
+          </dt>
+          <dd>{says}</dd>
+        </div>
+      ))}
+    </dl>
+  ))}
   {[SCORES.law, SCORES.life].map(({ name, says }, i) => (
     <p data-means={i ? 'life' : 'law'} hidden>
       <b>{name}</b> {says} A high score here does not mean that a place is safe.
