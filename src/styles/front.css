@@ -710,9 +710,14 @@ main {
     min-height: 94px;
     display: flex;
     flex-direction: column;
-    padding: 0.4rem 0.4rem 0.5rem;
+    padding-block: 0.4rem 0.5rem;
+    padding-inline: clamp(0.4rem, 2.1vw, 0.5rem) 0.3rem;
     font-size: clamp(0.75rem, 3.5vw, 0.8125rem);
     line-height: 1.2;
+  }
+  #key button[aria-pressed='true']:not(:focus-visible) {
+    outline: 3px solid var(--ink);
+    outline-offset: -3px;
   }
   #key b {
     font-size: 1.5rem;

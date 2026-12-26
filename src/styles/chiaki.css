@@ -1,5 +1,6 @@
 :root {
   color-scheme: only light;
+  -webkit-tap-highlight-color: transparent;
   --ink: #13231f;
   --deep: #0f1f1c;
   --gold: #f8c02a;

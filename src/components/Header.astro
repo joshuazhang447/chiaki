@@ -36,6 +36,10 @@ const here = (href: string) => (href === current ? 'page' : href === section ? '
       <Icon name="search" />
       <span>Search 199 countries</span>
     </button>
+    <button class="seg menu" type="button" aria-expanded="false" aria-label="Menu">
+      <Icon name="menu" />
+      <Icon name="close" class="x" />
+    </button>
     <label class="seg tongue">
       <Icon name="globe" />
       <select aria-label="Language">
@@ -51,10 +55,6 @@ const here = (href: string) => (href === current ? 'page' : href === section ? '
         </option>
       </select>
     </label>
-    <button class="seg menu" type="button" aria-expanded="false" aria-label="Menu">
-      <Icon name="menu" />
-      <Icon name="close" class="x" />
-    </button>
     <a class="seg leave" href="https://www.google.com/" rel="noreferrer">
       Leave site
     </a>
