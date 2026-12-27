@@ -626,6 +626,7 @@ main > .band + section:not(.band) {
 :is(
     .average,
     .few,
+    .hub,
     .ends article,
     [data-finding='murder'],
     .story[data-size='lead'],
@@ -748,6 +749,23 @@ main > .band + section:not(.band) {
   background: var(--paper);
   color: var(--ink-3);
   cursor: default;
+}
+.picker li:has(a) {
+  padding: 0;
+}
+.picker li a {
+  flex: 1;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.35rem 1rem;
+  text-decoration: none;
+}
+.picker li a svg {
+  width: 20px;
+  height: 20px;
 }
 .picker li:focus-visible {
   outline: 3px solid var(--ink);

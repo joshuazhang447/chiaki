@@ -20,6 +20,7 @@ nav:
   news: "News"
   countries: "All countries"
   method: "How we score"
+  contribute: "Contribute"
 
 search:
   open: "Search {places} countries"

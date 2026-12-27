@@ -272,12 +272,12 @@ svg {
   max-height: calc(100dvh - 100px);
 }
 .site .tongue li:last-child {
-  padding-inline-end: 1rem;
+  padding: 0;
 }
 .site .tongue [lang] {
   font-family: var(--read);
 }
-.site .tongue svg:last-child {
+.site .tongue button svg:last-child {
   width: 16px;
   height: 16px;
 }
@@ -1845,7 +1845,7 @@ svg {
   .site .tongue {
     position: static;
   }
-  .site .tongue :is(button span, svg:last-child) {
+  .site .tongue button :is(span, svg:last-child) {
     display: none;
   }
   .site .tongue button[aria-expanded='true'] {

@@ -1,0 +1,47 @@
+page:
+  title: "Help translate Chiaki"
+  description: "How to help translate Chiaki into French, Chinese and other languages on GitHub."
+  intro: "Chiaki is only in English for now, but many people who need it read other languages. You can help, and you don’t need to know how to code."
+
+github:
+  title: "Chiaki is on GitHub"
+  text: "GitHub is a website where people work on projects together. An account is free, and anyone can suggest a translation."
+  open: "Open Chiaki on GitHub"
+
+private:
+  title: "GitHub is public"
+  # {email} is our email address.
+  text: "Anyone can see your account name and what you send. If that is a risk for you, write to {email} instead."
+
+steps:
+  title: "How to contribute"
+  intro: "Sign in to GitHub, then follow these four steps."
+  copy: "Copy an English file"
+  # {files} is a link with the text of "files".
+  copySays: "Open the {files} and choose one. The file “menu.yml” is short and good to start with. Then press the copy button above the text (“Copy raw file”)."
+  files: "English files"
+  add: "Add it to your language"
+  # {new} is a link with the text of "new".
+  addSays: "Open a {new}. If GitHub asks, press “Fork this repository” to get your own copy. Name the file “translations/fr/menu.yml”, but with the folder of your language, and paste the English text."
+  new: "new file"
+  translate: "Translate the words in quotes"
+  # {example} is a word in curly brackets.
+  translateSays: "Change only the words between the quotation marks. Keep words in curly brackets, such as {example}, as they are."
+  send: "Send it to us"
+  sendSays: "Press “Commit changes”, then “Propose changes”, then “Create pull request”. We check every translation before it goes on the site."
+
+languages:
+  title: "Languages"
+  now: "We are working on these now"
+  nowSays: "We need volunteers to translate and to check translations."
+  volunteers: "These depend on volunteers"
+  volunteersSay: "The whole translation is done by volunteers."
+  # The name of the folder on GitHub stands after this word.
+  folder: "Folder:"
+  names:
+    fr: "French"
+    zh-Hant: "Traditional Chinese"
+    es: "Spanish"
+    ru: "Russian"
+    ja: "Japanese"
+    ar: "Arabic"

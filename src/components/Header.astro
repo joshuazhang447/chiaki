@@ -13,13 +13,16 @@ interface Props {
 
 const { nav, current, section } = Astro.props;
 const { t, link, lang } = siteIn(Astro.currentLocale);
-const languageOptions = languages.map(({ code, name, state, ready }) => ({
-  value: code,
-  lang: code,
-  name,
-  note: ready ? undefined : t(`menu.header.${state}`),
-  disabled: !ready,
-}));
+const languageOptions = [
+  ...languages.map(({ code, name, state, ready }) => ({
+    value: code,
+    lang: code,
+    name,
+    note: ready ? undefined : t(`menu.header.${state}`),
+    disabled: !ready,
+  })),
+  { value: 'contribute', name: t('menu.nav.contribute'), href: link('/contribute/') },
+];
 const here = (href: string) => (href === current ? 'page' : href === section ? 'true' : undefined);
 ---
 

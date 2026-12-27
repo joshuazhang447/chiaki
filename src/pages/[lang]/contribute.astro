@@ -1,0 +1,193 @@
+---
+import Icon from '../../components/Icon.astro';
+import Say from '../../components/Say.astro';
+import {
+  BUTTONS,
+  EMAIL,
+  ENGLISH_FILES,
+  GREETINGS,
+  NEW_FILE,
+  REPOSITORY,
+} from '../../data/contribute.ts';
+import { siteIn } from '../../data/site.ts';
+import { languagePaths, languages } from '../../data/translations.ts';
+import Base from '../../layouts/Base.astro';
+import '../../styles/contribute.css';
+
+export const getStaticPaths = () => languagePaths;
+
+const { t } = siteIn(Astro.currentLocale);
+const english = siteIn('en').t;
+const lines = ['map', 'findings', 'news', 'countries'];
+const folders = Object.keys(GREETINGS);
+const groups = [
+  { id: 'now', says: 'nowSays', state: 'soon' },
+  { id: 'volunteers', says: 'volunteersSay', state: 'planned' },
+].map((group) => ({ ...group, list: languages.filter(({ state }) => state === group.state) }));
+---
+
+<Base
+  title={t('menu.page.title', { page: t('menu.nav.contribute') })}
+  description={t('contribute.page.description')}
+  current="/contribute/"
+  scripts={['arabic', 'cyrillic']}
+>
+  <section class="open">
+    <div class="top">
+      <div class="title">
+        <h1>{t('contribute.page.title')}</h1>
+        <p>{t('contribute.page.intro')}</p>
+      </div>
+      <div class="hello" aria-hidden="true">
+        {Object.entries(GREETINGS).map(([code, hello]) => (
+          <span lang={code}>{hello}</span>
+        ))}
+      </div>
+    </div>
+    <div class="about">
+      <div class="hub">
+        <h2>{t('contribute.github.title')}</h2>
+        <p>{t('contribute.github.text')}</p>
+        <a class="btn btn--white" href={REPOSITORY}>
+          <span>{t('contribute.github.open')}</span>
+          <span class="tip">
+            <Icon name="out" />
+          </span>
+        </a>
+        <p class="address">
+          <span dir="ltr" set:html={REPOSITORY.replace('https://', '').replaceAll('/', '/<wbr>')} />
+        </p>
+      </div>
+      <div class="private">
+        <h2>{t('contribute.private.title')}</h2>
+        <p>
+          <Say text={t('contribute.private.text')}>
+            <a slot="email" class="lnk" href={`mailto:${EMAIL}`}>
+              {EMAIL}
+            </a>
+          </Say>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="t">
+      <h2>{t('contribute.steps.title')}</h2>
+      <p>{t('contribute.steps.intro')}</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <div class="picture" aria-hidden="true">
+          <div class="sheet" dir="ltr">
+            <b>
+              menu.yml <Icon name="copy" />
+            </b>
+            {lines.map((line) => (
+              <span>
+                {line}: "{english(`menu.nav.${line}`)}"
+              </span>
+            ))}
+          </div>
+        </div>
+        <div class="says">
+          <h3>{t('contribute.steps.copy')}</h3>
+          <p>
+            <Say text={t('contribute.steps.copySays')}>
+              <a slot="files" class="lnk" href={ENGLISH_FILES}>
+                {t('contribute.steps.files')}
+              </a>
+            </Say>
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="picture" aria-hidden="true">
+          <div class="path" dir="ltr">
+            <span>translations/</span>
+            <div>
+              {folders.map((folder) => (
+                <span>{folder}/</span>
+              ))}
+            </div>
+            <span>menu.yml</span>
+          </div>
+        </div>
+        <div class="says">
+          <h3>{t('contribute.steps.add')}</h3>
+          <p>
+            <Say text={t('contribute.steps.addSays')}>
+              <a slot="new" class="lnk" href={NEW_FILE}>
+                {t('contribute.steps.new')}
+              </a>
+            </Say>
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="picture" aria-hidden="true">
+          <div class="words" dir="ltr">
+            <span>
+              news: "<b>{english('menu.nav.news')}</b>"
+            </span>
+            <Icon name="arrow" />
+            <span>
+              news: "<b lang="fr">Actualités</b>"
+            </span>
+          </div>
+        </div>
+        <div class="says">
+          <h3>{t('contribute.steps.translate')}</h3>
+          <p>
+            <Say text={t('contribute.steps.translateSays')}>
+              <code slot="example" dir="ltr">
+                {'{count}'}
+              </code>
+            </Say>
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="picture" aria-hidden="true">
+          <div class="buttons" dir="ltr">
+            {BUTTONS.map((button, i) => (
+              <span>
+                {button}
+                <Icon name={i === BUTTONS.length - 1 ? 'check' : 'arrow'} />
+              </span>
+            ))}
+          </div>
+        </div>
+        <div class="says">
+          <h3>{t('contribute.steps.send')}</h3>
+          <p>{t('contribute.steps.sendSays')}</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="last" id="languages">
+    <div class="t">
+      <h2>{t('contribute.languages.title')}</h2>
+    </div>
+    <div class="groups">
+      {groups.map(({ id, says, list }) => (
+        <div data-group={id}>
+          <h3>{t(`contribute.languages.${id}`)}</h3>
+          <p>{t(`contribute.languages.${says}`)}</p>
+          <ul>
+            {list.map(({ code, name }) => (
+              <li data-code={code}>
+                <b lang={code}>{name}</b>
+                <span>{t(`contribute.languages.names.${code}`)}</span>
+                <small>
+                  {t('contribute.languages.folder')} <code dir="ltr">{code}</code>
+                </small>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>

@@ -12,6 +12,7 @@ interface Props {
     group?: string;
     lang?: string;
     disabled?: boolean;
+    href?: string;
   }[];
   selected?: string;
   icon?: ComponentProps<typeof Icon>['name'];
@@ -37,7 +38,7 @@ const chosen = options.find(({ value }) => value === selected) ?? options[0];
     <Icon name="down" />
   </button>
   <ul role="listbox" aria-label={label} hidden>
-    {options.map(({ value, name, note, group, lang, disabled }) => (
+    {options.map(({ value, name, note, group, lang, disabled, href }) => (
       <li
         role="option"
         tabindex="-1"
@@ -46,8 +47,19 @@ const chosen = options.find(({ value }) => value === selected) ?? options[0];
         data-value={value}
         data-group={group}
       >
-        <span lang={lang}>{name}</span>
-        {note && <small>{note}</small>}
+        {href ? (
+          <a href={href} tabindex="-1">
+            <span>{name}</span>
+            <span class="tip">
+              <Icon name="arrow" />
+            </span>
+          </a>
+        ) : (
+          <Fragment>
+            <span lang={lang}>{name}</span>
+            {note && <small>{note}</small>}
+          </Fragment>
+        )}
       </li>
     ))}
   </ul>

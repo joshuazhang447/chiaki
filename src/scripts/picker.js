@@ -31,6 +31,8 @@ export function createPicker(root, onpick) {
 
   function pick(option) {
     if (option.getAttribute('aria-disabled') === 'true') return;
+    const link = $('a', option);
+    if (link) return link.click();
     select(option.dataset.value);
     toggle(false);
     button.focus();
@@ -53,6 +55,7 @@ export function createPicker(root, onpick) {
     toggle(true);
   });
   list.addEventListener('click', (event) => {
+    if (event.target.closest('a')) return toggle(false);
     const option = event.target.closest('li');
     if (option) pick(option);
   });
